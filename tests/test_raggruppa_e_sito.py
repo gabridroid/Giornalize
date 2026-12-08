@@ -147,10 +147,9 @@ def test_pagine_e_link(sito, notizie):
     # lo sport è escluso da tutte le pagine
     for pagina in cartella.glob("*.html"):
         assert "Napoli vince il derby" not in pagina.read_text(encoding="utf-8"), pagina.name
-    # la home è Fuori dai radar, con le tre sezioni e il link alle storie di oggi
+    # la home è Fuori dai radar, con i link ai quotidiani locali e alle storie di oggi
     home = (cartella / "index.html").read_text(encoding="utf-8")
-    for sezione in ("Inchieste e approfondimenti", "Dai territori", "Falsi in circolazione"):
-        assert sezione in home
+    assert "<h1>Fuori dai radar</h1>" in home and 'href="territori.html"' in home
     assert 'href="oggi.html"' in home
     # i vecchi indirizzi portano alla home
     for vecchio in ("poco-coperte.html", "fuori-dai-radar.html"):

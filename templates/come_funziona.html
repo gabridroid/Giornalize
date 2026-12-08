@@ -142,8 +142,8 @@
     <li id="redazione"><strong>Post scelti a mano, con l'aiuto dell'AI</strong>: per le pagine Instagram di
       {{ in_redazione|map(attribute='nome')|join(', ') }}, un'intelligenza artificiale (Claude) legge le didascalie
       e il testo scritto nelle immagini (che non pubblichiamo e teniamo in un archivio privato solo per qualche giorno) e propone una sintesi di una frase; chi cura il sito la approva, la corregge o la scarta. Basta una fonte:
-      la notizia è attribuita alla pagina e <strong>non vuol dire che sia verificata</strong>. Entra solo
-      {{ cfg.redazione.attesa_ore }} ore dopo il post, se i grandi continuano a parlarne poco.</li>
+      la notizia è attribuita alla pagina e <strong>non vuol dire che sia verificata</strong>. Entra{% if cfg.redazione.attesa_ore %},
+      {{ cfg.redazione.attesa_ore }} ore dopo il post,{% endif %} se i grandi ne parlano poco.</li>
     {% endif %}
     <li>Non entrano: opinioni, editoriali, rubriche, lettere, rassegne stampa, riepiloghi, dirette,
       contenuti sponsorizzati e alcuni generi
@@ -154,8 +154,9 @@
   <p>Ogni notizia resta in pagina {{ fdr.giorni_in_pagina }} giorni dalla prima volta che compare. Le
     notizie sono in ordine di data, dalla più recente: nessuna classifica. Se in un giorno non c'è
     niente, la pagina non si riempie per forza: meglio poche notizie buone.</p>
-  <p>Le notizie sono divise in tre sezioni: <strong>Inchieste e approfondimenti</strong>,
-    <strong>Dai territori</strong> (quotidiani locali) e <strong>Falsi in circolazione</strong>
+  <p>Le notizie sono divise in sezioni: <strong>Da Instagram</strong> (i post approvati a mano),
+    <strong>Inchieste e approfondimenti</strong>, <a href="territori.html">Dai territori</a> (i quotidiani
+    locali, in una pagina a parte) e <strong>Falsi in circolazione</strong>
     (fact-checking e articoli che smentiscono una notizia falsa).</p>
 
   <h3>La riga sotto ogni notizia</h3>

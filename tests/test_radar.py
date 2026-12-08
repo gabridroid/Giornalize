@@ -210,9 +210,11 @@ def test_pagina_e_selezione(config, tmp_path, ora, notizie_radar):
     assert "Riguarda i diritti di chi chiede asilo." in home     # nota "perché conta"
     assert "— Gabriele" in home
     assert "Verifica tu" in home
-    # ogni notizia nella sua sezione
-    assert home.index('id="inchieste"') < home.index("Spyware") < home.index('id="territori"') \
-        < home.index("Foggia") < home.index('id="falsi"')
+    # ogni notizia nella sua sezione; i quotidiani locali hanno la loro pagina
+    territori = (tmp_path / "site" / "territori.html").read_text(encoding="utf-8")
+    assert home.index('id="inchieste"') < home.index("Spyware")
+    assert 'id="territori"' not in home and "Foggia" not in home and 'href="territori.html"' in home
+    assert 'id="territori"' in territori and "Foggia" in territori and "Spyware" not in territori
     settimane = (tmp_path / "site" / "settimane.html").read_text(encoding="utf-8")
     assert "settimana-" in settimane
 

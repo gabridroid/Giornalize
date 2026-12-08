@@ -85,6 +85,7 @@ def approvato(config, ora, proposta, post):
 
 
 def test_entra_dopo_48_ore_dalla_pubblicazione(config, ora, approvato, tmp_path):
+    config.impostazioni["redazione"]["attesa_ore"] = 48
     assert approvato["ai"] and approvato["estratto"].startswith("Secondo Will")
     config.impostazioni["termometro"]["attivo"] = True
     stato = radar.StatoRadar(tmp_path / "radar")
@@ -102,6 +103,16 @@ def test_entra_dopo_48_ore_dalla_pubblicazione(config, ora, approvato, tmp_path)
     for giorni in (9, 10):
         giro(config, stato, ora + timedelta(days=giorni))
         assert not stato.voci
+
+
+def test_entra_subito_nella_sezione_instagram(config, ora, approvato, tmp_path):
+    config.impostazioni["termometro"]["attivo"] = True
+    stato = radar.StatoRadar(tmp_path / "radar")
+    giro(config, stato, ora)  # con l'impostazione attiva (attesa_ore: 0)
+    assert [v["sezione"] for v in stato.in_pagina()] == ["instagram"]
+    stato.salva(ora)
+    Costruttore(config, tmp_path, tmp_path / "site").costruisci(ora)
+    assert 'id="instagram"' in (tmp_path / "site" / "index.html").read_text(encoding="utf-8")
 
 
 def test_non_entra_se_i_grandi_ne_parlano(config, ora, approvato, tmp_path):
