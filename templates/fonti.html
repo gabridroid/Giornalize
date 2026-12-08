@@ -53,7 +53,7 @@
         {% elif s.esito == 'parziale' %}
           <span class="stato stato-ok">Raccolta attiva (alcuni feed non rispondono)</span>
         {% elif s.esito == 'nessun_canale' %}
-          {% if f.instagram %}<span class="stato">Solo Instagram: post aggiunti a mano</span>
+          {% if f.instagram %}<span class="stato">Solo Instagram: {{ "post approvati uno per uno" if f.redazione else "post aggiunti a mano" }}</span>
           {% else %}<span class="stato stato-errore">Nessun feed disponibile</span>{% endif %}
         {% else %}
           <span class="stato stato-errore">Non raggiungibile all'ultimo aggiornamento</span>

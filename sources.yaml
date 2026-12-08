@@ -438,6 +438,7 @@ fonti:
     instagram: "@will_ita"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: factanza
@@ -453,6 +454,7 @@ fonti:
     escludi_didascalie:   # rubriche fisse (espressioni regolari)
       - "^\\d{1,2}/\\d{1,2}\\s*:?\\s*le notizie"
       - "le notizie (di oggi|del giorno|della settimana)"
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: torcha
@@ -465,6 +467,7 @@ fonti:
     instagram: "@torcha"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: progressista
@@ -477,6 +480,7 @@ fonti:
     instagram: "@progressista.io"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: nicolaporro
@@ -489,6 +493,7 @@ fonti:
     instagram: "@nicolaporro"
     feed:
       - https://www.nicolaporro.it/feed/
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: breakingitaly

@@ -218,6 +218,18 @@ def soglia_ripresa(config: Configurazione) -> float:
     return float(config["raggruppamento"].get("soglia_somiglianza", 0.30))
 
 
+def approvati(config: Configurazione, post: list[dict], regole: Regole, ora: datetime) -> list[Candidato]:
+    """I post approvati in redazione, pronti per il termometro: ne basta uno,
+    ma solo dopo `attesa_ore` dalla pubblicazione (i grandi hanno il tempo di
+    parlarne) e se l'approvazione è recente (poi la notizia ha fatto il suo giro)."""
+    attesa = timedelta(hours=float((config.impostazioni.get("redazione") or {}).get("attesa_ore", 48)))
+    return [
+        Candidato(principale=n, altre=[], sezione=regole.sezione(n), grandi_nei_feed=[])
+        for n in post
+        if n.get("ai") and ora - da_iso(n["pubblicato"]) >= attesa and ora - da_iso(n["approvato"]) < attesa + timedelta(days=2)
+    ]
+
+
 def indice_storie(storie: list[Gruppo]) -> dict[str, Gruppo]:
     return {n["id"]: s for s in storie for n in s.notizie}
 
@@ -239,7 +251,7 @@ def riprese_nei_feed(membri, indice: dict[str, Gruppo], regole: Regole, soglia: 
 # -- la memoria ------------------------------------------------------------------
 
 def _piccola(n: dict) -> dict:
-    return {k: n.get(k, "") for k in CAMPI_NOTIZIA}
+    return {k: n.get(k, "") for k in CAMPI_NOTIZIA} | ({"ai": True} if n.get("ai") else {})
 
 
 def _uscita_da_feed(n: dict, config: Configurazione) -> dict:
@@ -296,6 +308,10 @@ class StatoRadar:
                 }
                 self.voci[voce["id"]] = voce
                 conto["nuove"] += 1
+            elif c.principale.get("ai") and not voce["notizia"].get("ai"):
+                # Approvato un post già presente: vale il testo approvato, e si ricontrolla.
+                voce.update(notizia=_piccola(c.principale), sezione=c.sezione, stato="in_attesa",
+                            visto_dal=iso(ora), in_pagina_dal="", tentativi_falliti=0)
             for n in c.altre:
                 if n["id"] not in voce["membri"] and n["id"] != voce["id"]:
                     voce["altre"].append(_piccola(n))

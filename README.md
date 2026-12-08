@@ -283,6 +283,20 @@ Per rinnovarlo (circa 5 minuti, dal computer):
 
 Il numero `INSTAGRAM_ACCOUNT_ID` non cambia.
 
+### 5.4 La redazione: post riassunti da Claude e approvati da te
+
+Per le pagine con `redazione: true` in `sources.yaml` (Will, Factanza, Torcha, progressista.io,
+Nicola Porro) i post Instagram non vanno più online da soli:
+
+1. il repository privato `giornalize-redazione` scarica ogni notte le didascalie;
+2. Claude le legge una volta al giorno e ti propone le notizie migliori;
+3. per **approvare** apri il link della proposta: il modulo è già compilato, premi **Create**. Per
+   **correggere** cambia il testo prima di premere. Per **scartare** non fare nulla;
+4. 48 ore dopo il post, se i grandi ne parlano poco, la notizia entra in "Fuori dai radar".
+
+Per tornare a com'era prima, togli `redazione: true` dalle fonti. Le istruzioni di Claude sono in
+`redazione/ISTRUZIONI.md`, il file da copiare nel repository privato è `redazione/raccogli.yml`.
+
 ## 6. Temi da seguire
 
 I temi si scrivono nel file `temi.yaml` (matita → Commit changes, come per le fonti). Ogni tema

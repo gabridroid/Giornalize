@@ -351,6 +351,14 @@ termometro:
     - {nome: Fanpage, domini: [fanpage.it]}
     - {nome: QuiFinanza, domini: [quifinanza.it]}
 
+redazione:
+  # Le pagine con "redazione: true" in sources.yaml: i loro post Instagram
+  # vanno online solo se approvati a mano (README, capitolo 5.4).
+  # Quante ore dopo il post può entrare in "Fuori dai radar".
+  attesa_ore: 48
+  # Quanti giorni di post far leggere a Claude ogni volta.
+  giorni_da_leggere: 4
+
 sponsor:
   # Contenuti sponsorizzati: non entrano mai in "Fuori dai radar".
   # Pezzi di indirizzo (per tutte le fonti).

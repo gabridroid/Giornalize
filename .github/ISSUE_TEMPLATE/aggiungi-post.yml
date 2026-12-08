@@ -39,3 +39,8 @@ body:
     attributes:
       label: Data e ora del post
       description: Per esempio 2026-10-18 09:30 (ora italiana). Se lo lasci vuoto si usa l'ora attuale.
+  - type: input
+    id: origine
+    attributes:
+      label: Sintesi scritta da
+      description: «Claude» se la sintesi l'ha scritta l'AI (sul sito viene segnalato). Lascialo vuoto se l'hai scritta tu.

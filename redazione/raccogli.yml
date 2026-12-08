@@ -1,0 +1,55 @@
+# Da copiare nel repository PRIVATO giornalize-redazione, in
+# .github/workflows/raccogli.yml. Scarica le didascalie e le salva nel ramo
+# "dati", sempre come unica versione: i post vecchi o cancellati spariscono.
+name: Raccogli i post
+
+on:
+  schedule:
+    # Due tentativi: GitHub a volte salta gli avvii programmati (orari UTC).
+    - cron: "37 1 * * *"
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: raccogli
+  cancel-in-progress: false
+
+jobs:
+  raccogli:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Controlla che il repository sia privato
+        run: test "${{ github.event.repository.private }}" = "true" || test "$(gh api repos/$GITHUB_REPOSITORY --jq .private)" = "true"
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: actions/checkout@v7
+        with:
+          repository: gabridroid/Giornalize
+          path: programma
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r programma/requirements.txt
+      - name: Leggi le didascalie
+        working-directory: programma
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+        run: python -m giornalize redazione-raccogli "$RUNNER_TEMP/uscita/post.json"
+      - name: Salva
+        if: always() && hashFiles('programma/requirements.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/uscita"
+          git init -q -b dati
+          git config user.name "giornalize-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add post.json
+          git commit -q -m "Post da leggere"
+          git push -q -f "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" dati

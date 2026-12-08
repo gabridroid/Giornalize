@@ -97,7 +97,9 @@ def aggiorna_radar(config, ora) -> dict:
     inizio = ora - _td(hours=int(config["fuori_dai_radar"].get("finestra_ore", 72)))
     notizie = [n for n in costruttore.notizie_valide() if inizio <= archivio.data(n) <= ora + _td(hours=1)]
     storie = costruttore.storie(notizie)
-    valutazione = radar.valuta(storie, radar.Regole(config))
+    regole = radar.Regole(config)
+    valutazione = radar.valuta(storie, regole)
+    valutazione.candidati += radar.approvati(config, instagram.leggi_post_manuali(config), regole, ora)
     stato = radar.StatoRadar(CARTELLA_DATI / "radar")
     imp = config.impostazioni.get("termometro") or {}
     termometro = Termometro(imp) if imp.get("attivo") else None
@@ -233,8 +235,9 @@ def comando_prova_termometro(config) -> int:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="giornalize", description="Comandi di Giornalize")
     parser.add_argument("comando", choices=["aggiorna", "raccogli", "costruisci", "prova-fonti", "aggiungi-post",
-                                            "diagnosi-instagram", "prova-termometro", "rapporto-radar"])
-    parser.add_argument("fonti", nargs="*", help="(solo per prova-fonti) id delle fonti da provare")
+                                            "diagnosi-instagram", "prova-termometro", "rapporto-radar",
+                                            "redazione-raccogli", "redazione-prepara"])
+    parser.add_argument("fonti", nargs="*", help="id delle fonti (prova-fonti) o percorsi dei file (redazione)")
     parser.add_argument("-v", "--verboso", action="store_true", help="mostra più dettagli")
     parser.add_argument("--termometro", action="store_true",
                         help="(solo per rapporto-radar) usa il termometro: lento, una ricerca per notizia")
@@ -250,6 +253,20 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if argomenti.comando == "prova-fonti":
             return comando_prova_fonti(config, argomenti.fonti)
+        if argomenti.comando == "redazione-raccogli":
+            from . import redazione
+            if len(argomenti.fonti) != 1:
+                parser.error("serve il file in cui scrivere i post")
+            return redazione.raccogli(config, Path(argomenti.fonti[0]), archivio.ora_utc())
+        if argomenti.comando == "redazione-prepara":
+            import json
+            from . import redazione
+            if len(argomenti.fonti) != 2:
+                parser.error("servono due file: i post e le proposte")
+            esito = redazione.prepara(config, Path(argomenti.fonti[0]), Path(argomenti.fonti[1]),
+                                      CARTELLA_DATI / "notizie.json")
+            print(json.dumps(esito, ensure_ascii=False, indent=1))
+            return 1 if any(v["errori"] for v in esito) else 0
         if argomenti.comando == "aggiungi-post":
             return comando_aggiungi_post(config)
         if argomenti.comando == "prova-termometro":

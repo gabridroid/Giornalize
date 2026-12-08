@@ -64,6 +64,10 @@ class ErrorePost(Exception):
     """Un post scritto male: il messaggio spiega cosa correggere."""
 
 
+class ErroreInstagram(ValueError):
+    """Instagram ha risposto con un errore (messaggio senza codici di accesso)."""
+
+
 class CodiceScaduto(ValueError):
     """Il codice di accesso dell'API di Instagram va rinnovato."""
 
@@ -102,6 +106,11 @@ def leggi_data(testo) -> datetime:
     return momento.astimezone(timezone.utc)
 
 
+def sintesi_ai(voce: dict) -> bool:
+    """True se la sintesi è stata scritta dall'AI (e approvata a mano)."""
+    return str(voce.get("origine") or "").strip().lower() in ("claude", "ai", "ia")
+
+
 def post_in_notizia(voce: dict, config: Configurazione) -> dict:
     """Controlla un post scritto a mano e lo trasforma in una notizia."""
     from .raccolta import id_notizia, iso  # import qui per evitare cicli
@@ -128,6 +137,8 @@ def post_in_notizia(voce: dict, config: Configurazione) -> dict:
         "pubblicato": iso(pubblicato),
         "raccolto": iso(pubblicato),
         "canale": "manuale",
+        **({"ai": True, "approvato": iso(leggi_data(voce["approvato"]) if voce.get("approvato") else pubblicato)}
+           if sintesi_ai(voce) else {}),
     }
 
 
@@ -174,6 +185,7 @@ CAMPI_MODULO = {
     "Titolo": "titolo",
     "Riassunto": "riassunto",
     "Data e ora del post": "data",
+    "Sintesi scritta da": "origine",
 }
 
 
@@ -199,12 +211,14 @@ def aggiungi_da_modulo(testo: str, config: Configurazione, ora: datetime, percor
         voce["data"] = ora.astimezone(FUSO).strftime("%Y-%m-%d %H:%M")
     if voce.get("fonte"):
         voce["fonte"] = trova_fonte(config, voce["fonte"]).id
+    if sintesi_ai(voce):
+        voce["approvato"] = ora.astimezone(FUSO).strftime("%Y-%m-%d %H:%M")
     notizia = post_in_notizia(voce, config)
     voci = leggi_voci_manuali(percorso)
     from .testo import chiave_link
     if any(chiave_link(str(v.get("link", ""))) == chiave_link(notizia["link"]) for v in voci if isinstance(v, dict)):
         raise ErrorePost("questo link è già stato aggiunto")
-    voci.append({k: voce[k] for k in ("fonte", "link", "titolo", "riassunto", "data") if voce.get(k)})
+    voci.append({k: voce[k] for k in ("fonte", "link", "titolo", "riassunto", "data", "origine", "approvato") if voce.get(k)})
     scrivi_voci_manuali(voci, percorso)
     return notizia
 
@@ -339,11 +353,10 @@ def scarto_didascalia(testo: str, formule: list) -> str:
     return ""
 
 
-def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]:
+def leggi_didascalie(fonte: Fonte, config: Configurazione) -> list[dict]:
     """Ultimi post pubblici di un account professionale tramite Business
-    Discovery. Solleva un'eccezione con un messaggio chiaro in caso di errore."""
-    from .raccolta import id_notizia, iso
-
+    Discovery, come li dà Instagram. Solleva un'eccezione con un messaggio
+    chiaro in caso di errore."""
     impostazioni = config.impostazioni.get("instagram", {})
     versione = impostazioni.get("versione_api", "v24.0")
     quanti = int(impostazioni.get("post_per_account", 10))
@@ -367,12 +380,18 @@ def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]
                 "il codice di accesso di Instagram è scaduto o non è più valido: "
                 "va rinnovato (README, capitolo 5.3)"
             )
-        raise ValueError(f"Instagram API: {errore.get('message', 'errore sconosciuto')}")
+        raise ErroreInstagram(f"Instagram API: {errore.get('message', 'errore sconosciuto')}")
     risposta.raise_for_status()
+    return dati.get("business_discovery", {}).get("media", {}).get("data", [])
+
+
+def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]:
+    """Gli ultimi post di una pagina Instagram, trasformati in notizie."""
+    from .raccolta import id_notizia, iso
 
     notizie = []
     massimo = config["estratto"]["max_caratteri"]
-    for post in dati.get("business_discovery", {}).get("media", {}).get("data", []):
+    for post in leggi_didascalie(fonte, config):
         didascalia = post.get("caption", "")
         titolo, resto = titolo_da_didascalia(didascalia)
         link = pulisci_link(post.get("permalink", ""))
