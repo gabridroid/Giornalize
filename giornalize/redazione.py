@@ -3,8 +3,9 @@
 Riguarda solo le fonti con `redazione: true` in sources.yaml.
 
 1. `raccogli` gira nel repository PRIVATO giornalize-redazione: legge con l'API
-   ufficiale le didascalie recenti e le scrive in un file, sovrascritto ogni
-   volta. Nel repository pubblico le didascalie non arrivano mai.
+   ufficiale le didascalie recenti e il testo scritto nelle immagini (con
+   tesseract, un programma gratuito) e li scrive in un file, sovrascritto ogni
+   volta. Nel repository pubblico didascalie e immagini non arrivano mai.
 2. Claude, una volta al giorno, legge il file e scrive le sue proposte
    (istruzioni: redazione/ISTRUZIONI.md).
 3. `prepara` controlla le proposte e crea per ognuna un link al modulo
@@ -15,13 +16,16 @@ Riguarda solo le fonti con `redazione: true` in sources.yaml.
 
 from __future__ import annotations
 
+import io
 import json
 import logging
 import os
 import re
+import shutil
+import subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from zoneinfo import ZoneInfo
 
 import requests
@@ -42,6 +46,55 @@ CAMPI = ("link", "titolo", "sintesi", "prova")
 
 # -- 1. raccolta (repository privato) --------------------------------------------
 
+MAX_IMMAGINI = 20
+
+
+def indirizzi_immagini(post: dict) -> list[str]:
+    """Gli indirizzi delle immagini di un post o di un carosello (non i video)."""
+    figli = post.get("children", {}).get("data", [])
+    pezzi = figli if figli else [post]
+    return [p["media_url"] for p in pezzi if p.get("media_type") == "IMAGE" and p.get("media_url")][:MAX_IMMAGINI]
+
+
+def _scarica_immagine(url: str) -> bytes:
+    sito = urlsplit(url).hostname or ""
+    if not url.startswith("https://") or not sito.endswith((".cdninstagram.com", ".fbcdn.net")):
+        raise ValueError("indirizzo inatteso")
+    risposta = requests.get(url, timeout=40)
+    risposta.raise_for_status()
+    return risposta.content
+
+
+def leggi_immagini(codice: str, indirizzi: list[str], cartella: Path) -> list[dict]:
+    """Salva le immagini (rimpicciolite) e legge il testo che contengono.
+    Un'immagine che non si riesce a leggere non ferma le altre."""
+    if not indirizzi or not shutil.which("tesseract"):
+        return []
+    from PIL import Image
+
+    cartella.mkdir(parents=True, exist_ok=True)
+    lette = []
+    for i, url in enumerate(indirizzi, start=1):
+        nome = f"{codice}_{i}.jpg"
+        try:
+            immagine = Image.open(io.BytesIO(_scarica_immagine(url))).convert("RGB")
+            immagine.thumbnail((1080, 1350))
+            memoria = io.BytesIO()
+            immagine.save(memoria, "PNG")
+            testo = subprocess.run(["tesseract", "-", "-", "-l", "ita"], input=memoria.getvalue(),
+                                   capture_output=True, timeout=60, check=True).stdout.decode("utf-8", "replace")
+            immagine.save(cartella / nome, "JPEG", quality=72)
+            lette.append({"file": f"{cartella.name}/{nome}", "testo": re.sub(r"\s+", " ", testo).strip()})
+        except Exception as e:
+            log.warning("Immagine %s non letta (%s)", nome, type(e).__name__)
+            lette.append({"file": "", "testo": ""})
+    return lette
+
+
+def testo_post(post: dict) -> str:
+    """Tutto quello che c'è scritto in un post: didascalia e immagini."""
+    return "\n".join([post["didascalia"]] + [i["testo"] for i in post.get("immagini", [])])
+
 
 def _scadenza(versione: str) -> str:
     """Quando Meta chiederà di rinnovare l'accesso ai dati ("" se non si sa)."""
@@ -61,12 +114,14 @@ def raccogli(config: Configurazione, uscita: Path, ora: datetime) -> int:
         log.error("Mancano i segreti INSTAGRAM_TOKEN e INSTAGRAM_ACCOUNT_ID")
         return 1
     versione = config.impostazioni.get("instagram", {}).get("versione_api", "v24.0")
-    limite = ora - timedelta(days=int((config.impostazioni.get("redazione") or {}).get("giorni_da_leggere", 4)))
+    imp = config.impostazioni.get("redazione") or {}
+    limite = ora - timedelta(days=int(imp.get("giorni_da_leggere", 4)))
+    limite_immagini = ora - timedelta(hours=float(imp.get("ore_immagini", 48)))
     post, errori = [], {}
     fonti = [f for f in config.fonti if f.redazione and f.attiva]
     for f in fonti:
         try:
-            trovati = instagram.leggi_didascalie(f, config)
+            trovati = instagram.leggi_didascalie(f, config, immagini=True)
         except (instagram.CodiceScaduto, instagram.ErroreInstagram) as e:
             errori[f.id] = str(e)
             continue
@@ -79,13 +134,19 @@ def raccogli(config: Configurazione, uscita: Path, ora: datetime) -> int:
             except (KeyError, ValueError):
                 continue
             didascalia = p.get("caption") or ""
-            if quando < limite or not didascalia.strip() or not p.get("permalink"):
+            indirizzi = indirizzi_immagini(p)
+            if quando < limite or not p.get("permalink") or not (didascalia.strip() or indirizzi):
                 continue
-            scarto = instagram.motivo_scarto(didascalia, f, config)
+            # Le rubriche non si scartano dalla didascalia: spesso è una frase
+            # fissa, e la notizia è scritta nelle immagini.
+            scarto = "sponsor" if instagram.motivo_scarto(didascalia, f, config) == "sponsor" else ""
+            codice = re.sub(r"[^\w-]", "", p["permalink"].rstrip("/").rsplit("/", 1)[-1])
+            immagini = [] if scarto or quando < limite_immagini else leggi_immagini(
+                codice, indirizzi, uscita.parent / "immagini")
             post.append({"fonte": f.id, "nome": f.nome, "area": f.area, "orientamento": f.orientamento,
                          "link": pulisci_link(p["permalink"]), "pubblicato": iso(quando),
                          "tipo": p.get("media_type", ""), "scarto": scarto,
-                         "didascalia": "" if scarto else didascalia})
+                         "didascalia": "" if scarto else didascalia, "immagini": immagini})
     post.sort(key=lambda p: p["pubblicato"])
     uscita.parent.mkdir(parents=True, exist_ok=True)
     uscita.write_text(json.dumps({"raccolto": iso(ora), "codice_da_rinnovare_entro": _scadenza(versione),
@@ -108,7 +169,9 @@ def _numeri(testo: str) -> set[str]:
 
 def controlla(proposta: dict, post: dict | None) -> list[str]:
     """Gli errori di una proposta (elenco vuoto = va bene). Serve a fermare
-    le invenzioni: prova e numeri devono stare davvero nella didascalia."""
+    le invenzioni: prova e numeri devono stare davvero nella didascalia o nelle
+    immagini. `numeri_visti`: numeri che il lettore automatico ha sbagliato, ma
+    che Claude ha visto aprendo l'immagine."""
     mancanti = [c for c in CAMPI if not str(proposta.get(c) or "").strip()]
     if mancanti:
         return ["campi mancanti: " + ", ".join(mancanti)]
@@ -117,6 +180,7 @@ def controlla(proposta: dict, post: dict | None) -> list[str]:
     if post["scarto"]:
         return [f"post da scartare ({post['scarto']})"]
     errori = []
+    scritto = testo_post(post)
     titolo, sintesi, prova = (str(proposta[c]).strip() for c in CAMPI[1:])
     if len(titolo) > MAX_TITOLO:
         errori.append(f"titolo troppo lungo ({len(titolo)}, massimo {MAX_TITOLO})")
@@ -124,11 +188,13 @@ def controlla(proposta: dict, post: dict | None) -> list[str]:
         errori.append(f"sintesi troppo lunga ({len(sintesi)}, massimo {MAX_SINTESI})")
     if not sintesi.startswith(f"Secondo {post['nome']}"):
         errori.append(f"la sintesi deve iniziare con «Secondo {post['nome']}»")
-    if len(prova) < MIN_PROVA or _semplice(prova) not in _semplice(post["didascalia"]):
-        errori.append("la prova non è una frase copiata dalla didascalia")
-    inventati = _numeri(f"{titolo} {sintesi}") - _numeri(post["didascalia"])
+    if len(prova) < MIN_PROVA or _semplice(prova) not in _semplice(scritto):
+        errori.append("la prova non è una frase copiata dal post (didascalia o testo delle immagini)")
+    inventati = _numeri(f"{titolo} {sintesi}") - _numeri(scritto)
+    if post.get("immagini"):
+        inventati -= _numeri(" ".join(str(n) for n in proposta.get("numeri_visti") or []))
     if inventati:
-        errori.append("numeri assenti dalla didascalia: " + ", ".join(sorted(inventati)))
+        errori.append("numeri assenti dal post: " + ", ".join(sorted(inventati)))
     if re.search(r"\bcensur", f"{titolo} {sintesi}", re.I):
         errori.append("la parola «censura» non si usa")
     return errori
@@ -172,6 +238,6 @@ def prepara(config: Configurazione, post: Path, proposte: Path, archivio: Path) 
         voce = {"link": proposta.get("link"), "titolo": proposta.get("titolo"), "errori": errori}
         if not errori:
             voce["approva"] = link_approvazione(proposta, p)
-            voce["articoli_simili"] = simili(proposta["titolo"], p["didascalia"], notizie, config)
+            voce["articoli_simili"] = simili(proposta["titolo"], testo_post(p)[:1500], notizie, config)
         risultato.append(voce)
     return risultato

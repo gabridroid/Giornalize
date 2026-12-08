@@ -358,6 +358,8 @@ redazione:
   attesa_ore: 48
   # Quanti giorni di post far leggere a Claude ogni volta.
   giorni_da_leggere: 4
+  # Le immagini si leggono solo per i post usciti in queste ultime ore.
+  ore_immagini: 48
 
 sponsor:
   # Contenuti sponsorizzati: non entrano mai in "Fuori dai radar".

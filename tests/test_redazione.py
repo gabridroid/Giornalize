@@ -130,7 +130,7 @@ def test_raccolta_privata(config, ora, post, monkeypatch, tmp_path):
     monkeypatch.setenv("INSTAGRAM_ACCOUNT_ID", "1")
     monkeypatch.setattr(redazione, "_scadenza", lambda v: "")
 
-    def finto(fonte, config):
+    def finto(fonte, config, immagini):
         if fonte.id == "torcha":
             raise raccolta.requests.HTTPError("https://graph.facebook.com/?access_token=segreto")
         def p(codice, giorni, testo):
@@ -146,3 +146,44 @@ def test_raccolta_privata(config, ora, post, monkeypatch, tmp_path):
     assert "segreto" not in testo and "torcha" in dati["errori"]
     assert {p["link"][-2]: p["scarto"] for p in dati["post"]} == {"A": "", "C": "sponsor"}
     assert dati["post"][0]["didascalia"] == DIDASCALIA
+
+
+def test_notizia_nelle_immagini(config, ora, post, proposta, monkeypatch, tmp_path):
+    """La didascalia è una promozione, la notizia sta nelle immagini."""
+    monkeypatch.setenv("INSTAGRAM_TOKEN", "segreto")
+    monkeypatch.setenv("INSTAGRAM_ACCOUNT_ID", "1")
+    monkeypatch.setattr(redazione, "_scadenza", lambda v: "")
+    config.fonti_per_id["will"].escludi_didascalie = ["abbonati"]
+    lette = []
+
+    def finto(fonte, config, immagini):
+        def p(codice, ore, **altro):
+            return {"permalink": f"https://www.instagram.com/p/{codice}/", "media_type": "CAROUSEL_ALBUM",
+                    "timestamp": (ora - timedelta(hours=ore)).strftime("%Y-%m-%dT%H:%M:%S+0000"),
+                    "children": {"data": [{"media_type": "IMAGE", "media_url": "https://x.cdninstagram.com/1.jpg"},
+                                          {"media_type": "VIDEO", "media_url": "https://x.cdninstagram.com/2.mp4"}]}, **altro}
+        return [p("PROMO", 20, caption="Abbonati alla newsletter!"), p("VECCHIO", 60, caption="Altro"), p("MUTO", 5)]
+
+    def leggi(codice, indirizzi, cartella):
+        lette.append((codice, indirizzi))
+        return [{"file": f"immagini/{codice}_1.jpg", "testo": "A Foggia una risonanza magnetica è fissata al TO28"}]
+
+    monkeypatch.setattr(instagram, "leggi_didascalie", finto)
+    monkeypatch.setattr(redazione, "leggi_immagini", leggi)
+    uscita = tmp_path / "post.json"
+    assert redazione.raccogli(config, uscita, ora) == 0
+    per_codice = {p["link"].split("/")[-2]: p for p in json.loads(uscita.read_text(encoding="utf-8"))["post"]}
+    assert {c for c, _ in lette} == {"PROMO", "MUTO"}  # solo le ultime 48 ore
+    assert all(len(u) == 1 for _, u in lette)  # niente video
+    p = per_codice["PROMO"]
+    assert p["scarto"] == ""
+    buona = {**proposta, "prova": "A Foggia una risonanza magnetica è fissata"}
+    assert "2028" in redazione.controlla(buona, p)[0]
+    assert redazione.controlla({**buona, "numeri_visti": ["2028"]}, p) == []
+    # senza immagini i numeri non si possono "vedere"
+    assert redazione.controlla({**buona, "numeri_visti": ["2028"]}, {**p, "didascalia": "A Foggia una risonanza magnetica è fissata", "immagini": []})
+
+
+def test_immagini_solo_da_instagram():
+    with pytest.raises(ValueError):
+        redazione._scarica_immagine("https://esempio.it/a.jpg")
