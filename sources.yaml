@@ -495,6 +495,32 @@ fonti:
       - https://www.nicolaporro.it/feed/
     attiva: true
 
+  - id: esperia
+    nome: Esperia Italia
+    categoria: Divulgatori social
+    tipo: Divulgazione
+    orientamento: Destra (dichiarato)
+    area: destra
+    sito: ""
+    instagram: "@esperia_italia"
+    feed: []   # solo Instagram
+    instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
+    attiva: true
+
+  - id: tempi
+    nome: Tempi
+    categoria: Divulgatori social
+    tipo: Rivista (carta + sito)
+    orientamento: Cattolico, conservatore   # proposta
+    area: centro-destra
+    sito: ""
+    instagram: "@tempi_it"
+    feed: []   # solo Instagram
+    instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
+    attiva: true
+
   - id: breakingitaly
     nome: Breaking Italy
     categoria: Divulgatori social

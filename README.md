@@ -286,7 +286,7 @@ Il numero `INSTAGRAM_ACCOUNT_ID` non cambia.
 ### 5.4 La redazione: post riassunti da Claude e approvati da te
 
 Per le pagine con `redazione: true` in `sources.yaml` (Will, Factanza, Torcha, progressista.io,
-nxwss, CNC Media, Scomodo) i post Instagram non vanno più online da soli:
+nxwss, CNC Media, Scomodo, Esperia Italia, Tempi) i post Instagram non vanno più online da soli:
 
 1. il repository privato `giornalize-redazione` scarica ogni notte le didascalie;
 2. Claude le legge una volta al giorno e ti propone le notizie migliori;
