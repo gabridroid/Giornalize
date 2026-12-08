@@ -1,7 +1,7 @@
 {
  "ansa": {
   "fonte": "ansa",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 127,
   "canali_ok": [
@@ -11,11 +11,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "rainews": {
   "fonte": "rainews",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 36,
   "canali_ok": [
@@ -24,35 +24,35 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "skytg24": {
   "fonte": "skytg24",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
-  "notizie": 34,
+  "notizie": 36,
   "canali_ok": [
    "https://tg24.sky.it/rss/tg24.xml"
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "teleborsa": {
   "fonte": "teleborsa",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
-  "notizie": 3,
+  "notizie": 4,
   "canali_ok": [
    "https://news.teleborsa.it/newsfeed.ashx"
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "corriere": {
   "fonte": "corriere",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 183,
   "canali_ok": [
@@ -64,11 +64,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "repubblica": {
   "fonte": "repubblica",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 69,
   "canali_ok": [
@@ -78,23 +78,23 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "lastampa": {
   "fonte": "lastampa",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
-  "notizie": 43,
+  "notizie": 27,
   "canali_ok": [
    "https://www.lastampa.it/rss/copertina.xml"
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "sole24ore": {
   "fonte": "sole24ore",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 24,
   "canali_ok": [
@@ -103,11 +103,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "ilfatto": {
   "fonte": "ilfatto",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 20,
   "canali_ok": [
@@ -115,11 +115,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "manifesto": {
   "fonte": "manifesto",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 48,
   "canali_ok": [
@@ -127,11 +127,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "domani": {
   "fonte": "domani",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 75,
   "canali_ok": [
@@ -139,11 +139,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "avvenire": {
   "fonte": "avvenire",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 74,
   "canali_ok": [
@@ -151,11 +151,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "ilgiornale": {
   "fonte": "ilgiornale",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 80,
   "canali_ok": [
@@ -163,11 +163,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "libero": {
   "fonte": "libero",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "parziale",
   "notizie": 89,
   "canali_ok": [
@@ -177,11 +177,11 @@
    "https://www.liberoquotidiano.it/rss.xml: errore HTTP 404"
   ],
   "trovato_in_automatico": "https://www.liberoquotidiano.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml",
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "laverita": {
   "fonte": "laverita",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 9,
   "canali_ok": [
@@ -189,11 +189,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "ilfoglio": {
   "fonte": "ilfoglio",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 80,
   "canali_ok": [
@@ -201,11 +201,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "ilpost": {
   "fonte": "ilpost",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 60,
   "canali_ok": [
@@ -213,11 +213,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "fanpage": {
   "fonte": "fanpage",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "parziale",
   "notizie": 10,
   "canali_ok": [
@@ -227,11 +227,11 @@
    "https://www.fanpage.it/feed/: errore HTTP 403"
   ],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "linkiesta": {
   "fonte": "linkiesta",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 12,
   "canali_ok": [
@@ -239,11 +239,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "open": {
   "fonte": "open",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 9,
   "canali_ok": [
@@ -251,11 +251,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "internazionale": {
   "fonte": "internazionale",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 6,
   "canali_ok": [
@@ -263,11 +263,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "espresso": {
   "fonte": "espresso",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 10,
   "canali_ok": [
@@ -275,11 +275,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "quifinanza": {
   "fonte": "quifinanza",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 53,
   "canali_ok": [
@@ -287,11 +287,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "valigiablu": {
   "fonte": "valigiablu",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 10,
   "canali_ok": [
@@ -299,11 +299,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "irpimedia": {
   "fonte": "irpimedia",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 10,
   "canali_ok": [
@@ -311,11 +311,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "pagellapolitica": {
   "fonte": "pagellapolitica",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 80,
   "canali_ok": [
@@ -323,11 +323,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "facta": {
   "fonte": "facta",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 80,
   "canali_ok": [
@@ -335,11 +335,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "will": {
   "fonte": "will",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -349,7 +349,7 @@
  },
  "factanza": {
   "fonte": "factanza",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -359,7 +359,7 @@
  },
  "torcha": {
   "fonte": "torcha",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -369,7 +369,7 @@
  },
  "progressista": {
   "fonte": "progressista",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -379,7 +379,7 @@
  },
  "nicolaporro": {
   "fonte": "nicolaporro",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 47,
   "canali_ok": [
@@ -387,11 +387,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "esperia": {
   "fonte": "esperia",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -401,7 +401,7 @@
  },
  "tempi": {
   "fonte": "tempi",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -411,7 +411,7 @@
  },
  "breakingitaly": {
   "fonte": "breakingitaly",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 15,
   "canali_ok": [
@@ -419,11 +419,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "scomodo": {
   "fonte": "scomodo",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "errore",
   "notizie": 0,
   "canali_ok": [],
@@ -436,7 +436,7 @@
  },
  "vdnews": {
   "fonte": "vdnews",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 15,
   "canali_ok": [
@@ -444,11 +444,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "claim": {
   "fonte": "claim",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -460,7 +460,7 @@
  },
  "ispi": {
   "fonte": "ispi",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "errore",
   "notizie": 0,
   "canali_ok": [],
@@ -473,7 +473,7 @@
  },
  "theperiod": {
   "fonte": "theperiod",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -483,7 +483,7 @@
  },
  "cncmedia": {
   "fonte": "cncmedia",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -493,7 +493,7 @@
  },
  "nxwss": {
   "fonte": "nxwss",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -503,7 +503,7 @@
  },
  "chronocol": {
   "fonte": "chronocol",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -513,7 +513,7 @@
  },
  "actamedia": {
   "fonte": "actamedia",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -523,7 +523,7 @@
  },
  "generazione": {
   "fonte": "generazione",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "nessun_canale",
   "notizie": 0,
   "canali_ok": [],
@@ -533,7 +533,7 @@
  },
  "ilmattino": {
   "fonte": "ilmattino",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 19,
   "canali_ok": [
@@ -541,11 +541,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "gazzettamezzogiorno": {
   "fonte": "gazzettamezzogiorno",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 121,
   "canali_ok": [
@@ -554,11 +554,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "giornaledisicilia": {
   "fonte": "giornaledisicilia",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 64,
   "canali_ok": [
@@ -566,11 +566,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "quotidianodelsud": {
   "fonte": "quotidianodelsud",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 74,
   "canali_ok": [
@@ -578,11 +578,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "lacnews24": {
   "fonte": "lacnews24",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 71,
   "canali_ok": [
@@ -590,11 +590,11 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  },
  "repubblicasud": {
   "fonte": "repubblicasud",
-  "ora": "2026-12-08T16:36:15Z",
+  "ora": "2026-12-08T16:40:40Z",
   "esito": "ok",
   "notizie": 137,
   "canali_ok": [
@@ -604,6 +604,6 @@
   ],
   "errori": [],
   "trovato_in_automatico": null,
-  "ultimo_successo": "2026-12-08T16:36:15Z"
+  "ultimo_successo": "2026-12-08T16:40:40Z"
  }
 }
