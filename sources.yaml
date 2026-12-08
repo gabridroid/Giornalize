@@ -493,7 +493,6 @@ fonti:
     instagram: "@nicolaporro"
     feed:
       - https://www.nicolaporro.it/feed/
-    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: breakingitaly
@@ -534,6 +533,7 @@ fonti:
     escludi_didascalie:   # rubriche fisse (espressioni regolari)
       - "senza parole"
       - "l['’]editoriale di"
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: vdnews
@@ -598,6 +598,7 @@ fonti:
     instagram: "@cnc_media"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: nxwss
@@ -610,6 +611,7 @@ fonti:
     instagram: "@nxwss"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: chronocol
