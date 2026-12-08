@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-08T10:39:23Z",
+ "aggiornato": "2026-12-08T10:55:02Z",
  "termometro": {
-  "ultimo_successo": "2026-12-08T10:39:23Z",
+  "ultimo_successo": "2026-12-08T10:55:02Z",
   "servizio": "google_news",
   "errori_consecutivi": 0
  },
@@ -57,7 +57,15 @@
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Lavoro sommerso all'ippodromo di Agnano, 5 le aziende sospese",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavoro-sommerso-allippodromo-di-agnano-5-le-aziende-sospese_2c935cd9-3543-4abb-9373-e74a03ee694d.html",
+     "data": "2026-12-06T10:08:09Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -119,7 +127,15 @@
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Bari in festa per San Nicola, già prima dell'alba migliaia tra i vicoli del centro storico",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_06/bari-in-festa-per-san-nicola-gia-prima-dell-alba-migliaia-tra-i-vicoli-del-centro-storico-tanti-in-coda-dinanzi-alla-basilica-5bbc5ced-0d0b-4b67-a2e3-ca199c9e6xlk.shtml",
+     "data": "2026-12-06T07:30:08Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -210,6 +226,13 @@
      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVHhSeXhoUWVCaGVnaWxvaUEwU0Y0RHV5T3FNSEZ0MW1TV3A2YVVXendDY1VLZWlZUVloSW41c1NDdzRob3JJc1ZXTF9yS05obExicExseEVpV21YZUJrTjFDVmRmZTVJMUhfWVEzQV9EaWJJSEhMYnBXNDhTLU55enJkOGM2Yl9ZUlRJY01BLVctdHRNaUxSOFBnaTdKVUpGV08zX2ZNcjl6U0xaRGE4MURjLWJNX0hCa0RkRGthOGpQMklXY2dTaDVabURHUTVqN2NwenM2S0ZkUkJDTS1QNEM2eEwzZTdvbTE1Rm1B0gHuAUFVX3lxTE5UeFJ5eGhRZUJoZWdpbG9pQTBTRjREdXlPcU1IRnQxbVNXcDZhVVd6d0NjVUtlaVlRWWhJbjVzU0N3NGhvcklzVldMX3JLTmhsTGJwTGx4RWlXbVhlQmtOMUNWZGZlNUkxSF9ZUTNBX0RpYklISExicFc0OFMtTnl6cmQ4YzZiX1lSVEljTUEtVy10dE1pTFI4UGdpN0pVSkZXTzNfZk1yOXpTTFpEYTgxRGMtYk1fSEJrRGREa2E4alAySVdjZ1NoNVptREdRNWo3Y3B6czZLRmRSQkNNLVA0QzZ4TDNlN29tMTVGbUE?oc=5",
      "data": "2026-12-07T07:59:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Spari davanti a paninoteca, ferita 21 enne a Napoli",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/spari-davanti-a-paninoteca-ferita-21-enne-a-napoli_4550d6a8-e93c-44a2-ba1a-2aef9cef010f.html",
+     "data": "2026-12-07T10:29:39Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -431,7 +454,15 @@
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Libero",
+     "titolo": "Ubriaco al volante, non si ferma all’alt e si schianta contro un muro: clamoroso, chi c’era a bordo dell’auto",
+     "link": "https://www.liberoquotidiano.it/news/italia/ubriaco-al-volante-non-si-ferma-allalt-e-si-schianta-contro-un-muro-clamoroso-chi-cera-a-bordo-dellauto/",
+     "data": "2026-12-06T14:03:08Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Libero",
@@ -498,6 +529,13 @@
      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Eb9IBhwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Ebw?oc=5",
      "data": "2026-12-06T16:57:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Legionellosi, contagiati un infermiere e un operatore del pronto soccorso di Taranto",
+     "link": "https://tg24.sky.it/cronaca/2026/12/06/legionellosi-casi-taranto",
+     "data": "2026-12-06T19:08:24Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -622,12 +660,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2241660/bari-bimbo-di-18-mesi-ricoverato-con-grave-miocardite-post-covid-fuori-pericolo-dopo-due-settimane.html",
      "pubblicato": "2026-12-08T09:25:56Z",
      "canale": "rss"
+    },
+    {
+     "id": "477669a2d57ce562",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bari, bimbo di 18 mesi con miocardite post Covid è fuori pericolo",
+     "estratto": "Il Quotidiano del Sud Bari, bimbo di 18 mesi con miocardite post Covid è fuori pericolo Il bimbo di Castellaneta, ricoverato al Giovanni XXIII di Bari in condizioni critiche, è stato estubato dopo…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/salute-e-assistenza/2026/12/08/bari-bimbo-di-18-mesi-con-miocardite-post-covid-e-fuori-pericolo",
+     "pubblicato": "2026-12-08T10:04:43Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "5e2f1ed98086364d",
     "81e28115b1e8520e",
-    "cad65589706b30b1"
+    "cad65589706b30b1",
+    "477669a2d57ce562"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -807,7 +855,15 @@
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Domani",
+     "titolo": "Il treno di Natale, in Sicilia spesa da oltre 100mila euro",
+     "link": "https://www.editorialedomani.it/politica/italia/il-treno-di-natale-in-sicilia-spesa-da-oltre-100mila-euro-aooq1zlz",
+     "data": "2026-12-07T06:00:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Domani",
@@ -1068,7 +1124,15 @@
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Meno sesso ma più porno, come sono cambiate le abitudini? Cosa dicono gli esperti",
+     "link": "https://tg24.sky.it/mondo/2026/12/05/meno-sesso-troppo-porno-parere-esperti",
+     "data": "2026-12-05T13:15:54Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -2826,13 +2890,67 @@
    "membri": [
     "04450c272aeeb1a0"
    ],
-   "stato": "in_attesa",
+   "stato": "coperta",
    "visto_dal": "2026-12-08T10:39:23Z",
    "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Italia supermercato diversi seconda sceglie | Italia supermercato diversi seconda",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Meloni: a fine legislatura l’Italia fuori dalla procedura Ue. Presto 2,5 miliardi contro il caro bollette",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnhUYVpKQkZEYlZadE9rUkVESjlvYXFHMkF2alJYUE5DSEVRQzRfMnJVVzFlNXl5ZzE0TUZRTld5YVZLSk9FVTZhbjlfRmJ3R3RkNnE1aHVDMTMtRE95cmtDWDBoWVZaRVJtR1NKdzBmT2ZjaG0tYXZjNnROakhjcFlRMEkyTTlPZTRaZDVXM3NPa0Zsam9IX2tEcEtiRHhUZ2VZZ3Vldi01U2FWN2VF?oc=5",
+      "data": "2026-12-05T17:50:25Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMXJGd3lFdWJUWmxTY2ZwdHZGdDV4OXBvSFlDVENTeS1aY2FHYjFUakFpNVZQUGdENTJROGNqS0NqM0JFTWNnTzd4TEVrby1jUG9ZVFJaQ2Voam9uc2FqcmxldThrdXc2OHc?oc=5",
+      "data": "2026-12-06T05:40:13Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Supermercati aperti l’8 dicembre 2026: gli orari delle principali catene durante l’Immacolata",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDRWY2FKNjlrajhpMjZBaDQyQ3dyMDN6Y0tCeHYwTHdyTFhRTWh6eFdPWXRSaGtMNWtOU20yZVZSMHVLWkdnRXFsUXlqckx2R3haWFBjbHdZUkxOSVE4anNUNHgxUTk1dWNjYVB1OWpQVFA2NXJJdzdlTDhpcmpQYmpEVEJ0TU1mUEdiLXFsamFZa19QeXFQUS1VRTZmaHQ2OHhod054LWNEdkN3eEs3a1V5LWs2UmwzNFItdVUtOTdWQQ?oc=5",
+      "data": "2026-12-08T05:00:49Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:55:29Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Meloni: a fine legislatura l’Italia fuori dalla procedura Ue. Presto 2,5 miliardi contro il caro bollette",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnhUYVpKQkZEYlZadE9rUkVESjlvYXFHMkF2alJYUE5DSEVRQzRfMnJVVzFlNXl5ZzE0TUZRTld5YVZLSk9FVTZhbjlfRmJ3R3RkNnE1aHVDMTMtRE95cmtDWDBoWVZaRVJtR1NKdzBmT2ZjaG0tYXZjNnROakhjcFlRMEkyTTlPZTRaZDVXM3NPa0Zsam9IX2tEcEtiRHhUZ2VZZ3Vldi01U2FWN2VF?oc=5",
+     "data": "2026-12-05T17:50:25Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Atreju 2026 a Roma, Meloni annuncia: \"2,5 mld per le bollette, campo largo senza identità\"",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jMXJGd3lFdWJUWmxTY2ZwdHZGdDV4OXBvSFlDVENTeS1aY2FHYjFUakFpNVZQUGdENTJROGNqS0NqM0JFTWNnTzd4TEVrby1jUG9ZVFJaQ2Voam9uc2FqcmxldThrdXc2OHc?oc=5",
+     "data": "2026-12-06T05:40:13Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Supermercati aperti l’8 dicembre 2026: gli orari delle principali catene durante l’Immacolata",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDRWY2FKNjlrajhpMjZBaDQyQ3dyMDN6Y0tCeHYwTHdyTFhRTWh6eFdPWXRSaGtMNWtOU20yZVZSMHVLWkdnRXFsUXlqckx2R3haWFBjbHdZUkxOSVE4anNUNHgxUTk1dWNjYVB1OWpQVFA2NXJJdzdlTDhpcmpQYmpEVEJ0TU1mUEdiLXFsamFZa19QeXFQUS1VRTZmaHQ2OHhod054LWNEdkN3eEs3a1V5LWs2UmwzNFItdVUtOTdWQQ?oc=5",
+     "data": "2026-12-08T05:00:49Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "3ffcadf7552b7a05": {
@@ -2851,11 +2969,19 @@
    "membri": [
     "3ffcadf7552b7a05"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Italia 2025 organizzazioni cresciuti economia | Italia 2025 organizzazioni cresciuti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:55:33Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2876,13 +3002,83 @@
    "membri": [
     "a3fd23b79b91009e"
    ],
-   "stato": "in_attesa",
+   "stato": "coperta",
    "visto_dal": "2026-12-08T10:39:23Z",
    "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Piazza Popolo Roma contrastare climatica",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "‘La Terra chiamò’, migliaia in piazza a Roma per il clima. Schlein: “Una priorità dei progressisti”. Conte: “Paghi chi inquina”",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2pXaWpYOVl3M1UwNUlGcWVESGRUalRmeU10OTZRcmUxSXVGWmdmdG4zWUNpbmVvM0laeVBDNkstM2FaVnRWM0MyQmluTnpWTll3WDVtMnozQUZPekRuR2tSbHdXYkxFRWVUYks5ckM0WnpkcE5tVExGdmo2VGY4YnVjSmJTaFRwbkxXbnFVWEJWX0lZdmQ4cE1aNFVIaG56?oc=5",
+      "data": "2026-12-05T16:36:07Z"
+     },
+     {
+      "testata": "Avvenire",
+      "dominio": "avvenire.it",
+      "titolo": "La Terra chiama, Roma risponde: in ventimila in piazza per il futuro del Pianeta",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTJDc09rV2Vydk8xTkRJTlRrcXBBU2VpelQ2SWdjdEZlck53OFBXTlF1OVltZ05zcVNHZjgyOUpPQ1Zvb2hpUkZQRlZFb3d0SEI5ZzNodTJnLTBFbmVjaFVCTjdwUjNiNF8tb2hwLWJ2TFJ2YmxTTE90SmtTWF9iZ0JwS0cyR1pHM2pHZFZRbmxuWGl3ZGdtLVFaaXRjTnVjMWlLWjhuRkFyaHJNQ3I0cw?oc=5",
+      "data": "2026-12-05T18:28:11Z"
+     },
+     {
+      "testata": "il manifesto",
+      "dominio": "ilmanifesto.it",
+      "titolo": "Il clima sta collassando, l’appello degli ambientalisti in piazza a Roma",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTBfZTY2b2NYbmxDYmRIN0dyZ3FObjFJMGZOaDkybWhZaTNVZXdMc2NmMFd4dWl4S3dFbEZUNHZKcW1zNUhWQWtGWTE4ZUpPS0ZCeHU5cmhDMTRMSUlhUVdmcTJUX2dCc1E1X2MzUWJyY3NiUmY1Q1lHRFViZDQwLXB3ZUxfUGJpa0ctdlpGZ0M3aHFkRWZFbA?oc=5",
+      "data": "2026-12-05T23:03:42Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Migliaia in piazza a Roma per il clima, i leader del campo largo insieme: \"L'ambiente sarà la nostra priorità\"",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUjdpZVMwTGpPMTREV3ZkYnJQYkFiSlEwaEN0Y1lSa2VmUDZBa0V5NWtST1Vkd1M3WUxuNWdSQmVrdjdyaDg1SmNfX3JsV19fMHNqeTRNcFZyejdzclVrcTVRdmVUamNrRnZZZWNtZnZBandzemhJcGkzRDRfZWEyUjlMamhNTTYwVlhqMXNkUV9KOFc0R3NWTkdOOEFPbWlMVm55elhsYTBRLXk2MG8tSVlrWEVnWUZjb1Btci00WWRPcnRLTk1yWGFmSEwxclR0N2ozUA?oc=5",
+      "data": "2026-12-06T12:50:37Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:55:41Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "‘La Terra chiamò’, migliaia in piazza a Roma per il clima. Schlein: “Una priorità dei progressisti”. Conte: “Paghi chi inquina”",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2pXaWpYOVl3M1UwNUlGcWVESGRUalRmeU10OTZRcmUxSXVGWmdmdG4zWUNpbmVvM0laeVBDNkstM2FaVnRWM0MyQmluTnpWTll3WDVtMnozQUZPekRuR2tSbHdXYkxFRWVUYks5ckM0WnpkcE5tVExGdmo2VGY4YnVjSmJTaFRwbkxXbnFVWEJWX0lZdmQ4cE1aNFVIaG56?oc=5",
+     "data": "2026-12-05T16:36:07Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Avvenire",
+     "titolo": "La Terra chiama, Roma risponde: in ventimila in piazza per il futuro del Pianeta",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTJDc09rV2Vydk8xTkRJTlRrcXBBU2VpelQ2SWdjdEZlck53OFBXTlF1OVltZ05zcVNHZjgyOUpPQ1Zvb2hpUkZQRlZFb3d0SEI5ZzNodTJnLTBFbmVjaFVCTjdwUjNiNF8tb2hwLWJ2TFJ2YmxTTE90SmtTWF9iZ0JwS0cyR1pHM2pHZFZRbmxuWGl3ZGdtLVFaaXRjTnVjMWlLWjhuRkFyaHJNQ3I0cw?oc=5",
+     "data": "2026-12-05T18:28:11Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "Il clima sta collassando, l’appello degli ambientalisti in piazza a Roma",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTBfZTY2b2NYbmxDYmRIN0dyZ3FObjFJMGZOaDkybWhZaTNVZXdMc2NmMFd4dWl4S3dFbEZUNHZKcW1zNUhWQWtGWTE4ZUpPS0ZCeHU5cmhDMTRMSUlhUVdmcTJUX2dCc1E1X2MzUWJyY3NiUmY1Q1lHRFViZDQwLXB3ZUxfUGJpa0ctdlpGZ0M3aHFkRWZFbA?oc=5",
+     "data": "2026-12-05T23:03:42Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Migliaia in piazza a Roma per il clima, i leader del campo largo insieme: \"L'ambiente sarà la nostra priorità\"",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUjdpZVMwTGpPMTREV3ZkYnJQYkFiSlEwaEN0Y1lSa2VmUDZBa0V5NWtST1Vkd1M3WUxuNWdSQmVrdjdyaDg1SmNfX3JsV19fMHNqeTRNcFZyejdzclVrcTVRdmVUamNrRnZZZWNtZnZBandzemhJcGkzRDRfZWEyUjlMamhNTTYwVlhqMXNkUV9KOFc0R3NWTkdOOEFPbWlMVm55elhsYTBRLXk2MG8tSVlrWEVnWUZjb1Btci00WWRPcnRLTk1yWGFmSEwxclR0N2ozUA?oc=5",
+     "data": "2026-12-06T12:50:37Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": []
   },
   "c0c2bba268d3c851": {
@@ -2901,11 +3097,19 @@
    "membri": [
     "c0c2bba268d3c851"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Israele ricorrere diffuso soldati sperma | Israele ricorrere diffuso soldati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:55:45Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2926,11 +3130,19 @@
    "membri": [
     "6f7a2f22d9fb2396"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Roma funzionano trasporto pubblico raccolta | Roma funzionano trasporto pubblico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-08T10:55:53Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2951,11 +3163,19 @@
    "membri": [
     "1f12b4ab83dbd776"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Europa rispondere contare cominci Guerra | Europa rispondere contare cominci",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:56:01Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2976,14 +3196,90 @@
    "membri": [
     "e4f2d7033c0b6289"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Europa festività nazionali uguali",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:56:09Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
+  },
+  "7a59b8333c0cdbe0": {
+   "id": "7a59b8333c0cdbe0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7a59b8333c0cdbe0",
+    "fonte": "quotidianodelsud",
+    "titolo": "Crotone, la Cassazione rimette in discussione la corruzione nell’inchiesta Teorema",
+    "estratto": "Il Quotidiano del Sud Crotone, la Cassazione rimette in discussione la corruzione nell’inchiesta Teorema Teorema, il ragionamento della Cassazione sulla corruzione e il ruolo dell’ex vicepresidente…",
+    "link": "https://www.quotidianodelsud.it/calabria/crotone/cronache/giudiziaria/2026/12/05/crotone-la-cassazione-rimette-in-discussione-la-corruzione-nellinchiesta-teorema",
+    "pubblicato": "2026-12-05T17:12:13Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "211022563b2cfe83",
+     "fonte": "repubblicasud",
+     "titolo": "I dati di Libera: “Nel 2026 106 inchieste per corruzione, il numero più alto in Sicilia”",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/08/news/i_dati_di_libera_nel_2026_106_inchieste_per_corruzione_il_numero_piu_alto_in_sicilia-425780188/",
+     "pubblicato": "2026-12-08T10:03:49Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "7a59b8333c0cdbe0",
+    "211022563b2cfe83"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:55:02Z",
+   "in_pagina_dal": "2026-12-08T10:55:02Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Crotone Cassazione Teorema discussione corruzione | Crotone Cassazione Teorema discussione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Appalti Provincia di Crotone, Cassazione: \"Non chiarita influenza di Manica\"",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYktpeDR6UjBTZmVfSU5xNzNiWlpsQlNvMl9HanRnVUJ2RV93aGxTVXdmWktxVTBQYjZOc1dVNWFuVWY1eHBCUm9JVWYxN1ZzZm1aNkFoVzBOWnlJY1Bwb3ZnRERkUEtsdHJVRjRrSDRGWjRSNUc0aUtwUEZSSTJfcmgzVHlvclhsT2FickFxNEJwUl9zaENtTC1lX2w4ekhuMy1rUUpPOEI1LWRvRU9ieEJra01KaS1sSXJmeUROTTNwdmxGeTNVN1hSQ2FCdFQxZDU4Z3dEbURlOGFXNVo4S2RUUW4wWi1wRDFUS1J4ZE90T1Vkd25Yek43YnJuazIy0gGAAkFVX3lxTE9iS2l4NHpSMFNmZV9JTnE3M2JaWmxCU28yX0dqdGdVQnZFX3dobFNVd2ZaS3FVMFBiNk5zV1U1YW5VZjV4cEJSb0lVZjE3VnNmbVo2QWhXME5aeUljUHBvdmdERGRQS2x0clVGNGtINEZaNFI1RzRpS3BQRlJJMl9yaDNUeW9yWGxPYWJyQXE0QnBSX3NoQ21MLWVfbDh6SG4zLWtRSk84QjUtZG9FT2J4QmtrTUppLWxJcmZ5RE5NM3B2bEZ5M1U3WFJDYUJ0VDFkNThnd0RtRGU4YVc1WjhLZFRRbjBaLXBEMVRLUnhkT3RPVWR3blh6Tjdicm5rMjI?oc=5",
+      "data": "2026-12-06T09:50:41Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:56:13Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Appalti Provincia di Crotone, Cassazione: \"Non chiarita influenza di Manica\"",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYktpeDR6UjBTZmVfSU5xNzNiWlpsQlNvMl9HanRnVUJ2RV93aGxTVXdmWktxVTBQYjZOc1dVNWFuVWY1eHBCUm9JVWYxN1ZzZm1aNkFoVzBOWnlJY1Bwb3ZnRERkUEtsdHJVRjRrSDRGWjRSNUc0aUtwUEZSSTJfcmgzVHlvclhsT2FickFxNEJwUl9zaENtTC1lX2w4ekhuMy1rUUpPOEI1LWRvRU9ieEJra01KaS1sSXJmeUROTTNwdmxGeTNVN1hSQ2FCdFQxZDU4Z3dEbURlOGFXNVo4S2RUUW4wWi1wRDFUS1J4ZE90T1Vkd25Yek43YnJuazIy0gGAAkFVX3lxTE9iS2l4NHpSMFNmZV9JTnE3M2JaWmxCU28yX0dqdGdVQnZFX3dobFNVd2ZaS3FVMFBiNk5zV1U1YW5VZjV4cEJSb0lVZjE3VnNmbVo2QWhXME5aeUljUHBvdmdERGRQS2x0clVGNGtINEZaNFI1RzRpS3BQRlJJMl9yaDNUeW9yWGxPYWJyQXE0QnBSX3NoQ21MLWVfbDh6SG4zLWtRSk84QjUtZG9FT2J4QmtrTUppLWxJcmZ5RE5NM3B2bEZ5M1U3WFJDYUJ0VDFkNThnd0RtRGU4YVc1WjhLZFRRbjBaLXBEMVRLUnhkT3RPVWR3blh6Tjdicm5rMjI?oc=5",
+     "data": "2026-12-06T09:50:41Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Terremoto Marche, i manifestanti contestano per l’inchiesta per corruzione e l’eurodeputato Fdi grida “Scemi”. E rivendica: “In piazza c’erano terremotati mentali”",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/06/terremoto-marche-i-manifestanti-contestano-per-linchiesta-per-corruzione-e-leurodeputato-fdi-grida-scemi-e-rivendica-in-piazza-cerano-terremotati-mentali/8594449/",
+     "data": "2026-12-06T14:13:14Z",
+     "da": "feed"
+    }
+   ]
   }
  }
 }
