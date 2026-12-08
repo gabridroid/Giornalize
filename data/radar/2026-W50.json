@@ -2182,33 +2182,34 @@
   },
   "be4c4e08803732a7": {
    "id": "be4c4e08803732a7",
-   "sezione": "inchieste",
+   "sezione": "instagram",
    "notizia": {
     "id": "be4c4e08803732a7",
     "fonte": "factanza",
-    "titolo": "Dopo le forti proteste che a ottobre hanno scosso la Francia, il collettivo francese “Lacrymos de sang” ha raccolto quasi 10.000 testimonianze di donne e…",
-    "estratto": "ragazze che hanno riportato disturbi ginecologici in seguito al contatto con i gas lacrimogeni usati dalla polizia. È risultato anche che delle 47 donne incinte, 15 hanno",
+    "titolo": "Francia, un collettivo denuncia effetti ginecologici dei lacrimogeni: quasi 10.000 testimonianze",
+    "estratto": "Secondo Factanza, il collettivo Lacrymos de sang chiede studi clinici indipendenti; il ministro Nuñez replica che non ci sono prove di danni alla salute.",
     "link": "https://www.instagram.com/reel/DgnVy0IsUKp/",
-    "pubblicato": "2026-12-06T17:00:08Z",
-    "canale": "instagram"
+    "pubblicato": "2026-12-06T17:00:00Z",
+    "canale": "manuale",
+    "ai": true
    },
    "altre": [],
    "membri": [
     "be4c4e08803732a7"
    ],
    "stato": "in_pagina",
-   "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "visto_dal": "2026-12-08T16:54:33Z",
+   "in_pagina_dal": "2026-12-08T16:54:33Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Francia Lacrymos testimonianze collettivo proteste | Francia Lacrymos testimonianze collettivo",
+    "domanda": "Francia testimonianze ginecologici lacrimogeni collettivo | Francia testimonianze ginecologici lacrimogeni",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:15Z"
+    "controllato": "2026-12-08T16:54:59Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-08T16:54:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2991,6 +2992,74 @@
      "da": "feed"
     }
    ]
+  },
+  "4880a9f462ef92bd": {
+   "id": "4880a9f462ef92bd",
+   "sezione": "instagram",
+   "notizia": {
+    "id": "4880a9f462ef92bd",
+    "fonte": "tempi",
+    "titolo": "Francia, verso la legalizzazione della Dpi-a, il test genetico sugli embrioni",
+    "estratto": "Secondo Tempi, la Francia vuole legalizzare il test sulle anomalie cromosomiche; il presidente della Fondazione Lejeune è contrario per motivi etici.",
+    "link": "https://www.instagram.com/p/DgmX_oADH38/",
+    "pubblicato": "2026-12-06T08:00:00Z",
+    "canale": "manuale",
+    "ai": true
+   },
+   "altre": [],
+   "membri": [
+    "4880a9f462ef92bd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T16:54:33Z",
+   "in_pagina_dal": "2026-12-08T16:54:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Francia Dpi legalizzazione genetico embrioni | Francia Dpi legalizzazione genetico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-08T16:55:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T16:54:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "4a7806a3a291f3c7": {
+   "id": "4a7806a3a291f3c7",
+   "sezione": "instagram",
+   "notizia": {
+    "id": "4a7806a3a291f3c7",
+    "fonte": "scomodo",
+    "titolo": "Trieste, ICS: domande di asilo avviate anche dopo tre mesi e posti di accoglienza lasciati vuoti",
+    "estratto": "Secondo Scomodo, il consorzio ICS denuncia ritardi di Questura e Prefettura e 70 posti non assegnati, mentre i migranti dormono nel Porto Vecchio.",
+    "link": "https://www.instagram.com/p/DgrxaSSCIfX/",
+    "pubblicato": "2026-12-08T10:18:00Z",
+    "canale": "manuale",
+    "ai": true
+   },
+   "altre": [],
+   "membri": [
+    "4a7806a3a291f3c7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T16:54:33Z",
+   "in_pagina_dal": "2026-12-08T16:54:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Trieste ICS accoglienza lasciati domande | Trieste ICS accoglienza lasciati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T16:55:11Z"
+   },
+   "ultimo_controllo": "2026-12-08T16:54:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
   }
  }
 }
