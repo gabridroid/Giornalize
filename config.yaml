@@ -398,20 +398,21 @@ sponsor:
 # Le aree politiche, su un solo asse da sinistra a destra, più "non
 # collocabile" per le fonti che non si possono mettere su quell'asse.
 # Sono indicative: vedi la pagina "Come funziona". Ogni fonte in
-# sources.yaml ha il campo "area" con uno di questi nomi.
+# sources.yaml ha il campo "area" con uno di questi nomi. I colori evitano il
+# blu, che è il colore del sito.
 aree:
   - nome: sinistra
     colore: "#b5562b"
   - nome: centro-sinistra
     colore: "#e0965f"
   - nome: centro
-    colore: "#8f9aa6"
+    colore: "#7d8b99"
   - nome: centro-destra
-    colore: "#5fa3b8"
+    colore: "#a48fd1"
   - nome: destra
-    colore: "#22708a"
+    colore: "#5f459c"
   - nome: non collocabile
-    colore: "#d6d2c8"
+    colore: "#c3d3e0"
 
 instagram:
   # Impostazioni dell'API ufficiale di Instagram (si attiva solo dopo aver

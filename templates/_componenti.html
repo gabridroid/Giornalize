@@ -5,6 +5,22 @@
 <time class="rel" datetime="{{ iso }}">{{ iso|data_breve }}</time>
 {%- endmacro %}
 
+{# Il logo della fonte, o le sue iniziali se non l'abbiamo. È decorativo: il
+   nome è sempre scritto accanto (o nell'etichetta dell'elenco). #}
+{% macro logo(f, classe='', titolo=false) -%}
+{% if loghi[f.id] %}<img class="logo-fonte {{ classe }}" src="{{ loghi[f.id] }}" alt="" width="56" height="56" loading="lazy" decoding="async"{% if titolo %} title="{{ f.nome }}"{% endif %}>
+{%- else %}<span class="logo-fonte iniziali {{ classe }}" aria-hidden="true"{% if titolo %} title="{{ f.nome }}"{% endif %}>{{ f.nome|iniziali }}</span>{% endif %}
+{%- endmacro %}
+
+{# "Chi ne parla": i loghi delle fonti, divisi per area politica da sinistra a destra. #}
+{% macro schieramento(s) %}
+<ul class="schieramento" aria-label="Chi ne parla, per area politica indicativa">
+  {% for a, n in s.copertura %}
+  <li style="--colore: {{ a.colore }}"><span class="schieramento-loghi">{% for f in s.fonti if fonti[f].area == a.nome %}{{ logo(fonti[f], 'piccolo', true) }}<span class="sr">{{ fonti[f].nome }}, </span>{% endfor %}</span><span class="schieramento-nome">{{ a.nome }} <b>{{ n }}</b></span></li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+
 {# Barra "chi ne parla": quante fonti per area politica, con la legenda scritta. #}
 {% macro barra(s, legenda=true) %}
 {% set testo %}{% for a, n in s.copertura %}{{ a.nome }} {{ n }}{{ ', ' if not loop.last }}{% endfor %}{% endset %}
@@ -26,9 +42,11 @@
 {% macro riga(n, altri=[], estratto=false, filone='') %}
 {% set f = fonti[n.fonte] %}
 <li class="titolo-fonte" data-fonte="{{ f.id }}" data-area="{{ f.area }}" data-categoria="{{ f.categoria }}" data-titolo="{{ n.titolo|lower }}{% for a in altri %} {{ a.titolo|lower }}{% endfor %}">
-  <span class="chi"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i><strong>{{ f.nome }}</strong>
-    <span class="area">{{ f.area }}</span>{% if n.canale in ('instagram', 'manuale') %} <span class="badge">Instagram</span>{% endif %}
-    · {{ tempo(n.pubblicato) }}</span>
+  {{ logo(f) }}
+  <div class="corpo">
+  <span class="chi"><strong>{{ f.nome }}</strong>
+    <span class="area"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i>{{ f.area }}</span>{% if n.canale in ('instagram', 'manuale') %} <span class="badge">Instagram</span>{% endif %}
+    {{ tempo(n.pubblicato) }}</span>
   {% if filone %}<span class="filone-tag">{{ filone }}</span>{% endif %}
   <a class="titolo-link" href="{{ n.link }}" target="_blank" rel="noopener">{{ n.titolo }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a>
   {% if estratto and n.estratto %}
@@ -41,6 +59,7 @@
     {% endfor %}
   </ul>
   {% endif %}
+  </div>
 </li>
 {% endmacro %}
 
@@ -92,7 +111,7 @@
   <h{{ livello }} class="storia-titolo">{{ s.titolo }}</h{{ livello }}>
   <p class="storia-meta">{{ s.fonti|length }} {{ 'fonte' if s.fonti|length == 1 else 'fonti' }}
     · titolo di {{ s.fonte_titolo }} · ultimo articolo {{ tempo(s.ultimo) }}</p>
-  {{ barra(s) }}
+  {{ schieramento(s) }}
   <ul class="confronto elenco-titoli" aria-label="Come la raccontano">
     {% for n in s.confronto %}{{ riga(n, estratto=estratti, filone=s.filone_di.get(n.id, '')) }}{% endfor %}
   </ul>
@@ -108,11 +127,11 @@
 {% endmacro %}
 
 {# Versione corta per la pagina "Tutte le notizie": titolo, barra e fonti chiuse. #}
-{% macro storia_compatta(s) %}
-<article class="storia compatta" id="s-{{ s.id }}" data-titolo="{{ s.titolo|lower }}">
+{% macro storia_compatta(s, oltre=false) %}
+<article class="storia compatta{% if oltre %} oltre{% endif %}" id="s-{{ s.id }}" data-titolo="{{ s.titolo|lower }}">
   <h3 class="storia-titolo">{{ s.titolo }}</h3>
   <p class="storia-meta">{{ s.fonti|length }} fonti · titolo di {{ s.fonte_titolo }} · ultimo articolo {{ tempo(s.ultimo) }}</p>
-  {{ barra(s) }}
+  {{ schieramento(s) }}
   {% if s.filoni %}{{ elenco_filoni(s) }}{% else %}{{ tutte_le_fonti(s) }}{% endif %}
 </article>
 {% endmacro %}
@@ -150,21 +169,24 @@
 
 {# Una notizia di "Fuori dai radar": titolo, fonte, data, estratto, link,
    riga di stato e "Verifica tu". #}
-{% macro voce_radar(v) %}
+{% macro voce_radar(v, apertura=false) %}
 {% set f = v.fonte %}
-<article class="voce" id="v-{{ v.id }}" data-fonte="{{ f.id }}" data-area="{{ f.area }}">
-  <p class="chi"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i><strong>{{ f.nome }}</strong>
-    <span class="area">{{ f.area }}</span>{% if v.instagram %} <span class="badge">post Instagram</span>{% endif %}
-    · {{ tempo(v.notizia.pubblicato) }}</p>
+<article class="voce{% if apertura %} voce-apertura{% endif %}" id="v-{{ v.id }}" data-fonte="{{ f.id }}" data-area="{{ f.area }}">
+  <div class="voce-testa">{{ logo(f, 'grande') }}
+    <p class="chi"><strong>{{ f.nome }}</strong>
+      <span class="chi-dettagli"><span class="area"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i>{{ f.area }}</span>
+      {{ tempo(v.notizia.pubblicato) }}{% if v.instagram %} <span class="badge">post Instagram</span>{% endif %}</span></p></div>
   <h3 class="voce-titolo"><a href="{{ v.notizia.link }}" target="_blank" rel="noopener">{{ v.notizia.titolo }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a></h3>
   {% if v.notizia.estratto %}<p class="estratto">{% if v.notizia.ai %}<span class="riassunto-mano">Sintesi scritta con l'AI e approvata da chi cura il sito:</span> {% endif %}{{ v.notizia.estratto }}</p>{% endif %}
   {% if v.notizia.ai %}{% set quante = 1 + v.altre|length %}<p class="anche">{{ quante }} {{ 'fonte' if quante == 1 else 'fonti' }}</p>{% endif %}
   {% if v.altre %}
-  <p class="anche">Anche su:
-    {% for a, fa in v.altre %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ fa.nome }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>
+  <p class="anche">Anche su
+    {% for a, fa in v.altre %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ logo(fa, 'piccolo') }}{{ fa.nome }}</a>{% endfor %}</p>
   {% endif %}
   {% if v.nota %}<p class="perche-conta"><strong>Perché conta:</strong> {{ v.nota }}{% if firma %} <span class="firma">— {{ firma }}</span>{% endif %}</p>{% endif %}
+  <div class="voce-piede">
   <p class="riga-stato">{{ v.riga.testo }}{% for testata, link in v.riga.link %}{{ ' · ' if loop.first else ', ' }}<a href="{{ link }}" target="_blank" rel="noopener">{{ testata }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a>{% endfor %}</p>
-  <p class="verifica"><a href="{{ v.verifica }}" target="_blank" rel="noopener">Verifica tu: cerca la notizia sui siti dei grandi giornali<span aria-hidden="true">&nbsp;↗</span></a></p>
+  <p class="verifica"><a href="{{ v.verifica }}" target="_blank" rel="noopener" title="Cerca la notizia sui siti dei grandi giornali">Verifica tu<span class="sr">: cerca la notizia sui siti dei grandi giornali</span><span aria-hidden="true">&nbsp;↗</span></a></p>
+  </div>
 </article>
 {% endmacro %}

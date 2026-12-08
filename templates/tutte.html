@@ -14,7 +14,8 @@
 
 <section class="sezione" aria-labelledby="t-storie">
   <h2 class="sottosezione" id="t-storie">Raccontate da più fonti <span class="conteggio">({{ storie|length }})</span></h2>
-  {% for s in storie %}{{ storia_compatta(s) }}{% else %}<p class="vuoto">Nessuna storia in questo momento.</p>{% endfor %}
+  {% for s in storie %}{{ storia_compatta(s, oltre=loop.index > 30) }}{% else %}<p class="vuoto">Nessuna storia in questo momento.</p>{% endfor %}
+  {% if storie|length > 30 %}<button type="button" class="pulsante mostra-oltre" hidden>Mostra le altre {{ storie|length - 30 }} storie</button>{% endif %}
 </section>
 
 {% if singole %}

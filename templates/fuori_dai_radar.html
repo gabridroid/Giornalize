@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_componenti.html" import tempo, voce_radar with context %}
 {% set fdr = cfg.fuori_dai_radar %}
+{% set subito = 9 %}{# quante notizie mostrare subito in ogni sezione #}
 {% block titolo %}{{ sito.titolo }} · {% if settimana %}La settimana fuori dai radar, {{ settimana }}{% else %}Fuori dai radar{% endif %}{% endblock %}
 
 {% block contenuto %}
@@ -15,8 +16,6 @@
   <p class="sommario">Notizie raccontate da fonti indipendenti, d'inchiesta, divulgatori e quotidiani
     locali, e assenti dai grandi giornali nei nostri controlli. Ognuna resta qui {{ fdr.giorni_in_pagina }}
     giorni, dalla più recente alla più vecchia. Aggiornato {{ tempo(aggiornato_iso) }}.</p>
-  <a class="link-oggi" href="oggi.html"><strong>Le storie di oggi, a confronto</strong>
-    <span>Le notizie più raccontate e come le raccontano fonti diverse</span></a>
   {% endif %}
   <p class="nota">Comparire qui <strong>non</strong> vuol dire che una notizia sia vera, importante o
     taciuta di proposito: vuol dire che i grandi giornali, nei nostri controlli, non ne hanno parlato.
@@ -24,20 +23,35 @@
 </div>
 
 <nav class="indice-radar" aria-label="Sezioni">
-  {% for sez in sezioni %}<a href="#{{ sez.chiave }}">{{ sez.nome }} <span class="conteggio">{{ sez.voci|length }}</span></a>{% endfor %}
+  {% for sez in sezioni if sez.voci %}<a href="#{{ sez.chiave }}">{{ sez.nome }} <span class="conteggio">{{ sez.voci|length }}</span></a>{% endfor %}
 </nav>
 
 {% for sez in sezioni %}
 <section class="sezione-radar" id="{{ sez.chiave }}">
-  <h2>{{ sez.nome }} <span class="conteggio">({{ sez.voci|length }})</span></h2>
+  <h2>{{ sez.nome }} <span class="conteggio">{{ sez.voci|length }}</span></h2>
   {% if sez.voci %}
-    {% for v in sez.voci %}{{ voce_radar(v) }}{% endfor %}
+    {% set prima = loop.first %}
+    <div class="griglia-voci">
+      {% for v in sez.voci[:subito] %}{{ voce_radar(v, apertura=prima and loop.first) }}{% endfor %}
+    </div>
+    {% if sez.voci|length > subito %}
+    <details class="mostra-altre">
+      <summary><span class="pulsante">Mostra le altre {{ sez.voci|length - subito }}</span></summary>
+      <div class="griglia-voci">{% for v in sez.voci[subito:] %}{{ voce_radar(v) }}{% endfor %}</div>
+    </details>
+    {% endif %}
   {% else %}
     <p class="vuoto">{% if settimana %}Nessuna notizia in questa sezione.{% else %}Nessuna notizia in questa sezione negli ultimi {{ fdr.giorni_in_pagina }} giorni.{% endif %}</p>
   {% endif %}
 </section>
 {% endfor %}
 
+{% if not settimana %}
+<nav class="altre-sezioni" aria-label="Altre sezioni">
+  <a href="oggi.html"><strong>Oggi a confronto</strong><span>Le notizie più raccontate e come le raccontano fonti diverse</span></a>
+  <a href="temi.html"><strong>Temi da seguire</strong><span>Chi ne scrive e chi no, giorno per giorno</span></a>
+</nav>
+{% endif %}
 {% if settimane %}
 <nav class="altre-sezioni archivio-settimane" aria-label="Archivio">
   {% for nome_file, titolo, _ in settimane %}<a href="{{ nome_file }}"><strong>La settimana fuori dai radar</strong><span>{{ titolo }}</span></a>{% endfor %}

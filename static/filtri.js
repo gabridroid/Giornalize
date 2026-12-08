@@ -16,6 +16,24 @@
   var storie = Array.prototype.slice.call(document.querySelectorAll("main .storia"));
   var sezioni = Array.prototype.slice.call(document.querySelectorAll("main .sezione"));
 
+  // Le prime 30 storie subito, le altre con il pulsante (o appena si filtra).
+  var principale = document.querySelector("main");
+  var altro = document.querySelector(".mostra-oltre");
+  function mostraTutte() {
+    principale.classList.remove("limitato");
+    if (altro) altro.hidden = true;
+  }
+  if (altro) {
+    principale.classList.add("limitato");
+    altro.hidden = false;
+    altro.addEventListener("click", function () {
+      var prima = document.querySelector(".storia.oltre");
+      mostraTutte();
+      if (prima) { prima.tabIndex = -1; prima.focus({ preventScroll: true }); }
+    });
+  }
+  if (window.matchMedia("(min-width: 720px)").matches) document.getElementById("filtri").open = true;
+
   function semplifica(s) {
     return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   }
@@ -56,6 +74,7 @@
     });
 
     if (attivo) {
+      mostraTutte();
       // Un titolo può comparire due volte (a confronto e in "tutte le fonti"): si contano i link diversi.
       var link = {};
       voci.forEach(function (v) {
