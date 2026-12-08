@@ -637,6 +637,13 @@
      "link": "https://www.open.online/2026/12/08/bari-bambino-miocardite-covid-ecmo/",
      "data": "2026-12-08T11:06:03Z",
      "da": "feed"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Grave miocardite post Covid, fuori pericolo bambino di 18 mesi ricoverato a Bari",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/08/miocardite-post-covid-bambino-bari-notizie/8596355/",
+     "data": "2026-12-08T16:10:27Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -2910,6 +2917,65 @@
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
+  },
+  "72df2e5509ea6b9b": {
+   "id": "72df2e5509ea6b9b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "72df2e5509ea6b9b",
+    "fonte": "ilmattino",
+    "titolo": "Elezioni comunali Napoli, sindaco a tutto campo sostenuto da dieci liste: «Ascoltiamo i cittadini»",
+    "estratto": "Il giorno dopo l?annuncio della ricandidatura a Palazzo San Giacomo il sindaco Gaetano Manfredi traccia la strategia di qui ai prossimi mesi, si dovrebbe votare tra aprile e maggio. E non...",
+    "link": "https://www.ilmattino.it/napoli/politica/elezioni_comunali_napoli_manfredi_tutto_campo_dieci_liste-9935598.html",
+    "pubblicato": "2026-12-06T22:45:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "91998a606191e8c0",
+     "fonte": "quotidianodelsud",
+     "titolo": "Elezioni Napoli, Martusciello: «Manfredi vuole imitare De Luca senza esserlo»",
+     "estratto": "Il Quotidiano del Sud Elezioni Napoli, Martusciello: «Manfredi vuole imitare De Luca senza esserlo» Elezioni sempre più vicine per il rinnovo del consiglio comunale. E il segretario regionale di FI…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/politica/elezioni/2026/12/07/elezioni-napoli-martusciello-manfredi-vuole-imitare-de-luca-senza-esserlo",
+     "pubblicato": "2026-12-07T11:23:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "72df2e5509ea6b9b",
+    "91998a606191e8c0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T16:36:15Z",
+   "in_pagina_dal": "2026-12-08T16:36:15Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Ascoltiamo sostenuto cittadini Elezioni | Napoli Ascoltiamo sostenuto cittadini",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-08T16:36:41Z"
+   },
+   "ultimo_controllo": "2026-12-08T16:36:15Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Elezioni a Napoli, Manfredi: 10 liste a sostegno, abbiamo una strada lunga da fare per la città",
+     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_07/elezioni-a-napoli-manfredi-10-liste-a-sostegno-abbiamo-una-strada-lunga-da-fare-per-la-citta-799731ae-f145-4201-ad00-a59a36a62xlk.shtml",
+     "data": "2026-12-07T07:02:12Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Manfredi ufficializza la ricandidatura a sindaco di Napoli: «Questa città ha bisogno di un'amministrazione forte»",
+     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_06/manfredi-ufficializza-la-ricandidatura-a-sindaco-di-napoli-questa-citta-ha-bisogno-di-un-amministrazione-forte-2e5b23c3-417f-4c34-b14f-8af6ac18axlk.shtml",
+     "data": "2026-12-06T07:33:16Z",
+     "da": "feed"
+    }
+   ]
   }
  }
 }
