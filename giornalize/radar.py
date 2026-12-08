@@ -39,6 +39,7 @@ log = logging.getLogger("giornalize.radar")
 
 FUSO = ZoneInfo("Europe/Rome")
 SEZIONI = {
+    "instagram": "Da Instagram",
     "inchieste": "Inchieste e approfondimenti",
     "territori": "Dai territori",
     "falsi": "Falsi in circolazione",
@@ -220,11 +221,10 @@ def soglia_ripresa(config: Configurazione) -> float:
 
 def approvati(config: Configurazione, post: list[dict], regole: Regole, ora: datetime) -> list[Candidato]:
     """I post approvati in redazione, pronti per il termometro: ne basta uno,
-    ma solo dopo `attesa_ore` dalla pubblicazione (i grandi hanno il tempo di
-    parlarne) e se l'approvazione è recente (poi la notizia ha fatto il suo giro)."""
+    passate `attesa_ore` dalla pubblicazione (0 = subito), se l'approvazione è recente (poi la notizia ha fatto il suo giro)."""
     attesa = timedelta(hours=float((config.impostazioni.get("redazione") or {}).get("attesa_ore", 48)))
     return [
-        Candidato(principale=n, altre=[], sezione=regole.sezione(n), grandi_nei_feed=[])
+        Candidato(principale=n, altre=[], sezione="instagram", grandi_nei_feed=[])
         for n in post
         if n.get("ai") and ora - da_iso(n["pubblicato"]) >= attesa and ora - da_iso(n["approvato"]) < attesa + timedelta(days=2)
     ]

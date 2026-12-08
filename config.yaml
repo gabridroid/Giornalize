@@ -354,8 +354,9 @@ termometro:
 redazione:
   # Le pagine con "redazione: true" in sources.yaml: i loro post Instagram
   # vanno online solo se approvati a mano (README, capitolo 5.4).
-  # Quante ore dopo il post può entrare in "Fuori dai radar".
-  attesa_ore: 48
+  # Quante ore dopo il post può entrare in "Fuori dai radar" (0 = appena
+  # approvato: il termometro lo ricontrolla comunque ogni giorno).
+  attesa_ore: 0
   # Quanti giorni di post far leggere a Claude ogni volta.
   giorni_da_leggere: 4
   # Le immagini si leggono solo per i post usciti in queste ultime ore.

@@ -581,6 +581,8 @@ class Costruttore:
                                         "giorni_passati": giorni_passati, "giorno": None}),
             "tutte.html": ("tutte.html", {"pagina": "tutte", "storie": dati["storie_tutte"],
                                           "singole": dati["singole"]}),
+            "territori.html": ("fuori_dai_radar.html", {
+                "pagina": "radar", "territori": True, "sezioni": [s for s in dati["radar"] if s.chiave == "territori"]}),
             "fuori-dai-radar.html": ("rimando.html", {"pagina": "radar", "destinazione": "index.html"}),
             "poco-coperte.html": ("rimando.html", {"pagina": "radar", "destinazione": "index.html"}),
             "settimane.html": ("settimane.html", {"pagina": "radar", "settimane": settimane}),

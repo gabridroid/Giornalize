@@ -2,7 +2,7 @@
 {% from "_componenti.html" import tempo, voce_radar with context %}
 {% set fdr = cfg.fuori_dai_radar %}
 {% set subito = 9 %}{# quante notizie mostrare subito in ogni sezione #}
-{% block titolo %}{{ sito.titolo }} · {% if settimana %}La settimana fuori dai radar, {{ settimana }}{% else %}Fuori dai radar{% endif %}{% endblock %}
+{% block titolo %}{{ sito.titolo }} · {% if settimana %}La settimana fuori dai radar, {{ settimana }}{% elif territori %}Dai territori{% else %}Fuori dai radar{% endif %}{% endblock %}
 
 {% block contenuto %}
 <div class="intro">
@@ -11,16 +11,29 @@
   <h1>La settimana fuori dai radar</h1>
   <p class="sommario">{{ settimana }}: tutte le notizie entrate in pagina in questa settimana, con lo
     stato all'ultimo controllo.</p>
+  {% elif territori %}
+  <p class="occhiello"><a href="index.html">Fuori dai radar</a></p>
+  <h1>Dai territori</h1>
+  <p class="sommario">Notizie raccontate da almeno due quotidiani locali di editori diversi e assenti dai
+    grandi giornali nei nostri controlli.</p>
   {% else %}
   <h1>Fuori dai radar</h1>
-  <p class="sommario">Notizie raccontate da fonti indipendenti, d'inchiesta, divulgatori e quotidiani
-    locali, e assenti dai grandi giornali nei nostri controlli. Ognuna resta qui {{ fdr.giorni_in_pagina }}
+  <p class="sommario">Notizie raccontate da fonti indipendenti, d'inchiesta e pagine Instagram,
+    e assenti dai grandi giornali nei nostri controlli. Ognuna resta qui {{ fdr.giorni_in_pagina }}
     giorni, dalla più recente alla più vecchia. Aggiornato {{ tempo(aggiornato_iso) }}.</p>
   {% endif %}
   <p class="nota">Comparire qui <strong>non</strong> vuol dire che una notizia sia vera, importante o
     taciuta di proposito: vuol dire che i grandi giornali, nei nostri controlli, non ne hanno parlato.
     La riga sotto ogni notizia dice cosa abbiamo controllato e quando. <a href="come-funziona.html#fuori-dai-radar">Le regole</a>.</p>
 </div>
+
+{# Sulla home: niente quotidiani locali (hanno la loro pagina) e niente sezioni vuote. #}
+{% set home = not settimana and not territori %}
+{% if home %}
+  {% set locali = (sezioni|selectattr("chiave", "equalto", "territori")|map(attribute="voci")|first or [])|length %}
+  {% set sezioni = sezioni|rejectattr("chiave", "equalto", "territori")|selectattr("voci")|list %}
+  {% if not sezioni %}<p class="vuoto">Nessuna notizia negli ultimi {{ fdr.giorni_in_pagina }} giorni.</p>{% endif %}
+{% endif %}
 
 <nav class="indice-radar" aria-label="Sezioni">
   {% for sez in sezioni if sez.voci %}<a href="#{{ sez.chiave }}">{{ sez.nome }} <span class="conteggio">{{ sez.voci|length }}</span></a>{% endfor %}
@@ -46,8 +59,9 @@
 </section>
 {% endfor %}
 
-{% if not settimana %}
+{% if home %}
 <nav class="altre-sezioni" aria-label="Altre sezioni">
+  <a href="territori.html"><strong>Dai territori ({{ locali }})</strong><span>Le notizie dei quotidiani locali</span></a>
   <a href="oggi.html"><strong>Oggi a confronto</strong><span>Le notizie più raccontate e come le raccontano fonti diverse</span></a>
   <a href="temi.html"><strong>Temi da seguire</strong><span>Chi ne scrive e chi no, giorno per giorno</span></a>
 </nav>
