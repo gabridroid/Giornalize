@@ -341,11 +341,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/05/news/benevento_frana_in_contrada_ripazzeca_isolate_22_famiglie_e_70_residenti-425774991/",
      "pubblicato": "2026-12-05T17:29:53Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "d64df36175801f4a",
+     "fonte": "ilmattino",
+     "titolo": "Frana per guasto idrico a Benevento, isolate 70 persone: la strada venuta giù a causa di una condotta rotta",
+     "estratto": "Dramma sfiorato ieri mattina a via Ripazzecca per il crollo improvviso, a causa di una frana, di un tratto della strada. Tra le probabili cause la rottura di una condotta probabilmente anche a...",
+     "link": "https://www.ilmattino.it/benevento/frana_per_guasto_idrico_a_benevento_isolate_70_persone_la_strada_venuta_giu_a_causa_di_una_condotta_rotta-9933724.html",
+     "pubblicato": "2026-12-05T23:30:02Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "e277bf1ac2483b70",
-    "06f39f129ff63090"
+    "06f39f129ff63090",
+    "d64df36175801f4a"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -588,7 +598,8 @@
     "5e2f1ed98086364d",
     "81e28115b1e8520e",
     "cad65589706b30b1",
-    "477669a2d57ce562"
+    "477669a2d57ce562",
+    "709dae00b2c9ae30"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -619,9 +630,24 @@
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZU1sTlR3QmdkZkZFb1NEQmNsM2NDYnliaC1Yc1p6UFV1ZlllUjM5aDhaRmZpYnNud3hyUUdGaGpXYTJxWDcta2xzbHE0SVBBLUl1RGJCOWhUaDJQZGNUekpnTnRuVm5ubHI5VmgzbEZzeW1RbFRQUldmX3F3MFdQMmpJR1BxV2pUOHNDRnM5a0FiTGI0M3lkQmEzdTZEMnRkMHIxNFplajd2MG80ZXpmX0paclZramxZa05nekcwcUpER0FhVi1ESTZn?oc=5",
      "data": "2026-12-07T18:06:48Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Open",
+     "titolo": "Il bambino di 18 mesi salvato da una miocardite post-Covid a Bari",
+     "link": "https://www.open.online/2026/12/08/bari-bambino-miocardite-covid-ecmo/",
+     "data": "2026-12-08T11:06:03Z",
+     "da": "feed"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Open",
+     "titolo": "Il bambino di 18 mesi salvato da una miocardite post-Covid a Bari",
+     "link": "https://www.open.online/2026/12/08/bari-bambino-miocardite-covid-ecmo/",
+     "data": "2026-12-08T11:06:03Z",
+     "da": "feed"
+    }
+   ]
   },
   "bbc11247af6d0556": {
    "id": "bbc11247af6d0556",
@@ -748,11 +774,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2240943/natale-sconto-dell80-anche-sui-treni-regionali-bari-taranto-agevolazione-per-gli-under-30.html",
      "pubblicato": "2026-12-07T19:53:52Z",
      "canale": "rss"
+    },
+    {
+     "id": "5d9ab6ba818bcadb",
+     "fonte": "giornaledisicilia",
+     "titolo": "Natale in Sicilia, fuga dal caro voli: torna il Sicilia Express",
+     "estratto": "I biglietti saranno in vendita da venerdì 11 dicembre, dalle ore 10. Le tariffe a partire da 29,90 euro",
+     "link": "https://gds.it/articoli/politica/2026/12/08/natale-in-sicilia-fuga-dal-caro-voli-torna-il-sicilia-express-bdefde95-7f78-4fef-8793-10ce818360d8/",
+     "pubblicato": "2026-12-08T14:48:47Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "6e1d4f879255a836",
-    "07e55979e1f0e214"
+    "07e55979e1f0e214",
+    "5d9ab6ba818bcadb"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1274,7 +1310,15 @@
    "ultimo_controllo": "2026-12-08T10:39:23Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il divieto che manca",
+     "link": "https://www.ilgiornale.it/news/sporco-bianco/il-divieto-che-manca/",
+     "data": "2026-12-08T11:00:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "ec75fb5190d3cdae": {
    "id": "ec75fb5190d3cdae",
@@ -2724,6 +2768,148 @@
      "da": "feed"
     }
    ]
+  },
+  "f0c54ee4f0088adf": {
+   "id": "f0c54ee4f0088adf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f0c54ee4f0088adf",
+    "fonte": "repubblicasud",
+    "titolo": "Foggia, due agenti di polizia feriti durante inseguimento: fermata banda dopo assalto a distributore",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/foggia_due_agenti_di_polizia_feriti_durante_inseguimento_fermata_banda_dopo_assalto_a_distributore-425780358/",
+    "pubblicato": "2026-12-08T11:32:41Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "973815a921cac705",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Rapina a distributore sulla Foggia-Manfredonia, due agenti feriti nell'inseguimento. Fermati tre cerignolani",
+     "estratto": "Un altro malvivente è riuscito a far perdere le proprie tracce fuggendo nelle campagne circostanti ed è ora ricercato",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2241884/rapina-a-un-distributore-sulla-foggia-manfredonia-due-agenti-feriti-nell-inseguimento-fermati-tre-cerignolani.html",
+     "pubblicato": "2026-12-08T12:31:00Z",
+     "canale": "rss"
+    },
+    {
+     "id": "21f346ddf15ec19e",
+     "fonte": "quotidianodelsud",
+     "titolo": "Foggia, rapina al distributore e inseguimento sulla Statale 89: feriti tre poliziotti",
+     "estratto": "Il Quotidiano del Sud Foggia, rapina al distributore e inseguimento sulla Statale 89: feriti tre poliziotti Foggia, rapina a un distributore e inseguimento sulla Statale 89: feriti due poliziotti…",
+     "link": "https://www.quotidianodelsud.it/puglia/foggia/cronache/nera/2026/12/08/foggia-rapina-al-distributore-e-inseguimento-sulla-statale-89-feriti-tre-poliziotti",
+     "pubblicato": "2026-12-08T15:35:09Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f0c54ee4f0088adf",
+    "973815a921cac705",
+    "21f346ddf15ec19e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T15:40:16Z",
+   "in_pagina_dal": "2026-12-08T15:40:16Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Foggia inseguimento distributore polizia fermata | Foggia inseguimento distributore polizia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-08T15:40:37Z"
+   },
+   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "661211b10ec88052": {
+   "id": "661211b10ec88052",
+   "sezione": "territori",
+   "notizia": {
+    "id": "661211b10ec88052",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Atto vandalico a Casarano, in fiamme l'auto di un poliziotto: si indaga",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2241768/atto-vandalico-a-casarano-in-fiamme-l-auto-di-un-poliziotto-si-indaga.html",
+    "pubblicato": "2026-12-08T10:12:09Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f56411433b5715de",
+     "fonte": "quotidianodelsud",
+     "titolo": "Casarano, incendiata nella notte l’auto di un poliziotto",
+     "estratto": "Il Quotidiano del Sud Casarano, incendiata nella notte l’auto di un poliziotto Casarano, incendiata nella notte l’auto di un poliziotto davanti casa: trovato un contenitore con liquido infiammabile…",
+     "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/nera/2026/12/08/casarano-incendiata-nella-notte-lauto-di-un-poliziotto",
+     "pubblicato": "2026-12-08T15:13:54Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "661211b10ec88052",
+    "f56411433b5715de"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T15:40:16Z",
+   "in_pagina_dal": "2026-12-08T15:40:16Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Casarano poliziotto vandalico fiamme indaga | Casarano poliziotto vandalico fiamme",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T15:40:41Z"
+   },
+   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6bc5f7981ffa7fa9": {
+   "id": "6bc5f7981ffa7fa9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6bc5f7981ffa7fa9",
+    "fonte": "repubblicasud",
+    "titolo": "Sarà riesumata salma del 20enne trovato impiccato in giardino: “Verifiche su una sfida social”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/sara_riesumata_salma_del_20enne_trovato_impiccato_in_giardino_verifiche_su_una_sfida_social-425780345/",
+    "pubblicato": "2026-12-08T11:21:26Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "3789d4aed2ed6c45",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Studente 20enne trovato impiccato in Salento, la salma verrà riesumata: «Ipotesi sfida social»",
+     "estratto": "",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2242004/studente-trovato-impiccato-in-salento-disposta-l-autopsia-sulla-salma-ipotesi-sfida-social.html",
+     "pubblicato": "2026-12-08T14:47:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6bc5f7981ffa7fa9",
+    "3789d4aed2ed6c45"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T15:40:16Z",
+   "in_pagina_dal": "2026-12-08T15:40:16Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Verifiche riesumata impiccato giardino trovato | Verifiche riesumata impiccato giardino",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-08T15:40:49Z"
+   },
+   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
   }
  }
 }
