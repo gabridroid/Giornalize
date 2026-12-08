@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import instagram, radar
+from . import instagram, loghi, radar
 from .archivio import data, giorno, leggi, leggi_stato, leggi_storico
 from .config import RADICE, Configurazione
 from .raggruppa import Gruppo, coseno, raggruppa, raggruppa_storie, somiglianza_gruppi
@@ -183,6 +183,7 @@ class Costruttore:
             lstrip_blocks=True,
         )
         self.env.filters["data_breve"] = data_breve
+        self.env.filters["iniziali"] = loghi.iniziali
         self.env.filters["giorno_lungo"] = giorno_lungo
         self.env.filters["giorno_breve"] = giorno_breve
         self.env.filters["giorni_fa"] = lambda iso, giorni: (
@@ -538,6 +539,12 @@ class Costruttore:
         self.cartella_sito.mkdir(parents=True)
         shutil.copytree(RADICE / "static", self.cartella_sito / "static")
 
+        cartella_loghi = self.cartella_sito / "static" / "loghi"
+        cartella_loghi.mkdir(parents=True, exist_ok=True)
+        file_loghi = loghi.disponibili(cfg, self.cartella_dati / "loghi")
+        for id_fonte, percorso in file_loghi.items():
+            shutil.copyfile(percorso, cartella_loghi / f"{id_fonte}.png")
+
         fonti_attive = [f for f in cfg.fonti if f.attiva]
         notizie_per_fonte = Counter(n["fonte"] for n in dati["tutte"])
         comuni = {
@@ -547,6 +554,7 @@ class Costruttore:
             "aree": cfg.aree,
             "colori_aree": {a.nome: a.colore for a in cfg.aree},
             "fonti": cfg.fonti_per_id,
+            "loghi": {i: f"static/loghi/{i}.png" for i in file_loghi},
             "fonti_attive": sorted(fonti_attive, key=lambda f: f.nome.lower()),
             "aggiornato": data_lunga(ora),
             "aggiornato_iso": ora.strftime("%Y-%m-%dT%H:%M:%SZ"),

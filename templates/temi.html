@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_componenti.html" import barra, riga with context %}
+{% from "_componenti.html" import logo, schieramento, riga with context %}
 {% block titolo %}{{ sito.titolo }} · Temi da seguire{% endblock %}
 
 {% block contenuto %}
@@ -27,7 +27,7 @@
     negli ultimi {{ giorni_periodo }} giorni</p>
 
   {% if v.notizie %}
-  {{ barra(v) }}
+  {{ schieramento(v) }}
   {% set massimo = v.striscia|map('last')|max %}
   <div class="striscia" role="img" aria-label="Articoli per giorno: {% for g, n in v.striscia %}{{ g|giorno_breve }} {{ n }}{{ ', ' if not loop.last }}{% endfor %}">
     {% for g, n in v.striscia %}<span title="{{ g|giorno_lungo }}: {{ n }}" style="--altezza: {{ (100 * n / massimo)|round|int if massimo else 0 }}%"></span>{% endfor %}
@@ -39,12 +39,12 @@
     <h3>Ne hanno scritto <span class="conteggio">({{ v.conteggio|length }})</span></h3>
     {% if v.conteggio %}
     <ul class="gettoni">
-      {% for f in v.fonti %}<li><i class="segno" style="--colore: {{ colori_aree[fonti[f].area] }}"></i>{{ fonti[f].nome }} <span class="conteggio">{{ v.conteggio[f] }}</span></li>{% endfor %}
+      {% for f in v.fonti %}<li>{{ logo(fonti[f], 'piccolo') }}{{ fonti[f].nome }} <span class="conteggio">{{ v.conteggio[f] }}</span></li>{% endfor %}
     </ul>
     {% else %}<p class="vuoto">Nessuna fonte, in questo periodo.</p>{% endif %}
     <h3>Non ne hanno scritto <span class="conteggio">({{ v.assenti|length }})</span></h3>
     <ul class="gettoni gettoni-assenti">
-      {% for f in v.assenti %}<li><i class="segno" style="--colore: {{ colori_aree[fonti[f].area] }}"></i>{{ fonti[f].nome }}</li>{% endfor %}
+      {% for f in v.assenti %}<li>{{ logo(fonti[f], 'piccolo') }}{{ fonti[f].nome }}</li>{% endfor %}
     </ul>
   </div>
 

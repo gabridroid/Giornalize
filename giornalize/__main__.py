@@ -3,6 +3,7 @@
     python -m giornalize aggiorna      raccoglie le notizie e ricostruisce il sito
     python -m giornalize raccogli      solo raccolta (aggiorna data/)
     python -m giornalize costruisci    solo costruzione del sito (cartella site/)
+    python -m giornalize loghi         scarica i loghi delle fonti che mancano
     python -m giornalize prova-fonti   prova tutti i feed e stampa un rapporto
     python -m giornalize prova-fonti ansa ilpost   prova solo alcune fonti
     python -m giornalize prova-termometro   prova il termometro su casi noti
@@ -20,7 +21,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import archivio, instagram
+from . import archivio, instagram, loghi
 from .config import RADICE, ErroreConfigurazione, carica
 from .raccolta import raccogli_fonte, raccogli_tutto
 from .sito import Costruttore
@@ -114,6 +115,16 @@ def aggiorna_radar(config, ora) -> dict:
                   "(ultimo errore: %s). Le notizie entrano dopo 24 ore con la riga «Controllo esterno "
                   "non riuscito».", stato.termometro.get("errore", "?"))
     return conto
+
+
+def comando_loghi(config) -> None:
+    """I loghi sono un di più: se qualcosa va storto il sito si aggiorna lo stesso."""
+    try:
+        nuovi = loghi.aggiorna(config, CARTELLA_DATI / "loghi", archivio.ora_utc())
+        log.info("Loghi delle fonti: %d scaricati, %d disponibili su %d fonti",
+                 nuovi, len(loghi.disponibili(config, CARTELLA_DATI / "loghi")), len(config.fonti))
+    except Exception:
+        log.exception("Loghi delle fonti: aggiornamento non riuscito")
 
 
 def comando_costruisci(config) -> None:
@@ -234,7 +245,7 @@ def comando_prova_termometro(config) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="giornalize", description="Comandi di Giornalize")
-    parser.add_argument("comando", choices=["aggiorna", "raccogli", "costruisci", "prova-fonti", "aggiungi-post",
+    parser.add_argument("comando", choices=["aggiorna", "raccogli", "costruisci", "prova-fonti", "aggiungi-post", "loghi",
                                             "diagnosi-instagram", "prova-termometro", "rapporto-radar",
                                             "redazione-raccogli", "redazione-prepara"])
     parser.add_argument("fonti", nargs="*", help="id delle fonti (prova-fonti) o percorsi dei file (redazione)")
@@ -286,6 +297,8 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         if argomenti.comando in ("aggiorna", "raccogli"):
             comando_raccogli(config)
+        if argomenti.comando in ("aggiorna", "raccogli", "loghi"):
+            comando_loghi(config)
         if argomenti.comando in ("aggiorna", "costruisci"):
             comando_costruisci(config)
     finally:

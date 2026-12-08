@@ -1,56 +1,28 @@
 /* Giornalize — stile pensato prima per il telefono, poi per schermi più grandi. */
 
+@font-face { font-family: "Schibsted Grotesk"; src: url(caratteri/schibsted-grotesk-latin-wght-normal.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url(caratteri/newsreader-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; font-display: swap; }
+
+/* Colori: bianco e azzurro. Il blu pieno è solo per ciò che si può toccare. */
 :root {
-  --sfondo: #f7f6f2;
+  --sfondo: #f4f9fe;
   --superficie: #ffffff;
-  --testo: #1f2328;
-  --testo-tenue: #5c636b;
-  --bordo: #e2dfd7;
-  --accento: #a8661a;
-  --link: #1f5fa8;
-  --badge-sfondo: #efece4;
-  --ok: #2b7a4b;
+  --azzurro: #d9edfc;
+  --azzurro-medio: #9ed2f6;
+  --testo: #10263d;
+  --testo-tenue: #4b6177;
+  --bordo: #d3e4f2;
+  --accento: #0b5fad;
+  --link: #0b5fad;
+  --badge-sfondo: #e6f2fc;
+  --ok: #1f7049;
   --errore: #b03a2e;
-  --evidenzia: #fff1b8;
-  --ombra: 0 1px 2px rgba(0, 0, 0, .06);
-  --raggio: 10px;
-  --carattere: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --carattere-titoli: Georgia, "Iowan Old Style", "Times New Roman", serif;
-  color-scheme: light;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --sfondo: #16181b;
-    --superficie: #1f2226;
-    --testo: #e8e6e1;
-    --testo-tenue: #a3a9b0;
-    --bordo: #33373d;
-    --accento: #e0a43a;
-    --link: #8cb8ec;
-    --badge-sfondo: #2b2f35;
-    --ok: #6cc391;
-    --errore: #f08b7f;
-    --evidenzia: #5a4a12;
-    --ombra: none;
-    color-scheme: dark;
-  }
-}
-
-:root[data-theme="dark"] {
-  --sfondo: #16181b;
-  --superficie: #1f2226;
-  --testo: #e8e6e1;
-  --testo-tenue: #a3a9b0;
-  --bordo: #33373d;
-  --accento: #e0a43a;
-  --link: #8cb8ec;
-  --badge-sfondo: #2b2f35;
-  --ok: #6cc391;
-  --errore: #f08b7f;
-  --evidenzia: #5a4a12;
+  --evidenzia: #e6f2fc;
   --ombra: none;
-  color-scheme: dark;
+  --raggio: 14px;
+  --carattere: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --carattere-titoli: "Newsreader", Georgia, "Times New Roman", serif;
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
@@ -674,3 +646,194 @@ h1 {
 .giorni-passati h2 { font-size: 1.05rem; margin: 0 0 6px; }
 .giorni-passati p { line-height: 2; font-size: .9rem; }
 .giorni-passati a[aria-current="page"] { font-weight: 700; }
+
+
+/* ==========================================================================
+   Vestito azzurro: loghi delle fonti, testata, pagine
+   ========================================================================== */
+
+:focus-visible { outline: 3px solid var(--accento); outline-offset: 2px; border-radius: 4px; }
+[id] { scroll-margin-top: 76px; }
+
+/* --- Loghi ---------------------------------------------------------------- */
+.logo-fonte {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 22%;
+  border: 1px solid var(--bordo);
+  background: #fff;
+  object-fit: cover;
+}
+.logo-fonte.grande { width: 46px; height: 46px; }
+.logo-fonte.piccolo { width: 26px; height: 26px; }
+.logo-fonte.iniziali {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--azzurro);
+  border-color: var(--azzurro);
+  color: var(--accento);
+  font: 700 13px/1 var(--carattere);
+}
+.logo-fonte.iniziali.grande { font-size: 16px; }
+.logo-fonte.iniziali.piccolo { font-size: 10px; }
+
+/* Chi ne parla: loghi raggruppati per area, con il colore dell'area sotto. */
+.schieramento { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 14px; margin: 12px 0 16px; padding: 0; }
+.schieramento li { display: grid; gap: 5px; align-content: start; }
+.schieramento-loghi { display: flex; flex-wrap: wrap; gap: 4px; padding-bottom: 6px; border-bottom: 4px solid var(--colore); }
+.schieramento-nome { font-size: .78rem; color: var(--testo-tenue); white-space: nowrap; }
+.schieramento-nome b { color: var(--testo); }
+
+/* --- Testata --------------------------------------------------------------- */
+.logo { display: inline-flex; align-items: center; gap: 9px; font-size: 1.6rem; }
+.logo::after { content: none; }
+.menu svg { display: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.menu .corto { display: none; }
+.menu a:hover { color: var(--accento); }
+.menu a[aria-current="page"] { color: var(--accento); }
+
+/* Fascia azzurra in cima a ogni pagina, larga quanto lo schermo. */
+main.contenitore { padding-top: 0; }
+.intro, .testo > h1:first-child {
+  background: var(--azzurro);
+  box-shadow: 0 0 0 100vmax var(--azzurro);
+  clip-path: inset(0 -100vmax);
+}
+.intro { padding: 26px 0 22px; margin-bottom: 22px; }
+.intro p:last-child { margin-bottom: 0; }
+.intro .sommario, .intro .nota { color: #2f4a63; }
+.testo > h1:first-child { padding: 30px 0 26px; margin-bottom: 22px; }
+h1 { font-size: 2.2rem; font-weight: 600; letter-spacing: -.015em; line-height: 1.1; margin-bottom: 8px; }
+h2, .storia-titolo, .voce-titolo { letter-spacing: -.005em; text-wrap: balance; }
+.sommario { font-size: 1rem; }
+.nota { border-left-color: var(--azzurro-medio); }
+.intro .nota { background: #fff; border: 0; border-radius: 10px; padding: 12px 14px; max-width: 70ch; }
+.occhiello { text-transform: none; letter-spacing: 0; font-size: .88rem; }
+.filoni-titolo { text-transform: none; letter-spacing: 0; font-size: .88rem; }
+
+.pulsante {
+  display: inline-block;
+  font: 600 .95rem/1.2 var(--carattere);
+  color: var(--accento);
+  background: var(--azzurro);
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 22px;
+  cursor: pointer;
+}
+.pulsante:hover { background: var(--azzurro-medio); color: var(--testo); }
+.pulsante[hidden] { display: none; }
+.conteggio { color: var(--testo-tenue); }
+
+/* --- Chi scrive ------------------------------------------------------------- */
+.titolo-fonte { display: flex; gap: 11px; padding-left: 0; border-left: 0; }
+.titolo-fonte .corpo { display: grid; gap: 2px; min-width: 0; align-content: start; }
+.chi { column-gap: 8px; }
+.chi strong { font-size: .9rem; font-weight: 700; }
+.area { font-style: normal; display: inline-flex; align-items: center; }
+.area .segno, .chi .segno { margin-right: 4px; }
+.badge { color: var(--accento); font-weight: 600; }
+.titolo-link { font-size: 1.02rem; }
+.elenco-titoli { gap: 16px; }
+
+/* --- Storie: un foglio bianco ciascuna -------------------------------------- */
+.storia, .tema {
+  background: var(--superficie);
+  border: 1px solid var(--bordo);
+  border-radius: var(--raggio);
+  padding: 18px 16px;
+  margin: 0 0 16px;
+}
+.apertura { border-color: var(--azzurro-medio); margin-top: 0; }
+.apertura + .storia { border-top: 1px solid var(--bordo); }
+.storia-titolo { font-weight: 600; font-size: 1.4rem; line-height: 1.18; }
+.apertura .storia-titolo { font-size: 1.75rem; }
+.compatta .storia-titolo { font-size: 1.2rem; }
+.compatta { content-visibility: auto; contain-intrinsic-size: auto 220px; }
+.limitato .storia.oltre { display: none; }
+.storia-meta { margin-bottom: 0; }
+.elenco-singole { background: #fff; border: 1px solid var(--bordo); border-radius: var(--raggio); padding: 18px 16px; }
+.tutte-fonti > summary, .filone > summary, .filtri summary { min-height: 44px; align-content: center; }
+
+/* --- Fuori dai radar --------------------------------------------------------- */
+.indice-radar a { padding: 10px 16px; border-color: var(--bordo); font-weight: 600; color: var(--accento); }
+.indice-radar a:hover { background: var(--azzurro); }
+.sezione-radar > h2 { font-size: 1.6rem; font-weight: 600; margin-bottom: 12px; }
+.griglia-voci { display: grid; gap: 14px; }
+.griglia-voci .voce { margin: 0; display: flex; flex-direction: column; padding: 16px; }
+.voce:hover { border-color: var(--azzurro-medio); }
+.voce-testa { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.voce .chi { display: block; margin: 0; }
+.voce .chi strong { display: block; font-size: 1rem; line-height: 1.25; }
+.chi-dettagli { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; }
+.voce-titolo { font-weight: 600; font-size: 1.28rem; line-height: 1.22; }
+.voce-titolo a:hover { color: var(--accento); }
+.voce .estratto { font-size: .94rem; }
+.anche { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.anche a { display: inline-flex; align-items: center; gap: 6px; color: var(--testo); text-decoration: none; }
+.anche a:hover { text-decoration: underline; }
+.voce-piede { display: flex; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--bordo); }
+.voce-piede .riga-stato { margin: 0; padding: 0; border: 0; font-size: .82rem; }
+.voce-piede .verifica { margin: 0; white-space: nowrap; }
+.mostra-altre { margin-top: 14px; }
+.mostra-altre > summary { list-style: none; text-align: center; cursor: pointer; }
+.mostra-altre > summary::-webkit-details-marker { display: none; }
+.mostra-altre[open] > summary { display: none; }
+
+/* --- Altre pagine --------------------------------------------------------------- */
+.gettoni li { padding: 3px 10px 3px 4px; gap: 7px; }
+.gettoni-assenti .logo-fonte { filter: grayscale(1); opacity: .6; }
+.striscia span { background: var(--azzurro-medio); }
+.tabella-tema tbody th { background: var(--superficie); }
+.scheda-testa { display: grid; grid-template-columns: auto 1fr; gap: 0 12px; justify-items: start; }
+.scheda-testa .logo-fonte { grid-row: span 2; }
+.scheda-testa h3 { line-height: 1.2; align-self: end; }
+.altre-sezioni a:hover { border-color: var(--azzurro-medio); }
+.altre-sezioni strong::after { content: none; }
+.altre-sezioni strong { color: var(--accento); }
+.piede { background: var(--azzurro); border-top: 0; color: #2f4a63; padding: 26px 0 34px; }
+
+@media (min-width: 720px) {
+  h1 { font-size: 2.9rem; }
+  .intro { padding: 42px 0 34px; margin-bottom: 28px; }
+  .intro .sommario { font-size: 1.08rem; }
+  .menu a { padding: 20px 10px 17px; }
+  .storia, .tema { padding: 24px 28px; }
+  .apertura .storia-titolo { font-size: 2.3rem; }
+  .griglia-voci { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .griglia-voci .voce { padding: 20px 22px; }
+  .voce-apertura { grid-column: 1 / -1; }
+  .voce-apertura .voce-titolo { font-size: 2rem; line-height: 1.12; }
+  .voce-apertura .estratto { font-size: 1.05rem; max-width: 75ch; }
+  .elenco-singole { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 28px; padding: 24px 28px; }
+}
+@media (min-width: 1000px) { .griglia-voci { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Sul telefono il menu sta in basso, a portata di pollice. */
+@media (max-width: 719px) {
+  .testata-riga { padding-top: 12px; padding-bottom: 12px; }
+  .menu {
+    position: fixed;
+    z-index: 20;
+    inset: auto 0 0 0;
+    width: auto;
+    margin: 0;
+    padding: 4px 4px calc(4px + env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    background: #fff;
+    border-top: 1px solid var(--bordo);
+  }
+  .menu a { display: grid; justify-items: center; gap: 2px; padding: 6px 2px; font-size: .74rem; border: 0; border-radius: 10px; }
+  .menu a[aria-current="page"] { background: var(--azzurro); }
+  .menu svg { display: block; width: 23px; height: 23px; }
+  .menu .corto { display: inline; }
+  .menu .lungo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .menu .solo-largo { display: none; }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .piede a { display: inline-block; padding: 6px 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

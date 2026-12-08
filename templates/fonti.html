@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_componenti.html" import logo with context %}
 {% block titolo %}{{ sito.titolo }} · Fonti{% endblock %}
 
 {% block contenuto %}
@@ -35,6 +36,7 @@
     {% set s = stato.get(f.id) %}
     <li class="scheda-fonte{% if not f.attiva %} sospesa{% endif %}">
       <div class="scheda-testa">
+        {{ logo(f, 'grande') }}
         <h3>{{ f.nome }}</h3>
         <span class="badge badge-area"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i>{{ f.area }}</span>
       </div>
