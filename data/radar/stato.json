@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-08T16:54:33Z",
+ "aggiornato": "2026-12-08T18:36:33Z",
  "termometro": {
-  "ultimo_successo": "2026-12-08T16:54:33Z",
+  "ultimo_successo": "2026-12-08T18:36:33Z",
   "servizio": "google_news",
   "errori_consecutivi": 0
  },
@@ -3615,6 +3615,66 @@
    "ultimo_controllo": "2026-12-08T16:54:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "31c397736b08c644": {
+   "id": "31c397736b08c644",
+   "sezione": "territori",
+   "notizia": {
+    "id": "31c397736b08c644",
+    "fonte": "giornaledisicilia",
+    "titolo": "Taranto: bambino ingoia una moneta da dieci centesimi, salvato in ospedale",
+    "estratto": "",
+    "link": "https://gds.it/articoli/cronaca/2026/12/08/taranto-bambino-ingoia-una-moneta-da-dieci-centesimi-salvato-in-ospedale-a43011eb-1926-43a1-ab75-b7eedc7e87c6/",
+    "pubblicato": "2026-12-08T17:07:33Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5fb836376491c629",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Ingoia una moneta da 10 centesimi per gioco: bimbo salvato a Taranto dopo un delicato intervento",
+     "estratto": "Momenti di paura al pronto soccorso del SS. Annunziata di Taranto: il piccolo è stato intubato per consentire ai medici di rimuovere il corpo estraneo. La vicenda si è conclusa con un lieto fine",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2242121/ingoia-una-moneta-da-10-centesimi-per-gioco-bimbo-salvato-a-taranto-dopo-un-delicato-intervento.html",
+     "pubblicato": "2026-12-08T18:11:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "31c397736b08c644",
+    "5fb836376491c629"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T18:36:33Z",
+   "in_pagina_dal": "2026-12-08T18:36:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto centesimi ospedale bambino salvato | Taranto centesimi ospedale bambino",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Bimbo ingoia una moneta, salvato in ospedale a Taranto",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVZtamdNbW5DaktJYzI4OWJTd2NQZ0lPMG1JNlVaMmVlYlZ1b29aU0lHdGZGRmlDTjgwczRLUGRHMlcyUjdOdDE2NS1zUThuNU5nekxUOE5mc250YkowaC1HZXJZQWtSYVhTZGZLMkhNbldRTTgtb2lQUWFXazFPWVhlY3RkVEk1V0JQanJSQkVFcmpmNl9Cd3ZEYnVXUXY3blppWFBQZDF2bEtxT3doME5hend6VURxU2drbFdYY25ST1pjVDJMRGRKb3N1c2FXalVjQWMwUlk5Nk9YckHSAeMBQVVfeXFMTzl6VURtOHRJUzdGNUtvcldYZEFXSEFYVXNkRGhiQ19Sd1FkQjdMRzRlT2N6eVNNRnZ2ZVF4ZkRCNTlxajdaV19lSEhVU0dFbVpHazQ2YV9oOUhGdTRSY2J1c2hReXhMX0dRZkdGNHlhTkpfYzdVWVliLTlQVVc0N1ZqNHFQcmR0UThaLVR5NzJuUHRiNzhKS2d6S2xjakxOV25lRFdQQldZajc3UC15akZTQmQ2OHpIeWx6eFpFRjRCaFlyeFpMRW9vMVVqdUtmbzFTaWlncjdHR0oyWnAyb2NjdDA?oc=5",
+      "data": "2026-12-08T17:08:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T18:36:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T18:36:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Bimbo ingoia una moneta, salvato in ospedale a Taranto",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVZtamdNbW5DaktJYzI4OWJTd2NQZ0lPMG1JNlVaMmVlYlZ1b29aU0lHdGZGRmlDTjgwczRLUGRHMlcyUjdOdDE2NS1zUThuNU5nekxUOE5mc250YkowaC1HZXJZQWtSYVhTZGZLMkhNbldRTTgtb2lQUWFXazFPWVhlY3RkVEk1V0JQanJSQkVFcmpmNl9Cd3ZEYnVXUXY3blppWFBQZDF2bEtxT3doME5hend6VURxU2drbFdYY25ST1pjVDJMRGRKb3N1c2FXalVjQWMwUlk5Nk9YckHSAeMBQVVfeXFMTzl6VURtOHRJUzdGNUtvcldYZEFXSEFYVXNkRGhiQ19Sd1FkQjdMRzRlT2N6eVNNRnZ2ZVF4ZkRCNTlxajdaV19lSEhVU0dFbVpHazQ2YV9oOUhGdTRSY2J1c2hReXhMX0dRZkdGNHlhTkpfYzdVWVliLTlQVVc0N1ZqNHFQcmR0UThaLVR5NzJuUHRiNzhKS2d6S2xjakxOV25lRFdQQldZajc3UC15akZTQmQ2OHpIeWx6eFpFRjRCaFlyeFpMRW9vMVVqdUtmbzFTaWlncjdHR0oyWnAyb2NjdDA?oc=5",
+     "data": "2026-12-08T17:08:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
