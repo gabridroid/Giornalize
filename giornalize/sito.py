@@ -15,12 +15,12 @@ from zoneinfo import ZoneInfo
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import instagram
+from . import instagram, radar
 from .archivio import data, giorno, leggi, leggi_stato, leggi_storico
 from .config import RADICE, Configurazione
 from .raggruppa import Gruppo, coseno, raggruppa, raggruppa_storie, somiglianza_gruppi
 from .temi import Tema, carica_temi
-from .testo import chiave_link, maiuscole_in_minuscole, solo_data
+from .testo import chiave_link, maiuscole_in_minuscole, solo_data, taglia
 
 log = logging.getLogger("giornalize.sito")
 
@@ -132,11 +132,37 @@ class Storia:
         return self.gruppo.ultimo
 
 
+@dataclass
+class VoceRadar:
+    """Una notizia di "Fuori dai radar" pronta per la pagina."""
+    id: str
+    sezione: str
+    notizia: dict
+    fonte: object
+    altre: list[tuple[dict, object]]
+    riga: radar.RigaStato
+    verifica: str
+    nota: str = ""
+
+    @property
+    def instagram(self) -> bool:
+        return self.notizia.get("canale") in ("instagram", "manuale") and "instagram.com" in self.notizia["link"]
+
+
+@dataclass
+class SezioneRadar:
+    chiave: str
+    nome: str
+    voci: list[VoceRadar]
+
+
 class Costruttore:
     def __init__(self, config: Configurazione, cartella_dati: Path, cartella_sito: Path):
         self.config = config
         self.cartella_dati = cartella_dati
         self.cartella_sito = cartella_sito
+        # Il controllo manuale di "Fuori dai radar" (notizie nascoste, note).
+        self.percorso_selezione = RADICE / "contenuti" / "selezione.yaml"
         self.ordine_categorie = {c.nome: i for i, c in enumerate(config.categorie)}
         self.ordine_aree = {a.nome: i for i, a in enumerate(config.aree)}
         self.aree_per_nome = {a.nome: a for a in config.aree}
@@ -159,6 +185,8 @@ class Costruttore:
         self.env.filters["data_breve"] = data_breve
         self.env.filters["giorno_lungo"] = giorno_lungo
         self.env.filters["giorno_breve"] = giorno_breve
+        self.env.filters["giorni_fa"] = lambda iso, giorni: (
+            datetime.fromisoformat(iso.replace("Z", "+00:00")) - timedelta(days=giorni)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     # -- notizie ---------------------------------------------------------------
 
@@ -176,9 +204,12 @@ class Costruttore:
             if not fonte or not fonte.attiva or solo_data(n["titolo"]):
                 continue
             if n.get("canale") == "instagram":
-                # I titoli delle didascalie vengono ripuliti anche se salvati prima.
-                n = dict(n, titolo=instagram.titolo_social(n["titolo"]) or n["titolo"],
-                         estratto=instagram.pulisci_social(n["estratto"]))
+                # I titoli delle didascalie si ricalcolano con le regole attuali
+                # anche per i post salvati prima (titolo + estratto = inizio
+                # della didascalia).
+                titolo, resto = instagram.ricostruisci(n)
+                n = dict(n, titolo=titolo or n["titolo"],
+                         estratto=taglia(resto, cfg["estratto"]["max_caratteri"]) if fonte.mostra_estratto else "")
             if cfg.scartata(fonte, n["link"], n["titolo"]):
                 continue
             valide.append(n)
@@ -284,14 +315,15 @@ class Costruttore:
         return [(gruppi[f][0], gruppi[f][1:]) for f in sorted(gruppi, key=chiave)]
 
     def verifica(self, titolo: str) -> str:
-        """Link "Verifica tu": cerca il titolo sui siti dei grandi giornali."""
-        grandi = self.config["fuori_dai_radar"]["categorie_grandi"]
+        """Link "Verifica tu": cerca il titolo sui siti delle grandi testate
+        (le stesse del termometro, in config.yaml)."""
         domini = sorted({
-            urlsplit(f.sito).netloc.removeprefix("www.")
-            for f in self.config.fonti if f.categoria in grandi and f.sito and f.attiva
+            voce["domini"][0]
+            for voce in (self.config.impostazioni.get("termometro") or {}).get("domini_grandi") or []
+            if voce.get("domini")
         })
         parole = " ".join(re.findall(r"[^\W_]+", titolo)[:10])
-        domanda = f"{parole} ({' OR '.join('site:' + d for d in domini)})"
+        domanda = f"{parole} ({' OR '.join('site:' + d for d in domini)})" if domini else parole
         return f"https://www.google.com/search?q={quote_plus(domanda)}"
 
     def vista(self, g: Gruppo, con_verifica: bool = False) -> Storia:
@@ -341,38 +373,6 @@ class Costruttore:
         fonti = {n["fonte"] for n in (notizie if notizie is not None else g.notizie)}
         return sum(1 for f in fonti if self.fonte(f).categoria in categorie)
 
-    def fuori_dai_radar(self, storie: list[Gruppo]) -> tuple[list[Gruppo], list[Gruppo]]:
-        """Storie raccontate da più fonti indipendenti e poco presenti nei feed
-        dei grandi giornali; e, a parte, le segnalazioni di una sola fonte
-        d'inchiesta o fact-checking. Opinioni, riepiloghi, dirette e notizie
-        senza data non contano."""
-        cfg = self.config
-        fdr = cfg["fuori_dai_radar"]
-        grandi, alternative = fdr["categorie_grandi"], fdr["categorie_alternative"]
-        coperte = [s for s in storie if self.conta(s, grandi) > fdr["max_fonti_grandi"]]
-        limite = fdr.get("somiglianza_con_argomenti_coperti", 0)
-
-        piu_fonti, singole = [], []
-        for s in storie:
-            if self.conta(s, grandi) > fdr["max_fonti_grandi"]:
-                continue
-            ammesse = [n for n in s.notizie
-                       if self.fonte(n["fonte"]).categoria not in alternative or cfg.fuori_dai_radar_ammessa(n)]
-            fonti_alt = {n["fonte"] for n in ammesse if self.fonte(n["fonte"]).categoria in alternative}
-            if not fonti_alt:
-                continue
-            if limite and any(somiglianza_gruppi(s, c) >= limite for c in coperte):
-                continue
-            ridotta = Gruppo(notizie=ammesse, centroide=s.centroide, parole_chiave=s.parole_chiave,
-                             vettori=s.vettori, filoni=s.filoni)
-            if len(fonti_alt) >= fdr["min_fonti_alternative"]:
-                piu_fonti.append(ridotta)
-            elif len(fonti_alt) == 1 and self.fonte(next(iter(fonti_alt))).categoria in fdr.get("segnalazioni_singole_da", []):
-                singole.append(ridotta)
-        piu_fonti.sort(key=lambda g: (self.conta(g, alternative), g.ultimo), reverse=True)
-        singole.sort(key=lambda g: g.ultimo, reverse=True)
-        return piu_fonti, singole
-
     def temi(self, ora: datetime, temi: list[Tema]) -> tuple[list[VistaTema], list[str], int]:
         """Per ogni tema: chi ne ha scritto e quando, negli ultimi giorni
         (archivio + storico). Restituisce anche le fonti attive che nel
@@ -419,6 +419,68 @@ class Costruttore:
             ))
         return viste, non_lette, len(periodo)
 
+    # -- Fuori dai radar ---------------------------------------------------------
+
+    def _vista_voce(self, voce: dict, selezione: radar.Selezione) -> VoceRadar | None:
+        fonti = self.config.fonti_per_id
+        n = voce["notizia"]
+        if n["fonte"] not in fonti or selezione.nascosta(voce):
+            return None
+        altre = [(a, fonti[a["fonte"]]) for a in voce.get("altre", []) if a["fonte"] in fonti]
+        return VoceRadar(id=voce["id"], sezione=voce["sezione"], notizia=n, fonte=fonti[n["fonte"]],
+                         altre=altre, riga=radar.riga_stato(voce), verifica=self.verifica(n["titolo"]),
+                         nota=selezione.nota(voce))
+
+    def _sezioni(self, voci: list[dict]) -> list[SezioneRadar]:
+        selezione = radar.leggi_selezione(self.percorso_selezione)
+        viste = [v for v in (self._vista_voce(voce, selezione) for voce in voci) if v]
+        viste.sort(key=lambda v: (v.notizia["pubblicato"], v.id), reverse=True)  # dalla più recente
+        return [SezioneRadar(chiave, nome, [v for v in viste if v.sezione == chiave])
+                for chiave, nome in radar.SEZIONI.items()]
+
+    def voci_radar(self) -> list[SezioneRadar]:
+        """Le notizie in pagina adesso, divise nelle tre sezioni."""
+        return self._sezioni(radar.StatoRadar(self.cartella_dati / "radar").in_pagina())
+
+    def settimane_radar(self) -> list[tuple[str, str, list[SezioneRadar]]]:
+        """(nome file, titolo, sezioni) per ogni settimana archiviata."""
+        cartella = self.cartella_dati / "radar"
+        risultato = []
+        for nome in radar.settimane(cartella):
+            voci = list(radar.leggi_settimana(cartella / f"{nome}.json").values())
+            anno, numero = nome.split("-W")
+            lunedi = date.fromisocalendar(int(anno), int(numero), 1)
+            domenica = lunedi + timedelta(days=6)
+            titolo = (f"{lunedi.day} {MESI[lunedi.month - 1]} – {domenica.day} {MESI[domenica.month - 1]} {domenica.year}"
+                      if lunedi.month != domenica.month else
+                      f"{lunedi.day}–{domenica.day} {MESI[domenica.month - 1]} {domenica.year}")
+            risultato.append((f"settimana-{nome}.html", titolo, self._sezioni(voci)))
+        return risultato
+
+    # -- "Oggi" dei giorni passati -------------------------------------------------------
+
+    def oggi_passati(self, ora: datetime) -> list[tuple[date, list[Storia]]]:
+        """Per ogni giorno passato conservato nello storico, le storie più
+        raccontate di quel giorno (ora italiana), come le mostrava "Oggi"."""
+        cfg = self.config["oggi"]
+        oggi = ora.astimezone(FUSO).date()
+        cartella = self.cartella_dati / "storico"
+        giorni = []
+        for percorso in sorted(cartella.glob("*.json")) if cartella.exists() else []:
+            try:
+                g = date.fromisoformat(percorso.stem)
+            except ValueError:
+                continue
+            if g >= oggi:
+                continue
+            notizie = [dict(n, raccolto=n.get("raccolto", n["pubblicato"])) for n in leggi(percorso)]
+            notizie = [n for n in self.notizie_valide(notizie) if giorno(n) == g]
+            fine = datetime.combine(g + timedelta(days=1), datetime.min.time(), tzinfo=FUSO)
+            storie = [st for st in self.storie(notizie) if len(st.fonti) >= cfg["min_fonti"]]
+            storie.sort(key=lambda st: self.punteggio(st, fine), reverse=True)
+            giorni.append((g, [self.vista(st) for st in storie[: cfg["max_storie"]]]))
+        return sorted(giorni, reverse=True)
+
     def prepara(self, ora: datetime) -> dict:
         cfg = self.config
         notizie = self.notizie_valide()
@@ -447,7 +509,6 @@ class Costruttore:
             if conteggio[n["fonte"]] < massimo:
                 conteggio[n["fonte"]] += 1
                 singole.append(n)
-        fdr_piu, fdr_singole = self.fuori_dai_radar(storie_tutte)
 
         return {
             "notizie": notizie,
@@ -456,8 +517,7 @@ class Costruttore:
             "storie_oggi": [self.vista(s) for s in storie_oggi],
             "storie_tutte": [self.vista(s) for s in multiple],
             "singole": singole,
-            "fdr_piu_fonti": [self.vista(s, con_verifica=True) for s in fdr_piu],
-            "fdr_singole": [self.vista(s, con_verifica=True) for s in fdr_singole],
+            "radar": self.voci_radar(),
             "stato": leggi_stato(self.cartella_dati / "stato_fonti.json"),
         }
 
@@ -484,24 +544,42 @@ class Costruttore:
             "fonti_attive": sorted(fonti_attive, key=lambda f: f.nome.lower()),
             "aggiornato": data_lunga(ora),
             "aggiornato_iso": ora.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "firma": radar.leggi_selezione(self.percorso_selezione).firma,
+            "ora_iso": ora.strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
 
         viste_temi, non_lette, giorni_periodo = self.temi(ora, carica_temi())
+        settimane = self.settimane_radar()
+        passati = self.oggi_passati(ora)
+        giorni_passati = [(f"oggi-{g.isoformat()}.html", g) for g, _ in passati]
+        termometro = radar.StatoRadar(self.cartella_dati / "radar").termometro
         pagine = {
-            "index.html": ("oggi.html", {"pagina": "oggi", "storie": dati["storie_oggi"]}),
+            "index.html": ("fuori_dai_radar.html", {"pagina": "radar", "sezioni": dati["radar"],
+                                                    "settimane": settimane[:8], "settimana": None}),
+            "oggi.html": ("oggi.html", {"pagina": "oggi", "storie": dati["storie_oggi"],
+                                        "giorni_passati": giorni_passati, "giorno": None}),
             "tutte.html": ("tutte.html", {"pagina": "tutte", "storie": dati["storie_tutte"],
                                           "singole": dati["singole"]}),
-            "fuori-dai-radar.html": ("fuori_dai_radar.html", {"pagina": "radar", "piu_fonti": dati["fdr_piu_fonti"],
-                                                               "singole": dati["fdr_singole"]}),
-            "poco-coperte.html": ("rimando.html", {"pagina": "radar", "destinazione": "fuori-dai-radar.html"}),
+            "fuori-dai-radar.html": ("rimando.html", {"pagina": "radar", "destinazione": "index.html"}),
+            "poco-coperte.html": ("rimando.html", {"pagina": "radar", "destinazione": "index.html"}),
+            "settimane.html": ("settimane.html", {"pagina": "radar", "settimane": settimane}),
             "fonti.html": ("fonti.html", {"pagina": "fonti", "stato": dati["stato"],
-                                          "notizie_per_fonte": notizie_per_fonte}),
+                                          "notizie_per_fonte": notizie_per_fonte,
+                                          "ultimo_post": self.ultimo_post(),
+                                          "termometro": termometro,
+                                          "termometro_fermo": radar.StatoRadar(self.cartella_dati / "radar").termometro_fermo(ora)}),
             "temi.html": ("temi.html", {"pagina": "temi", "temi": viste_temi, "non_lette": non_lette,
                                         "giorni_periodo": giorni_periodo}),
             "come-funziona.html": ("come_funziona.html", {"pagina": "come"}),
             "perche.html": ("perche.html", {"pagina": "perche", "testo": self._testo_perche()}),
             "404.html": ("404.html", {"pagina": "404"}),
         }
+        for nome_file, titolo, sezioni in settimane:
+            pagine[nome_file] = ("fuori_dai_radar.html", {"pagina": "radar", "sezioni": sezioni,
+                                                          "settimane": [], "settimana": titolo})
+        for (nome_file, g), (_, storie) in zip(giorni_passati, passati):
+            pagine[nome_file] = ("oggi.html", {"pagina": "oggi", "storie": storie,
+                                               "giorni_passati": giorni_passati, "giorno": g})
         for nome_file, (modello, contesto) in pagine.items():
             html = self.env.get_template(modello).render(**comuni, **contesto)
             (self.cartella_sito / nome_file).write_text(html, encoding="utf-8")
@@ -511,12 +589,24 @@ class Costruttore:
             "notizie_oggi": len(dati["oggi"]),
             "storie_oggi": len(dati["storie_oggi"]),
             "storie_tutte": len(dati["storie_tutte"]),
-            "fuori_dai_radar": len(dati["fdr_piu_fonti"]),
-            "segnalazioni_singole": len(dati["fdr_singole"]),
+            "fuori_dai_radar": sum(len(sez.voci) for sez in dati["radar"]),
+            "settimane_archiviate": len(settimane),
+            "giorni_oggi_archiviati": len(passati),
             "post_manuali": sum(1 for n in dati["tutte"] if n.get("canale") == "manuale"),
         }
         log.info("Sito costruito in %s: %s", self.cartella_sito, riassunto)
         return riassunto
+
+    def ultimo_post(self) -> dict[str, str]:
+        """La data dell'ultima notizia di ogni fonte nello storico (serve a
+        segnalare gli account che non pubblicano più, es. chronocol.media)."""
+        ultimo: dict[str, str] = {}
+        cartella = self.cartella_dati / "storico"
+        for percorso in sorted(cartella.glob("*.json")) if cartella.exists() else []:
+            for n in leggi(percorso):
+                if n["pubblicato"] > ultimo.get(n["fonte"], ""):
+                    ultimo[n["fonte"]] = n["pubblicato"]
+        return ultimo
 
     def _testo_perche(self) -> str:
         percorso = RADICE / "contenuti" / "perche-esiste.md"

@@ -1,0 +1,36 @@
+# Prova del termometro: interroga Google News e GDELT su casi noti
+# (tests/casi_termometro.yaml) e mostra quale servizio risponde da GitHub e
+# quale riconosce le grandi testate. Non modifica niente: il rapporto compare
+# nella pagina dell'esecuzione (scheda Actions).
+
+name: Prova il termometro
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [radar-home]
+    paths:
+      - "giornalize/termometro.py"
+      - "tests/casi_termometro.yaml"
+      - ".github/workflows/prova-termometro.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prova-termometro
+  cancel-in-progress: true
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Prova il termometro
+        run: python -m giornalize prova-termometro

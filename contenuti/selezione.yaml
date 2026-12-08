@@ -1,0 +1,32 @@
+# ============================================================================
+#  IL TUO CONTROLLO MANUALE SU "FUORI DAI RADAR"
+# ============================================================================
+#  Non è obbligatorio: la pagina funziona anche con questo file vuoto.
+#  Dopo una modifica, il sito si ricostruisce da solo (vedi README).
+#
+#  1. NASCONDERE una notizia: incolla il suo link sotto "nascondi".
+#     Basta il link dell'articolo o del post (anche quello di "Anche su").
+#
+#  2. AGGIUNGERE UNA NOTA "Perché conta" (una riga) sotto una notizia:
+#     scrivi il link e la nota sotto "note".
+#
+#  3. FIRMA: il nome che compare accanto alle note (lascia vuoto per non
+#     mostrarlo).
+#
+#  Esempio:
+#
+#  nascondi:
+#    - https://www.esempio.it/articolo-da-nascondere/
+#
+#  note:
+#    - link: https://irpimedia.irpi.eu/manifestazioni-riconoscimento-sistema-sari/
+#      nota: Riguarda il diritto di manifestare e l'uso del riconoscimento facciale.
+#
+#  firma: Il tuo nome
+# ============================================================================
+
+nascondi: []
+
+note: []
+
+firma: ""

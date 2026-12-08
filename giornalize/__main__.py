@@ -5,6 +5,8 @@
     python -m giornalize costruisci    solo costruzione del sito (cartella site/)
     python -m giornalize prova-fonti   prova tutti i feed e stampa un rapporto
     python -m giornalize prova-fonti ansa ilpost   prova solo alcune fonti
+    python -m giornalize prova-termometro   prova il termometro su casi noti
+    python -m giornalize rapporto-radar [--termometro]   rapporto su Fuori dai radar
     python -m giornalize aggiungi-post   aggiunge un post dal modulo di GitHub
                                          (testo del modulo nella variabile TESTO_MODULO)
 """
@@ -15,7 +17,7 @@ import argparse
 import logging
 import os
 import sys
-from datetime import timedelta
+from datetime import date, timedelta
 from pathlib import Path
 
 from . import archivio, instagram
@@ -80,6 +82,36 @@ def comando_raccogli(config) -> None:
                   "finché non lo rinnovi (README, capitolo 5.3).")
     if stati and not funzionanti:
         log.error("Nessuna fonte ha risposto: problema di rete? Il sito userà le notizie già raccolte.")
+    aggiorna_radar(config, ora)
+
+
+def aggiorna_radar(config, ora) -> dict:
+    """Fuori dai radar: nuove candidate, controlli del termometro, riprese,
+    archivio settimanale (data/radar/)."""
+    from datetime import timedelta as _td
+
+    from . import radar
+    from .termometro import Termometro
+
+    costruttore = Costruttore(config, CARTELLA_DATI, CARTELLA_SITO)
+    inizio = ora - _td(hours=int(config["fuori_dai_radar"].get("finestra_ore", 72)))
+    notizie = [n for n in costruttore.notizie_valide() if inizio <= archivio.data(n) <= ora + _td(hours=1)]
+    storie = costruttore.storie(notizie)
+    valutazione = radar.valuta(storie, radar.Regole(config))
+    stato = radar.StatoRadar(CARTELLA_DATI / "radar")
+    imp = config.impostazioni.get("termometro") or {}
+    termometro = Termometro(imp) if imp.get("attivo") else None
+    conto = stato.aggiorna(valutazione, storie, config, termometro, ora)
+    stato.salva(ora)
+    log.info("Fuori dai radar: %d candidate nuove, %d entrate in pagina, %d coperte dai grandi, "
+             "%d controlli del termometro (%d non riusciti), %d notizie in pagina",
+             conto["nuove"], conto["entrate"], conto["coperte"], conto["controlli"], conto["falliti"],
+             len(stato.in_pagina()))
+    if stato.termometro_fermo(ora):
+        log.error("ATTENZIONE: il termometro di Fuori dai radar non risponde da più di un giorno "
+                  "(ultimo errore: %s). Le notizie entrano dopo 24 ore con la riga «Controllo esterno "
+                  "non riuscito».", stato.termometro.get("errore", "?"))
+    return conto
 
 
 def comando_costruisci(config) -> None:
@@ -147,12 +179,65 @@ def comando_aggiungi_post(config) -> int:
     return 0
 
 
+def comando_prova_termometro(config) -> int:
+    """Prova il termometro su casi noti, con tutti e due i servizi e con
+    6 e 4 parole chiave. Non salva niente: stampa un rapporto."""
+    import time as _tempo
+    from datetime import datetime, timezone
+
+    import yaml
+
+    from .termometro import Termometro
+
+    casi = yaml.safe_load((RADICE / "tests" / "casi_termometro.yaml").read_text(encoding="utf-8"))["casi"]
+    adesso = datetime.now(timezone.utc)
+    giorni = int(config["termometro"].get("giorni", 7))
+    righe = ["| Caso | Atteso | Servizio | Parole | Esito | Grandi trovate | Domanda |", "|---|---|---|---|---|---|---|"]
+    sintesi: dict[tuple[str, int], dict[str, int]] = {}
+    for servizio in ("google_news", "gdelt"):
+        for quante in (6, 4):
+            imp = dict(config["termometro"], parole=quante, parole_riserva=0, servizio=servizio, riserva="")
+            termometro = Termometro(imp)
+            conto = sintesi.setdefault((servizio, quante), {"risposte": 0, "errori": 0, "giusti": 0, "valutabili": 0})
+            for caso in casi:
+                giorno = datetime.combine(caso["data"], datetime.min.time(), tzinfo=timezone.utc)
+                inizio = _tempo.monotonic()
+                esito = termometro.controlla(caso["titolo"], giorno - timedelta(days=1),
+                                             min(giorno + timedelta(days=giorni), adesso))
+                durata = _tempo.monotonic() - inizio
+                if esito.riuscito:
+                    conto["risposte"] += 1
+                    verdetto = "coperta" if termometro.coperta(esito) else "assente"
+                    if caso["atteso"] in ("coperta", "assente"):
+                        conto["valutabili"] += 1
+                        conto["giusti"] += verdetto == caso["atteso"]
+                    stato = f"{verdetto} ({esito.risultati} risultati, {durata:.0f}s)"
+                else:
+                    conto["errori"] += 1
+                    stato = f"❌ {esito.errore}"
+                grandi = ", ".join(f"{u.testata} {u.data[:10]}" for u in esito.grandi) or "—"
+                righe.append(f"| {caso['titolo'][:60]} | {caso['atteso']} | {servizio} | {quante} | {stato} | "
+                             f"{grandi} | {esito.domanda} |".replace("\n", " "))
+                print(righe[-1], flush=True)
+    riepilogo = ["| Servizio | Parole | Risposte | Errori | Giusti sui casi noti |", "|---|---|---|---|---|"]
+    for (servizio, quante), c in sintesi.items():
+        riepilogo.append(f"| {servizio} | {quante} | {c['risposte']} | {c['errori']} | {c['giusti']} su {c['valutabili']} |")
+    rapporto = ("## Prova del termometro\n\n" + "\n".join(riepilogo) + "\n\n### Dettaglio\n\n" + "\n".join(righe) + "\n")
+    print(rapporto)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(rapporto)
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="giornalize", description="Comandi di Giornalize")
     parser.add_argument("comando", choices=["aggiorna", "raccogli", "costruisci", "prova-fonti", "aggiungi-post",
-                                            "diagnosi-instagram"])
+                                            "diagnosi-instagram", "prova-termometro", "rapporto-radar"])
     parser.add_argument("fonti", nargs="*", help="(solo per prova-fonti) id delle fonti da provare")
     parser.add_argument("-v", "--verboso", action="store_true", help="mostra più dettagli")
+    parser.add_argument("--termometro", action="store_true",
+                        help="(solo per rapporto-radar) usa il termometro: lento, una ricerca per notizia")
     argomenti = parser.parse_args(argv)
 
     prepara_registro(argomenti.verboso)
@@ -167,6 +252,15 @@ def main(argv: list[str] | None = None) -> int:
             return comando_prova_fonti(config, argomenti.fonti)
         if argomenti.comando == "aggiungi-post":
             return comando_aggiungi_post(config)
+        if argomenti.comando == "prova-termometro":
+            return comando_prova_termometro(config)
+        if argomenti.comando == "rapporto-radar":
+            from . import rapporto_radar
+            fine = max(archivio.data(n) for n in archivio.leggi_storico(CARTELLA_STORICO, date.min))
+            risultato = rapporto_radar.esegui(config, CARTELLA_DATI, argomenti.termometro, fine)
+            percorso = rapporto_radar.scrivi(risultato, CARTELLA_DATI, argomenti.termometro)
+            log.info("Rapporto scritto in %s", percorso)
+            return 0
         if argomenti.comando == "diagnosi-instagram":
             from .diagnosi import esegui
             nomi = [f.instagram.lstrip("@") for f in config.fonti if f.instagram]

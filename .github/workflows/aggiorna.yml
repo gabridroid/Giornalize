@@ -32,7 +32,9 @@ concurrency:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # Il termometro di Fuori dai radar fa al massimo 60 ricerche per giro,
+    # con una pausa di 4 secondi: servono qualche minuto in più.
+    timeout-minutes: 30
     environment:
       name: github-pages
       url: ${{ steps.pubblica.outputs.page_url }}

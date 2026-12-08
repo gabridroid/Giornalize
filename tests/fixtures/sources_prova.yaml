@@ -279,3 +279,27 @@ fonti:
   instagram: ''
   feed:
   - https://breakingitaly.example.it/feed.xml
+- id: localea
+  nome: Gazzetta di Prova
+  categoria: Quotidiani locali
+  orientamento: Generalista
+  area: non collocabile
+  sito: https://localea.example.it
+  instagram: ''
+  editore: Editore Uno
+  sezioni:
+  - /news/bari/
+  feed:
+  - https://localea.example.it/feed.xml
+- id: localeb
+  nome: Quotidiano di Prova
+  categoria: Quotidiani locali
+  orientamento: Generalista
+  area: non collocabile
+  sito: https://localeb.example.it
+  instagram: ''
+  editore: Editore Due
+  sezioni:
+  - /puglia/
+  feed:
+  - https://localeb.example.it/feed.xml

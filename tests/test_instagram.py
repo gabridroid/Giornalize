@@ -65,22 +65,61 @@ def test_post_scritti_male_saltati(config, post_manuali_vuoti):
 
 
 def test_titolo_dalla_didascalia():
+    # prima frase sotto i 50 caratteri circa: si unisce alla seconda
     titolo, resto = instagram.titolo_da_didascalia(
         "Cosa sappiamo dello sciopero di venerdì 🚆\n\nTreni e bus fermi per 24 ore. #sciopero @trenitalia"
     )
-    assert titolo == "Cosa sappiamo dello sciopero di venerdì"
-    assert resto == "Treni e bus fermi per 24 ore."
+    assert titolo == "Cosa sappiamo dello sciopero di venerdì. Treni e bus fermi per 24 ore."
+    assert resto == ""
+    titolo, resto = instagram.titolo_da_didascalia(
+        "Il governo ha approvato il decreto sui trasporti pubblici locali per il 2027.\nCosa cambia per i pendolari."
+    )
+    assert titolo == "Il governo ha approvato il decreto sui trasporti pubblici locali per il 2027."
+    assert resto == "Cosa cambia per i pendolari."
 
 
 def test_titolo_social_ripulito():
-    # prima frase, senza emoji, hashtag, inviti e MAIUSCOLE
+    # senza emoji, hashtag, inviti e MAIUSCOLE; le emoji separano le frasi
     assert instagram.titolo_social(
         "🔴 IL GOVERNO APPROVA IL DECRETO SUI TRASPORTI. Ecco cosa cambia 👇 Seguici per altri aggiornamenti! #news"
-    ) == "Il governo approva il decreto sui trasporti."
+    ) == "Il governo approva il decreto sui trasporti. Ecco cosa cambia"
     assert instagram.titolo_social("Link in bio 👆 #politica") == ""
-    # una prima frase troppo corta si unisce alla seguente
     assert instagram.titolo_social("Ci risiamo. Il Parlamento rinvia ancora la legge sul fine vita.") == (
         "Ci risiamo. Il Parlamento rinvia ancora la legge sul fine vita.")
+
+
+def test_titolo_non_spezza_le_abbreviazioni():
+    titolo, _ = instagram.titolo_da_didascalia(
+        "La recente approvazione del D.Lgs. 36/2023 cambia le regole per i comuni. Ecco i dettagli.")
+    assert titolo.startswith("La recente approvazione del D.Lgs. 36/2023 cambia le regole")
+    titolo, _ = instagram.titolo_da_didascalia("Secondo l'art. 21 della Costituzione la stampa non può essere soggetta a censure.")
+    assert titolo == "Secondo l'art. 21 della Costituzione la stampa non può essere soggetta a censure."
+
+
+def test_titolo_salta_gli_inviti():
+    titolo, resto = instagram.titolo_da_didascalia(
+        "Leggi l’articolo completo su actamedia.org!\nNel dibattito sull’intelligenza artificiale chi ha "
+        "interessi economici giganteschi spinge per regole leggere.")
+    assert titolo.startswith("Nel dibattito sull’intelligenza artificiale")
+    assert "Leggi" not in titolo
+    titolo, _ = instagram.titolo_da_didascalia("Swipe per scoprire tutto ➡️\nLe liste d'attesa in Puglia superano i 16 mesi per una risonanza.")
+    assert titolo == "Le liste d'attesa in Puglia superano i 16 mesi per una risonanza."
+
+
+def test_ricostruisci_post_salvati():
+    titolo, resto = instagram.ricostruisci({
+        "titolo": "Strage a Cracovia, in Polonia.",
+        "estratto": "Un 25enne ha aperto il fuoco sulla folla nella piazza principale della città.",
+    })
+    assert titolo == "Strage a Cracovia, in Polonia. Un 25enne ha aperto il fuoco sulla folla nella piazza principale della città."
+
+
+def test_scarto_didascalie():
+    formule = ["\\bin collaborazione con\\b", "#adv\\b", "\\b(paid )?partnership\\b"]
+    assert instagram.scarto_didascalia("Un carosello realizzato in collaborazione con Marca", formule)
+    assert instagram.scarto_didascalia("Nuovi prodotti #adv", formule)
+    # "partner" da solo non basta: può essere il partner di una persona
+    assert not instagram.scarto_didascalia("Una persona su tre controlla il telefono del partner", formule)
 
 
 class _Risposta:
@@ -118,7 +157,7 @@ def test_api_instagram(config, ora, monkeypatch):
     notizie, stato = raccolta.raccogli_fonte(fonte, config, ora)
     assert stato["esito"] == "ok"
     assert [(n["titolo"], n["estratto"], n["canale"]) for n in notizie] == [
-        ("Manovra, cosa cambia per i giovani", "Le misure spiegate.", "instagram")]
+        ("Manovra, cosa cambia per i giovani. Le misure spiegate.", "", "instagram")]
     assert "business_discovery.username(torcha)" in chiamate[0][1]["fields"]
 
     monkeypatch.setattr(instagram.requests, "get", lambda url, params, timeout: _Risposta(

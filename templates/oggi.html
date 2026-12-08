@@ -1,24 +1,37 @@
 {% extends "base.html" %}
 {% from "_componenti.html" import storia, tempo with context %}
-{% block titolo %}{{ sito.titolo }} · Oggi{% endblock %}
+{% block titolo %}{{ sito.titolo }} · {% if giorno %}Le storie di {{ giorno|giorno_lungo }}{% else %}Oggi a confronto{% endif %}{% endblock %}
 
 {% block contenuto %}
 <div class="intro">
-  <h1>Oggi</h1>
+  {% if giorno %}
+  <p class="occhiello"><a href="oggi.html">Oggi a confronto</a> · archivio</p>
+  <h1>Le storie di {{ giorno|giorno_lungo }}</h1>
+  <p class="sommario">Le storie più raccontate quel giorno e come le raccontavano fonti diverse.</p>
+  {% else %}
+  <h1>Oggi a confronto</h1>
   <p class="sommario">Le storie più raccontate nelle ultime {{ cfg.oggi.finestra_ore }} ore e come le
     raccontano fonti diverse. Aggiornato {{ tempo(aggiornato_iso) }}.
     <a href="come-funziona.html">Come funziona</a></p>
+  {% endif %}
 </div>
 
 {% if storie %}
   {% for s in storie %}{{ storia(s, apertura=loop.first, estratti=loop.first) }}{% endfor %}
 {% else %}
-  <p class="vuoto">Al momento nessuna storia è raccontata da almeno {{ cfg.oggi.min_fonti }} fonti diverse.
-    Il sito si aggiorna da solo: riprova tra qualche ora.</p>
+  <p class="vuoto">{% if giorno %}Quel giorno nessuna storia è stata raccontata da almeno {{ cfg.oggi.min_fonti }} fonti diverse.{% else %}Al momento nessuna storia è raccontata da almeno {{ cfg.oggi.min_fonti }} fonti diverse.
+    Il sito si aggiorna da solo: riprova tra qualche ora.{% endif %}</p>
+{% endif %}
+
+{% if giorni_passati %}
+<nav class="giorni-passati" aria-label="Giorni precedenti">
+  <h2>I giorni precedenti</h2>
+  <p>{% for nome_file, g in giorni_passati %}<a href="{{ nome_file }}" {% if g == giorno %}aria-current="page"{% endif %}>{{ g|giorno_breve }} {{ g.month }}/{{ g.year % 100 }}</a>{{ ' · ' if not loop.last }}{% endfor %}</p>
+</nav>
 {% endif %}
 
 <nav class="altre-sezioni" aria-label="Altre sezioni">
+  <a href="index.html"><strong>Fuori dai radar</strong><span>Notizie raccontate da fonti indipendenti e assenti dai grandi giornali</span></a>
   <a href="tutte.html"><strong>Tutte le notizie</strong><span>Tutte le storie e le notizie di una sola fonte, con i filtri</span></a>
-  <a href="fuori-dai-radar.html"><strong>Fuori dai radar</strong><span>Storie raccontate da fonti indipendenti e poco presenti sui grandi giornali</span></a>
 </nav>
 {% endblock %}

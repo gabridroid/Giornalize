@@ -219,46 +219,117 @@ def api_configurata() -> bool:
 _HASHTAG = re.compile(r"(^|\s)[#@][\w.]+")
 # Emoji e simboli decorativi (frecce, pallini, punti esclamativi colorati...).
 _EMOJI = re.compile(
-    "[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\u2190-\u21FF\u2300-\u23FF"
-    "\u25A0-\u25FF\uFE0F\u200D\u20E3]+"
+    "[\U0001F000-\U0001FAFF☀-➿⬀-⯿←-⇿⌀-⏿"
+    "■-◿️‍⃣]+"
 )
-# Frasi di invito ("Segui @pagina per non perdere...", "link in bio"...): si tolgono.
-_INVITO = re.compile(
-    r"\b(segui(teci|ci)?|follow|iscriviti|link in bio|clicca|scopri di più|leggi (di più|l'articolo)|"
-    r"salva (il|questo) post|condividi (il|questo) post|commenta)\b",
+# Frasi-invito da saltare: quelle che iniziano con un invito ("Leggi...",
+# "Segui...", "Swipe...") e quelle che contengono formule come "link in bio".
+_INVITO_INIZIO = re.compile(
+    r"^(leggi|segui(teci|ci)?|follow|iscriviti|scopri|swipe|scorri|clicca|salva|condividi|commenta|"
+    r"tagga|trovi (il|l['’])|vai (al|sul) (link|sito))\b",
     re.IGNORECASE,
 )
+_INVITO_OVUNQUE = re.compile(
+    r"\b(link in bio|nel link in bio|scopri di più|leggi (di più|l['’]articolo)|swipe|"
+    r"salva (il|questo) post|condividi (il|questo) post)\b",
+    re.IGNORECASE,
+)
+# Abbreviazioni con il punto che non chiudono la frase (D.Lgs., art., n., ecc.).
+_ABBREVIAZIONI = re.compile(
+    r"(?<![\w.])(D\.\s?Lgs|D\.\s?L|D\.\s?P\.\s?R|d\.\s?lgs|d\.\s?l|art|artt|nn?|ecc|dott|dott\.ssa|on|sen|"
+    r"sig|sig\.ra|prof|avv|ing|arch|p\.\s?es|es|cfr|pag|tel|vol|nr|ca|S\.p\.A|S\.r\.l|S\.r\.l\.s|"
+    r"s\.p\.a|s\.r\.l|N\.d\.R|n\.d\.r|U\.S\.A|U\.S|vs)\.",
+    re.IGNORECASE,
+)
+_PUNTO_PROTETTO = "․"  # "punto" che non chiude la frase, rimesso a posto alla fine
 _FRASI = re.compile(r"(?<=[.!?…])\s+")
+# Prima frase troppo corta? Sotto questa lunghezza si unisce alla seguente.
+LUNGHEZZA_MINIMA_TITOLO = 50
+LUNGHEZZA_MASSIMA_TITOLO = 160
+
+
+def _invito(frase: str) -> bool:
+    return bool(_INVITO_INIZIO.match(frase) or _INVITO_OVUNQUE.search(frase))
+
+
+def dividi_frasi(testo: str) -> list[str]:
+    """Divide un testo social in frasi: a capo e punteggiatura finale, senza
+    spezzare le abbreviazioni (D.Lgs., art., n., S.p.A....). Toglie emoji,
+    hashtag, menzioni e frasi-invito."""
+    frasi = []
+    # Le emoji fanno spesso da separatore tra due frasi: si trattano come un a capo.
+    for riga in _EMOJI.sub("\n", testo or "").splitlines():
+        riga = _HASHTAG.sub(" ", riga)
+        riga = re.sub(r"\s+", " ", riga).strip(" -–—:·|")
+        if not riga:
+            continue
+        riga = _ABBREVIAZIONI.sub(lambda m: m.group(0).replace(".", _PUNTO_PROTETTO), riga)
+        for frase in _FRASI.split(riga):
+            frase = frase.replace(_PUNTO_PROTETTO, ".").strip(" -–—:·|")
+            if re.search(r"[^\W\d_]{2}", frase) and not _invito(frase):
+                frasi.append(frase)
+    return frasi
+
+
+def _unisci(frasi: list[str]) -> str:
+    """Unisce frasi che venivano da righe diverse, aggiungendo il punto se manca."""
+    pezzi = []
+    for f in frasi:
+        if pezzi and not re.search(r"[.!?…:;]$", pezzi[-1]):
+            pezzi[-1] += "."
+        pezzi.append(f)
+    return " ".join(pezzi)
 
 
 def pulisci_social(testo: str) -> str:
     """Toglie emoji, hashtag, menzioni e frasi di invito da un testo social."""
-    testo = _EMOJI.sub(" ", testo or "")
-    testo = _HASHTAG.sub(" ", testo)
-    frasi = [f for f in _FRASI.split(re.sub(r"\s+", " ", testo).strip()) if f and not _INVITO.search(f)]
-    return " ".join(frasi).strip(" -–—:·|")
-
-
-def titolo_social(testo: str, massimo: int = 140) -> str:
-    """Titolo leggibile da una didascalia: prima frase, senza emoji né inviti."""
-    pulito = pulisci_social(testo)
-    prima = _FRASI.split(pulito, maxsplit=1)[0] if pulito else ""
-    if len(prima) < 25 and len(pulito) > len(prima):  # frase troppo corta: si tiene anche la seguente
-        prima = " ".join(_FRASI.split(pulito)[:2])
-    return taglia(maiuscole_in_minuscole(prima), massimo)
+    return " ".join(dividi_frasi(testo)).strip(" -–—:·|")
 
 
 def titolo_da_didascalia(didascalia: str) -> tuple[str, str]:
-    """Divide la didascalia in (titolo, resto): il titolo è la prima frase
-    della prima riga, ripulita da emoji, hashtag e inviti."""
-    righe = [r.strip() for r in (didascalia or "").splitlines() if pulisci_social(r)]
-    if not righe:
+    """Divide la didascalia in (titolo, resto). Il titolo è la prima frase
+    di almeno 50 caratteri circa: se la prima è più corta si unisce alla
+    seconda. Niente emoji, hashtag, menzioni e frasi-invito; le
+    abbreviazioni (D.Lgs., art., ...) non spezzano la frase."""
+    frasi = dividi_frasi(didascalia)
+    if not frasi:
         return "", ""
-    titolo = titolo_social(righe[0])
-    prima = pulisci_social(righe[0])
-    resto_prima = prima[len(titolo.rstrip("…")):].strip() if prima.lower().startswith(titolo.rstrip("…").lower()) else ""
-    resto = pulisci_social(" ".join([resto_prima] + righe[1:]))
+    quante = 2 if len(frasi[0]) < LUNGHEZZA_MINIMA_TITOLO and len(frasi) > 1 else 1
+    intero = _unisci([maiuscole_in_minuscole(f) for f in frasi[:quante]])
+    titolo = taglia(intero, LUNGHEZZA_MASSIMA_TITOLO)
+    avanzo = intero[len(titolo.rstrip("…")):].strip() if titolo.endswith("…") else ""
+    resto = " ".join(([avanzo] if avanzo else []) + frasi[quante:])
     return titolo, resto
+
+
+def titolo_social(testo: str, massimo: int = LUNGHEZZA_MASSIMA_TITOLO) -> str:
+    """Titolo leggibile da una didascalia (vedi titolo_da_didascalia)."""
+    return taglia(titolo_da_didascalia(testo)[0], massimo)
+
+
+def ricostruisci(notizia: dict) -> tuple[str, str]:
+    """Per i post già salvati: rimette insieme titolo ed estratto (l'inizio
+    della didascalia) e ricalcola titolo e resto con le regole attuali."""
+    titolo = notizia.get("titolo", "")
+    estratto = notizia.get("estratto", "")
+    if titolo.endswith("…"):  # titolo accorciato: l'estratto riprende dalla parola dopo
+        testo = titolo[:-1].rstrip() + " " + estratto
+    else:
+        testo = titolo + ("\n" + estratto if estratto else "")
+    return titolo_da_didascalia(testo.rstrip("…"))
+
+
+def scarto_didascalia(testo: str, formule: list) -> str:
+    """La prima formula (espressione regolare) che compare nel testo, o "" se
+    nessuna. Serve per le didascalie sponsorizzate e le rubriche fisse."""
+    for formula in formule or []:
+        try:
+            if re.search(formula, testo or "", re.IGNORECASE):
+                return formula
+        except re.error:
+            if formula.lower() in (testo or "").lower():
+                return formula
+    return ""
 
 
 def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]:
@@ -295,10 +366,12 @@ def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]
     notizie = []
     massimo = config["estratto"]["max_caratteri"]
     for post in dati.get("business_discovery", {}).get("media", {}).get("data", []):
-        titolo, resto = titolo_da_didascalia(post.get("caption", ""))
+        didascalia = post.get("caption", "")
+        titolo, resto = titolo_da_didascalia(didascalia)
         link = pulisci_link(post.get("permalink", ""))
         if not titolo or not link:
             continue
+        scarto = motivo_scarto(didascalia, fonte, config)
         try:
             pubblicato = datetime.strptime(post["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(timezone.utc)
         except (KeyError, ValueError):
@@ -312,5 +385,19 @@ def leggi_api(fonte: Fonte, config: Configurazione, ora: datetime) -> list[dict]
             "pubblicato": iso(min(pubblicato, ora)),
             "raccolto": iso(ora),
             "canale": "instagram",
+            **({"scarto": scarto} if scarto else {}),
         })
     return notizie
+
+
+def motivo_scarto(didascalia: str, fonte: Fonte, config: Configurazione) -> str:
+    """"sponsor" per le didascalie sponsorizzate, "rubrica" per le rubriche
+    fisse dell'account (riepiloghi, editoriali...), "" per i post normali.
+    Le formule stanno in config.yaml (sponsor.didascalie, per tutti) e in
+    sources.yaml (escludi_didascalie, per ogni account)."""
+    sponsor = (config.impostazioni.get("sponsor") or {}).get("didascalie") or []
+    if scarto_didascalia(didascalia, sponsor):
+        return "sponsor"
+    if scarto_didascalia(didascalia, fonte.escludi_didascalie):
+        return "rubrica"
+    return ""

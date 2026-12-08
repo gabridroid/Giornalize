@@ -603,3 +603,74 @@ h1 {
 @media (min-width: 1000px) {
   .elenco-fonti { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* --- Fuori dai radar ------------------------------------------------------ */
+.link-oggi {
+  display: block;
+  margin: 4px 0 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--bordo);
+  border-left: 4px solid var(--accento);
+  border-radius: var(--raggio);
+  background: var(--superficie);
+  text-decoration: none;
+  color: var(--testo);
+}
+.link-oggi strong::after { content: " →"; }
+.link-oggi span { display: block; color: var(--testo-tenue); font-size: .88rem; margin-top: 2px; }
+.indice-radar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0 4px;
+}
+.indice-radar a {
+  padding: 6px 12px;
+  border: 1px solid var(--bordo);
+  border-radius: 999px;
+  background: var(--superficie);
+  text-decoration: none;
+  color: var(--testo);
+  font-size: .9rem;
+}
+.indice-radar .conteggio { color: var(--testo-tenue); font-weight: 600; margin-left: 2px; }
+.sezione-radar { margin-top: 28px; }
+.sezione-radar > h2 { font-family: var(--carattere-titoli); font-size: 1.35rem; margin: 0 0 6px; }
+.sezione-radar > h2 .conteggio { color: var(--testo-tenue); font-size: .95rem; font-weight: 400; }
+.voce {
+  background: var(--superficie);
+  border: 1px solid var(--bordo);
+  border-radius: var(--raggio);
+  box-shadow: var(--ombra);
+  padding: 14px 16px;
+  margin: 12px 0;
+}
+.voce .chi { margin: 0 0 4px; }
+.voce-titolo { font-family: var(--carattere-titoli); font-size: 1.12rem; line-height: 1.3; margin: 0 0 6px; }
+.voce-titolo a { color: var(--testo); text-decoration: none; }
+.voce-titolo a:hover { text-decoration: underline; }
+.voce .estratto { margin: 0 0 8px; }
+.anche { margin: 0 0 6px; font-size: .88rem; color: var(--testo-tenue); }
+.perche-conta {
+  margin: 8px 0;
+  padding: 8px 10px;
+  background: var(--evidenzia);
+  border-radius: 6px;
+  font-size: .9rem;
+}
+.firma { color: var(--testo-tenue); font-style: italic; }
+.riga-stato {
+  margin: 8px 0 0;
+  padding-top: 8px;
+  border-top: 1px dashed var(--bordo);
+  font-size: .86rem;
+  color: var(--testo-tenue);
+}
+.voce .verifica { margin-top: 6px; }
+.elenco-settimane { list-style: none; padding: 0; }
+.elenco-settimane li { padding: 10px 0; border-bottom: 1px solid var(--bordo); }
+.elenco-settimane .conteggio { display: block; color: var(--testo-tenue); font-size: .85rem; }
+.giorni-passati { margin-top: 28px; }
+.giorni-passati h2 { font-size: 1.05rem; margin: 0 0 6px; }
+.giorni-passati p { line-height: 2; font-size: .9rem; }
+.giorni-passati a[aria-current="page"] { font-weight: 700; }

@@ -1,36 +1,47 @@
 {% extends "base.html" %}
-{% from "_componenti.html" import storia with context %}
+{% from "_componenti.html" import tempo, voce_radar with context %}
 {% set fdr = cfg.fuori_dai_radar %}
-{% block titolo %}{{ sito.titolo }} · Fuori dai radar{% endblock %}
+{% block titolo %}{{ sito.titolo }} · {% if settimana %}La settimana fuori dai radar, {{ settimana }}{% else %}Fuori dai radar{% endif %}{% endblock %}
 
 {% block contenuto %}
 <div class="intro">
+  {% if settimana %}
+  <p class="occhiello"><a href="settimane.html">Archivio</a></p>
+  <h1>La settimana fuori dai radar</h1>
+  <p class="sommario">{{ settimana }}: tutte le notizie entrate in pagina in questa settimana, con lo
+    stato all'ultimo controllo.</p>
+  {% else %}
   <h1>Fuori dai radar</h1>
-  <p class="sommario">Storie delle ultime {{ cfg.tutte.finestra_ore }} ore raccontate da almeno
-    {{ fdr.min_fonti_alternative }} fonti indipendenti (testate online, inchiesta, divulgatori) e
-    quasi assenti nei feed di agenzie e quotidiani nazionali.</p>
+  <p class="sommario">Notizie raccontate da fonti indipendenti, d'inchiesta, divulgatori e quotidiani
+    locali, e assenti dai grandi giornali nei nostri controlli. Ognuna resta qui {{ fdr.giorni_in_pagina }}
+    giorni, dalla più recente alla più vecchia. Aggiornato {{ tempo(aggiornato_iso) }}.</p>
+  <a class="link-oggi" href="oggi.html"><strong>Le storie di oggi, a confronto</strong>
+    <span>Le notizie più raccontate e come le raccontano fonti diverse</span></a>
+  {% endif %}
   <p class="nota">Comparire qui <strong>non</strong> vuol dire che una notizia sia vera, importante o
-    ignorata di proposito: vuol dire solo che, nei feed che leggiamo, i grandi giornali ne parlano poco.
-    Molti giornali mettono nei feed solo una parte dei loro articoli: con «Verifica tu» puoi cercare la
-    notizia direttamente sui loro siti. Opinioni, rubriche, rassegne e dirette non contano.
-    <a href="come-funziona.html#fuori-dai-radar">Le regole complete</a>.</p>
+    taciuta di proposito: vuol dire che i grandi giornali, nei nostri controlli, non ne hanno parlato.
+    La riga sotto ogni notizia dice cosa abbiamo controllato e quando. <a href="come-funziona.html#fuori-dai-radar">Le regole</a>.</p>
 </div>
 
-{% if piu_fonti %}
-  {% for s in piu_fonti %}{{ storia(s, estratti=true) }}{% endfor %}
-{% else %}
-  <p class="vuoto">In questo momento nessuna storia rientra nei criteri. Il sito si aggiorna da solo: riprova tra qualche ora.</p>
-{% endif %}
+<nav class="indice-radar" aria-label="Sezioni">
+  {% for sez in sezioni %}<a href="#{{ sez.chiave }}">{{ sez.nome }} <span class="conteggio">{{ sez.voci|length }}</span></a>{% endfor %}
+</nav>
 
-{% if singole %}
-<details class="sezione-chiusa">
-  <summary>
-    <span class="sottosezione">Segnalazioni di una sola fonte <span class="conteggio">({{ singole|length }})</span></span>
-    <span class="nota-summary">Solo da testate di {{ fdr.segnalazioni_singole_da|join(', ')|lower }}. Da approfondire.</span>
-  </summary>
-  <p class="nota">Una sola fonte non basta a dire che una notizia sia importante o verificata: sono
-    spunti da leggere con attenzione, mostrati a parte per completezza.</p>
-  {% for s in singole %}{{ storia(s, estratti=true, livello=3) }}{% endfor %}
-</details>
+{% for sez in sezioni %}
+<section class="sezione-radar" id="{{ sez.chiave }}">
+  <h2>{{ sez.nome }} <span class="conteggio">({{ sez.voci|length }})</span></h2>
+  {% if sez.voci %}
+    {% for v in sez.voci %}{{ voce_radar(v) }}{% endfor %}
+  {% else %}
+    <p class="vuoto">{% if settimana %}Nessuna notizia in questa sezione.{% else %}Nessuna notizia in questa sezione negli ultimi {{ fdr.giorni_in_pagina }} giorni.{% endif %}</p>
+  {% endif %}
+</section>
+{% endfor %}
+
+{% if settimane %}
+<nav class="altre-sezioni archivio-settimane" aria-label="Archivio">
+  {% for nome_file, titolo, _ in settimane %}<a href="{{ nome_file }}"><strong>La settimana fuori dai radar</strong><span>{{ titolo }}</span></a>{% endfor %}
+  <a href="settimane.html"><strong>Tutte le settimane</strong><span>L'archivio completo</span></a>
+</nav>
 {% endif %}
 {% endblock %}
