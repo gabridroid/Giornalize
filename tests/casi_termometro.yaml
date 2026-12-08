@@ -1,0 +1,22 @@
+# Casi noti per provare il termometro (comando: python -m giornalize prova-termometro).
+# atteso: "coperta" = ne hanno parlato molte grandi testate;
+#         "assente" = ci aspettiamo che i grandi non ne abbiano parlato (o al massimo uno);
+#         "da vedere" = non lo sappiamo: lo dice il termometro.
+casi:
+  # Notizie che devono comparire in "Fuori dai radar" (salvo copertura vera)
+  - {titolo: "No Tav, circa 300 manifestanti ripresi dalla testa ai piedi: «Schedatura di massa»", data: 2026-11-10, atteso: da vedere, fonte: IrpiMedia}
+  - {titolo: "Braccialetto antistalking: il ministero non sa dire se riesce a proteggere le donne", data: 2026-11-23, atteso: da vedere, fonte: IrpiMedia}
+  - {titolo: "Spyware: così una falsa app del Viminale prendeva di mira i richiedenti asilo", data: 2026-11-27, atteso: da vedere, fonte: IrpiMedia}
+  - {titolo: "Il Ministero dell'Interno non vuole fornirci i dati sui controlli alle frontiere con la Spagna", data: 2026-11-13, atteso: assente, fonte: Pagella Politica, nota: "ripresa solo dal Fatto Quotidiano"}
+  - {titolo: "L'idea di Fratelli d'Italia di identificare i manifestanti con dei coloranti", data: 2026-11-24, atteso: da vedere, fonte: Pagella Politica}
+  - {titolo: "Per l'ecografia c'è posto ad aprile 2027.", data: 2026-12-01, atteso: da vedere, fonte: progressista.io (Instagram)}
+  - {titolo: "Foggia, tumore al cervello: risonanza magnetica fissata a marzo 2028, 16 mesi di attesa", data: 2026-11-09, atteso: da vedere, fonte: Quotidiano del Sud, nota: "ANSA l'ha data"}
+  # Storie coperte da tutti
+  - {titolo: "Nvidia: Jensen Huang si è dimesso da ceo, Colette Kress nominata ad interim", data: 2026-11-12, atteso: coperta, fonte: ANSA}
+  - {titolo: "Addio a Corrado Augias, grande divulgatore culturale", data: 2026-11-19, atteso: coperta, fonte: ANSA}
+  - {titolo: "È morto Raffaele Della Valle, avvocato di Enzo Tortora e tra i fondatori di Forza Italia", data: 2026-12-03, atteso: coperta, fonte: ANSA}
+  - {titolo: "Uccide la compagna poi si getta dal viadotto, lo stesso cavalcavia di Lorena Isceri", data: 2026-11-26, atteso: coperta, fonte: ANSA}
+  - {titolo: "Robert Pattinson sarà il nuovo James Bond nel prossimo film della saga diretto da Denis Villeneuve.", data: 2026-11-16, atteso: coperta, fonte: Torcha (Instagram)}
+  - {titolo: "Pantone ha scelto Aqua Splash come colore del 2027", data: 2026-12-01, atteso: coperta, fonte: Torcha (Instagram)}
+  - {titolo: "Marc Marquez si ritira, a Valencia l'ultima gara in MotoGp", data: 2026-11-27, atteso: coperta, fonte: Giornale di Sicilia}
+  - {titolo: "Si apre una voragine mentre camminano sul marciapiede, la scena shock in Turchia", data: 2026-12-07, atteso: coperta, fonte: Open}

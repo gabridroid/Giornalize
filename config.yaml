@@ -201,6 +201,68 @@ fuori_dai_radar:
     - "\\bdiretta\\b"
     - "\\bpodcast\\b"
 
+termometro:
+  # Il "termometro" di Fuori dai radar: un controllo esterno che cerca la
+  # notizia su un servizio che raccoglie i giornali di tutto il mondo e conta
+  # quante grandi testate italiane ne hanno parlato.
+  # false = controllo spento (la pagina usa solo i nostri feed).
+  attivo: true
+  # Il servizio da usare: google_news oppure gdelt. Il secondo (riserva) si
+  # usa solo quando il primo non risponde.
+  servizio: google_news
+  riserva: gdelt
+  # Quante parole del titolo cercare (prima i nomi propri).
+  parole: 6
+  # In quali giorni cercare: dal giorno prima della notizia fino a
+  # questo numero di giorni dopo.
+  giorni: 7
+  # Se ne parlano almeno queste grandi testate diverse, la notizia è
+  # "coperta" e non entra.
+  min_grandi: 2
+  # Pausa tra una richiesta e l'altra (secondi): una richiesta alla volta.
+  pausa_secondi:
+    google_news: 4
+    gdelt: 6
+  timeout_secondi: 20
+  # Al massimo quante ricerche per ogni aggiornamento (le altre aspettano il
+  # giro successivo).
+  max_controlli_per_giro: 80
+  # Ogni notizia in pagina si ricontrolla una volta ogni tante ore.
+  ricontrolla_dopo_ore: 24
+  # Se il controllo non riesce per così tante ore, la notizia compare
+  # comunque, con la riga "Controllo esterno non riuscito".
+  mostra_senza_controllo_dopo_ore: 24
+  # Le grandi testate italiane e i loro domini. Conta solo il dominio
+  # esatto (con o senza "www."): le edizioni locali, come
+  # napoli.repubblica.it, non contano come grandi.
+  domini_grandi:
+    - {nome: ANSA, domini: [ansa.it]}
+    - {nome: Rai News, domini: [rainews.it, rai.it]}
+    - {nome: Sky TG24, domini: [tg24.sky.it]}
+    - {nome: Teleborsa, domini: [teleborsa.it, news.teleborsa.it]}
+    - {nome: Adnkronos, domini: [adnkronos.com]}
+    - {nome: AGI, domini: [agi.it]}
+    - {nome: TGCom24, domini: [tgcom24.mediaset.it]}
+    - {nome: Corriere della Sera, domini: [corriere.it]}
+    - {nome: la Repubblica, domini: [repubblica.it]}
+    - {nome: La Stampa, domini: [lastampa.it]}
+    - {nome: Il Sole 24 Ore, domini: [ilsole24ore.com]}
+    - {nome: Il Fatto Quotidiano, domini: [ilfattoquotidiano.it]}
+    - {nome: il manifesto, domini: [ilmanifesto.it]}
+    - {nome: Domani, domini: [editorialedomani.it]}
+    - {nome: Avvenire, domini: [avvenire.it]}
+    - {nome: Il Giornale, domini: [ilgiornale.it]}
+    - {nome: Libero, domini: [liberoquotidiano.it]}
+    - {nome: La Verità, domini: [laverita.info]}
+    - {nome: Il Foglio, domini: [ilfoglio.it]}
+    - {nome: Il Messaggero, domini: [ilmessaggero.it]}
+    - {nome: HuffPost Italia, domini: [huffingtonpost.it]}
+    - {nome: Today, domini: [today.it]}
+    - {nome: Il Post, domini: [ilpost.it]}
+    - {nome: Open, domini: [open.online]}
+    - {nome: Fanpage, domini: [fanpage.it]}
+    - {nome: QuiFinanza, domini: [quifinanza.it]}
+
 # Le aree politiche, su un solo asse da sinistra a destra, più "non
 # collocabile" per le fonti che non si possono mettere su quell'asse.
 # Sono indicative: vedi la pagina "Come funziona". Ogni fonte in
