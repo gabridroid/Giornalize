@@ -332,12 +332,18 @@ class StatoRadar:
                 self._entra(v, ora, controllo_spento=True)
                 conto["entrate"] += 1
         else:
+            di_fila = 0
             for v in (da_controllare + da_ricontrollare)[:massimo]:
+                if di_fila >= 5:
+                    # 5 errori di fila: il servizio non risponde, inutile
+                    # insistere in questo giro (si riprova al prossimo).
+                    break
                 pubblicata = da_iso(v["notizia"]["pubblicato"])
                 esito = termometro.controlla(v["notizia"]["titolo"], pubblicata - timedelta(days=1),
                                              min(pubblicata + timedelta(days=giorni), ora))
                 conto["controlli"] += 1
                 self._registra_termometro(esito, ora)
+                di_fila = 0 if esito.riuscito else di_fila + 1
                 if not esito.riuscito:
                     conto["falliti"] += 1
                     v["tentativi_falliti"] += 1
@@ -397,16 +403,18 @@ class StatoRadar:
             t["servizio"] = esito.servizio
             t["errori_consecutivi"] = 0
         else:
+            if not t.get("errori_consecutivi"):
+                t["primo_errore"] = iso(ora)  # inizio della serie di errori
             t["ultimo_errore"] = iso(ora)
             t["errore"] = esito.errore
             t["errori_consecutivi"] = t.get("errori_consecutivi", 0) + 1
 
     def termometro_fermo(self, ora: datetime) -> bool:
         """True se il termometro non risponde da più di un giorno."""
-        ultimo = self.termometro.get("ultimo_successo")
         if not self.termometro.get("errori_consecutivi"):
             return False
-        return not ultimo or ora - da_iso(ultimo) > timedelta(days=1)
+        inizio = self.termometro.get("primo_errore") or self.termometro.get("ultimo_errore")
+        return bool(inizio) and ora - da_iso(inizio) > timedelta(days=1)
 
     def _archivia(self, ora: datetime) -> None:
         per_settimana: dict[str, dict] = {}

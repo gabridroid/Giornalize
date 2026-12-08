@@ -204,3 +204,17 @@ def test_selezione_vuota_o_mancante(tmp_path):
     vuoto.write_text("", encoding="utf-8")
     s = radar.leggi_selezione(vuoto)
     assert s.nascoste == set() and s.note == {} and s.firma == ""
+
+
+def test_termometro_che_non_risponde(config, tmp_path, ora, notizie_radar):
+    config.impostazioni["termometro"]["attivo"] = True
+    storie = _storie(config, tmp_path, notizie_radar, ora)
+    tutto_errore = TermometroFinto({})
+    tutto_errore.controlla = lambda titolo, dal, al: Esito(servizio="google_news", domanda=titolo, riuscito=False,
+                                                          errore="google_news non raggiungibile")
+    stato = radar.StatoRadar(tmp_path / "data" / "radar")
+    conto = stato.aggiorna(radar.valuta(storie, radar.Regole(config)), storie, config, tutto_errore, ora)
+    # dopo 5 errori di fila si smette di insistere; niente entra finché non passano 24 ore
+    assert conto["controlli"] == 4 and conto["falliti"] == 4 and conto["entrate"] == 0
+    assert not stato.termometro_fermo(ora)
+    assert stato.termometro_fermo(ora + timedelta(days=1, hours=1))
