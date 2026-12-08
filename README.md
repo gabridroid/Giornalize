@@ -349,11 +349,12 @@ che serve a riconoscere i grandi su Google News.
 
 **Le due varianti.** In `fuori_dai_radar.da_soli` si sceglie chi può far entrare una notizia da
 solo, con un solo articolo:
-- variante A: tutte le fonti radar non locali (`categorie: [Testate online e settimanali,
-  Inchiesta e fact-checking, Divulgatori social]`, `canali: []`);
-- variante B, più prudente: solo inchiesta e fact-checking e i post Instagram
+- variante B, più prudente (**attiva**): solo inchiesta e fact-checking e i post Instagram
   (`categorie: [Inchiesta e fact-checking]`, `canali: [instagram]`); per le altre fonti radar
-  servono almeno `min_fonti_radar` fonti diverse.
+  (testate online, divulgatori con un sito) servono almeno `min_fonti_radar` fonti diverse;
+- variante A: tutte le fonti radar non locali (`categorie: [Testate online e settimanali,
+  Inchiesta e fact-checking, Divulgatori social]`, `canali: []`). Nella prova sui 30 giorni
+  dava il doppio delle notizie, soprattutto opinioni e cultura.
 
 Il rapporto (capitolo 7.7) mostra quante notizie dà ciascuna.
 

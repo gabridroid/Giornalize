@@ -190,15 +190,16 @@ fuori_dai_radar:
   # --- Quando una notizia entra ---------------------------------------------
   # Chi può far entrare una notizia da solo, con un solo articolo o post.
   # Le altre fonti radar (non locali) ne servono almeno min_fonti_radar.
-  #   Variante A (attiva): tutte le fonti radar non locali.
-  #   Variante B (prudente): solo inchiesta e fact-checking e i post
-  #   Instagram: categorie: [Inchiesta e fact-checking], canali: [instagram]
+  #   Variante B (attiva, prudente): solo inchiesta e fact-checking e i
+  #   post Instagram.
+  #   Variante A: tutte le fonti radar non locali; per provarla scrivi
+  #   categorie: [Testate online e settimanali, Inchiesta e fact-checking,
+  #   Divulgatori social] e canali: []
   da_soli:
     categorie:
-      - Testate online e settimanali
       - Inchiesta e fact-checking
-      - Divulgatori social
-    canali: []
+    canali:
+      - instagram
   min_fonti_radar: 2
   # Quotidiani locali: servono almeno questi editori diversi sullo stesso
   # fatto (l'editore si scrive in sources.yaml, campo "editore").

@@ -10,6 +10,18 @@ from giornalize.sito import Costruttore
 from giornalize.termometro import Esito, Uscita
 
 
+VARIANTE_A = {"categorie": ["Testate online e settimanali", "Inchiesta e fact-checking", "Divulgatori social"],
+              "canali": []}
+VARIANTE_B = {"categorie": ["Inchiesta e fact-checking"], "canali": ["instagram"]}
+
+
+@pytest.fixture(autouse=True)
+def variante_a(config):
+    """Le prove partono dalla variante A (la più larga); quella attiva in
+    config.yaml si prova a parte."""
+    config.impostazioni["fuori_dai_radar"]["da_soli"] = dict(VARIANTE_A)
+
+
 def notizia(i, fonte, titolo, link, ore, ora, canale="rss", estratto=""):
     return {"id": f"x{i}", "fonte": fonte, "titolo": titolo, "estratto": estratto, "link": link,
             "pubblicato": raccolta.iso(ora - timedelta(hours=ore)), "raccolto": raccolta.iso(ora), "canale": canale}
@@ -83,18 +95,25 @@ def test_regole_di_ingresso(config, tmp_path, ora, notizie_radar):
 
 def test_variante_prudente(config, tmp_path, ora, notizie_radar):
     storie = _storie(config, tmp_path, notizie_radar, ora)
-    regole = radar.Regole(config, da_soli={"categorie": ["Inchiesta e fact-checking"], "canali": ["instagram"]})
+    regole = radar.Regole(config, da_soli=VARIANTE_B)
     principali = {c.principale["id"] for c in radar.valuta(storie, regole).candidati}
     assert principali == {"x1", "x9", "x12"}  # Nicola Porro da solo non basta più
 
 
+def test_variante_attiva_in_config():
+    from giornalize.config import carica
+    assert carica()["fuori_dai_radar"]["da_soli"] == VARIANTE_B
+
+
 def test_regole_uguali_per_tutte_le_aree(config, tmp_path, ora):
-    # stessa notizia, due divulgatori di aree opposte: stesso trattamento
-    for fonte in ("progressista", "nicolaporro"):
-        n = notizia(1, fonte, "Il comune di Roma taglia le corse notturne degli autobus in periferia",
-                    f"https://{fonte}.example.it/bus-notturni", 2, ora)
-        storie = _storie(config, tmp_path, [n], ora)
-        assert [c.principale["id"] for c in radar.valuta(storie, radar.Regole(config)).candidati] == ["x1"]
+    # stessa notizia, due divulgatori di aree opposte: stesso trattamento, in tutte e due le varianti
+    for variante, attese in ((VARIANTE_A, ["x1"]), (VARIANTE_B, [])):
+        for fonte in ("progressista", "nicolaporro"):
+            n = notizia(1, fonte, "Il comune di Roma taglia le corse notturne degli autobus in periferia",
+                        f"https://{fonte}.example.it/bus-notturni", 2, ora)
+            storie = _storie(config, tmp_path, [n], ora)
+            regole = radar.Regole(config, da_soli=variante)
+            assert [c.principale["id"] for c in radar.valuta(storie, regole).candidati] == attese
 
 
 class TermometroFinto:
