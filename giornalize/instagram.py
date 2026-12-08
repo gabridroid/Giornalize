@@ -353,7 +353,7 @@ def scarto_didascalia(testo: str, formule: list) -> str:
     return ""
 
 
-def leggi_didascalie(fonte: Fonte, config: Configurazione) -> list[dict]:
+def leggi_didascalie(fonte: Fonte, config: Configurazione, immagini: bool = False) -> list[dict]:
     """Ultimi post pubblici di un account professionale tramite Business
     Discovery, come li dà Instagram. Solleva un'eccezione con un messaggio
     chiaro in caso di errore."""
@@ -363,7 +363,8 @@ def leggi_didascalie(fonte: Fonte, config: Configurazione) -> list[dict]:
     account = fonte.instagram.strip().lstrip("@")
     campi = (
         f"business_discovery.username({account})"
-        f"{{username,media.limit({quanti}){{caption,permalink,timestamp,media_type}}}}"
+        f"{{username,media.limit({quanti}){{caption,permalink,timestamp,media_type"
+        + (",media_url,children{media_type,media_url}" if immagini else "") + "}}"
     )
     risposta = requests.get(
         f"https://graph.facebook.com/{versione}/{os.environ['INSTAGRAM_ACCOUNT_ID']}",

@@ -612,6 +612,7 @@ fonti:
       - "club del libro"
       - "(romanzo|libro) che stiamo leggendo"
       - "nella nostra newsletter"
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: cncmedia
@@ -650,6 +651,7 @@ fonti:
     instagram: "@chronocol.media"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: actamedia
@@ -662,6 +664,7 @@ fonti:
     instagram: "@_actamedia"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: generazione
@@ -674,6 +677,7 @@ fonti:
     instagram: "@generazione"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   # --------------------------------------------------------------------------
