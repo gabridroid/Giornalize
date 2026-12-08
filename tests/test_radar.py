@@ -152,7 +152,7 @@ def test_termometro_memoria_e_riga_di_stato(config, tmp_path, ora, notizie_radar
     assert conto["entrate"] == 2 and conto["coperte"] == 1 and conto["falliti"] == 1
     in_pagina = {v["id"]: v for v in stato.in_pagina()}
     assert set(in_pagina) == {"x1", "x9"}
-    assert radar.riga_stato(in_pagina["x1"]).testo.startswith("Controllato il ")
+    assert radar.riga_stato(in_pagina["x1"]).testo.startswith("Controllato ")
     assert "nessuna grande testata" in radar.riga_stato(in_pagina["x1"]).testo
     stato.salva(ora)
 
@@ -237,3 +237,10 @@ def test_termometro_che_non_risponde(config, tmp_path, ora, notizie_radar):
     assert conto["controlli"] == 4 and conto["falliti"] == 4 and conto["entrate"] == 0
     assert not stato.termometro_fermo(ora)
     assert stato.termometro_fermo(ora + timedelta(days=1, hours=1))
+
+
+def test_data_con_l_articolo_giusto():
+    assert radar._giorno("2026-12-08T10:00:00Z") == "l'8 dicembre"
+    assert radar._giorno("2026-12-11T10:00:00Z") == "l'11 dicembre"
+    assert radar._giorno("2026-12-09T10:00:00Z") == "il 9 dicembre"
+    assert radar._giorno("2026-12-01T10:00:00Z") == "il 1° dicembre"

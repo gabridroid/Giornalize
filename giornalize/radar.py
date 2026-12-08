@@ -459,8 +459,11 @@ MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio",
 
 
 def _giorno(testo: str) -> str:
+    """'il 9 dicembre', 'l'8 dicembre', 'l'11 dicembre', 'il 1° dicembre'."""
     m = da_iso(testo).astimezone(FUSO)
-    return f"{m.day} {MESI[m.month - 1]}"
+    if m.day in (8, 11):
+        return f"l'{m.day} {MESI[m.month - 1]}"
+    return f"il {'1°' if m.day == 1 else m.day} {MESI[m.month - 1]}"
 
 
 def _dopo(voce: dict, data: str) -> str:
@@ -492,9 +495,9 @@ def riga_stato(voce: dict) -> RigaStato:
     quando = _giorno(voce["ultimo_controllo"]) if voce.get("ultimo_controllo") else ""
     if prima:
         nomi = ", ".join(r["testata"] for r in prima[:2])
-        return RigaStato(f"Controllato il {quando}: ne aveva parlato prima solo {nomi}",
+        return RigaStato(f"Controllato {quando}: ne aveva parlato prima solo {nomi}",
                          [(r["testata"], r["link"]) for r in prima[:2]])
-    return RigaStato(f"Controllato il {quando}: nessuna grande testata nei nostri controlli")
+    return RigaStato(f"Controllato {quando}: nessuna grande testata nei nostri controlli")
 
 
 # -- selezione.yaml (il controllo manuale) ---------------------------------------------

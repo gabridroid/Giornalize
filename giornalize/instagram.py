@@ -316,7 +316,14 @@ def ricostruisci(notizia: dict) -> tuple[str, str]:
         testo = titolo[:-1].rstrip() + " " + estratto
     else:
         testo = titolo + ("\n" + estratto if estratto else "")
-    return titolo_da_didascalia(testo.rstrip("…"))
+    tronco = testo.endswith("…")  # la didascalia continuava oltre l'estratto salvato
+    nuovo_titolo, resto = titolo_da_didascalia(testo.rstrip("…"))
+    if tronco:
+        if resto:
+            resto = resto.rstrip(" ,;:") + "…"
+        elif nuovo_titolo and not nuovo_titolo.endswith("…"):
+            nuovo_titolo = nuovo_titolo.rstrip(" ,;:") + "…"
+    return nuovo_titolo, resto
 
 
 def scarto_didascalia(testo: str, formule: list) -> str:

@@ -112,6 +112,12 @@ def test_ricostruisci_post_salvati():
         "estratto": "Un 25enne ha aperto il fuoco sulla folla nella piazza principale della città.",
     })
     assert titolo == "Strage a Cracovia, in Polonia. Un 25enne ha aperto il fuoco sulla folla nella piazza principale della città."
+    # l'estratto salvato era tagliato: il nuovo estratto lo dice con i puntini
+    _, resto = instagram.ricostruisci({
+        "titolo": "Le liste d'attesa negli ospedali pugliesi superano ormai i sedici mesi per una risonanza.",
+        "estratto": "La Regione promette un piano straordinario entro marzo. Intanto i pazienti…",
+    })
+    assert resto == "La Regione promette un piano straordinario entro marzo. Intanto i pazienti…"
 
 
 def test_scarto_didascalie():
