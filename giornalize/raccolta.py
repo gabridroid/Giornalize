@@ -325,7 +325,11 @@ def raccogli_fonte(fonte: Fonte, config: Configurazione, ora: datetime | None = 
     }
     notizie: list[dict] = []
     canali = [("rss", u) for u in fonte.feed] + [("sitemap", u) for u in fonte.sitemap]
-    if fonte.instagram_api and fonte.instagram and instagram.api_configurata():
+    if fonte.redazione and not canali:
+        # I post di questa pagina passano solo dalla redazione (redazione.py).
+        stato["esito"] = "nessun_canale"
+        return [], stato
+    if fonte.instagram_api and not fonte.redazione and fonte.instagram and instagram.api_configurata():
         canali.append(("instagram", f"instagram {fonte.instagram}"))
 
     for tipo, url in canali:

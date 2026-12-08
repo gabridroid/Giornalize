@@ -197,12 +197,16 @@ class Costruttore:
         if archivio is None:
             archivio = leggi(self.cartella_dati / "notizie.json")
         link_noti = {chiave_link(n["link"]) for n in archivio}
-        manuali = [n for n in instagram.leggi_post_manuali(cfg) if chiave_link(n["link"]) not in link_noti]
+        # I post approvati in redazione entrano con aggiorna_radar, dopo l'attesa.
+        manuali = [n for n in instagram.leggi_post_manuali(cfg)
+                   if not n.get("ai") and chiave_link(n["link"]) not in link_noti]
         valide = []
         for n in archivio + manuali:
             fonte = cfg.fonti_per_id.get(n["fonte"])
             if not fonte or not fonte.attiva or solo_data(n["titolo"]):
                 continue
+            if n.get("canale") == "instagram" and fonte.redazione:
+                continue  # didascalie salvate prima della redazione: non si mostrano
             if n.get("canale") == "instagram":
                 # I titoli delle didascalie si ricalcolano con le regole attuali
                 # anche per i post salvati prima (titolo + estratto = inizio
@@ -426,6 +430,8 @@ class Costruttore:
         n = voce["notizia"]
         if n["fonte"] not in fonti or selezione.nascosta(voce):
             return None
+        if n.get("canale") == "instagram" and fonti[n["fonte"]].redazione:
+            return None  # entrata prima della redazione, mai approvata
         altre = [(a, fonti[a["fonte"]]) for a in voce.get("altre", []) if a["fonte"] in fonti]
         return VoceRadar(id=voce["id"], sezione=voce["sezione"], notizia=n, fonte=fonti[n["fonte"]],
                          altre=altre, riga=radar.riga_stato(voce), verifica=self.verifica(n["titolo"]),

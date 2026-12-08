@@ -157,7 +157,8 @@
     <span class="area">{{ f.area }}</span>{% if v.instagram %} <span class="badge">post Instagram</span>{% endif %}
     · {{ tempo(v.notizia.pubblicato) }}</p>
   <h3 class="voce-titolo"><a href="{{ v.notizia.link }}" target="_blank" rel="noopener">{{ v.notizia.titolo }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a></h3>
-  {% if v.notizia.estratto %}<p class="estratto">{{ v.notizia.estratto }}</p>{% endif %}
+  {% if v.notizia.estratto %}<p class="estratto">{% if v.notizia.ai %}<span class="riassunto-mano">Sintesi scritta con l'AI e approvata da chi cura il sito:</span> {% endif %}{{ v.notizia.estratto }}</p>{% endif %}
+  {% if v.notizia.ai %}{% set quante = 1 + v.altre|length %}<p class="anche">{{ quante }} {{ 'fonte' if quante == 1 else 'fonti' }}</p>{% endif %}
   {% if v.altre %}
   <p class="anche">Anche su:
     {% for a, fa in v.altre %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ fa.nome }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>

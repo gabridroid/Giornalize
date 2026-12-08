@@ -438,6 +438,7 @@ fonti:
     instagram: "@will_ita"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: factanza
@@ -453,6 +454,7 @@ fonti:
     escludi_didascalie:   # rubriche fisse (espressioni regolari)
       - "^\\d{1,2}/\\d{1,2}\\s*:?\\s*le notizie"
       - "le notizie (di oggi|del giorno|della settimana)"
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: torcha
@@ -465,6 +467,7 @@ fonti:
     instagram: "@torcha"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: progressista
@@ -477,6 +480,7 @@ fonti:
     instagram: "@progressista.io"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: nicolaporro
@@ -489,6 +493,32 @@ fonti:
     instagram: "@nicolaporro"
     feed:
       - https://www.nicolaporro.it/feed/
+    attiva: true
+
+  - id: esperia
+    nome: Esperia Italia
+    categoria: Divulgatori social
+    tipo: Divulgazione
+    orientamento: Destra (dichiarato)
+    area: destra
+    sito: ""
+    instagram: "@esperia_italia"
+    feed: []   # solo Instagram
+    instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
+    attiva: true
+
+  - id: tempi
+    nome: Tempi
+    categoria: Divulgatori social
+    tipo: Rivista (carta + sito)
+    orientamento: Cattolico, conservatore   # proposta
+    area: centro-destra
+    sito: ""
+    instagram: "@tempi_it"
+    feed: []   # solo Instagram
+    instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: breakingitaly
@@ -529,6 +559,7 @@ fonti:
     escludi_didascalie:   # rubriche fisse (espressioni regolari)
       - "senza parole"
       - "l['’]editoriale di"
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: vdnews
@@ -593,6 +624,7 @@ fonti:
     instagram: "@cnc_media"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: nxwss
@@ -605,6 +637,7 @@ fonti:
     instagram: "@nxwss"
     feed: []   # solo Instagram
     instagram_api: true
+    redazione: true   # post Instagram solo dopo approvazione (README 5.4)
     attiva: true
 
   - id: chronocol

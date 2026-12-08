@@ -8,8 +8,8 @@
   <h1>Come funziona</h1>
   <p>{{ sito.titolo }} raccoglie in automatico le notizie da agenzie, quotidiani, testate indipendenti
     e pagine di divulgazione, riconosce quando parlano della stessa storia e le mette una sotto
-    l'altra. Così vedi chi ne parla e <strong>come</strong> la racconta. Nessuno sceglie le notizie a
-    mano: le regole sono tutte qui sotto, e ogni titolo porta sempre all'articolo originale.</p>
+    l'altra. Così vedi chi ne parla e <strong>come</strong> la racconta. Quasi tutto è
+    automatico (l'eccezione sono <a href="#redazione">alcuni post Instagram</a>): le regole sono tutte qui sotto, e ogni titolo porta sempre all'articolo originale.</p>
 
   <h2 id="pagine">Le pagine</h2>
   <ul>
@@ -58,8 +58,8 @@
 
   <h2 id="storie">Come nascono le storie</h2>
   <p>Un programma confronta le parole dei titoli e degli estratti. Le parole rare (un nome, un luogo)
-    contano più di quelle che compaiono ovunque (come «governo» o «Italia»). Non usiamo intelligenza
-    artificiale. Il lavoro avviene in due passaggi:</p>
+    contano più di quelle che compaiono ovunque (come «governo» o «Italia»). Per raggruppare non usiamo
+    intelligenza artificiale. Il lavoro avviene in due passaggi:</p>
   <ol>
     <li><strong>Gruppi stretti</strong>: le notizie molto simili tra loro (per esempio lo stesso fatto
       riportato da più giornali) finiscono nello stesso gruppo.</li>
@@ -135,6 +135,14 @@
       importanti del titolo (prima i nomi propri), nei giorni intorno alla notizia. Se ne hanno parlato
       almeno {{ cfg.termometro.min_grandi }} grandi testate italiane diverse, la notizia non entra.
       Le ricerche sono lente e prudenti: una alla volta, con una pausa tra l'una e l'altra.</li>
+    {% endif %}
+    {% set in_redazione = fonti.values()|selectattr('redazione')|list %}
+    {% if in_redazione %}
+    <li id="redazione"><strong>Post scelti a mano, con l'aiuto dell'AI</strong>: per le pagine Instagram di
+      {{ in_redazione|map(attribute='nome')|join(', ') }}, un'intelligenza artificiale (Claude) legge le didascalie
+      e propone una sintesi di una frase; chi cura il sito la approva, la corregge o la scarta. Basta una fonte:
+      la notizia è attribuita alla pagina e <strong>non vuol dire che sia verificata</strong>. Entra solo
+      {{ cfg.redazione.attesa_ore }} ore dopo il post, se i grandi continuano a parlarne poco.</li>
     {% endif %}
     <li>Non entrano: opinioni, editoriali, rubriche, lettere, rassegne stampa, riepiloghi, dirette,
       contenuti sponsorizzati e alcuni generi

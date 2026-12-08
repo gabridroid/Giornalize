@@ -37,6 +37,7 @@ class Fonte:
     escludi: list[str] = field(default_factory=list)
     mostra_estratto: bool = True
     instagram_api: bool = False
+    redazione: bool = False  # post Instagram solo dopo approvazione (redazione.py)
     attiva: bool = True
     # Fuori dai radar
     editore: str = ""                      # quotidiani locali: chi li pubblica
