@@ -10,6 +10,23 @@
     giudizio sulla qualità o sull'affidabilità. <a href="come-funziona.html#aree">Come sono scelte le aree</a>.</p>
 </div>
 
+{% if cfg.termometro and cfg.termometro.attivo %}
+<section class="categoria-fonti" id="termometro">
+  <h2>Il termometro di «Fuori dai radar»</h2>
+  <p class="scheda-stato">
+    {% if termometro_fermo %}
+      <span class="stato stato-errore">Non risponde da più di un giorno</span>
+      {% if termometro.errore %}· ultimo errore: {{ termometro.errore }}{% endif %}
+    {% elif termometro.ultimo_successo %}
+      <span class="stato stato-ok">Funziona</span> · ultimo controllo riuscito {{ termometro.ultimo_successo|data_breve }}
+      {% if termometro.servizio %}con {{ 'Google News' if termometro.servizio == 'google_news' else 'GDELT' }}{% endif %}
+    {% else %}
+      <span class="stato">In attesa del primo controllo</span>
+    {% endif %}
+  </p>
+</section>
+{% endif %}
+
 {% for c in categorie %}
 <section class="categoria-fonti">
   <h2>{{ c.nome }}</h2>
@@ -43,6 +60,10 @@
         {% endif %}
         {% if f.attiva and (notizie_per_fonte[f.id] or (s and s.esito in ('ok', 'parziale'))) %}
           · {{ notizie_per_fonte[f.id] }} notizie nelle ultime {{ cfg.tutte.finestra_ore }} ore
+        {% endif %}
+        {% set ultimo = ultimo_post.get(f.id) %}
+        {% if f.attiva and ultimo and ultimo < (ora_iso|giorni_fa(7)) %}
+          · <span class="stato stato-errore">non pubblica dal {{ ultimo|data_breve }}</span>
         {% endif %}
       </p>
     </li>

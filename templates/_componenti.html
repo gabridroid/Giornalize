@@ -147,3 +147,23 @@
 </details>
 <p class="esito-filtri" id="esito-filtri" aria-live="polite" hidden></p>
 {% endmacro %}
+
+{# Una notizia di "Fuori dai radar": titolo, fonte, data, estratto, link,
+   riga di stato e "Verifica tu". #}
+{% macro voce_radar(v) %}
+{% set f = v.fonte %}
+<article class="voce" id="v-{{ v.id }}" data-fonte="{{ f.id }}" data-area="{{ f.area }}">
+  <p class="chi"><i class="segno" style="--colore: {{ colori_aree[f.area] }}"></i><strong>{{ f.nome }}</strong>
+    <span class="area">{{ f.area }}</span>{% if v.instagram %} <span class="badge">post Instagram</span>{% endif %}
+    · {{ tempo(v.notizia.pubblicato) }}</p>
+  <h3 class="voce-titolo"><a href="{{ v.notizia.link }}" target="_blank" rel="noopener">{{ v.notizia.titolo }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a></h3>
+  {% if v.notizia.estratto %}<p class="estratto">{{ v.notizia.estratto }}</p>{% endif %}
+  {% if v.altre %}
+  <p class="anche">Anche su:
+    {% for a, fa in v.altre %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ fa.nome }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>
+  {% endif %}
+  {% if v.nota %}<p class="perche-conta"><strong>Perché conta:</strong> {{ v.nota }}{% if firma %} <span class="firma">— {{ firma }}</span>{% endif %}</p>{% endif %}
+  <p class="riga-stato">{{ v.riga.testo }}{% for testata, link in v.riga.link %}{{ ' · ' if loop.first else ', ' }}<a href="{{ link }}" target="_blank" rel="noopener">{{ testata }}<span class="freccia" aria-hidden="true">&nbsp;↗</span></a>{% endfor %}</p>
+  <p class="verifica"><a href="{{ v.verifica }}" target="_blank" rel="noopener">Verifica tu: cerca la notizia sui siti dei grandi giornali<span aria-hidden="true">&nbsp;↗</span></a></p>
+</article>
+{% endmacro %}

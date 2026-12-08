@@ -13,11 +13,14 @@
 
   <h2 id="pagine">Le pagine</h2>
   <ul>
-    <li><a href="index.html">Oggi</a>: le {{ cfg.oggi.max_storie }} storie raccontate da più fonti diverse
-      nelle ultime {{ cfg.oggi.finestra_ore }} ore (almeno {{ cfg.oggi.min_fonti }} fonti). Contano di più
-      le storie con più fonti e quelle più recenti.</li>
-    <li><a href="fuori-dai-radar.html">Fuori dai radar</a>: storie raccontate da fonti indipendenti e
-      poco presenti nei feed dei grandi giornali (le regole sono <a href="#fuori-dai-radar">più sotto</a>).</li>
+    <li><a href="index.html">Fuori dai radar</a> (la pagina principale): notizie raccontate da fonti
+      indipendenti, d'inchiesta, divulgatori e quotidiani locali, e assenti dai grandi giornali nei nostri
+      controlli (le regole sono <a href="#fuori-dai-radar">più sotto</a>). C'è anche
+      <a href="settimane.html">l'archivio delle settimane</a>.</li>
+    <li><a href="oggi.html">Oggi a confronto</a>: le {{ cfg.oggi.max_storie }} storie raccontate da più
+      fonti diverse nelle ultime {{ cfg.oggi.finestra_ore }} ore (almeno {{ cfg.oggi.min_fonti }} fonti).
+      Contano di più le storie con più fonti e quelle più recenti. In fondo alla pagina ci sono i giorni
+      precedenti.</li>
     <li><a href="tutte.html">Tutte le notizie</a>: tutto quello che è stato raccolto nelle ultime
       {{ cfg.tutte.finestra_ore }} ore, con i filtri per area politica, tipo di fonte e testata.</li>
     <li><a href="temi.html">Temi da seguire</a>: argomenti scelti a mano, seguiti giorno per giorno
@@ -34,8 +37,11 @@
     <li><strong>Canali YouTube</strong>: tramite il feed ufficiale che YouTube offre per ogni canale.</li>
     <li><strong>Instagram</strong>: i post delle pagine pubbliche sono letti con l'API ufficiale di
       Instagram, oppure segnalati a mano da chi cura il sito (con un breve riassunto, indicato come tale).
-      Come titolo usiamo la prima frase della didascalia, senza emoji, hashtag e inviti a seguire la
-      pagina. Mostriamo solo il testo e il link al post, mai le immagini.</li>
+      Come titolo usiamo la prima frase della didascalia di almeno 50 caratteri circa (se la prima è più
+      corta, le prime due), senza emoji, hashtag, menzioni e inviti come «Leggi…», «Segui…» o «link in
+      bio», e senza spezzare le abbreviazioni come «D.Lgs.» o «art.». I post sponsorizzati e le rubriche
+      fisse (riepiloghi del giorno, editoriali, club del libro…) non contano per «Fuori dai radar».
+      Mostriamo solo il testo e il link al post, mai le immagini.</li>
   </ul>
   <p>Non copiamo gli articoli, non aggiriamo gli abbonamenti e non salviamo immagini. Per ogni
     notizia mostriamo solo titolo, a volte un breve estratto (al massimo {{ cfg.estratto.max_caratteri }}
@@ -100,30 +106,60 @@
     o soprattutto da una parte. Non dice nulla su come ne parlano: per quello ci sono i titoli.</p>
 
   <h2 id="fuori-dai-radar">Fuori dai radar</h2>
-  <p>Questa pagina è costruita in automatico, solo contando le fonti. Una storia compare se, nelle
-    ultime {{ cfg.tutte.finestra_ore }} ore:</p>
+  <p>La pagina principale. È costruita in automatico, con regole <strong>uguali per tutte le fonti</strong>,
+    di qualunque area politica. L'algoritmo non decide cosa è importante: controlla solo che una
+    notizia sia davvero assente dai grandi giornali.</p>
+
+  <h3>Chi conta come «grande» e chi come «radar»</h3>
   <ul>
-    <li>ne hanno parlato <strong>almeno {{ fdr.min_fonti_alternative }}</strong> fonti diverse tra:
-      {{ fdr.categorie_alternative|join(', ')|lower }};</li>
-    <li>e <strong>al massimo {{ fdr.max_fonti_grandi }}</strong> {{ 'fonte' if fdr.max_fonti_grandi == 1 else 'fonti' }}
-      tra: {{ fdr.categorie_grandi|join(', ')|lower }};</li>
-    {% if fdr.somiglianza_con_argomenti_coperti %}
-    <li>e non somiglia troppo a una storia che i grandi giornali hanno invece raccontato (così un
-      dettaglio di una storia molto seguita non sembra una notizia trascurata).</li>
-    {% endif %}
+    <li><strong>Grandi</strong>: {{ fdr.categorie_grandi|join(', ')|lower }}, più
+      {% for id in fdr.fonti_grandi if fonti[id] is defined %}{{ fonti[id].nome }}{{ ', ' if not loop.last }}{% endfor %}
+      (testate generaliste che coprono tutto).</li>
+    <li><strong>Radar</strong>: {{ fdr.categorie_radar|join(', ')|lower }} (tolte quelle già tra i grandi).</li>
   </ul>
-  <p>I quotidiani locali non contano né tra i grandi giornali né tra le fonti indipendenti: compaiono
-    nelle storie e nei temi, ma da soli non fanno entrare una storia in questa pagina.</p>
-  <p>Non contano: opinioni, editoriali, rubriche, lettere, podcast, newsletter, rassegne stampa,
-    riepiloghi del giorno, dirette e i contenuti senza una data di pubblicazione leggibile.</p>
-  <p>A parte, in un elenco chiuso, ci sono le <strong>segnalazioni di una sola fonte</strong>, ma solo
-    se viene da una testata di {{ fdr.segnalazioni_singole_da|join(', ')|lower }}: una sola fonte è un
-    indizio debole, quindi sono spunti da approfondire.</p>
-  <p>Il programma <strong>non stabilisce perché</strong> una storia è poco presente: può essere
-    locale, non ancora verificata, considerata poco rilevante, oppure trascurata. Un limite importante:
-    molti giornali mettono nei feed solo una parte dei loro articoli, quindi una notizia può sembrare
-    assente anche se un giornale l'ha pubblicata. Per questo ogni storia ha il link
-    <strong>«Verifica tu»</strong>, che la cerca direttamente sui siti dei grandi giornali.</p>
+
+  <h3>Quando una notizia entra</h3>
+  <ul>
+    <li>Basta {% if fdr.da_soli.categorie|length >= 3 %}un solo articolo o post di una fonte radar{% else %}un solo
+      articolo di {{ fdr.da_soli.categorie|join(', ')|lower }}{% if fdr.da_soli.canali %} o un solo post
+      Instagram{% endif %}; per le altre fonti radar servono almeno {{ fdr.min_fonti_radar }} fonti diverse{% endif %}.
+      Per i <strong>quotidiani locali</strong> servono almeno {{ fdr.min_editori_locali }} testate di
+      editori diversi sullo stesso fatto, e contano solo le sezioni di cronaca locale (non i
+      notiziari nazionali, i comunicati o le sezioni «salute» o «ultima ora»).</li>
+    <li>Nei feed che leggiamo ne parla <strong>al massimo {{ fdr.max_fonti_grandi }}</strong>
+      {{ 'grande' if fdr.max_fonti_grandi == 1 else 'grandi' }}{% if fdr.somiglianza_con_argomenti_coperti %},
+      e la notizia non somiglia troppo a una storia che i grandi hanno raccontato{% endif %}.</li>
+    {% if cfg.termometro.attivo %}
+    <li>Il <strong>termometro</strong> conferma che è assente dai grandi: cerchiamo la notizia su
+      {{ 'Google News' if cfg.termometro.servizio == 'google_news' else 'GDELT' }} con le parole più
+      importanti del titolo (prima i nomi propri), nei giorni intorno alla notizia. Se ne hanno parlato
+      almeno {{ cfg.termometro.min_grandi }} grandi testate italiane diverse, la notizia non entra.
+      Le ricerche sono lente e prudenti: una alla volta, con una pausa tra l'una e l'altra.</li>
+    {% endif %}
+    <li>Non entrano: opinioni, editoriali, rubriche, lettere, rassegne stampa, riepiloghi, dirette,
+      contenuti sponsorizzati e alcuni generi
+      ({% for g in fdr.generi_esclusi %}{{ g.nome }}{{ ', ' if not loop.last }}{% endfor %}).</li>
+  </ul>
+
+  <h3>Quanto resta e in che ordine</h3>
+  <p>Ogni notizia resta in pagina {{ fdr.giorni_in_pagina }} giorni dalla prima volta che compare. Le
+    notizie sono in ordine di data, dalla più recente: nessuna classifica. Se in un giorno non c'è
+    niente, la pagina non si riempie per forza: meglio poche notizie buone.</p>
+  <p>Le notizie sono divise in tre sezioni: <strong>Inchieste e approfondimenti</strong>,
+    <strong>Dai territori</strong> (quotidiani locali) e <strong>Falsi in circolazione</strong>
+    (fact-checking e articoli che smentiscono una notizia falsa).</p>
+
+  <h3>La riga sotto ogni notizia</h3>
+  <p>Dice cosa abbiamo controllato e quando, con parole fattuali: per esempio «Controllato il 9
+    dicembre: nessuna grande testata nei nostri controlli», oppure «Ripresa da Corriere della Sera dopo
+    2 giorni», con il link. Se il termometro non risponde per un giorno intero, la notizia compare lo
+    stesso con la riga «Controllo esterno non riuscito». Una notizia ripresa dai grandi resta comunque
+    in pagina fino alla fine dei {{ fdr.giorni_in_pagina }} giorni.</p>
+  <p>Il programma <strong>non stabilisce perché</strong> una notizia è poco raccontata: può essere
+    locale, non ancora verificata, considerata poco rilevante, oppure trascurata. Ogni notizia ha il
+    link <strong>«Verifica tu»</strong>, che la cerca direttamente sui siti dei grandi giornali.</p>
+  <p>Chi cura il sito può nascondere una notizia o aggiungere una nota «Perché conta», firmata. Tutte
+    le notizie entrate restano nell'<a href="settimane.html">archivio settimanale</a>.</p>
 
   <h2 id="temi">Temi da seguire</h2>
   <p>Nella pagina <a href="temi.html">Temi</a> ci sono argomenti scelti a mano da chi cura il sito,

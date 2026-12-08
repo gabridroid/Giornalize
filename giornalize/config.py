@@ -6,6 +6,7 @@ questi due file vengono modificati a mano.
 
 from __future__ import annotations
 
+import logging
 import re
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -13,6 +14,7 @@ from pathlib import Path
 import yaml
 
 RADICE = Path(__file__).resolve().parent.parent
+log = logging.getLogger("giornalize.config")
 
 
 class ErroreConfigurazione(Exception):
@@ -36,6 +38,10 @@ class Fonte:
     mostra_estratto: bool = True
     instagram_api: bool = False
     attiva: bool = True
+    # Fuori dai radar
+    editore: str = ""                      # quotidiani locali: chi li pubblica
+    sezioni: list[str] = field(default_factory=list)            # quotidiani locali: sezioni da usare
+    escludi_didascalie: list[str] = field(default_factory=list)  # Instagram: rubriche fisse da escludere
 
     def esclusa(self, link: str) -> bool:
         """True se il link contiene uno dei pezzi elencati in "escludi"."""
@@ -166,12 +172,12 @@ def carica(
                 f"Categorie possibili: {sorted(nomi_categorie)}"
             )
         voce = dict(voce)
-        for elenco in ("feed", "sitemap", "escludi"):
+        for elenco in ("feed", "sitemap", "escludi", "sezioni", "escludi_didascalie"):
             valore = voce.get(elenco) or []
             if isinstance(valore, str):
                 valore = [valore]
             voce[elenco] = [str(u).strip() for u in valore if u]
-        for testo in ("sito", "instagram", "tipo", "orientamento"):
+        for testo in ("sito", "instagram", "tipo", "orientamento", "editore"):
             voce[testo] = str(voce.get(testo) or "").strip()
         voce["area"] = str(voce.get("area") or "non collocabile").strip().lower()
         if nomi_aree and voce["area"] not in nomi_aree:
@@ -182,19 +188,37 @@ def carica(
         visti.add(voce["id"])
         fonti.append(Fonte(**voce))
 
-    for sezione, chiave in (("fuori_dai_radar", "categorie_grandi"), ("fuori_dai_radar", "categorie_alternative"),
-                            ("fuori_dai_radar", "segnalazioni_singole_da"), ("oggi", "titolo_preferito_da")):
-        for nome_cat in impostazioni.get(sezione, {}).get(chiave) or []:
+    fdr = impostazioni.get("fuori_dai_radar", {}) or {}
+    elenchi_categorie = [
+        ("fuori_dai_radar.categorie_grandi", fdr.get("categorie_grandi")),
+        ("fuori_dai_radar.categorie_radar", fdr.get("categorie_radar")),
+        ("fuori_dai_radar.categorie_locali", fdr.get("categorie_locali")),
+        ("fuori_dai_radar.da_soli.categorie", (fdr.get("da_soli") or {}).get("categorie")),
+        ("oggi.titolo_preferito_da", impostazioni.get("oggi", {}).get("titolo_preferito_da")),
+    ]
+    for dove, elenco in elenchi_categorie:
+        for nome_cat in elenco or []:
             if nome_cat not in nomi_categorie:
-                raise ErroreConfigurazione(
-                    f"config.yaml, {sezione}.{chiave}: la categoria «{nome_cat}» non esiste"
-                )
-    for chiave in ("escludi_titoli",):
-        for sezione in ("filtri", "fuori_dai_radar"):
-            for t in impostazioni.get(sezione, {}).get(chiave) or []:
-                try:
-                    re.compile(t)
-                except re.error as e:
-                    raise ErroreConfigurazione(f"config.yaml, {sezione}.{chiave}: «{t}» non è valido ({e})")
+                raise ErroreConfigurazione(f"config.yaml, {dove}: la categoria «{nome_cat}» non esiste")
+    espressioni = [("filtri.escludi_titoli", impostazioni.get("filtri", {}).get("escludi_titoli")),
+                   ("fuori_dai_radar.escludi_titoli", fdr.get("escludi_titoli")),
+                   ("fuori_dai_radar.falsi.titoli", (fdr.get("falsi") or {}).get("titoli")),
+                   ("sponsor.titoli", (impostazioni.get("sponsor") or {}).get("titoli")),
+                   ("sponsor.didascalie", (impostazioni.get("sponsor") or {}).get("didascalie"))]
+    espressioni += [(f"fuori_dai_radar.generi_esclusi ({g.get('nome', '?')})", g.get("titoli"))
+                    for g in fdr.get("generi_esclusi") or []]
+    espressioni += [(f"sources.yaml, fonte «{f.id}», escludi_didascalie", f.escludi_didascalie) for f in fonti]
+    for dove, elenco in espressioni:
+        for t in elenco or []:
+            try:
+                re.compile(t)
+            except re.error as e:
+                raise ErroreConfigurazione(f"{dove}: «{t}» non è scritto bene ({e})")
+    ids = {f.id for f in fonti}
+    for dove, elenco in (("fuori_dai_radar.fonti_grandi", fdr.get("fonti_grandi")),
+                         ("fuori_dai_radar.falsi.fonti", (fdr.get("falsi") or {}).get("fonti"))):
+        sconosciute = [i for i in elenco or [] if i not in ids]
+        if sconosciute:
+            log.warning("config.yaml, %s: fonti che non esistono in sources.yaml: %s", dove, ", ".join(sconosciute))
 
     return Configurazione(impostazioni=impostazioni, fonti=fonti, categorie=categorie, aree=aree)

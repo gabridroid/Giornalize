@@ -29,6 +29,13 @@
 #                        (vedi README). Per le pagine solo Instagram si
 #                        possono comunque aggiungere i post a mano.
 #    attiva              false per sospendere una fonte senza cancellarla
+#    editore             (quotidiani locali) chi pubblica la testata: per
+#                        "Fuori dai radar" servono almeno 2 editori diversi
+#    sezioni             (quotidiani locali) pezzi di indirizzo delle sezioni
+#                        di cronaca locale: per "Fuori dai radar" contano solo
+#                        gli articoli di queste sezioni
+#    escludi_didascalie  (Instagram) formule delle rubriche fisse da non
+#                        usare per "Fuori dai radar" (es. "le notizie di oggi")
 #
 #  Se "feed" è vuoto o nessun feed risponde, il programma prova a trovarne
 #  uno da solo partendo dal "sito" e scrive nel registro (data/stato_fonti.json)
@@ -443,6 +450,9 @@ fonti:
     instagram: "@factanza"
     feed: []   # solo Instagram
     instagram_api: true
+    escludi_didascalie:   # rubriche fisse (espressioni regolari)
+      - "^\\d{1,2}/\\d{1,2}\\s*:?\\s*le notizie"
+      - "le notizie (di oggi|del giorno|della settimana)"
     attiva: true
 
   - id: torcha
@@ -516,6 +526,9 @@ fonti:
     feed:
       - https://scomodo.org/feed/
     instagram_api: true   # i post Instagram si leggono con l'API ufficiale
+    escludi_didascalie:   # rubriche fisse (espressioni regolari)
+      - "senza parole"
+      - "l['’]editoriale di"
     attiva: true
 
   - id: vdnews
@@ -564,6 +577,10 @@ fonti:
     instagram: "@theperiodoff"
     feed: []   # solo Instagram
     instagram_api: true
+    escludi_didascalie:   # rubriche fisse (espressioni regolari)
+      - "club del libro"
+      - "(romanzo|libro) che stiamo leggendo"
+      - "nella nostra newsletter"
     attiva: true
 
   - id: cncmedia
@@ -642,6 +659,16 @@ fonti:
     instagram: ""
     feed:
       - https://www.ilmattino.it/rss/home.xml
+    editore: Caltagirone Editore
+    sezioni:   # PROPOSTA da confermare: solo cronaca locale (vedi data/rapporto_radar.md)
+      - "ilmattino.it/napoli/cronaca/"
+      - "ilmattino.it/napoli/area_metropolitana/"
+      - "ilmattino.it/napoli/politica/"
+      - "ilmattino.it/napoli/citta/"
+      - "ilmattino.it/salerno/"
+      - "ilmattino.it/caserta/"
+      - "ilmattino.it/avellino/"
+      - "ilmattino.it/benevento/"
     attiva: true
 
   - id: gazzettamezzogiorno
@@ -658,6 +685,15 @@ fonti:
       - https://www.lagazzettadelmezzogiorno.it/siteMapNews.jsp
     escludi:
       - "/news/adv/"  # pubblicità redazionali
+    editore: Gruppo Ecologica (Edime)
+    sezioni:   # solo cronaca locale della Puglia (non ultima-ora, in-salute, press-release...)
+      - "/news/bari/"
+      - "/news/taranto/"
+      - "/news/lecce/"
+      - "/news/foggia/"
+      - "/news/brindisi/"
+      - "/news/bat/"
+      - "/news/puglia/"
     attiva: true
 
   - id: giornaledisicilia
@@ -670,6 +706,12 @@ fonti:
     instagram: ""
     feed:
       - https://gds.it/upload/assets/rss/producer-sicilia-homepage.xml
+    editore: Società Editrice Sud (Gazzetta del Sud)
+    sezioni:   # PROPOSTA da confermare
+      - "/articoli/cronaca/"
+      - "/articoli/politica/"
+      - "/articoli/economia/"
+      - "/articoli/societa/"
     attiva: true
 
   - id: quotidianodelsud
@@ -682,6 +724,12 @@ fonti:
     instagram: ""
     feed:
       - https://www.quotidianodelsud.it/feed/
+    editore: Edizioni Proposta Sud
+    sezioni:   # solo le sezioni regionali (gli indirizzi /2026/... sono il notiziario nazionale)
+      - "quotidianodelsud.it/calabria/"
+      - "quotidianodelsud.it/basilicata/"
+      - "quotidianodelsud.it/puglia/"
+      - "quotidianodelsud.it/campania/"
     attiva: true
 
   - id: lacnews24
@@ -694,6 +742,13 @@ fonti:
     instagram: ""
     feed:
       - https://www.lacnews24.it/sitemaps/lacnews24/rss
+    editore: Diemmecom (LaC Network)
+    sezioni:   # PROPOSTA da confermare
+      - "lacnews24.it/cronaca/"
+      - "lacnews24.it/politica/"
+      - "lacnews24.it/economia-e-lavoro/"
+      - "lacnews24.it/sanita/"
+      - "lacnews24.it/ambiente/"
     attiva: true
 
   - id: repubblicasud
@@ -713,4 +768,10 @@ fonti:
     escludi:   # gli articoli dell'edizione nazionale sono già nella fonte "la Repubblica"
       - "://www.repubblica.it/"
       - "://repubblica.it/"
+    editore: GEDI (la Repubblica)   # le tre edizioni locali contano come un solo editore
+    sezioni:   # PROPOSTA da confermare
+      - "napoli.repubblica.it/cronaca/"
+      - "bari.repubblica.it/cronaca/"
+      - "palermo.repubblica.it/cronaca/"
+      - "palermo.repubblica.it/politica/"
     attiva: true

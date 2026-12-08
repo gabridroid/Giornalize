@@ -72,47 +72,6 @@ def test_storie_di_oggi(sito, config):
         assert {n["fonte"] for n, _ in s.tutte} == set(s.fonti)
 
 
-def test_fuori_dai_radar(sito, config):
-    _, dati, _ = sito
-    fdr = config["fuori_dai_radar"]
-    piu_fonti = {argomento_atteso(s.gruppo.notizie[0]) for s in dati["fdr_piu_fonti"]}
-    # asili: 3 alternative + 1 quotidiano; sbarchi: 3 alternative; affitti: 3 + 1;
-    # rai: 2 alternative + 1 quotidiano. Gli altri argomenti hanno molti grandi giornali.
-    assert piu_fonti == {"asili", "sbarchi", "affitti", "rai"}
-    for s in dati["fdr_piu_fonti"]:
-        cat = [config.fonti_per_id[f].categoria for f in s.fonti]
-        assert sum(c in fdr["categorie_alternative"] for c in cat) >= fdr["min_fonti_alternative"]
-        assert sum(c in fdr["categorie_grandi"] for c in cat) <= fdr["max_fonti_grandi"]
-        assert s.verifica.startswith("https://www.google.com/search?q=")
-    # segnalazioni di una sola fonte: solo inchiesta e fact-checking, niente rassegne stampa
-    singole = dati["fdr_singole"]
-    assert [s.titolo for s in singole] == ["Il video del ponte crollato in Liguria è del 2018, non di questa settimana"]
-    for s in singole:
-        assert config.fonti_per_id[s.fonti[0]].categoria in fdr["segnalazioni_singole_da"]
-
-
-def test_fuori_dai_radar_esclude_opinioni_e_notizie_senza_data(config, ora, tmp_path):
-    from datetime import timedelta
-
-    def notizia(i, fonte, titolo, link, ore):
-        pubblicato = raccolta.iso(ora - timedelta(hours=ore))
-        return {"id": f"x{i}", "fonte": fonte, "titolo": titolo, "estratto": "", "link": link,
-                "pubblicato": pubblicato, "raccolto": raccolta.iso(ora), "canale": "rss"}
-
-    titolo = "Rifiuti tossici nella discarica abusiva vicino al fiume Sarno"
-    notizie = [
-        notizia(1, "irpimedia", titolo, "https://irpimedia.example.it/inchiesta/sarno", 5),
-        notizia(2, "valigiablu", titolo + ", il commento", "https://valigiablu.example.it/opinioni/sarno", 4),
-        notizia(3, "fanpage", titolo + ": cosa sappiamo", "https://fanpage.example.it/sarno", 0),  # senza data
-        notizia(4, "facta", "La rassegna stampa del mattino sui rifiuti", "https://facta.example.it/rassegna", 3),
-    ]
-    archivio.scrivi(tmp_path / "data" / "notizie.json", notizie, ora)
-    dati = Costruttore(config, tmp_path / "data", tmp_path / "site").prepara(ora)
-    # resta una sola fonte che conta (IrpiMedia): niente "più fonti", ma una segnalazione
-    assert dati["fdr_piu_fonti"] == []
-    assert [s.fonti for s in dati["fdr_singole"]] == [["irpimedia"]]
-
-
 def test_raggruppa_storie_unisce_i_filoni():
     from giornalize.raggruppa import Gruppo, raggruppa_storie
 
@@ -169,11 +128,11 @@ class _Link(HTMLParser):
 
 def test_pagine_e_link(sito, notizie):
     cartella, dati, riassunto = sito
-    for pagina in ("index.html", "tutte.html", "fuori-dai-radar.html", "poco-coperte.html", "fonti.html",
-                   "come-funziona.html", "perche.html", "404.html"):
+    for pagina in ("index.html", "oggi.html", "tutte.html", "fuori-dai-radar.html", "poco-coperte.html",
+                   "settimane.html", "fonti.html", "come-funziona.html", "perche.html", "404.html"):
         assert (cartella / pagina).exists(), pagina
     link_validi = {n["link"] for n in notizie}
-    html = (cartella / "index.html").read_text(encoding="utf-8")
+    html = (cartella / "oggi.html").read_text(encoding="utf-8")
     lettore = _Link()
     lettore.feed(html)
     assert lettore.link, "nessun titolo nella pagina"
@@ -188,8 +147,14 @@ def test_pagine_e_link(sito, notizie):
     # lo sport è escluso da tutte le pagine
     for pagina in cartella.glob("*.html"):
         assert "Napoli vince il derby" not in pagina.read_text(encoding="utf-8"), pagina.name
-    # il vecchio indirizzo porta alla nuova pagina
-    assert 'url=fuori-dai-radar.html' in (cartella / "poco-coperte.html").read_text(encoding="utf-8")
+    # la home è Fuori dai radar, con le tre sezioni e il link alle storie di oggi
+    home = (cartella / "index.html").read_text(encoding="utf-8")
+    for sezione in ("Inchieste e approfondimenti", "Dai territori", "Falsi in circolazione"):
+        assert sezione in home
+    assert 'href="oggi.html"' in home
+    # i vecchi indirizzi portano alla home
+    for vecchio in ("poco-coperte.html", "fuori-dai-radar.html"):
+        assert 'url=index.html' in (cartella / vecchio).read_text(encoding="utf-8")
     # le notizie di una sola fonte sono nella pagina "Tutte"
     tutte = (cartella / "tutte.html").read_text(encoding="utf-8")
     for n in dati["singole"]:
@@ -208,7 +173,7 @@ def test_notizie_di_fonti_tolte_non_compaiono(config, sito, tmp_path, ora):
     cartella, _, _ = sito
     config.fonti_per_id["fanpage"].attiva = False
     Costruttore(config, tmp_path / "data", cartella).costruisci(ora)
-    for pagina in ("index.html", "tutte.html", "fuori-dai-radar.html"):
+    for pagina in ("index.html", "oggi.html", "tutte.html"):
         assert "data-fonte=\"fanpage\"" not in (cartella / pagina).read_text(encoding="utf-8")
 
 

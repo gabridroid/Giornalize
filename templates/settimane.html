@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titolo %}{{ sito.titolo }} · Archivio delle settimane{% endblock %}
+
+{% block contenuto %}
+<div class="intro">
+  <h1>La settimana fuori dai radar</h1>
+  <p class="sommario">L'archivio di tutte le notizie entrate in «Fuori dai radar», settimana per
+    settimana. Le settimane non vengono mai cancellate.</p>
+</div>
+{% if settimane %}
+<ul class="elenco-settimane">
+  {% for nome_file, titolo, sezioni in settimane %}
+  <li><a href="{{ nome_file }}">{{ titolo }}</a>
+    <span class="conteggio">{% for sez in sezioni %}{{ sez.nome|lower }} {{ sez.voci|length }}{{ ' · ' if not loop.last }}{% endfor %}</span></li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="vuoto">L'archivio è ancora vuoto: si riempie da solo, settimana dopo settimana.</p>
+{% endif %}
+{% endblock %}

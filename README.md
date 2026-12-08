@@ -8,11 +8,13 @@ uno sotto l'altro. Così chi legge vede chi ne parla e **come** la racconta. Ogn
 sempre all'articolo originale.
 
 Le pagine del sito:
-- **Oggi** (la home): le 10 storie più raccontate delle ultime 24 ore, con la barra «chi ne
+- **Fuori dai radar** (la home): notizie raccontate da fonti indipendenti, d'inchiesta,
+  divulgatori e quotidiani locali, e assenti dai grandi giornali nei nostri controlli. Ogni
+  notizia resta 7 giorni, con una riga che dice cosa abbiamo controllato (capitolo 7); c'è
+  l'archivio delle settimane;
+- **Oggi a confronto**: le 10 storie più raccontate delle ultime 24 ore, con la barra «chi ne
   parla» per area politica, 4 titoli a confronto scelti perché diversi e i **filoni** della
-  storia (i suoi diversi aspetti, ognuno con le sue fonti e la sua barra);
-- **Fuori dai radar**: storie raccontate da fonti indipendenti e poco presenti nei feed dei
-  grandi giornali;
+  storia; in fondo, i giorni precedenti;
 - **Tutte**: tutto quello che è stato raccolto nelle ultime 48 ore, con i filtri;
 - **Temi**: argomenti scelti da te (file `temi.yaml`), seguiti giorno per giorno: chi ne ha
   scritto e chi no;
@@ -32,12 +34,13 @@ tutto si fa modificando tre file di testo direttamente dal sito di GitHub.
 4. [Aggiungere, togliere o correggere una fonte](#4-aggiungere-togliere-o-correggere-una-fonte)
 5. [Instagram: aggiungere i post](#5-instagram-aggiungere-i-post)
 6. [Temi da seguire](#6-temi-da-seguire)
-7. [Cambiare le impostazioni e le soglie](#7-cambiare-le-impostazioni-e-le-soglie)
-8. [Scrivere la pagina "Perché esiste questo sito"](#8-scrivere-la-pagina-perché-esiste-questo-sito)
-9. [Aggiornare il sito](#9-aggiornare-il-sito)
-10. [Controllare gli errori](#10-controllare-gli-errori)
-11. [Costi e limiti](#11-costi-e-limiti)
-12. [Per chi vuole provarlo sul proprio computer](#12-per-chi-vuole-provarlo-sul-proprio-computer)
+7. [Fuori dai radar: regole, termometro e controllo manuale](#7-fuori-dai-radar-regole-termometro-e-controllo-manuale)
+8. [Cambiare le impostazioni e le soglie](#8-cambiare-le-impostazioni-e-le-soglie)
+9. [Scrivere la pagina "Perché esiste questo sito"](#9-scrivere-la-pagina-perché-esiste-questo-sito)
+10. [Aggiornare il sito](#10-aggiornare-il-sito)
+11. [Controllare gli errori](#11-controllare-gli-errori)
+12. [Costi e limiti](#12-costi-e-limiti)
+13. [Per chi vuole provarlo sul proprio computer](#13-per-chi-vuole-provarlo-sul-proprio-computer)
 
 ---
 
@@ -49,8 +52,10 @@ tutto si fa modificando tre file di testo direttamente dal sito di GitHub.
  config.yaml           2. toglie i doppioni
  (le soglie)           3. toglie sport e spettacolo
                        4. raggruppa le notizie in storie
-                       5. costruisce le pagine del sito
-                       6. le pubblica su GitHub Pages
+                       5. sceglie le notizie "fuori dai radar"
+                          e le controlla con il termometro
+                       6. costruisce le pagine del sito
+                       7. le pubblica su GitHub Pages
 ```
 
 - **Feed RSS**: quasi ogni giornale pubblica un elenco aggiornato dei propri articoli, pensato
@@ -70,7 +75,8 @@ tutto si fa modificando tre file di testo direttamente dal sito di GitHub.
 | `temi.yaml` | I temi da seguire, con le parole da cercare | **Sì** |
 | `contenuti/perche-esiste.md` | Il testo della pagina "Perché esiste questo sito" | **Sì** |
 | `contenuti/post_instagram.yaml` | I post aggiunti a mano (anche con il modulo "Aggiungi un post") | **Sì**, o con il modulo |
-| `data/` | Le notizie raccolte (`notizie.json`, ultimi 3 giorni), lo storico per i temi (`storico/`, un file al giorno, ultimi 30 giorni) e il registro degli errori. Si aggiorna da solo | No |
+| `contenuti/selezione.yaml` | Il tuo controllo su "Fuori dai radar": notizie da nascondere e note "Perché conta" | **Sì**, se vuoi |
+| `data/` | Le notizie raccolte (`notizie.json`, ultimi 3 giorni), lo storico per i temi (`storico/`, un file al giorno, ultimi 30 giorni), la memoria di "Fuori dai radar" e l'archivio delle settimane (`radar/`, che non si cancella mai) e il registro degli errori. Si aggiorna da solo | No |
 | `templates/` | L'aspetto delle pagine (HTML) | Solo per cambiare testi fissi |
 | `static/` | Colori e stile (`stile.css`), filtri (`filtri.js`), orari tipo "2 ore fa" (`tempo.js`) | Raramente |
 | `giornalize/` | Il programma in Python | No |
@@ -310,7 +316,132 @@ di 30 si cancellano da soli.
 parole su Google News con il filtro "Ultima settimana", e aggiungi il nome di un giornale locale
 per vedere se ne ha scritto.
 
-## 7. Cambiare le impostazioni e le soglie
+## 7. Fuori dai radar: regole, termometro e controllo manuale
+
+"Fuori dai radar" è la pagina principale. Le regole sono in `config.yaml` (parti
+`fuori_dai_radar`, `termometro` e `sponsor`) e sono **uguali per tutte le fonti**, di qualunque
+area politica. Si possono cambiare tutte senza toccare il programma.
+
+**Come entra una notizia** (in breve):
+1. viene da una fonte "radar" (inchiesta e fact-checking, divulgatori, testate online, quotidiani
+   locali); per i quotidiani locali servono almeno 2 testate di **editori diversi** sullo stesso
+   fatto, e contano solo le sezioni di cronaca locale;
+2. nei nostri feed ne parla al massimo 1 grande;
+3. il **termometro** (una ricerca su Google News) conferma che non ne hanno parlato almeno 2
+   grandi testate;
+4. non è un'opinione, una rubrica, un riepilogo, una diretta, un contenuto sponsorizzato o un
+   genere escluso.
+
+Poi resta in pagina 7 giorni, dalla più recente alla più vecchia, con una riga di stato (per
+esempio "Ripresa da Corriere della Sera dopo 2 giorni") e finisce per sempre nell'archivio
+della sua settimana (`data/radar/AAAA-Wnn.json` e la pagina "La settimana fuori dai radar").
+
+### 7.1 Spostare una fonte tra "grandi" e "radar"
+
+In `config.yaml`, parte `fuori_dai_radar`:
+- `fonti_grandi`: l'elenco degli **id** delle fonti che contano come grandi anche se la loro
+  categoria è un'altra (oggi: Il Post, Open, Fanpage, QuiFinanza, Teleborsa). Per spostare una
+  fonte tra i grandi aggiungi il suo id; per rimetterla tra i radar toglilo;
+- `categorie_grandi` e `categorie_radar`: le categorie intere che contano come grandi o come radar.
+
+Ricordati di aggiornare anche l'elenco dei domini del termometro (`termometro.domini_grandi`),
+che serve a riconoscere i grandi su Google News.
+
+**Le due varianti.** In `fuori_dai_radar.da_soli` si sceglie chi può far entrare una notizia da
+solo, con un solo articolo:
+- variante A: tutte le fonti radar non locali (`categorie: [Testate online e settimanali,
+  Inchiesta e fact-checking, Divulgatori social]`, `canali: []`);
+- variante B, più prudente: solo inchiesta e fact-checking e i post Instagram
+  (`categorie: [Inchiesta e fact-checking]`, `canali: [instagram]`); per le altre fonti radar
+  servono almeno `min_fonti_radar` fonti diverse.
+
+Il rapporto (capitolo 7.7) mostra quante notizie dà ciascuna.
+
+### 7.2 Modificare i generi esclusi
+
+In `fuori_dai_radar.generi_esclusi` c'è una lista breve (sport, spettacolo e gossip,
+videogiochi, motori, oroscopo, ricette e lifestyle, offerte commerciali). Ogni genere ha:
+- `titoli`: espressioni da cercare nel titolo (maiuscole e minuscole non contano; `\\b` vuol
+  dire "inizio o fine di una parola");
+- `indirizzi`: pezzi di indirizzo, come `"/sport/"`.
+
+Per togliere un genere cancella il suo blocco; per svuotare la lista scrivi
+`generi_esclusi: []`. Tutto il resto lo decide il termometro.
+
+### 7.3 Le sezioni dei quotidiani locali e gli editori
+
+In `sources.yaml`, per ogni quotidiano locale:
+- `editore`: chi lo pubblica (servono almeno 2 editori diversi sullo stesso fatto; le tre
+  edizioni locali di Repubblica sono una sola fonte, quindi un solo editore);
+- `sezioni`: i pezzi di indirizzo delle sezioni di cronaca locale. Contano solo gli articoli di
+  queste sezioni. Esempio, La Gazzetta del Mezzogiorno:
+
+```yaml
+    sezioni:
+      - "/news/bari/"
+      - "/news/taranto/"
+```
+
+Le sezioni di Il Mattino, Giornale di Sicilia, LaC News24 e Repubblica locali sono una
+**proposta** (segnata così nel file): controllale nel rapporto e correggile se serve.
+
+### 7.4 Le formule degli sponsor e le rubriche di Instagram
+
+- In `config.yaml`, parte `sponsor`: `indirizzi` (es. `"/dossier-adv/"`), `titoli` (es.
+  `"^comunicato stampa"`) e `didascalie` (formule nelle didascalie di Instagram, es.
+  `"\\bin collaborazione con\\b"`, `"#adv\\b"`). La parola "partner" da sola non c'è apposta:
+  comparirebbe anche in "il partner della vittima".
+- In `sources.yaml`, per ogni account Instagram, `escludi_didascalie`: le rubriche fisse di
+  quell'account (es. per Factanza `"le notizie (di oggi|del giorno)"`, per Scomodo
+  `"senza parole"`).
+
+### 7.5 Il termometro
+
+Parte `termometro` di `config.yaml`:
+- `attivo: false` lo spegne (la pagina usa solo i nostri feed, e lo scrive sotto ogni notizia);
+- `servizio`: `google_news` (consigliato: nella prova su GitHub ha risposto sempre) o `gdelt`;
+- `parole` e `parole_riserva`: quante parole del titolo cercare (5, poi 4 se si trova poco);
+- `min_grandi`: quante grandi testate diverse bastano per dire che una notizia è "coperta" (2);
+- `domini_grandi`: le grandi testate e i loro indirizzi;
+- `max_controlli_per_giro`, `ricontrolla_dopo_ore`, `mostra_senza_controllo_dopo_ore`: il ritmo.
+
+Ogni notizia si controlla quando entra e poi una volta al giorno (per scoprire se i grandi l'hanno
+ripresa). Se il termometro non risponde, la notizia aspetta; dopo 24 ore compare comunque, con la
+riga "Controllo esterno non riuscito". Se non risponde da più di un giorno lo vedi nella pagina
+**Fonti** e nel registro degli errori.
+
+Per provarlo: scheda **Actions** → **Prova il termometro** → **Run workflow**. Cerca una ventina di
+notizie note (file `tests/casi_termometro.yaml`) e dice quale servizio risponde e se riconosce
+le storie coperte.
+
+### 7.6 Il tuo controllo manuale: `contenuti/selezione.yaml`
+
+Non è obbligatorio: la pagina funziona anche con il file vuoto. Puoi:
+
+```yaml
+nascondi:
+  - https://www.esempio.it/articolo-da-nascondere/      # il link della notizia
+
+note:
+  - link: https://irpimedia.irpi.eu/un-articolo/
+    nota: Una riga su perché questa notizia conta.
+
+firma: Il tuo nome    # compare accanto alle note; vuoto = nessuna firma
+```
+
+Il link può essere quello della notizia principale o di una delle fonti in "Anche su".
+
+### 7.7 Il rapporto
+
+Scheda **Actions** → **Rapporto Fuori dai radar** → **Run workflow** (dura un paio d'ore,
+perché fa una ricerca del termometro per ogni notizia). Ricostruisce la pagina giorno per
+giorno sugli ultimi 30 giorni dello storico e scrive `data/rapporto_radar.md`: le notizie di
+ogni settimana divise per sezione, le medie al giorno, quante notizie ha scartato ciascun
+filtro, dove finiscono i post Instagram prima e dopo, e il controllo delle notizie che devono o
+non devono comparire. Dal computer: `python -m giornalize rapporto-radar` (senza termometro) o
+`python -m giornalize rapporto-radar --termometro`.
+
+## 8. Cambiare le impostazioni e le soglie
 
 Apri `config.yaml` e modifica i numeri come per `sources.yaml`. I più utili:
 
@@ -325,16 +456,12 @@ Apri `config.yaml` e modifica i numeri come per `sources.yaml`. I più utili:
 | `temi.giorni` | Quanti giorni indietro guarda la pagina "Temi" | 30 |
 | `temi.giorni_tabella` | Quanti giorni mostra la tabella "fonte per fonte, giorno per giorno" | 14 |
 | `raccolta.giorni_storico` | Per quanti giorni si conserva lo storico usato dai temi | 30 |
-| `tutte.finestra_ore` | Quante ore indietro guardano "Tutte" e "Fuori dai radar" | 48 |
+| `tutte.finestra_ore` | Quante ore indietro guarda "Tutte" | 48 |
 | `tutte.max_notizie_singole_per_fonte` | In "Tutte", quante notizie di una sola fonte mostrare per ogni fonte | 8 |
 | `raggruppamento.soglia_somiglianza` | Quanto devono assomigliarsi due notizie per stare nello stesso gruppo (da 0 a 1) | 0.30 |
 | `raggruppamento.soglia_storie` | Quanto devono assomigliarsi due gruppi per diventare una sola storia | 0.18 |
 | `raggruppamento.soglia_aggancio` | Quanto deve assomigliare una notizia di una sola fonte a una storia per entrarci | 0.25 |
-| `fuori_dai_radar.min_fonti_alternative` | Minimo di fonti indipendenti (testate online, inchiesta, divulgatori) | 2 |
-| `fuori_dai_radar.max_fonti_grandi` | Massimo di agenzie e quotidiani nazionali | 1 |
-| `fuori_dai_radar.segnalazioni_singole_da` | Da quali categorie si accettano le segnalazioni di una sola fonte | Inchiesta e fact-checking |
-| `fuori_dai_radar.somiglianza_con_argomenti_coperti` | Scarta i "pezzi" di storie già coperte dai grandi giornali (0 = controllo spento) | 0.20 |
-| `fuori_dai_radar.escludi_indirizzi` / `escludi_titoli` | Cosa non conta per "Fuori dai radar" (opinioni, rubriche, rassegne, dirette...) | vedi file |
+| `fuori_dai_radar.*` e `termometro.*` | Le regole di "Fuori dai radar" e del termometro | vedi il capitolo 7 |
 | `estratto.max_caratteri` | Lunghezza massima dell'estratto | 200 |
 | `aree` | I nomi e i colori delle aree politiche | sinistra … destra, non collocabile |
 
@@ -357,7 +484,7 @@ escludere qualcosa di una sola fonte, usa invece `escludi` in `sources.yaml`.
 Cambia di 0.02 alla volta. I valori iniziali sono stati scelti provando su circa 3.000 notizie
 vere: con 0.16 si univano vicende diverse, con 0.20 la stessa storia finiva divisa in due.
 
-## 8. Scrivere la pagina "Perché esiste questo sito"
+## 9. Scrivere la pagina "Perché esiste questo sito"
 
 Il testo è nel file `contenuti/perche-esiste.md`. Si modifica come gli altri file (matita →
 Commit changes). In cima al file c'è una breve spiegazione del formato.
@@ -370,7 +497,7 @@ Commit changes). In cima al file c'è una breve spiegazione del formato.
 - La parola "censura" va usata **solo** in questa pagina: il resto del sito non la usa mai e
   una prova automatica lo controlla.
 
-## 9. Aggiornare il sito
+## 10. Aggiornare il sito
 
 - **In automatico**: ogni 3 ore, senza fare niente.
 - **Subito**: scheda **Actions** → **Aggiorna Giornalize** → **Run workflow**.
@@ -386,7 +513,7 @@ gli aggiornamenti programmati se per 60 giorni nessuno modifica il progetto. Le 
 dal programma dovrebbero bastare a evitarlo. Se però ricevi un'email che lo segnala, vai in
 **Actions** → **Aggiorna Giornalize** e clicca **Enable workflow**.
 
-## 10. Controllare gli errori
+## 11. Controllare gli errori
 
 Ci sono tre posti dove guardare:
 
@@ -402,16 +529,21 @@ Ci sono tre posti dove guardare:
 Una fonte irraggiungibile **non** fa diventare rosso l'aggiornamento: è normale che ogni tanto
 un sito non risponda. Il programma la salta e riprova al giro successivo.
 
-## 11. Costi e limiti
+## 12. Costi e limiti
 
 - **Costi**: zero. GitHub, GitHub Actions e GitHub Pages sono gratuiti per i progetti pubblici,
   e questo sito usa una piccola parte dei limiti gratuiti. L'unico costo possibile è un dominio
   personalizzato (facoltativo).
 - **Intelligenza artificiale**: non è usata. Il raggruppamento confronta le parole dei titoli.
   Si potrà valutare in futuro: ha un costo e va segnalata sul sito.
-- **Feed incompleti**: alcuni giornali mettono nel feed solo una parte dei loro articoli. Quindi
-  una notizia può finire in "Fuori dai radar" anche se un giornale ne ha parlato. Il sito lo
-  spiega e offre il link «Verifica tu», che la cerca sui siti dei grandi giornali.
+- **Feed incompleti**: alcuni giornali mettono nel feed solo una parte dei loro articoli. Per
+  questo "Fuori dai radar" usa anche il termometro, e offre il link «Verifica tu», che cerca la
+  notizia sui siti dei grandi giornali.
+- **Termometro**: usa la ricerca di Google News in formato RSS, gratuita ma non ufficiale: Google
+  potrebbe cambiarla o limitarla. Il programma fa una ricerca alla volta, con una pausa di 4
+  secondi, e salva i risultati. Se smette di funzionare, le notizie compaiono comunque dopo 24 ore
+  con la riga "Controllo esterno non riuscito", e la pagina Fonti lo segnala. Il termometro trova
+  solo ciò che Google News indicizza: è un controllo in più, non una prova.
 - **Instagram**: le pagine con `instagram_api: true` sono lette con l'API ufficiale (capitolo 5);
   si possono sempre aggiungere post a mano.
 - **Siti che bloccano i programmi automatici**: Fanpage e Scomodo rifiutano l'accesso ai server
@@ -423,12 +555,12 @@ un sito non risponda. Il programma la salta e riprova al giro successivo.
 - **Edizioni locali di Repubblica**: non hanno un feed RSS; si leggono le loro "news sitemap".
   Gli articoli dell'edizione nazionale sono esclusi, perché sono già nella fonte "la Repubblica".
 - **Sport e spettacolo**: i filtri si basano su indirizzi, titoli e sezioni dei feed, quindi ogni
-  tanto qualche articolo passa lo stesso. Si corregge aggiungendo una voce ai filtri (capitolo 7).
+  tanto qualche articolo passa lo stesso. Si corregge aggiungendo una voce ai filtri (capitolo 8).
 - **Corriere della Sera**: a ottobre 2026 i vecchi feed del Corriere si erano fermati; ora usa
   quelli nuovi (`feed-hp` e `dynamic-feed`). Se tornasse a 0 notizie, lancia **Prova le fonti**:
   il rapporto mostra gli indirizzi trovati sul sito.
 
-## 12. Per chi vuole provarlo sul proprio computer
+## 13. Per chi vuole provarlo sul proprio computer
 
 Serve Python 3.12 o più recente. Dal terminale, nella cartella del progetto:
 

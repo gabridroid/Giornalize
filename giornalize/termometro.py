@@ -271,9 +271,18 @@ class Termometro:
             return Esito(servizio="", domanda="", riuscito=False, errore="titolo senza parole utili",
                          controllato=adesso)
         errori = []
+        riserva = int(self.imp.get("parole_riserva") or 0)
+        domanda_corta = " ".join(parole_chiave(titolo, riserva)) if riserva else ""
         for s in ([servizio] if servizio else self.servizi):
             try:
                 quanti, uscite = self.cerca(s, domanda, dal, al)
+                # Trovate poche grandi testate? Si riprova con meno parole:
+                # i grandi titolano spesso con parole diverse.
+                if (domanda_corta and domanda_corta != domanda
+                        and len(una_per_testata(uscite)) < int(self.imp.get("min_grandi", 2))):
+                    altri, altre = self.cerca(s, domanda_corta, dal, al)
+                    quanti, uscite = quanti + altri, uscite + altre
+                    domanda = f"{domanda} | {domanda_corta}"
             except ErroreTermometro as e:
                 errori.append(str(e))
                 log.info("Termometro: %s", e)

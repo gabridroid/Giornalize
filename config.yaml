@@ -152,30 +152,80 @@ filtri:
     - oroscopo
 
 fuori_dai_radar:
-  # Sezione "Fuori dai radar": storie raccontate da fonti indipendenti e
-  # poco presenti nei feed di agenzie e quotidiani nazionali.
-  # Categorie che contano come "grandi giornali":
+  # "Fuori dai radar" è la pagina principale: notizie raccontate da fonti
+  # indipendenti, d'inchiesta, divulgatori o quotidiani locali, e assenti
+  # dai grandi giornali. Regole uguali per tutte le fonti, di qualunque area.
+
+  # Ogni notizia resta in pagina per questi giorni dalla prima volta che compare.
+  giorni_in_pagina: 7
+  # Le notizie si cercano tra quelle raccolte in queste ultime ore.
+  finestra_ore: 72
+
+  # --- Chi conta come "grande" ---------------------------------------------
+  # Tutte le fonti di queste categorie...
   categorie_grandi:
     - Agenzie e all-news
     - Quotidiani nazionali
-  # Categorie che contano come fonti indipendenti, di inchiesta o social:
-  categorie_alternative:
+  # ...più queste singole fonti (id di sources.yaml): testate generaliste
+  # che coprono tutto. Per spostare una fonte tra i grandi o tra i "radar",
+  # basta aggiungere o togliere il suo id da questo elenco.
+  fonti_grandi:
+    - ilpost
+    - open
+    - fanpage       # sia il sito sia Instagram
+    - quifinanza
+    - teleborsa
+
+  # --- Chi dà il segnale ("radar") ------------------------------------------
+  # Le fonti di queste categorie, tolte quelle elencate qui sopra tra i grandi.
+  categorie_radar:
     - Testate online e settimanali
     - Inchiesta e fact-checking
     - Divulgatori social
-  # Una storia compare se ne parlano ALMENO questo numero di fonti
-  # alternative...
-  min_fonti_alternative: 2
-  # ...e AL MASSIMO questo numero di grandi giornali.
+    - Quotidiani locali
+  # Fra queste, le categorie "locali": per loro valgono le regole più sotto.
+  categorie_locali:
+    - Quotidiani locali
+
+  # --- Quando una notizia entra ---------------------------------------------
+  # Chi può far entrare una notizia da solo, con un solo articolo o post.
+  # Le altre fonti radar (non locali) ne servono almeno min_fonti_radar.
+  #   Variante A (attiva): tutte le fonti radar non locali.
+  #   Variante B (prudente): solo inchiesta e fact-checking e i post
+  #   Instagram: categorie: [Inchiesta e fact-checking], canali: [instagram]
+  da_soli:
+    categorie:
+      - Testate online e settimanali
+      - Inchiesta e fact-checking
+      - Divulgatori social
+    canali: []
+  min_fonti_radar: 2
+  # Quotidiani locali: servono almeno questi editori diversi sullo stesso
+  # fatto (l'editore si scrive in sources.yaml, campo "editore").
+  min_editori_locali: 2
+  # Nei feed che leggiamo ne possono parlare AL MASSIMO questi grandi.
   max_fonti_grandi: 1
-  # Una storia viene scartata se somiglia almeno così tanto (da 0 a 1) a una
-  # storia che i grandi giornali hanno coperto. 0 = controllo spento.
+  # Una notizia viene scartata se somiglia almeno così tanto (da 0 a 1) a una
+  # storia che i grandi hanno raccontato. 0 = controllo spento.
   somiglianza_con_argomenti_coperti: 0.20
-  # Segnalazioni di una sola fonte: ammesse solo da queste categorie
-  # (mostrate a parte, in un elenco chiuso).
-  segnalazioni_singole_da:
-    - Inchiesta e fact-checking
-  # Non contano per questa sezione: opinioni, rubriche, riepiloghi, dirette...
+
+  # --- Le tre sezioni della pagina ------------------------------------------
+  # "Falsi in circolazione": queste fonti e gli articoli di debunking.
+  falsi:
+    fonti:
+      - facta
+    titoli:
+      - "\\bè falso\\b"
+      - "^non è vero che\\b"
+      - "\\bnon è vero che\\b"
+      - "^no,? quest[oaie]\\b"
+      - "\\bbufala\\b"
+      - "\\bfake news\\b"
+  # "Dai territori": i quotidiani locali (categorie_locali). Tutto il resto
+  # va in "Inchieste e approfondimenti".
+
+  # --- Cosa non conta mai -----------------------------------------------------
+  # Opinioni, rubriche, riepiloghi, dirette...
   escludi_indirizzi:
     - "/opinioni/"
     - "/opinione/"
@@ -190,16 +240,46 @@ fuori_dai_radar:
     - "/lettere/"
     - "/podcast/"
     - "/newsletter/"
+    - "/punti-di-vista/"
+    - "/analisi-e-commenti/"
+    - "/caro-porro"
+    - "/zuppa-di-porro/"
     - "youtube.com/"
   escludi_titoli:
     - "rassegna stampa"
     - "prime pagine"
-    - "le notizie (di oggi|del giorno|della settimana)"
+    - "\\ble notizie\\b.*\\b(di oggi|del giorno|della settimana)\\b"
     - "^\\d{1,2}/\\d{1,2}\\b"
     - "\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b"
     - "\\blive\\b"
     - "\\bdiretta\\b"
     - "\\bpodcast\\b"
+  # Generi esclusi: una lista breve, che si può modificare o svuotare. Per
+  # ogni genere, parole nel titolo (espressioni regolari, maiuscole e
+  # minuscole non contano) e pezzi di indirizzo. Tutto il resto lo decide il
+  # termometro: l'algoritmo non decide cosa è importante.
+  generi_esclusi:
+    - nome: sport
+      titoli: ["\\b(serie [abc]|champions( league)?|europa league|conference league|calciomercato|scudetto|motogp|moto ?gp|superbike|formula ?1|\\bf1\\b|gran premio|atp finals|wimbledon|roland garros|nba|giro d'italia|tour de france|coppa del mondo|mondiali di calcio|olimpiadi|paralimpiadi)\\b"]
+      indirizzi: ["/sport/", "/calcio/", "/tennis/", "/basket/", "/volley/", "/ciclismo/", "/motogp/", "/formula-1/", "/bari-calcio/", "/calcio-lecce/"]
+    - nome: spettacolo e gossip
+      titoli: ["\\b(james bond|sanremo|x factor|grande fratello|ballando con le stelle|uomini e donne|amici di maria|isola dei famosi|netflix|disney plus|prime video|serie tv|red carpet|gossip|box office)\\b"]
+      indirizzi: ["/spettacolo/", "/spettacoli/", "/cinema/", "/musica/", "/serie-tv/", "/tv/", "/televisione/", "/gossip/", "/people/", "/-gazzettamusic/", "/gazzetta-weekend/", "/weekend/"]
+    - nome: videogiochi
+      titoli: ["\\b(videogioc\\w*|video ?game\\w*|gta( ?vi| ?6| ?v)?|playstation|xbox|nintendo|fortnite|twitch|esport)\\b"]
+      indirizzi: ["/videogiochi/", "/games/", "/gaming/"]
+    - nome: motori e prove auto
+      titoli: ["\\b(prova su strada|test drive|salone dell'auto|motor show)\\b"]
+      indirizzi: ["/motori/", "/auto-moto-motori/", "/prove-auto/", "lespresso.it/c/mobilita/"]
+    - nome: oroscopo
+      titoli: ["\\b(oroscopo|segni zodiacali|zodiaco)\\b"]
+      indirizzi: ["/oroscopo/"]
+    - nome: ricette e lifestyle
+      titoli: ["\\b(ricetta|ricette|pantone|colore dell'anno|skincare|outfit|make ?up|beauty)\\b"]
+      indirizzi: ["/cucina/", "/ricette/", "/cook/", "/lifestyle/", "/moda/", "/fashion/", "/bellezza/", "/sapori_della_campania/"]
+    - nome: offerte commerciali
+      titoli: ["\\b(black friday|cyber monday|prime day|codice sconto|coupon|in offerta|offerte (amazon|del giorno)|% di sconto)\\b"]
+      indirizzi: ["/offerte/", "/shopping/", "/coupon/", "/deals/"]
 
 termometro:
   # Il "termometro" di Fuori dai radar: un controllo esterno che cerca la
@@ -207,12 +287,19 @@ termometro:
   # quante grandi testate italiane ne hanno parlato.
   # false = controllo spento (la pagina usa solo i nostri feed).
   attivo: true
-  # Il servizio da usare: google_news oppure gdelt. Il secondo (riserva) si
-  # usa solo quando il primo non risponde.
+  # Il servizio da usare: google_news oppure gdelt. La riserva si usa solo
+  # quando il primo non risponde. Nella prova su GitHub (8 dicembre) Google
+  # News ha risposto 30 volte su 30 e ha riconosciuto le storie coperte;
+  # GDELT ha risposto 10 volte su 30 e non ha trovato quasi nulla: per
+  # questo la riserva è spenta ("").
   servizio: google_news
-  riserva: gdelt
-  # Quante parole del titolo cercare (prima i nomi propri).
-  parole: 6
+  riserva: ""
+  # Quante parole del titolo cercare (prima i nomi propri, poi i numeri e
+  # le parole più lunghe). Se così si trovano meno di min_grandi testate, si
+  # riprova con parole_riserva parole: nella prova, 4 parole hanno trovato
+  # le storie coperte meglio di 6.
+  parole: 5
+  parole_riserva: 4
   # In quali giorni cercare: dal giorno prima della notizia fino a
   # questo numero di giorni dopo.
   giorni: 7
@@ -262,6 +349,42 @@ termometro:
     - {nome: Open, domini: [open.online]}
     - {nome: Fanpage, domini: [fanpage.it]}
     - {nome: QuiFinanza, domini: [quifinanza.it]}
+
+sponsor:
+  # Contenuti sponsorizzati: non entrano mai in "Fuori dai radar".
+  # Pezzi di indirizzo (per tutte le fonti).
+  indirizzi:
+    - "/dossier-adv/"
+    - "/native/"
+    - "/news/adv/"
+    - "/adv/"
+    - "/press-release/"
+    - "/messaggio-promozionale/"
+    - "/comunicati-stampa/"
+    - "/publiredazionale"
+    - "/branded-content/"
+    - "/sponsored/"
+  # Parole nel titolo (per tutte le fonti).
+  titoli:
+    - "^comunicato stampa\\b"
+    - "\\bcontenuto sponsorizzato\\b"
+    - "\\bpubliredazionale\\b"
+    - "#adv\\b"
+  # Formule nelle didascalie di Instagram (per tutti gli account; le
+  # rubriche fisse di ogni account stanno in sources.yaml, campo
+  # "escludi_didascalie"). Attenzione: la parola "partner" da sola non
+  # basta ("il partner della vittima"), per questo si cercano le formule.
+  didascalie:
+    - "\\bin collaborazione con\\b"
+    - "\\binsieme a @"
+    - "#adv\\b"
+    - "#ad\\b"
+    - "#sponsor\\w*"
+    - "\\bsponsorizzat\\w*"
+    - "#partner\\b"
+    - "\\b(paid )?partnership\\b"
+    - "\\bbrand partner\\b"
+    - "\\badvertising\\b"
 
 # Le aree politiche, su un solo asse da sinistra a destra, più "non
 # collocabile" per le fonti che non si possono mettere su quell'asse.

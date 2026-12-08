@@ -153,7 +153,10 @@ def aggiorna_storico(cartella: Path, notizie: list[dict], ora: datetime, giorni:
     for n in notizie:
         g = giorno(n)
         if g >= primo_giorno:
-            per_giorno.setdefault(g, []).append({k: n.get(k, "") for k in CAMPI_STORICO})
+            voce = {k: n.get(k, "") for k in CAMPI_STORICO}
+            if n.get("scarto"):  # post Instagram sponsorizzati o rubriche fisse
+                voce["scarto"] = n["scarto"]
+            per_giorno.setdefault(g, []).append(voce)
 
     scritti = 0
     for g, nuove in per_giorno.items():
