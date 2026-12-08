@@ -63,7 +63,7 @@ tutto si fa modificando tre file di testo direttamente dal sito di GitHub.
 - Se un sito non ha un feed, si può usare la sua **news sitemap**: l'elenco degli articoli che
   i giornali preparano per Google News.
 - Dal feed prendiamo solo **titolo, un estratto di massimo 200 caratteri, data e link**. Niente
-  testo completo, niente immagini.
+  testo completo, niente foto di articoli o post (solo i loghi delle fonti, vedi sotto).
 - Se una fonte non risponde, il programma va avanti con le altre e annota l'errore.
 
 ## 2. I file del progetto
@@ -590,3 +590,10 @@ python -m giornalize prova-fonti ansa ilpost   # prova solo alcune fonti
 python -m pytest -q                    # esegue le prove automatiche
 python -m http.server -d site 8000     # poi apri http://localhost:8000 nel browser
 ```
+
+## Loghi delle fonti
+
+I loghi si scaricano da soli durante gli aggiornamenti e finiscono in `data/loghi/`: prima
+dall'icona del sito, poi dalla foto del profilo Instagram (con l'API ufficiale). Se un logo manca
+o è brutto, carica un'immagine quadrata in `contenuti/loghi/` chiamandola con l'id della fonte che
+trovi in `sources.yaml` (per esempio `contenuti/loghi/claim.png`): avrà la precedenza.

@@ -706,10 +706,10 @@ main.contenitore { padding-top: 0; }
 .intro .sommario, .intro .nota { color: #2f4a63; }
 .testo > h1:first-child { padding: 30px 0 26px; margin-bottom: 22px; }
 h1 { font-size: 2.2rem; font-weight: 600; letter-spacing: -.015em; line-height: 1.1; margin-bottom: 8px; }
-h2, .storia-titolo, .voce-titolo { letter-spacing: -.005em; text-wrap: balance; }
+h2, .storia-titolo, .voce-titolo { letter-spacing: -.005em; text-wrap: pretty; }
 .sommario { font-size: 1rem; }
 .nota { border-left-color: var(--azzurro-medio); }
-.intro .nota { background: #fff; border: 0; border-radius: 10px; padding: 12px 14px; max-width: 70ch; }
+.intro .nota { margin-top: 16px; background: #fff; border: 0; border-radius: 10px; padding: 12px 14px; max-width: 70ch; }
 .occhiello { text-transform: none; letter-spacing: 0; font-size: .88rem; }
 .filoni-titolo { text-transform: none; letter-spacing: 0; font-size: .88rem; }
 
@@ -833,6 +833,10 @@ h2, .storia-titolo, .voce-titolo { letter-spacing: -.005em; text-wrap: balance; 
   .menu .lungo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .menu .solo-largo { display: none; }
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+  .indice-radar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: -16px; padding-right: 16px; }
+  .indice-radar a { flex: none; }
+  .intro { padding: 20px 0 18px; margin-bottom: 14px; }
+  .sezione-radar { margin-top: 20px; }
   .piede a { display: inline-block; padding: 6px 0; }
 }
 
