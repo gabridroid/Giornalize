@@ -313,7 +313,7 @@ termometro:
   timeout_secondi: 20
   # Al massimo quante ricerche per ogni aggiornamento (le altre aspettano il
   # giro successivo).
-  max_controlli_per_giro: 80
+  max_controlli_per_giro: 60
   # Ogni notizia in pagina si ricontrolla una volta ogni tante ore.
   ricontrolla_dopo_ore: 24
   # Se il controllo non riesce per così tante ore, la notizia compare

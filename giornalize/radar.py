@@ -31,7 +31,7 @@ from zoneinfo import ZoneInfo
 
 from .config import Configurazione
 from .instagram import scarto_didascalia
-from .raggruppa import Gruppo, somiglianza_gruppi
+from .raggruppa import Gruppo, coseno, somiglianza_gruppi
 from .termometro import Esito, Termometro
 from .testo import chiave_link
 
@@ -214,6 +214,28 @@ def valuta(storie: list[Gruppo], regole: Regole) -> Valutazione:
     return esito
 
 
+def soglia_ripresa(config: Configurazione) -> float:
+    return float(config["raggruppamento"].get("soglia_somiglianza", 0.30))
+
+
+def indice_storie(storie: list[Gruppo]) -> dict[str, Gruppo]:
+    return {n["id"]: s for s in storie for n in s.notizie}
+
+
+def riprese_nei_feed(membri, indice: dict[str, Gruppo], regole: Regole, soglia: float):
+    """(storia, articolo di un grande) molto simili a una delle notizie `membri`."""
+    per_storia: dict[int, tuple[Gruppo, list[str]]] = {}
+    for m in membri:
+        s = indice.get(m)
+        if s is not None:
+            per_storia.setdefault(id(s), (s, []))[1].append(m)
+    for s, presenti in per_storia.values():
+        for g in s.notizie:
+            if regole.grande(g) and any(
+                    coseno(s.vettori.get(g["id"], {}), s.vettori.get(m, {})) >= soglia for m in presenti):
+                yield s, g
+
+
 # -- la memoria ------------------------------------------------------------------
 
 def _piccola(n: dict) -> dict:
@@ -283,18 +305,15 @@ class StatoRadar:
                 if uscita["link"] not in {u["link"] for u in voce["grandi_nei_feed"]}:
                     voce["grandi_nei_feed"].append(uscita)
 
-        # Riprese dai nostri feed: se una storia con una notizia in pagina
-        # viene poi raccontata dai grandi, lo si scrive nella riga di stato.
+        # Riprese dai nostri feed: se un grande pubblica un articolo molto
+        # simile a una notizia in pagina, lo si scrive nella riga di stato.
+        # Non basta stare nella stessa storia (i gruppi cambiano da un giro
+        # all'altro): serve la somiglianza diretta tra i due articoli.
         regole = Regole(config)
-        indice = {n["id"]: s for s in storie for n in s.notizie}
+        indice = indice_storie(storie)
         for voce in self.in_pagina():
-            for membro in voce["membri"]:
-                s = indice.get(membro)
-                if not s:
-                    continue
-                for g in s.notizie:
-                    if regole.grande(g):
-                        self._aggiungi_ripresa(voce, _uscita_da_feed(g, config))
+            for s, g in riprese_nei_feed(voce["membri"], indice, regole, soglia_ripresa(config)):
+                self._aggiungi_ripresa(voce, _uscita_da_feed(g, config))
 
         # Il termometro.
         attivo = bool(imp.get("attivo")) and termometro is not None

@@ -203,20 +203,17 @@ def _passo(sim: Simulazione, valutazione: radar.Valutazione, storie, regole: Reg
         sim.voci.append(Voce(principale=c.principale, altre=list(c.altre), sezione=c.sezione, entrata=momento,
                              membri=set(c.membri), controllo=controllo, grandi_prima=prima,
                              riprese=[u for u in dopo if da_iso(u["data"]) <= momento + durata]))
-    # Riprese dai nostri feed, finché la notizia è in pagina.
-    indice = {n["id"]: s for s in storie for n in s.notizie}
+    # Riprese dai nostri feed, finché la notizia è in pagina: solo articoli
+    # dei grandi molto simili alla notizia (come nel sito).
+    soglia = radar.soglia_ripresa(regole.config)
+    indice = radar.indice_storie(storie)
     for v in sim.voci:
         if momento - v.entrata > durata:
             continue
-        for membro in list(v.membri):
-            s = indice.get(membro)
-            if not s:
-                continue
-            for g in s.notizie:
-                if regole.grande(g) and da_iso(g["pubblicato"]) > v.entrata and \
-                        g["fonte"] not in {r.get("fonte") for r in v.riprese}:
-                    v.riprese.append({"testata": regole.fonte(g).nome, "fonte": g["fonte"], "titolo": g["titolo"],
-                                      "link": g["link"], "data": g["pubblicato"]})
+        for _, g in radar.riprese_nei_feed(v.membri, indice, regole, soglia):
+            if da_iso(g["pubblicato"]) > v.entrata and regole.fonte(g).nome not in {r["testata"] for r in v.riprese}:
+                v.riprese.append({"testata": regole.fonte(g).nome, "fonte": g["fonte"], "titolo": g["titolo"],
+                                  "link": g["link"], "data": g["pubblicato"]})
 
 
 def esegui(config: Configurazione, cartella_dati: Path, con_termometro: bool, fine: datetime) -> dict:
