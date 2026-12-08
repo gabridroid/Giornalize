@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import logging
 import re
 import shutil
@@ -545,10 +546,16 @@ class Costruttore:
         for id_fonte, percorso in file_loghi.items():
             shutil.copyfile(percorso, cartella_loghi / f"{id_fonte}.png")
 
+        # Cambia quando cambiano stile o script: così il browser non mostra mai
+        # una pagina nuova con lo stile vecchio che aveva in memoria.
+        versione = hashlib.sha1(b"".join(
+            p.read_bytes() for p in sorted((RADICE / "static").iterdir()) if p.is_file())).hexdigest()[:10]
+
         fonti_attive = [f for f in cfg.fonti if f.attiva]
         notizie_per_fonte = Counter(n["fonte"] for n in dati["tutte"])
         comuni = {
             "sito": cfg["sito"],
+            "versione_stile": versione,
             "cfg": cfg.impostazioni,
             "categorie": cfg.categorie,
             "aree": cfg.aree,
