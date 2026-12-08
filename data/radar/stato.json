@@ -1,0 +1,2989 @@
+{
+ "aggiornato": "2026-12-08T10:39:23Z",
+ "termometro": {
+  "ultimo_successo": "2026-12-08T10:39:23Z",
+  "servizio": "google_news",
+  "errori_consecutivi": 0
+ },
+ "voci": {
+  "15b71fc4b42e2507": {
+   "id": "15b71fc4b42e2507",
+   "sezione": "territori",
+   "notizia": {
+    "id": "15b71fc4b42e2507",
+    "fonte": "repubblicasud",
+    "titolo": "Ippodromo di Agnano, lavoratori fantasma nascosti nei box dei cavalli: 5 aziende su 11 sospese",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/06/news/ippodromo_agnano_controlli_lavoratori_napoli-425775841/",
+    "pubblicato": "2026-12-06T06:43:27Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4af313b1dab1a7ac",
+     "fonte": "ilmattino",
+     "titolo": "Napoli, controlli dei carabinieri sui groomer all'ippodromo di Agnano: cinque aziende su undici sospese",
+     "estratto": "Cinque aziende sospese, 17 lavoratori irregolari individuati e 22 violazioni contestate. È il bilancio dei controlli effettuati dai carabinieri della compagnia di Napoli Bagnoli...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_controlli_carabinieri_groomer_ippodromo_di_agnano_cinque_aziende_su_undici_sospese-9934977.html",
+     "pubblicato": "2026-12-06T07:11:14Z",
+     "canale": "rss"
+    },
+    {
+     "id": "21f43a024fe91431",
+     "fonte": "quotidianodelsud",
+     "titolo": "Agnano, controlli all’ippodromo, 17 lavoratori in nero e 5 aziende sospese",
+     "estratto": "Il Quotidiano del Sud Agnano, controlli all’ippodromo, 17 lavoratori in nero e 5 aziende sospese Blitz dei carabinieri all’ippodromo di Agnano, 237 identificati, 11 aziende ispezionate, 5 sospese…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/locale/2026/12/06/agnano-controlli-allippodromo-17-lavoratori-in-nero-e-5-aziende-sospese",
+     "pubblicato": "2026-12-06T10:53:10Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "15b71fc4b42e2507",
+    "4af313b1dab1a7ac",
+    "21f43a024fe91431"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Agnano lavoratori Ippodromo fantasma nascosti | Agnano lavoratori Ippodromo fantasma",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-08T10:39:51Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Lavoro sommerso all'ippodromo di Agnano, 5 le aziende sospese",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/lavoro-sommerso-allippodromo-di-agnano-5-le-aziende-sospese_2c935cd9-3543-4abb-9373-e74a03ee694d.html",
+     "data": "2026-12-06T10:08:09Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "3972e83e6ed7bc0e": {
+   "id": "3972e83e6ed7bc0e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "3972e83e6ed7bc0e",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Bari si prepara per San Nicola, la lettera del vescovo al patrono: «Fa’ che i cuori si aprano all’accoglienza»",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2238403/bari-si-prepara-per-san-nicola-la-lettera-del-vescovo-fa-che-i-cuori-si-aprano-allaccoglienza.html",
+    "pubblicato": "2026-12-05T17:17:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "9bb7756114f75cc2",
+     "fonte": "repubblicasud",
+     "titolo": "Bari, la lettera del vescovo Satriano a San Nicola: “Fa’ che i cuori si aprano all’accoglienza”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/05/news/bari_lettera_vescovo_satriano_a_san_nicola_cuori_si_aprano_accoglienza-425774998/",
+     "pubblicato": "2026-12-05T17:32:08Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "30f28c703a3b086e",
+     "fonte": "quotidianodelsud",
+     "titolo": "San Nicola a Bari, folla all’alba nella Basilica per la prima messa",
+     "estratto": "Il Quotidiano del Sud San Nicola a Bari, folla all’alba nella Basilica per la prima messa Bari Vecchia si riempie all’alba, di oggi domenica 6 dicembre 2026, per San Nicola. Basilica aperta alle 4…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/fedeculti/2026/12/06/san-nicola-a-bari-folla-allalba-nella-basilica-per-la-prima-messa",
+     "pubblicato": "2026-12-06T10:37:02Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "3972e83e6ed7bc0e",
+    "9bb7756114f75cc2",
+    "30f28c703a3b086e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "San Nicola accoglienza prepara lettera | San Nicola accoglienza prepara",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-08T10:39:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Caos a San Nicola, il prof Lombardi: «Ad Assisi tanta folla, ma con rispetto del culto»",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_08/folla-e-disordini-a-san-nicola-il-prof-eugenio-lombardi-in-questa-citta-persa-la-coscienza-del-luogo-ad-assisi-tanta-folla-ma-60c33651-72f4-45f2-9835-709c546b5xlk.shtml",
+     "data": "2026-12-08T07:33:57Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Alice Weidel, leader di Afd, pubblica sui social la foto con l'immagine di San Nicola. Polemiche a Bari e in Germania",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_06/alice-weidel-leader-di-afd-pubblica-sui-social-la-foto-con-l-immagine-di-san-nicola-polemiche-a-bari-e-in-germania-9b065f9f-fb3f-48f7-a1b7-0b3c954b8xlk.shtml",
+     "data": "2026-12-06T14:41:11Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Bari in festa per San Nicola, già prima dell'alba migliaia tra i vicoli del centro storico",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_06/bari-in-festa-per-san-nicola-gia-prima-dell-alba-migliaia-tra-i-vicoli-del-centro-storico-tanti-in-coda-dinanzi-alla-basilica-5bbc5ced-0d0b-4b67-a2e3-ca199c9e6xlk.shtml",
+     "data": "2026-12-06T07:30:08Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "289b9f1a0ab59f92": {
+   "id": "289b9f1a0ab59f92",
+   "sezione": "territori",
+   "notizia": {
+    "id": "289b9f1a0ab59f92",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, spari da uno scooter all'esterno di un locale a Fuorigrotta: colpita alla gamba una ragazza di 21 anni",
+    "estratto": "Questa mattina, i carabinieri del nucleo operativo di Bagnoli sono intervenuti in via Caio Duilio nei pressi di una paninoteca e all'ospedale San Paolo per il ferimento di una...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_spari_da_uno_scooter_all_esterno_di_un_locale_a_fuorigrotta_colpita_alla_gamba_una_ragazza_di_21_anni-9936770.html",
+    "pubblicato": "2026-12-07T08:05:15Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "02f812edbf40e4df",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, spari davanti a un pub: ferita una ragazza di 21 anni. Ipotesi di un proiettile vagante",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/07/news/napoli_ragazza_ferita_da_proiettile_davanti_a_un_pub-425777782/",
+     "pubblicato": "2026-12-07T08:19:52Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "e0470697b888cd13",
+     "fonte": "quotidianodelsud",
+     "titolo": "Napoli, spari a Fuorigrotta: ragazza ferita mentre era fuori da un locale",
+     "estratto": "Il Quotidiano del Sud Napoli, spari a Fuorigrotta: ragazza ferita mentre era fuori da un locale Ferita alla gamba mentre era con un’amica a all’esterno di un locale a Fuorigrotta. Colpi esplosi da…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/locale/2026/12/07/napoli-spari-a-fuorigrotta-ragazza-ferita-mentre-era-fuori-da-un-locale",
+     "pubblicato": "2026-12-07T11:56:36Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "289b9f1a0ab59f92",
+    "02f812edbf40e4df",
+    "e0470697b888cd13"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Fuorigrotta scooter esterno colpita | Napoli Fuorigrotta scooter esterno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 27,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Spari da uno scooter in corsa, ragazza ferita a Fuorigrotta",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVHhSeXhoUWVCaGVnaWxvaUEwU0Y0RHV5T3FNSEZ0MW1TV3A2YVVXendDY1VLZWlZUVloSW41c1NDdzRob3JJc1ZXTF9yS05obExicExseEVpV21YZUJrTjFDVmRmZTVJMUhfWVEzQV9EaWJJSEhMYnBXNDhTLU55enJkOGM2Yl9ZUlRJY01BLVctdHRNaUxSOFBnaTdKVUpGV08zX2ZNcjl6U0xaRGE4MURjLWJNX0hCa0RkRGthOGpQMklXY2dTaDVabURHUTVqN2NwenM2S0ZkUkJDTS1QNEM2eEwzZTdvbTE1Rm1B0gHuAUFVX3lxTE5UeFJ5eGhRZUJoZWdpbG9pQTBTRjREdXlPcU1IRnQxbVNXcDZhVVd6d0NjVUtlaVlRWWhJbjVzU0N3NGhvcklzVldMX3JLTmhsTGJwTGx4RWlXbVhlQmtOMUNWZGZlNUkxSF9ZUTNBX0RpYklISExicFc0OFMtTnl6cmQ4YzZiX1lSVEljTUEtVy10dE1pTFI4UGdpN0pVSkZXTzNfZk1yOXpTTFpEYTgxRGMtYk1fSEJrRGREa2E4alAySVdjZ1NoNVptREdRNWo3Y3B6czZLRmRSQkNNLVA0QzZ4TDNlN29tMTVGbUE?oc=5",
+      "data": "2026-12-07T07:59:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Spari da uno scooter in corsa, ragazza ferita a Fuorigrotta",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVHhSeXhoUWVCaGVnaWxvaUEwU0Y0RHV5T3FNSEZ0MW1TV3A2YVVXendDY1VLZWlZUVloSW41c1NDdzRob3JJc1ZXTF9yS05obExicExseEVpV21YZUJrTjFDVmRmZTVJMUhfWVEzQV9EaWJJSEhMYnBXNDhTLU55enJkOGM2Yl9ZUlRJY01BLVctdHRNaUxSOFBnaTdKVUpGV08zX2ZNcjl6U0xaRGE4MURjLWJNX0hCa0RkRGthOGpQMklXY2dTaDVabURHUTVqN2NwenM2S0ZkUkJDTS1QNEM2eEwzZTdvbTE1Rm1B0gHuAUFVX3lxTE5UeFJ5eGhRZUJoZWdpbG9pQTBTRjREdXlPcU1IRnQxbVNXcDZhVVd6d0NjVUtlaVlRWWhJbjVzU0N3NGhvcklzVldMX3JLTmhsTGJwTGx4RWlXbVhlQmtOMUNWZGZlNUkxSF9ZUTNBX0RpYklISExicFc0OFMtTnl6cmQ4YzZiX1lSVEljTUEtVy10dE1pTFI4UGdpN0pVSkZXTzNfZk1yOXpTTFpEYTgxRGMtYk1fSEJrRGREa2E4alAySVdjZ1NoNVptREdRNWo3Y3B6czZLRmRSQkNNLVA0QzZ4TDNlN29tMTVGbUE?oc=5",
+     "data": "2026-12-07T07:59:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Spari davanti a paninoteca, ferita 21 enne a Napoli",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/spari-davanti-a-paninoteca-ferita-21-enne-a-napoli_4550d6a8-e93c-44a2-ba1a-2aef9cef010f.html",
+     "data": "2026-12-07T10:29:39Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "778cc3c396299a8f": {
+   "id": "778cc3c396299a8f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "778cc3c396299a8f",
+    "fonte": "quotidianodelsud",
+    "titolo": "San Severo, ignoti danno fuoco in anticipo al Falò dell’Immacolata",
+    "estratto": "Il Quotidiano del Sud San Severo, ignoti danno fuoco in anticipo al Falò dell’Immacolata Il Falò dell’Immacolata a San Severo è una tradizione che unisce tutta la città. Ignoti lo hanno acceso in…",
+    "link": "https://www.quotidianodelsud.it/puglia/foggia/cronache/fedeculti/2026/12/07/san-severo-ignoti-danno-fuoco-in-anticipo-al-falo-dellimmacolata",
+    "pubblicato": "2026-12-07T12:24:19Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "16c5fc1c8e00fb34",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "San Severo, in fiamme il Falò dell'Immacolata: era l'unico autorizzato",
+     "estratto": "E’ iscritto nel Registro del Rituale del Fuoco della Regione Puglia. «Un gesto aberrante»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2240542/san-severo-in-fiamme-il-falo-dell-immacolata-era-l-unico-autorizzato.html",
+     "pubblicato": "2026-12-07T12:40:37Z",
+     "canale": "rss"
+    },
+    {
+     "id": "90b5648a000a2a56",
+     "fonte": "ilmattino",
+     "titolo": "?Falò dell'Immacolata: il prefetto Michele di Bari: «Intollerabile quanto accaduto a Castellammare»",
+     "estratto": "Il prefetto di Napoli, Michele di Bari, condanna fermamente quanto accaduto oggi a Castellammare di Stabia, dove tra il pomeriggio e la serata numerosi gruppi di ragazzi hanno innalzato, in...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/falo_dell_immacolata_il_prefetto_michele_di_bari_intollerabile_quanto_accaduto_a_castellammare-9937618.html",
+     "pubblicato": "2026-12-07T21:58:23Z",
+     "canale": "rss"
+    },
+    {
+     "id": "93f12631bf62139e",
+     "fonte": "repubblicasud",
+     "titolo": "Castellammare, falò e concerti neomelodici abusivi: sfida allo Stato nella notte dell'Immacolata",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/08/news/castellammare_falo_e_concerti_neomelodici_abusivi_sfida_allo_stato_nella_notte_dell_immacolata-425780217/",
+     "pubblicato": "2026-12-08T10:08:12Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "778cc3c396299a8f",
+    "16c5fc1c8e00fb34",
+    "90b5648a000a2a56",
+    "93f12631bf62139e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "San Severo Falò Immacolata anticipo | San Severo Falò Immacolata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Falò dell'Immacolata acceso in anticipo, l'ombra della rappresaglia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1ZIYS0wci1Sdkx3VFlnMnVVc2hVX1UwamVZY09ubWxxOUE0ZHZzWUhBa3p0S2lMYS1fbWR3WUlSN0ZVT1VHYWxMaFdTN19zbElyNXBZVmdiWG1rektnR0VUdWxvRkhMNVNjRUdMRVpqakJOVXU5dmoxMlJEN3hITWxmLVAtdE9rcE9BRGVJd3FvcHdQNlpWWjk4VVdTcVpTeURWVTdtSjR6MVpwYUxXZ1h3STdENmMybXfSAb8BQVVfeXFMT1FfUEh3dmJwYVhkT3YwVWtIa0FjSkhRZ0thUWUtRDhmOG9fSThSRlJzMUxTbTQtdjNJbEZMaVNnWERYTE5zOWZXTklvbkEzUEF5R0hOZlYzVzJBZDFWNVNobkVCVXJKTHdROXd4eXZfLWQ1clBJWlhGU0JlbGllOS1vdno3Y3FYdXlycEt0bmNYMmhZWl9ER09fbUs5eGJmVFhydHhpSlFPNkM3NE42MUJqdHo3WDBvQzBMODVXZmM?oc=5",
+      "data": "2026-12-07T16:15:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:11Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Falò dell'Immacolata acceso in anticipo, l'ombra della rappresaglia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1ZIYS0wci1Sdkx3VFlnMnVVc2hVX1UwamVZY09ubWxxOUE0ZHZzWUhBa3p0S2lMYS1fbWR3WUlSN0ZVT1VHYWxMaFdTN19zbElyNXBZVmdiWG1rektnR0VUdWxvRkhMNVNjRUdMRVpqakJOVXU5dmoxMlJEN3hITWxmLVAtdE9rcE9BRGVJd3FvcHdQNlpWWjk4VVdTcVpTeURWVTdtSjR6MVpwYUxXZ1h3STdENmMybXfSAb8BQVVfeXFMT1FfUEh3dmJwYVhkT3YwVWtIa0FjSkhRZ0thUWUtRDhmOG9fSThSRlJzMUxTbTQtdjNJbEZMaVNnWERYTE5zOWZXTklvbkEzUEF5R0hOZlYzVzJBZDFWNVNobkVCVXJKTHdROXd4eXZfLWQ1clBJWlhGU0JlbGllOS1vdno3Y3FYdXlycEt0bmNYMmhZWl9ER09fbUs5eGJmVFhydHhpSlFPNkM3NE42MUJqdHo3WDBvQzBMODVXZmM?oc=5",
+     "data": "2026-12-07T16:15:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "e277bf1ac2483b70": {
+   "id": "e277bf1ac2483b70",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e277bf1ac2483b70",
+    "fonte": "ilmattino",
+    "titolo": "Frana a Ripazecca di Benevento, isolate oltre venti famiglie: si indaga su un guasto idrico",
+    "estratto": "A Benevento, in contrada Ripazecca, una frana ha isolato almeno 22 famiglie, rendendo impraticabile la viabilità delle strade limitrofe. Vigili del fuoco e Polizia municipale sono...",
+    "link": "https://www.ilmattino.it/benevento/benevento_frana_nel_sannio_isolate_una_decina_di_famiglie-9933456.html",
+    "pubblicato": "2026-12-05T13:20:17Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "06f39f129ff63090",
+     "fonte": "repubblicasud",
+     "titolo": "Benevento, frana in contrada Ripazzeca, isolate 22 famiglie e 70 residenti",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/05/news/benevento_frana_in_contrada_ripazzeca_isolate_22_famiglie_e_70_residenti-425774991/",
+     "pubblicato": "2026-12-05T17:29:53Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "e277bf1ac2483b70",
+    "06f39f129ff63090"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ripazecca Benevento famiglie isolate indaga | Ripazecca Benevento famiglie isolate",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 27,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Frana di Benevento, ancora isolate 22 famiglie",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDc2VTZIa2ZsV18ydU9xQ0IxbVF0bklkMlhlRHpVbzgyLTVmanV3RlotakxxYTA3ZG9UUTl5NWRKY3djdXhhd2VYbWRiX01zeFJXblh0UERBT1habnZRN3EtOXN2dXJHQzhRcXBMQlJrQlZiVGNkSE5NZXhNWXBMY3dhSVZvTHZzNmZPV1NiQ3dWcmJOVzJKQVE1M3RqMEFYcG1KTzJsckZTdEJhWUo2VF9JQzdORGxvVGhCOU5jSHJsSnU2ZE1ZQ0IzY2kwUdIB0wFBVV95cUxQZnFFVW1rb1lmMjY1YnB0UVBXVUF2TXZiVFd3T3ZZTHNqZ05yQmNKd29tdkhHbWYteGtJV2xKNkdLUkZhbEV2MFg0MUstNGFKSUN2eGdiMGwyQnBfNWhTV050Y05TRTRjRnZmdVVXOUFFekI5QW9EVkRuWUc4VzB3SU4yXzF0SDI2VnZpcm94OTVyX0swMWdvU3RWWDRCemxGNEp1aGtMMnFoejVXUG5NQnBDelZxNVVxTHFSQ0xrU3pKS2doazluM2VXRzFTTWI2TkNN?oc=5",
+      "data": "2026-12-07T05:55:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:19Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Frana di Benevento, ancora isolate 22 famiglie",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDc2VTZIa2ZsV18ydU9xQ0IxbVF0bklkMlhlRHpVbzgyLTVmanV3RlotakxxYTA3ZG9UUTl5NWRKY3djdXhhd2VYbWRiX01zeFJXblh0UERBT1habnZRN3EtOXN2dXJHQzhRcXBMQlJrQlZiVGNkSE5NZXhNWXBMY3dhSVZvTHZzNmZPV1NiQ3dWcmJOVzJKQVE1M3RqMEFYcG1KTzJsckZTdEJhWUo2VF9JQzdORGxvVGhCOU5jSHJsSnU2ZE1ZQ0IzY2kwUdIB0wFBVV95cUxQZnFFVW1rb1lmMjY1YnB0UVBXVUF2TXZiVFd3T3ZZTHNqZ05yQmNKd29tdkhHbWYteGtJV2xKNkdLUkZhbEV2MFg0MUstNGFKSUN2eGdiMGwyQnBfNWhTV050Y05TRTRjRnZmdVVXOUFFekI5QW9EVkRuWUc4VzB3SU4yXzF0SDI2VnZpcm94OTVyX0swMWdvU3RWWDRCemxGNEp1aGtMMnFoejVXUG5NQnBDelZxNVVxTHFSQ0xrU3pKS2doazluM2VXRzFTTWI2TkNN?oc=5",
+     "data": "2026-12-07T05:55:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Rai News",
+     "titolo": "Benevento, 70 persone isolate per una frana",
+     "link": "https://www.rainews.it/articoli/2026/12/benevento-70-persone-isolate-per-una-frana-63f6105e-3769-4301-b028-fc384f1d5d87.html",
+     "data": "2026-12-05T17:14:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "20091d3fba74b106": {
+   "id": "20091d3fba74b106",
+   "sezione": "territori",
+   "notizia": {
+    "id": "20091d3fba74b106",
+    "fonte": "lacnews24",
+    "titolo": "Castrovillari, 70enne riconosce il tentativo di truffa e avvisa i figli: arrestati due giovani napoletani",
+    "estratto": "La donna ha finto di assecondare i due giovani. Quando sono arrivati nell’appartamento, i carabinieri erano già in una stanza",
+    "link": "https://www.lacnews24.it/cronaca/castrovillari-tentata-truffa-70enne-due-arresti-y4kndn8m",
+    "pubblicato": "2026-12-05T14:50:29Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e7e770893a58785f",
+     "fonte": "ilmattino",
+     "titolo": "Giugliano, non si ferma all'alt dei carabinieri e si schianta contro un'auto: ferita 15enne, arrestato 20enne",
+     "estratto": "Non si è fermato all'alt dei carabinieri e ha proseguito la corsa fino a scontrarsi con un'altra automobile, provocando il ferimento di una ragazza di 15 anni. Un ventenne...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_inseguimento_carabinieri_incidente_lusciano_ferita_15enne_arresto-9934984.html",
+     "pubblicato": "2026-12-06T07:25:12Z",
+     "canale": "rss"
+    },
+    {
+     "id": "efb880f2fc596539",
+     "fonte": "repubblicasud",
+     "titolo": "Non rispetta l'alt dei carabinieri a Giugliano e finisce contro auto, ferita una 15enne: arrestato",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/06/news/non_rispetta_l_alt_dei_carabinieri_e_finisce_contro_un_auto_ferita_una_15enne_arrestato-425776317/",
+     "pubblicato": "2026-12-06T12:01:43Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "7d44bd1e5101c6d0",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Truffa del falso carabiniere a una 76enne nel Piacentino: arrestati due giovani di Molfetta",
+     "estratto": "L'accusa di truffa aggravata e porto illegale in luogo pubblico di due pistole",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2240551/truffa-del-falso-carabiniere-a-una-76enne-nel-piacentino-arrestati-due-giovani-di-molfetta.html",
+     "pubblicato": "2026-12-07T13:09:18Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "20091d3fba74b106",
+    "e7e770893a58785f",
+    "efb880f2fc596539",
+    "7d44bd1e5101c6d0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Castrovillari napoletani riconosce tentativo arrestati | Castrovillari napoletani riconosce tentativo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-08T10:40:27Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Libero",
+     "titolo": "Ubriaco al volante, non si ferma all’alt e si schianta contro un muro: clamoroso, chi c’era a bordo dell’auto",
+     "link": "https://www.liberoquotidiano.it/news/italia/ubriaco-al-volante-non-si-ferma-allalt-e-si-schianta-contro-un-muro-clamoroso-chi-cera-a-bordo-dellauto/",
+     "data": "2026-12-06T14:03:08Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "eec428075fe7f5bb": {
+   "id": "eec428075fe7f5bb",
+   "sezione": "territori",
+   "notizia": {
+    "id": "eec428075fe7f5bb",
+    "fonte": "repubblicasud",
+    "titolo": "Due casi di legionella tra il personale del pronto soccorso del Santissima Annunziata di Taranto",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/06/news/due_casi_di_legionella_tra_il_personale_del_pronto_soccorso_del_santissima_annunziata_di_taranto-425776824/",
+    "pubblicato": "2026-12-06T17:46:12Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f08032c65a8fdfb5",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Taranto, due casi di legionella al Pronto soccorso del Santissima Annunziata: ricoverati. L'Asl esclude criticità ambientali accertate",
+     "estratto": "Un infermiere e un operatore di Sanitaservice contagiati. Le indagini epidemiologiche non hanno finora individuato esposizioni professionali comuni. Per il primo caso verifiche anche nell’ambiente…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2239509/taranto-due-casi-di-legionella-al-pronto-soccorso-del-santissima-annunziata-ricoverati.html",
+     "pubblicato": "2026-12-06T18:08:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "eec428075fe7f5bb",
+    "f08032c65a8fdfb5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Santissima Annunziata Taranto legionella personale | Santissima Annunziata Taranto legionella",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Due casi di legionella, al via l'indagine epidemiologica al Santissima Annunziata",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Eb9IBhwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Ebw?oc=5",
+      "data": "2026-12-06T16:57:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:35Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Due casi di legionella, al via l'indagine epidemiologica al Santissima Annunziata",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Eb9IBhwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Ebw?oc=5",
+     "data": "2026-12-06T16:57:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Legionellosi, contagiati un infermiere e un operatore del pronto soccorso di Taranto",
+     "link": "https://tg24.sky.it/cronaca/2026/12/06/legionellosi-casi-taranto",
+     "data": "2026-12-06T19:08:24Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "80717f459caaa7ef": {
+   "id": "80717f459caaa7ef",
+   "sezione": "territori",
+   "notizia": {
+    "id": "80717f459caaa7ef",
+    "fonte": "giornaledisicilia",
+    "titolo": "É morto a 87 anni l'avvocato Gioacchino Sbacchi. Le foto di una vita con la toga",
+    "estratto": "",
+    "link": "https://gds.it/articoli/cronaca/2026/12/07/e-morto-a-87-anni-lavvocato-gioacchino-sbacchi-d589aac2-85b4-4e91-a67d-8c3f9cc48f0b/",
+    "pubblicato": "2026-12-07T14:48:42Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "22cd73e96ca7a211",
+     "fonte": "repubblicasud",
+     "titolo": "E’ morto Gioacchino Sbacchi, l’avvocato dei grandi processi. Da Andreotti a Denise Pipitone",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/07/news/e__morto_gioacchino_sbacchi_l_avvocato_dei_grandi_processi_da_andreotti_a_denise_pipitone-425778723/",
+     "pubblicato": "2026-12-07T15:01:41Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "80717f459caaa7ef",
+    "22cd73e96ca7a211"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gioacchino Sbacchi avvocato morto vita | Gioacchino Sbacchi avvocato morto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 29,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Morto a Palermo l'avvocato Gioacchino Sbacchi, difese Andreotti e Contrada",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcmFUcTYyQnRJWUI4cmpXV3hWZll5Rl8yOGtsd0RvUFZHRE4zYVozaTBzcFJZOUNrQ09wc3pVbHAtLTFVTjkxT2ZwZEpsVkViaHhieGZydkFDWElsem4ta1BYSVhuSEVRc2FLX2MwWUpOTTY4QWJJdHM0aTJXOWZxTFJGTHN1LXNiWXdieEV5dTNHNVV2b3RoQVVrcVExOXRzdFNTMEF2dFZWNWdoYllQQlY1Q285bWNtQ0pTaTFtQ0t2a3VLeWlzZHpYQm43aUtSWk1FQnVXa3NGdTl4U2Vyb0NCTDBwYUtQSDZweUMxM09OMknSAfgBQVVfeXFMT3d3VTlyVjhCNWZXNUJ4eVVyTkwzT3oybjBudFNoZDZfNkF5RHItN3hBTms2bXhMU0FIc0xIYV85TkFScEtrZkd0Y2VuZDR4S21qNl9mX0NobXhYTFJkWFN4ZEtNRjJmbFBnUW0wd1NhTFF0cXdvQ3lxSzBCNUpmYnJJVjZSRDcweHZQLUd3X3dmcWFmYUFBdFNNT3FkSE1wblNSZV9xWUVEUUNNVldGUW56Sm5hdGxPX3VDS0E4Rl9veUptMFlhcGk4YlFfUUkxRVhXcHdzZEpoX0JZUkZGWDdBdnRweXBWNGNXZUJhLTUzNDBGT2V5QTI?oc=5",
+      "data": "2026-12-07T15:25:00Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Morto a Palermo l'avvocato Gioacchino Sbacchi, difese Andreotti e Contrada",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQkxTdUlzV2N3Y0k0S2c0SWZiX01LbmgyTWJsb3RycDdvbTk5SzZBYndxYzJJRkowQ1F3OGpDRW1SYUV2dEE2eFJOazNHblNMejJkd3JXT3ZVdmVJaGdJd1NlTnNvZ2JnN1BRMm9ZYlFFa2VSTVBjOG1wOUpXblZNaTl1dUhsWnc3bWZmeWd6WTBnM19hamZjXzdSYm1rdkpYR2RpVnFZbHhJWXhSSU9QM3JuMlFIdXZaQWpfZzNYczVpYWstNWpiOW5UQTUxMnV4NkhoYnNhVTNCdUd6NnpKbXI2R0tSdmdsY0R0N1ZHaFppY3BBelBwLWI4LXEtMHfSAf8BQVVfeXFMTkJMU3VJc1djd2NJNEtnNElmYl9NS25oMk1ibG90cnA3b205OUs2QWJ3cWMySUZKMENRdzhqQ0VtUmFFdnRBNnhSTmszR25TTHoyZHdyV092VXZlSWhnSXdTZU5zb2diZzdQUTJvWWJRRWtlUk1QYzhtcDlKV25WTWk5dXVIbFp3N21mZnlnelkwZzNfYWpmY183UmJta3ZKWEdkaVZxWWx4SVl4UklPUDNybjJRSHV2WkFqX2czWHM1aWFrLTVqYjluVEE1MTJ1eDZIaGJzYVUzQnVHejZ6Sm1yNkdLUnZnbGNEdDdWR2haaWNwQXpQcC1iOC1xLTB3?oc=5",
+      "data": "2026-12-07T16:09:21Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:43Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Morto a Palermo l'avvocato Gioacchino Sbacchi, difese Andreotti e Contrada",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcmFUcTYyQnRJWUI4cmpXV3hWZll5Rl8yOGtsd0RvUFZHRE4zYVozaTBzcFJZOUNrQ09wc3pVbHAtLTFVTjkxT2ZwZEpsVkViaHhieGZydkFDWElsem4ta1BYSVhuSEVRc2FLX2MwWUpOTTY4QWJJdHM0aTJXOWZxTFJGTHN1LXNiWXdieEV5dTNHNVV2b3RoQVVrcVExOXRzdFNTMEF2dFZWNWdoYllQQlY1Q285bWNtQ0pTaTFtQ0t2a3VLeWlzZHpYQm43aUtSWk1FQnVXa3NGdTl4U2Vyb0NCTDBwYUtQSDZweUMxM09OMknSAfgBQVVfeXFMT3d3VTlyVjhCNWZXNUJ4eVVyTkwzT3oybjBudFNoZDZfNkF5RHItN3hBTms2bXhMU0FIc0xIYV85TkFScEtrZkd0Y2VuZDR4S21qNl9mX0NobXhYTFJkWFN4ZEtNRjJmbFBnUW0wd1NhTFF0cXdvQ3lxSzBCNUpmYnJJVjZSRDcweHZQLUd3X3dmcWFmYUFBdFNNT3FkSE1wblNSZV9xWUVEUUNNVldGUW56Sm5hdGxPX3VDS0E4Rl9veUptMFlhcGk4YlFfUUkxRVhXcHdzZEpoX0JZUkZGWDdBdnRweXBWNGNXZUJhLTUzNDBGT2V5QTI?oc=5",
+     "data": "2026-12-07T15:25:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Morto a Palermo l'avvocato Gioacchino Sbacchi, difese Andreotti e Contrada",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQkxTdUlzV2N3Y0k0S2c0SWZiX01LbmgyTWJsb3RycDdvbTk5SzZBYndxYzJJRkowQ1F3OGpDRW1SYUV2dEE2eFJOazNHblNMejJkd3JXT3ZVdmVJaGdJd1NlTnNvZ2JnN1BRMm9ZYlFFa2VSTVBjOG1wOUpXblZNaTl1dUhsWnc3bWZmeWd6WTBnM19hamZjXzdSYm1rdkpYR2RpVnFZbHhJWXhSSU9QM3JuMlFIdXZaQWpfZzNYczVpYWstNWpiOW5UQTUxMnV4NkhoYnNhVTNCdUd6NnpKbXI2R0tSdmdsY0R0N1ZHaFppY3BBelBwLWI4LXEtMHfSAf8BQVVfeXFMTkJMU3VJc1djd2NJNEtnNElmYl9NS25oMk1ibG90cnA3b205OUs2QWJ3cWMySUZKMENRdzhqQ0VtUmFFdnRBNnhSTmszR25TTHoyZHdyV092VXZlSWhnSXdTZU5zb2diZzdQUTJvWWJRRWtlUk1QYzhtcDlKV25WTWk5dXVIbFp3N21mZnlnelkwZzNfYWpmY183UmJta3ZKWEdkaVZxWWx4SVl4UklPUDNybjJRSHV2WkFqX2czWHM1aWFrLTVqYjluVEE1MTJ1eDZIaGJzYVUzQnVHejZ6Sm1yNkdLUnZnbGNEdDdWR2haaWNwQXpQcC1iOC1xLTB3?oc=5",
+     "data": "2026-12-07T16:09:21Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Morto a Palermo l'avvocato Gioacchino Sbacchi, difese Andreotti e Contrada",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/morto-a-palermo-lavvocato-gioacchino-sbacchi-difese-andreotti-e-contrada_81fbd84d-5fa7-4c55-8fcf-22c274426542.html",
+     "data": "2026-12-07T15:26:05Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "5e2f1ed98086364d": {
+   "id": "5e2f1ed98086364d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5e2f1ed98086364d",
+    "fonte": "ilmattino",
+    "titolo": "Morta a Napoli al Santobono la bimba nata a maggio al Policlinico con gravi danni neurologici: indagano i pm",
+    "estratto": "È morta questa mattina all'ospedale Santobono di Napoli, la bimba nata lo scorso 11 maggio, nel Secondo Policlinico, con gravi problemi neurologici e ad altri organi. Sulla vicenda...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/morta_napoli_santobono_bimba_nata_maggio_policlinico_gravi_problemi_neurologici_indagine-9937354.html",
+    "pubblicato": "2026-12-07T17:43:46Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "81e28115b1e8520e",
+     "fonte": "repubblicasud",
+     "titolo": "Morta a Napoli la bimba nata a maggio con gravi problemi neurologici",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/07/news/morta_a_napoli_la_bimba_nata_a_maggio_con_gravi_problemi_neurologici-425779147/",
+     "pubblicato": "2026-12-07T18:28:57Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "cad65589706b30b1",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, bimbo di 18 mesi ricoverato con grave miocardite post Covid: fuori pericolo dopo due settimane",
+     "estratto": "Il piccolo era arrivato da Castellaneta in condizioni critiche, con un quadro di sepsi e una grave compromissione della funzione cardiaca: è stato assistito per una settimana con l’ECMO, che ha…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2241660/bari-bimbo-di-18-mesi-ricoverato-con-grave-miocardite-post-covid-fuori-pericolo-dopo-due-settimane.html",
+     "pubblicato": "2026-12-08T09:25:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5e2f1ed98086364d",
+    "81e28115b1e8520e",
+    "cad65589706b30b1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Santobono Policlinico neurologici indagano | Napoli Santobono Policlinico neurologici",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Napoli, è morta la bimba nata con gravi problemi neurologici 7 mesi fa: indagine per omicidio colposo",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZU1sTlR3QmdkZkZFb1NEQmNsM2NDYnliaC1Yc1p6UFV1ZlllUjM5aDhaRmZpYnNud3hyUUdGaGpXYTJxWDcta2xzbHE0SVBBLUl1RGJCOWhUaDJQZGNUekpnTnRuVm5ubHI5VmgzbEZzeW1RbFRQUldmX3F3MFdQMmpJR1BxV2pUOHNDRnM5a0FiTGI0M3lkQmEzdTZEMnRkMHIxNFplajd2MG80ZXpmX0paclZramxZa05nekcwcUpER0FhVi1ESTZn?oc=5",
+      "data": "2026-12-07T18:06:48Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:40:51Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Napoli, è morta la bimba nata con gravi problemi neurologici 7 mesi fa: indagine per omicidio colposo",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZU1sTlR3QmdkZkZFb1NEQmNsM2NDYnliaC1Yc1p6UFV1ZlllUjM5aDhaRmZpYnNud3hyUUdGaGpXYTJxWDcta2xzbHE0SVBBLUl1RGJCOWhUaDJQZGNUekpnTnRuVm5ubHI5VmgzbEZzeW1RbFRQUldmX3F3MFdQMmpJR1BxV2pUOHNDRnM5a0FiTGI0M3lkQmEzdTZEMnRkMHIxNFplajd2MG80ZXpmX0paclZramxZa05nekcwcUpER0FhVi1ESTZn?oc=5",
+     "data": "2026-12-07T18:06:48Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "bbc11247af6d0556": {
+   "id": "bbc11247af6d0556",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bbc11247af6d0556",
+    "fonte": "repubblicasud",
+    "titolo": "Aeroporto di Bari, aperta la nuova strada di accesso: opera da 3,7 mln. “Migliorano i collegamenti”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/05/news/bari_inaugurata_seconda_strada_accesso_aeroporto_wojtyla_decaro_vasile-425774414/",
+    "pubblicato": "2026-12-05T12:20:38Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "186799c99fc7cc27",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bari, inaugurata la nuova strada di accesso all’ aeroporto da Bitonto e Modugno",
+     "estratto": "Il Quotidiano del Sud Bari, inaugurata la nuova strada di accesso all’ aeroporto da Bitonto e Modugno Bari, inaugurata la nuova strada di accesso all’aeroporto da Bitonto e Modugno: investimento da…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/infrastrutture/2026/12/05/bari-inaugurata-la-nuova-strada-di-accesso-all-aeroporto-da-bitonto-e-modugno",
+     "pubblicato": "2026-12-05T15:26:29Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bbc11247af6d0556",
+    "186799c99fc7cc27"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Migliorano collegamenti Aeroporto accesso | Bari Migliorano collegamenti Aeroporto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-08T10:40:59Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f139edf176921ba8": {
+   "id": "f139edf176921ba8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f139edf176921ba8",
+    "fonte": "lacnews24",
+    "titolo": "Elezioni provinciali, Condello deposita le firme: è il primo candidato ufficialmente in corsa per la presidenza",
+    "estratto": "Il sindaco di San Nicola da Crissa, coordinatore di Italia Viva, tira dritto verso l’appuntamento del 27 dicembre. Ora si attendono le mosse degli avversari Romeo e Brosio",
+    "link": "https://www.lacnews24.it/politica/elezioni-provinciali-condello-deposita-le-firme-e-il-primo-candidato-ufficialmente-in-corsa-per-la-presidenza-h5no7tll",
+    "pubblicato": "2026-12-06T12:08:53Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c1a7d4d6ee805b8c",
+     "fonte": "quotidianodelsud",
+     "titolo": "Provinciali a Vibo, Condello e Brosio rompono gli indugi e si candidano alla presidenza",
+     "estratto": "Il Quotidiano del Sud Provinciali a Vibo, Condello e Brosio rompono gli indugi e si candidano alla presidenza Due le candidature alla presidenza della Provincia di Vibo formalizzate. Il Campo Largo…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/politica/2026/12/06/provinciali-a-vibo-condello-e-brosio-rompono-gli-indugi-e-si-candidano-alla-presidenza",
+     "pubblicato": "2026-12-06T18:44:21Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f139edf176921ba8",
+    "c1a7d4d6ee805b8c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Condello ufficialmente provinciali presidenza candidato | Condello ufficialmente provinciali presidenza",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Elezioni Provincia Vibo: tre i candidati alla presidenza",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMmQ0a0tpV2NTRE1CeEtRYXhjc2ZldFp3U2xfMk1zb3pVY05wbFBfNEJmaDM3OFlIQ25ybmRxczdObWFFSXZTdUtTQVRQaFBOOXczUy1DeUhZdkFKX1pKY2kyYlh4aHlxcGRGN016UWd6RktqUml0V0E0UkRzQmstcVlXcGJzMzg4T1JfNEdJMEVDa2hHdGlqRlN6eElkNWJsNUFxN24xZndBUEJvMFV4TGhsMjNKV0U4TVhlYlBaYVRKZjdNY1RjTFVBaVNHWG0xVzFYam1KUk5QcmgxYU1VbXZWS2bSAeoBQVVfeXFMTXlPSFlBeXpabG5QMVB2eVRWYmlkc3M2SGdDbDBFWWdMUmdGS3lTY01vVlphbGNBSzBSQ0djWUxmZUJXeUhUc0hJYzZLSWdCNFV6YTJIWHN6bko0b1NEVlF0ZUxDTFNpajhXVWhRaUYxMUdEaXBWY2E2UFFiaTRTOF9DTlM0eWY4UVJ1X2hkcG40R21Bdnl6SDdkNTlfUktZVlAzeDRnRm05T25SYzBaYllnMjZwcEQxbU9WS0x0cmg4S01KOGg3dWZPYlFuekVJWXdsVUtIdVU5YnZfZjRpNzdyLUVhUXdtODFn?oc=5",
+      "data": "2026-12-07T12:31:40Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:41:07Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Elezioni Provincia Vibo: tre i candidati alla presidenza",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMmQ0a0tpV2NTRE1CeEtRYXhjc2ZldFp3U2xfMk1zb3pVY05wbFBfNEJmaDM3OFlIQ25ybmRxczdObWFFSXZTdUtTQVRQaFBOOXczUy1DeUhZdkFKX1pKY2kyYlh4aHlxcGRGN016UWd6RktqUml0V0E0UkRzQmstcVlXcGJzMzg4T1JfNEdJMEVDa2hHdGlqRlN6eElkNWJsNUFxN24xZndBUEJvMFV4TGhsMjNKV0U4TVhlYlBaYVRKZjdNY1RjTFVBaVNHWG0xVzFYam1KUk5QcmgxYU1VbXZWS2bSAeoBQVVfeXFMTXlPSFlBeXpabG5QMVB2eVRWYmlkc3M2SGdDbDBFWWdMUmdGS3lTY01vVlphbGNBSzBSQ0djWUxmZUJXeUhUc0hJYzZLSWdCNFV6YTJIWHN6bko0b1NEVlF0ZUxDTFNpajhXVWhRaUYxMUdEaXBWY2E2UFFiaTRTOF9DTlM0eWY4UVJ1X2hkcG40R21Bdnl6SDdkNTlfUktZVlAzeDRnRm05T25SYzBaYllnMjZwcEQxbU9WS0x0cmg4S01KOGg3dWZPYlFuekVJWXdsVUtIdVU5YnZfZjRpNzdyLUVhUXdtODFn?oc=5",
+     "data": "2026-12-07T12:31:40Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "6e1d4f879255a836": {
+   "id": "6e1d4f879255a836",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6e1d4f879255a836",
+    "fonte": "repubblicasud",
+    "titolo": "Sicilia Express ultima fermata, a rischio il treno dei fuorisede",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/06/news/sicilia_express_ultima_fermata_a_rischio_il_treno_dei_fuorisede-425775327/",
+    "pubblicato": "2026-12-06T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "07e55979e1f0e214",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Natale, sconto dell’80% anche sui treni regionali Bari-Taranto: agevolazione per gli under 30",
+     "estratto": "La misura integra il progetto “A Natale con i tuoi” della Regione Puglia: i giovani tarantini potranno ottenere il rimborso dell’80% del biglietto regionale dopo aver viaggiato sui Frecciarossa…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2240943/natale-sconto-dell80-anche-sui-treni-regionali-bari-taranto-agevolazione-per-gli-under-30.html",
+     "pubblicato": "2026-12-07T19:53:52Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6e1d4f879255a836",
+    "07e55979e1f0e214"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Sicilia Express fuorisede fermata rischio | Sicilia Express fuorisede fermata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:15Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Domani",
+     "titolo": "Il treno di Natale, in Sicilia spesa da oltre 100mila euro",
+     "link": "https://www.editorialedomani.it/politica/italia/il-treno-di-natale-in-sicilia-spesa-da-oltre-100mila-euro-aooq1zlz",
+     "data": "2026-12-07T06:00:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "36779c4b5ead9c12": {
+   "id": "36779c4b5ead9c12",
+   "sezione": "territori",
+   "notizia": {
+    "id": "36779c4b5ead9c12",
+    "fonte": "ilmattino",
+    "titolo": "Villa Lebano diventa patrimonio dello Stato: il Ministero acquisisce la storica dimora di Trecase",
+    "estratto": "La storica dimora ottocentesca di Villa Lebano, situata nel comune di Trecase in provincia di Napoli, entra ufficialmente a far parte del patrimonio dello Stato. L'atto di acquisizione...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/trecase_villa_lebano_diventa_patrimonio_dello_stato-9933441.html",
+    "pubblicato": "2026-12-05T13:08:13Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "90219448627415df",
+     "fonte": "repubblicasud",
+     "titolo": "Villa Lebano diventa patrimonio dello Stato, c'è la firma di Giuli",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/05/news/villa_lebano_diventa_patrimonio_dello_stato_c_e_la_firma_di_giuli-425774623/",
+     "pubblicato": "2026-12-05T14:11:11Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "36779c4b5ead9c12",
+    "90219448627415df"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Villa Lebano Ministero Trecase patrimonio | Villa Lebano Ministero Trecase",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:23Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "841b88f26dffbf61": {
+   "id": "841b88f26dffbf61",
+   "sezione": "territori",
+   "notizia": {
+    "id": "841b88f26dffbf61",
+    "fonte": "lacnews24",
+    "titolo": "In Calabria 100 Comuni già in crisi e 24 rischiano il dissesto entro tre anni: la mappa dei bilanci in bilico",
+    "estratto": "In Calabria un comune su quattro è in dissesto o in riequilibrio. Una ricerca sui bilanci prova a dire quali potrebbero seguirli entro tre anni. I segnali, spiegano una ricerca, arrivano prima",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/in-calabria-100-comuni-gia-in-crisi-e-24-rischiano-il-dissesto-entro-tre-anni-la-mappa-dei-bilanci-in-bilico-jggm8gct",
+    "pubblicato": "2026-12-05T14:08:02Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "24de5879cb6b66c7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Guardia Piemontese, il Comune verso il dissesto",
+     "estratto": "Il Quotidiano del Sud Guardia Piemontese, il Comune verso il dissesto Il sindaco Rocchetti ha annunciato l’esito negativo del riequilibrio, il Comune di Guardia Piemontese verso il dissesto GUARDIA…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/locale/2026/12/05/guardia-piemontese-il-comune-verso-il-dissesto",
+     "pubblicato": "2026-12-05T16:50:19Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "841b88f26dffbf61",
+    "24de5879cb6b66c7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Calabria Comuni 100 rischiano dissesto | Calabria Comuni 100 rischiano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:31Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "66831bc67ca25170": {
+   "id": "66831bc67ca25170",
+   "sezione": "territori",
+   "notizia": {
+    "id": "66831bc67ca25170",
+    "fonte": "repubblicasud",
+    "titolo": "Farmaco per il tumore al pancreas, appello dei malati alla Regione Siciliana: “Fate presto”",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/05/news/farmaco_tumore_pancreas_daraxonrasib_appello_regione_siciliana-425774818/",
+    "pubblicato": "2026-12-05T16:21:46Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "8539e20d89ccac0d",
+     "fonte": "ilmattino",
+     "titolo": "Tumore al pancreas, il farmaco può arrivare entro fine anno. Regione Campania in campo per l?acquisto centralizzato",
+     "estratto": "Tumore del pancreas, entro fine anno potrebbero arrivare in Campania le prime confezioni di Daraxonrasib. La Regione Campania sta preparando l?acquisto centralizzato attraverso Soresa e...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/tumore_pancrea_farmaco_daraxonrasib_entro_fine_anno_regione_campania_medici-9935637.html",
+     "pubblicato": "2026-12-06T22:50:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "66831bc67ca25170",
+    "8539e20d89ccac0d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Regione Siciliana Fate pancreas Farmaco | Regione Siciliana Fate pancreas",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:39Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e941a0e4319b39e5": {
+   "id": "e941a0e4319b39e5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e941a0e4319b39e5",
+    "fonte": "lacnews24",
+    "titolo": "Maxi impianto di accumulo Enel a Corigliano-Rossano, i nodi sulla sicurezza e l’impatto ambientale",
+    "estratto": "Il progetto da 3.399 MWh, selezionato nell’asta Terna e previsto per il 2029, apre interrogativi su prevenzione degli incendi, tutela della salute, protezione delle falde e gestione delle emergenze…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/maxi-impianto-di-accumulo-enel-a-corigliano-rossano-i-nodi-sulla-sicurezza-e-limpatto-ambientale-pid9ti9d",
+    "pubblicato": "2026-12-07T20:56:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "be4e01224b47d931",
+     "fonte": "quotidianodelsud",
+     "titolo": "Corigliano-Rossano, arriva la seconda batteria al litio d’Italia",
+     "estratto": "Il Quotidiano del Sud Corigliano-Rossano, arriva la seconda batteria al litio d’Italia A Corigliano-Rossano nascerà la seconda batteria al litio più grande d’Italia: 550 MW e 3.400 MWh, assegnata a…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/economia/economia/industria/2026/12/08/corigliano-rossano-arriva-la-seconda-batteria-al-litio-ditalia",
+     "pubblicato": "2026-12-08T07:58:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e941a0e4319b39e5",
+    "be4e01224b47d931"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Enel Corigliano Rossano ambientale sicurezza | Enel Corigliano Rossano ambientale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:47Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6deff1c1890e618b": {
+   "id": "6deff1c1890e618b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6deff1c1890e618b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Bari, consegnati i Nicolino D'Oro: tra i premiati anche Bottio, Giannella, Salomone, Schittulli e Porzia Petrone",
+    "estratto": "Nella sala consiliare di Palazzo della Città si è svolta la tradizionale cerimonia: riconoscimenti ai cittadini che con le loro idee hanno dato lustro alla città",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2239315/bari-consegnati-i-nicolino-d-oro-ecco-i-cittadini-che-si-sono-distinti-per-impegno-e-passione.html",
+    "pubblicato": "2026-12-06T13:54:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "400b0c5a166db123",
+     "fonte": "repubblicasud",
+     "titolo": "Nicolini d’oro a Bari, tra i premiati Bottio, Schittulli, Giannella, Porzia Petrone e don Fiore",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/06/news/nicolini_d_oro_a_bari_tra_i_premiati_bottio_schittulli_giannella_porzia_petrone_e_don_fiore-425776541/",
+     "pubblicato": "2026-12-06T14:19:06Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6deff1c1890e618b",
+    "400b0c5a166db123"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Nicolino Oro Bottio Giannella | Bari Nicolino Oro Bottio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-08T10:41:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "fe6a1ca248c8d943": {
+   "id": "fe6a1ca248c8d943",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "fe6a1ca248c8d943",
+    "fonte": "factanza",
+    "titolo": "Ma le nuove generazioni davvero non fanno più sesso?",
+    "estratto": "Secondo uno studio pubblicato su The Lancet, nel Regno Unito, le persone tra i 16 e i 44 anni fanno sesso in media due volte al mese. Nel 2010 erano tre, nel 1990 quattro. Non solo, un giovane su",
+    "link": "https://www.instagram.com/p/DgkIBk6gLjZ/",
+    "pubblicato": "2026-12-05T11:02:05Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "fe6a1ca248c8d943"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "generazioni davvero sesso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Meno sesso ma più porno, come sono cambiate le abitudini? Cosa dicono gli esperti",
+     "link": "https://tg24.sky.it/mondo/2026/12/05/meno-sesso-troppo-porno-parere-esperti",
+     "data": "2026-12-05T13:15:54Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "09175dbf3f979f47": {
+   "id": "09175dbf3f979f47",
+   "sezione": "territori",
+   "notizia": {
+    "id": "09175dbf3f979f47",
+    "fonte": "repubblicasud",
+    "titolo": "Giustizia, Marcello Quercia resta procuratore aggiunto a Bari: la conferma del Csm dopo stop del Tar",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/05/news/giustizia_marcello_quercia_resta_procuratore_aggiunto_bari-425774876/",
+    "pubblicato": "2026-12-05T16:45:55Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "07af6e402588122c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, il Csm conferma Quercia come procuratore aggiunto: «Ha più titoli di Rizzo»",
+     "estratto": "Dopo la sentenza del Tar del Lazio che aveva annullato la nomina. Il plenum: sulla criminalità organizzata titoli equivalenti",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2239213/bari-il-csm-conferma-quercia-come-procuratore-aggiunto-ha-piu-titoli-di-rizzo.html",
+     "pubblicato": "2026-12-06T10:52:50Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "09175dbf3f979f47",
+    "07af6e402588122c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Giustizia Marcello Quercia Bari Csm | Giustizia Marcello Quercia Bari",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:07Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "2fcd9cba5cbb5036": {
+   "id": "2fcd9cba5cbb5036",
+   "sezione": "territori",
+   "notizia": {
+    "id": "2fcd9cba5cbb5036",
+    "fonte": "repubblicasud",
+    "titolo": "Big Foot Bar distrutto da una rissa notturna: sei feriti, uno è grave",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/05/news/big_foot_bar_distrutto_da_una_rissa_notturna_sei_feriti_uno_e_grave-425774957/",
+    "pubblicato": "2026-12-05T17:21:31Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "1668b87aee4b41a7",
+     "fonte": "giornaledisicilia",
+     "titolo": "Palermo, notte di follia al «Big foot»: maxi rissa, sei ragazzi in ospedale",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/05/palermo-notte-di-follia-al-big-foot-maxi-rissa-sei-ragazzi-in-ospedale-3662a5fc-6975-401e-9898-e7963c9fd6fa/",
+     "pubblicato": "2026-12-05T18:29:38Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "2fcd9cba5cbb5036",
+    "1668b87aee4b41a7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Big Foot Bar distrutto notturna | Big Foot Bar distrutto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:15Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "22eaff3c576a329b": {
+   "id": "22eaff3c576a329b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "22eaff3c576a329b",
+    "fonte": "repubblicasud",
+    "titolo": "Bari, piazza Umberto blindata: stop vendita alcol in vetro e consumo in strada. “Natale più sicuro”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/05/news/bari_piazza_umberto_blindata_stop_vendita_alcol_in_vetro_natale_sicuro-425775038/",
+    "pubblicato": "2026-12-05T17:46:53Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "8281513c7329ab18",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Villaggio di Natale a Bari, stop a vetro e alcolici fino al 10 gennaio in piazza Umberto",
+     "estratto": "Il provvedimento del sindaco Leccese per garantire la sicurezza nelle aree pubbliche durante le feste. Previsti anche interventi di pulizia, manutenzione e assistenza sociale",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2238413/villaggio-di-natale-stop-a-vetro-e-alcolici-fino-al-10-gennaio-in-piazza-umberto-a-bari.html",
+     "pubblicato": "2026-12-05T19:18:13Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "22eaff3c576a329b",
+    "8281513c7329ab18"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Umberto Natale blindata vendita | Bari Umberto Natale blindata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:23Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8e882e18183b352a": {
+   "id": "8e882e18183b352a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8e882e18183b352a",
+    "fonte": "repubblicasud",
+    "titolo": "Brt, pressing dei tassisti. Melchiorre (FdI): coinvolgerò ministro ma il Comune prepari il dossier",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/06/news/brt_pressing_dei_tassisti_melchiorre_fdi_coinvolgero_ministro_ma_il_comune_prepari_il_dossier-425776559/",
+    "pubblicato": "2026-12-06T14:35:35Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "480be32fb1a02277",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, quanti dubbi sul futuro dei taxi: «Devono essere sulle corsie del Brt, intervenga il Ministero»",
+     "estratto": "Filippo Melchiorre (FdI) trasmetterà al Mit le richieste dei tassisti baresi",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2240301/bari-quanti-dubbi-sul-futuro-dei-taxi-devono-essere-sulle-corsie-del-brt-intervenga-il-ministero.html",
+     "pubblicato": "2026-12-07T09:39:53Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "8e882e18183b352a",
+    "480be32fb1a02277"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Brt Melchiorre FdI Comune coinvolgerò | Brt Melchiorre FdI Comune",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:31Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ea997204968ca50e": {
+   "id": "ea997204968ca50e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ea997204968ca50e",
+    "fonte": "quotidianodelsud",
+    "titolo": "Cutro, indetta dal Comune la nuova gara per i rifiuti ma manca il piano finanziario",
+    "estratto": "Il Quotidiano del Sud Cutro, indetta dal Comune la nuova gara per i rifiuti ma manca il piano finanziario Verso la nuova gara per la raccolta dei rifiuti a Cutro: proroga tecnica al gestore uscente…",
+    "link": "https://www.quotidianodelsud.it/calabria/crotone/cronache/locale/2026/12/06/cutro-indetta-dal-comune-la-nuova-gara-per-i-rifiuti-ma-manca-il-piano-finanziario",
+    "pubblicato": "2026-12-06T16:21:31Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e10a662d2fd8a5a4",
+     "fonte": "repubblicasud",
+     "titolo": "Deserta la gara per la gestione ma Piano Battaglia è pronta per la stagione, manca solo la neve",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/07/news/tutto_pronto_a_piano_battaglia_per_la_stagione_sciistica_si_attende_solo_la_neve-425778670/",
+     "pubblicato": "2026-12-07T14:30:23Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ea997204968ca50e",
+    "e10a662d2fd8a5a4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cutro Comune finanziario indetta rifiuti | Cutro Comune finanziario indetta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:47Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ec75fb5190d3cdae": {
+   "id": "ec75fb5190d3cdae",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ec75fb5190d3cdae",
+    "fonte": "lacnews24",
+    "titolo": "Gioia Tauro, il “Nutellone” distrutto da un incendio doloso: cresce la paura per gli attentati in città",
+    "estratto": "Il lounge-bar è stato completamente devastato dalle fiamme nella notte. Il Comune esprime preoccupazione per il ripetersi degli episodi di violenza e chiede più controlli: «Servono risposte concrete»",
+    "link": "https://www.lacnews24.it/cronaca/gioia-tauro-il-nutellone-distrutto-da-un-incendio-doloso-cresce-la-paura-per-gli-attentati-in-citta-o5dy69q7",
+    "pubblicato": "2026-12-06T18:24:07Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "91916c484ce496ba",
+     "fonte": "quotidianodelsud",
+     "titolo": "Gioia Tauro, incendio nella notte per il Nutellone",
+     "estratto": "Il Quotidiano del Sud Gioia Tauro, incendio nella notte per il Nutellone Incendio nella notte, tra domenica 6 e lunedì 7 dicembre 2026, per il “Nutellone” sul lungomare di Gioia Tauro. Si indaga…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/07/gioia-tauro-incendio-nella-notte-per-il-nutellone",
+     "pubblicato": "2026-12-07T07:40:02Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ec75fb5190d3cdae",
+    "91916c484ce496ba"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gioia Tauro Nutellone distrutto attentati | Gioia Tauro Nutellone distrutto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-08T10:42:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bba9c6fff593e324": {
+   "id": "bba9c6fff593e324",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bba9c6fff593e324",
+    "fonte": "quotidianodelsud",
+    "titolo": "Recuperati 2 escursionisti pugliesi dispersi sul Pollino",
+    "estratto": "Il Quotidiano del Sud Recuperati 2 escursionisti pugliesi dispersi sul Pollino Trovati dal personale del soccorso alpino due escursionisti pugliesi dispersi in montagna nel territorio di Terranova…",
+    "link": "https://www.quotidianodelsud.it/basilicata/potenza/cronache/locale/2026/12/06/recuperati-2-escursionisti-pugliesi-dispersi-sul-pollino",
+    "pubblicato": "2026-12-06T19:02:17Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "1c4d64f9867821c4",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Due escursionisti pugliesi dispersi sul Pollino, recuperati dal Soccorso alpino",
+     "estratto": "Intervento congiunto dei tecnici calabresi e lucani in un’area di confine",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2239602/due-escursionisti-pugliesi-dispersi-sul-pollino-recuperati-dal-soccorso-alpino.html",
+     "pubblicato": "2026-12-06T19:16:45Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bba9c6fff593e324",
+    "1c4d64f9867821c4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Pollino escursionisti Recuperati pugliesi dispersi | Pollino escursionisti Recuperati pugliesi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-08T10:43:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d207f711dd78da32": {
+   "id": "d207f711dd78da32",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d207f711dd78da32",
+    "fonte": "lacnews24",
+    "titolo": "Cgil, il 12 dicembre manifestazione nazionale a Cosenza: attese migliaia di persone da tutta Italia",
+    "estratto": "La mobilitazione, dal titolo “Una e indivisibile. L’Italia riparte dal Mezzogiorno”, punta a riportare la questione meridionale al centro dell’agenda politica. Ferrari e Trotta: «Lo sviluppo del Sud…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/cgil-il-12-dicembre-manifestazione-nazionale-a-cosenza-attese-migliaia-di-persone-da-tutta-italia-ak51gmdf",
+    "pubblicato": "2026-12-07T09:21:49Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "36dda792ea9e2d65",
+     "fonte": "quotidianodelsud",
+     "titolo": "Manifestazione nazionale della Cgil a Cosenza contro autonomia differenziata",
+     "estratto": "Il Quotidiano del Sud Manifestazione nazionale della Cgil a Cosenza contro autonomia differenziata Manifestazione nazionale promossa dalla Cgil. Il 12 dicembre il Mezzogiorno, si trova a Cosenza…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/sindacati/2026/12/08/manifestazione-nazionale-della-cgil-a-cosenza-contro-autonomia-differenziata",
+     "pubblicato": "2026-12-08T08:41:35Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d207f711dd78da32",
+    "36dda792ea9e2d65"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cgil Cosenza Italia manifestazione nazionale | Cgil Cosenza Italia manifestazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Mezzogiorno: Cgil, il 12 dicembre manifestazione nazionale a Cosenza",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMnZvZnczNl9VNnpqcWhiUmtFQ051WjV6LWkzVDkycDNQSVE2MklZVXlrOTFTbGR1Vm5aM2tNc2FVdkE4S0liaFNCU096OGRWeXpXb3FOOGtYTDVlYTFkT3dXdXpUY28xUi1pYXZrSWZhWTIxNjVYMS1qRnF2ZnZfbkhZVnktcndSUWYyNUU0ZHFSR3RIVG5Ka053akd5THJSc0UwZkVXa2NFb0pJa0FTSzdjb010bTNiRVFiN0lDeXFteWlPS0s1VHpFR1Z3a3FKa01xZUN4ay1adk5wcHRlUkZtUWxldWJ4alhaUTVwZnV5U0R10gH6AUFVX3lxTFBJejBRWE5yRktRTmQzS08tc0llbHBfcEdvWTZGV3NXcTBZcXRGc2gwWWdjUzF2eUhjWEVkbkFmcnVXTE5qbnIxcHEya3JBc3lrZDN4aUxfNHpHQkFQZlFpLWMwOGJocE56QVdWUVhjMlhVd29rb0gtYkh1SzJJTEFfdXNGNC1qVnYtT2FOdTU5ejNxWUNTeHNRMmVSZENTZGFBSDc1dVhrTWN5TGp4U0p0bEZXT0t2RldoaktBV0ZydTc2ZWNyelVYX2ZfUUtaa2RDQjVHMnBLZVJwQ2lWendIU3dkSHlsbkhMdjh1dzFuQllfTlNJX1o1UGc?oc=5",
+      "data": "2026-12-05T10:17:23Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Manifestazione Cgil a Cosenza, Ferrari 'da sviluppo del Sud rilancio del Paese'",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkxHQ3JBN25HUXhRVlZTbHRLVnpkQXRMX3BzZ0pGRkFPalJKckdPcDAzc09QV1JBUC1rTVJKeUkzaEdIQ2hIR3gzOWRBNjA0VFpuX1FaUTl3MnRqVWd0b3VNamQ0T1cxd3NWY21LbWFXZW8tZXd1Z1JBZ0xDaGJwci0yUllJVXpKdFh4cHVqWUhBcVdCMnVvXzYtNS14TTZmYjgtUHIxN2FmaUwxM3RrdzhHdHJrMXNRQjBfSm5teGhOakloTTkwTExkY2lvXzQ3YWRUYUR4YWltZHpIdEhpdkoyS1phTG53VVhGVGlFeWJYUzhVWUJlTXZB0gH_AUFVX3lxTE5jUGg4OVNlYzNyVXkyTHVVNmZCY3hmM0RTM25YaTlrd3RjRTRsRWl5ZVNvQ3ZQNVR3c01Cb2tSbmJLZU9LbVJFelExbUU1cnZsSFZ0LXduVUppV1RvTWFCbWt3UkhzX2FEWGdPRGhYa1ljekw0ckxHSEtnd1BxTnFfUVA3VVRzNUxFZTFNRDV0TFl1VkJLTndqQUlmMzVLZFF3ZHdWRnUzd2E1Tjg5WGQzcl90UGR2eFQzWHJjYkpUanF3emtTTlp5TlFRa044QUFLRWo4dU1udldHdDlWVkFQUjh1dzNVQzAzeTJRNkdITXQzV2tvYzNNVDhZZjl3QQ?oc=5",
+      "data": "2026-12-07T10:48:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:43:11Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Mezzogiorno: Cgil, il 12 dicembre manifestazione nazionale a Cosenza",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMnZvZnczNl9VNnpqcWhiUmtFQ051WjV6LWkzVDkycDNQSVE2MklZVXlrOTFTbGR1Vm5aM2tNc2FVdkE4S0liaFNCU096OGRWeXpXb3FOOGtYTDVlYTFkT3dXdXpUY28xUi1pYXZrSWZhWTIxNjVYMS1qRnF2ZnZfbkhZVnktcndSUWYyNUU0ZHFSR3RIVG5Ka053akd5THJSc0UwZkVXa2NFb0pJa0FTSzdjb010bTNiRVFiN0lDeXFteWlPS0s1VHpFR1Z3a3FKa01xZUN4ay1adk5wcHRlUkZtUWxldWJ4alhaUTVwZnV5U0R10gH6AUFVX3lxTFBJejBRWE5yRktRTmQzS08tc0llbHBfcEdvWTZGV3NXcTBZcXRGc2gwWWdjUzF2eUhjWEVkbkFmcnVXTE5qbnIxcHEya3JBc3lrZDN4aUxfNHpHQkFQZlFpLWMwOGJocE56QVdWUVhjMlhVd29rb0gtYkh1SzJJTEFfdXNGNC1qVnYtT2FOdTU5ejNxWUNTeHNRMmVSZENTZGFBSDc1dVhrTWN5TGp4U0p0bEZXT0t2RldoaktBV0ZydTc2ZWNyelVYX2ZfUUtaa2RDQjVHMnBLZVJwQ2lWendIU3dkSHlsbkhMdjh1dzFuQllfTlNJX1o1UGc?oc=5",
+     "data": "2026-12-05T10:17:23Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Manifestazione Cgil a Cosenza, Ferrari 'da sviluppo del Sud rilancio del Paese'",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRkxHQ3JBN25HUXhRVlZTbHRLVnpkQXRMX3BzZ0pGRkFPalJKckdPcDAzc09QV1JBUC1rTVJKeUkzaEdIQ2hIR3gzOWRBNjA0VFpuX1FaUTl3MnRqVWd0b3VNamQ0T1cxd3NWY21LbWFXZW8tZXd1Z1JBZ0xDaGJwci0yUllJVXpKdFh4cHVqWUhBcVdCMnVvXzYtNS14TTZmYjgtUHIxN2FmaUwxM3RrdzhHdHJrMXNRQjBfSm5teGhOakloTTkwTExkY2lvXzQ3YWRUYUR4YWltZHpIdEhpdkoyS1phTG53VVhGVGlFeWJYUzhVWUJlTXZB0gH_AUFVX3lxTE5jUGg4OVNlYzNyVXkyTHVVNmZCY3hmM0RTM25YaTlrd3RjRTRsRWl5ZVNvQ3ZQNVR3c01Cb2tSbmJLZU9LbVJFelExbUU1cnZsSFZ0LXduVUppV1RvTWFCbWt3UkhzX2FEWGdPRGhYa1ljekw0ckxHSEtnd1BxTnFfUVA3VVRzNUxFZTFNRDV0TFl1VkJLTndqQUlmMzVLZFF3ZHdWRnUzd2E1Tjg5WGQzcl90UGR2eFQzWHJjYkpUanF3emtTTlp5TlFRa044QUFLRWo4dU1udldHdDlWVkFQUjh1dzNVQzAzeTJRNkdITXQzV2tvYzNNVDhZZjl3QQ?oc=5",
+     "data": "2026-12-07T10:48:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "8ada2ec3557f9902": {
+   "id": "8ada2ec3557f9902",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8ada2ec3557f9902",
+    "fonte": "ilmattino",
+    "titolo": "Campi Flegrei, scossa di terremoto di magnitudo 2.2 all'ora di pranzo: epicentro nella zona di Monte Nuovo",
+    "estratto": "Torna a tremare la terra nell'area flegrea. Alle ore 12:56 di oggi, domenica 6 dicembre, i sismografi dell'Osservatorio Vesuviano (Ingv) hanno registrato una nuova scossa di terremoto...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_scossa_di_terremoto_di_magnitudo_2_2_di_pranzo_epicentro_nella_zona_di_monte_nuovo-9935233.html",
+    "pubblicato": "2026-12-06T13:20:08Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7cedfdd5b817940b",
+     "fonte": "repubblicasud",
+     "titolo": "Campi Flegrei, l’Ingv: \"Nessun pericolo imminente, ma ridurre la popolazione esposta al rischio\"",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/07/news/campi_flegrei_ingv_nessun_pericolo_imminente_ridurre_popolazione_esposta-425778206/",
+     "pubblicato": "2026-12-07T11:07:43Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "8ada2ec3557f9902",
+    "7cedfdd5b817940b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campi Flegrei Monte terremoto magnitudo | Campi Flegrei Monte terremoto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Scossa di terremoto 2.2 ai Campi Flegrei alle 12.56 di oggi domenica 6 dicembre",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkcyQTBNMVRlZWd6bGJSb3FWYVlxamhqbDJMNWFZRzVESDZuOE00QUlENHlNcU9VQXI3LUhRVFFpYWwteXNqdFlCOGdnTmU2OVBoSTFLQm03UlczZUVydnhxTUc4cVN2aVlsTFJDVGIxT3hPYXZqWXctZTV2QTU3eG9YbGVrMlFhRnFxN1lTX2Y3YmtWbU9WTHVTNWRJcDhSUTU1ZjhaTXp3WDJlNUV3?oc=5",
+      "data": "2026-12-06T12:39:29Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:43:19Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Scossa di terremoto 2.2 ai Campi Flegrei alle 12.56 di oggi domenica 6 dicembre",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkcyQTBNMVRlZWd6bGJSb3FWYVlxamhqbDJMNWFZRzVESDZuOE00QUlENHlNcU9VQXI3LUhRVFFpYWwteXNqdFlCOGdnTmU2OVBoSTFLQm03UlczZUVydnhxTUc4cVN2aVlsTFJDVGIxT3hPYXZqWXctZTV2QTU3eG9YbGVrMlFhRnFxN1lTX2Y3YmtWbU9WTHVTNWRJcDhSUTU1ZjhaTXp3WDJlNUV3?oc=5",
+     "data": "2026-12-06T12:39:29Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "3aac9af232916271": {
+   "id": "3aac9af232916271",
+   "sezione": "territori",
+   "notizia": {
+    "id": "3aac9af232916271",
+    "fonte": "quotidianodelsud",
+    "titolo": "Incidente mortale sulla statale 7, perde la vita un materano",
+    "estratto": "Il Quotidiano del Sud Incidente mortale sulla statale 7, perde la vita un materano Tragico incidente stradale sulla statale 7, la vittima è il materano Angelo Sacco titolare del panificio di Agna…",
+    "link": "https://www.quotidianodelsud.it/basilicata/matera/cronache/nera/2026/12/07/incidente-mortale-sulla-statale-7-perde-la-vita-un-materano",
+    "pubblicato": "2026-12-07T09:27:48Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c9f974d6662bf65a",
+     "fonte": "repubblicasud",
+     "titolo": "Matera, piange Angelo Sacco il maestro del pane, ultima vittima della statale 7. “Strada scandalosa”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/07/news/matera_piange_angelo_sacco_maestro_pane_vittima_statale_7_cgil_basilicata-425778472/",
+     "pubblicato": "2026-12-07T12:47:10Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "3aac9af232916271",
+    "c9f974d6662bf65a"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Incidente materano mortale statale perde | Incidente materano mortale statale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 25,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Incidente mortale alle porte di Matera",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVTFlVF9qSnVjalRZU3JXYWthUU1MWnhNM01URGpkVDJZLVZZdGRtU3UwQk9IeVpucHA3bVF0Zl9jNVNQdzQ1WFg3RWItMnQxTHZROFNNU19nZXBHcUE0Ni1mV19UQ2VUeDFjVGlLZWJzZjZmWWhMZFAxNElEakxadFhhMGtMS0JaZkRMYTlKYWllOW9RbDZ4VVpzaFVfMEVxOFZWS1lMSTZmZWtlWmMxWmp1c1RENGVsaDVidDdycG9KU3k4MGRxNC13eFQwZ2160gHWAUFVX3lxTFBhX0VwbnZOTFNXenNVRlUxY0ZSeUQ3OFlfMXdZWmhZbGxjNG8yOTcwN0lPUUF3YTIwdDZHUzNRdzRiRWlyZ0hQcDVJZmwwUHBNUWsyTTNxT19NUWFFZEJlY19pQlhKRVplMGRTaVFjdEoxYm5tM0EwR0R5Qllzeks0VnZMQjlNM2VUaGZTV3ZJYmJmeDhzZWNhTzEyUVZHRVozWG9tOThCMzlVdnQ0Q2kyb2hGd0ZWZHlsekJycTBRaklPRkw0eUl3OTV3enVkMXNReXA2VlE?oc=5",
+      "data": "2026-12-06T16:19:00Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Incidente tra 3 auto sulla Statale 7 a Matera: un morto e sei feriti, strada chiusa in entrambe le direzioni",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDJqZ2xzbXFUcXItbHpmR1lIdi1KaFk3VV9NOG1xQjNmTHFRT0dVOEpCMWZYZDZtLXgwWTU4THJhNmVIQ1J0aU9FaF9rcVZuLUZWSGN1eFoxNVY0ZVFaVXJWMUszVUc0NFBRNDZVbkRTUW9TN0pnc1lhNXZTcjQ1U0NvZGpZLVQ1NnZFVTBmaFNIR1U0dW9IM0xlR2pGS1NSTzdxSDRHZENRLXIwQ2JOTmk1bElNUjVLX3NRb2k0OHVWckNhNDRBcU42X2Zac3Z3MjBxRUVxaw?oc=5",
+      "data": "2026-12-06T16:32:13Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:43:27Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Incidente mortale alle porte di Matera",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVTFlVF9qSnVjalRZU3JXYWthUU1MWnhNM01URGpkVDJZLVZZdGRtU3UwQk9IeVpucHA3bVF0Zl9jNVNQdzQ1WFg3RWItMnQxTHZROFNNU19nZXBHcUE0Ni1mV19UQ2VUeDFjVGlLZWJzZjZmWWhMZFAxNElEakxadFhhMGtMS0JaZkRMYTlKYWllOW9RbDZ4VVpzaFVfMEVxOFZWS1lMSTZmZWtlWmMxWmp1c1RENGVsaDVidDdycG9KU3k4MGRxNC13eFQwZ2160gHWAUFVX3lxTFBhX0VwbnZOTFNXenNVRlUxY0ZSeUQ3OFlfMXdZWmhZbGxjNG8yOTcwN0lPUUF3YTIwdDZHUzNRdzRiRWlyZ0hQcDVJZmwwUHBNUWsyTTNxT19NUWFFZEJlY19pQlhKRVplMGRTaVFjdEoxYm5tM0EwR0R5Qllzeks0VnZMQjlNM2VUaGZTV3ZJYmJmeDhzZWNhTzEyUVZHRVozWG9tOThCMzlVdnQ0Q2kyb2hGd0ZWZHlsekJycTBRaklPRkw0eUl3OTV3enVkMXNReXA2VlE?oc=5",
+     "data": "2026-12-06T16:19:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Incidente tra 3 auto sulla Statale 7 a Matera: un morto e sei feriti, strada chiusa in entrambe le direzioni",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDJqZ2xzbXFUcXItbHpmR1lIdi1KaFk3VV9NOG1xQjNmTHFRT0dVOEpCMWZYZDZtLXgwWTU4THJhNmVIQ1J0aU9FaF9rcVZuLUZWSGN1eFoxNVY0ZVFaVXJWMUszVUc0NFBRNDZVbkRTUW9TN0pnc1lhNXZTcjQ1U0NvZGpZLVQ1NnZFVTBmaFNIR1U0dW9IM0xlR2pGS1NSTzdxSDRHZENRLXIwQ2JOTmk1bElNUjVLX3NRb2k0OHVWckNhNDRBcU42X2Zac3Z3MjBxRUVxaw?oc=5",
+     "data": "2026-12-06T16:32:13Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ca2f0238a1bfd3a4": {
+   "id": "ca2f0238a1bfd3a4",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ca2f0238a1bfd3a4",
+    "fonte": "lacnews24",
+    "titolo": "Lettera minatoria a don Vincenzo Fontananova, parroco di Grisolia Scalo: «O te ne vai o sei morto»",
+    "estratto": "Don Vincenzo Fontananova è stato destinatario di un grave atto intimidatorio. Il ritrovamento della missiva risalirebbe a mercoledì scorso, quando il sacerdote ha presentato denuncia al…",
+    "link": "https://www.lacnews24.it/cronaca/grisolia-intimidazione-don-vincenzo-fontananova-meufeg3w",
+    "pubblicato": "2026-12-07T13:26:21Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c042a4c6bd68e041",
+     "fonte": "quotidianodelsud",
+     "titolo": "Intimidazione a Grisolia Scalo: busta con cartuccia e minacce al parroco",
+     "estratto": "Il Quotidiano del Sud Intimidazione a Grisolia Scalo: busta con cartuccia e minacce al parroco Intimidazione a Grisolia Scalo, busta con una cartuccia e minacce al parroco don Vincenzo Fontananova…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/nera/2026/12/07/intimidazione-a-grisolia-scalo-busta-con-cartuccia-e-minacce-al-parroco",
+     "pubblicato": "2026-12-07T18:01:48Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ca2f0238a1bfd3a4",
+    "c042a4c6bd68e041"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vincenzo Fontananova Grisolia Scalo minatoria | Vincenzo Fontananova Grisolia Scalo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-08T10:43:35Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "08faf8b8f1433647": {
+   "id": "08faf8b8f1433647",
+   "sezione": "territori",
+   "notizia": {
+    "id": "08faf8b8f1433647",
+    "fonte": "lacnews24",
+    "titolo": "Bonifica di Crotone, il Tar respinge i ricorsi di Edison: confermate le responsabilità per i siti contaminati",
+    "estratto": "I giudici amministrativi danno ragione alla Provincia sulle aree ex Agricoltura, ex Fosfotec, ex Sasol e sulla discarica Farina-Trappeto. Esclusa la possibilità di sottrarsi agli obblighi di…",
+    "link": "https://www.lacnews24.it/ambiente/bonifica-di-crotone-il-tar-respinge-i-ricorsi-di-edison-confermate-le-responsabilita-per-i-siti-contaminati-by7m1m2d",
+    "pubblicato": "2026-12-07T14:07:31Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "188e7f6fc6f1cde8",
+     "fonte": "quotidianodelsud",
+     "titolo": "Crotone, il Tar dà ragione alla Provincia, Edison dovrà bonificare",
+     "estratto": "Il Quotidiano del Sud Crotone, il Tar dà ragione alla Provincia, Edison dovrà bonificare Il Tar della Calabria respinge i ricorsi di Edison, confermata l’ordinanza della Provincia di Crotone su…",
+     "link": "https://www.quotidianodelsud.it/calabria/crotone/cronache/territorio-e-ambiente/2026/12/08/crotone-il-tar-da-ragione-alla-provincia-edison-dovra-bonificare",
+     "pubblicato": "2026-12-08T08:24:20Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "08faf8b8f1433647",
+    "188e7f6fc6f1cde8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Crotone Tar Edison responsabilità contaminati | Crotone Tar Edison responsabilità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-08T10:43:43Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f062e1bd7fe1ffc2": {
+   "id": "f062e1bd7fe1ffc2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f062e1bd7fe1ffc2",
+    "fonte": "repubblicasud",
+    "titolo": "Brindisi-Milano Linate, in estate EasyJet triplica i voli: da 4 a 12. “Salento destinazione top”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/07/news/brindisi_milano_linate_easyjet_triplica_voli_settimanali_salento_turismo-425778846/",
+    "pubblicato": "2026-12-07T16:06:02Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f7b0bf6ff48add61",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Brindisi-Milano Linate, EasyJet triplica i voli: 12 collegamenti alla settimana nella Summer 2027",
+     "estratto": "Si passa da quattro a dodici frequenze settimanali, con voli tutti i giorni e doppie corse per cinque giorni a settimana. Aeroporti di Puglia: «Risposta alle richieste del territorio».",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2240837/brindisi-milano-linate-easyjet-triplica-i-voli-12-collegamenti-alla-settimana-nella-summer-2027.html",
+     "pubblicato": "2026-12-07T17:05:36Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f062e1bd7fe1ffc2",
+    "f7b0bf6ff48add61"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Milano Linate EasyJet Salento destinazione | Milano Linate EasyJet Salento",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-08T10:43:51Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "98cd0711d9381d14": {
+   "id": "98cd0711d9381d14",
+   "sezione": "territori",
+   "notizia": {
+    "id": "98cd0711d9381d14",
+    "fonte": "ilmattino",
+    "titolo": "Intervista a Nello Cascone: «Il bullismo può uccidere, la tragedia di Alessandro è stata già dimenticata»",
+    "estratto": "A Gragnano, a oltre quattro anni dalla morte di Alessandro Cascone, il tredicenne che il primo settembre 2022 si tolse la vita dopo essere stato vittima di bullismo e stalking, il cyberbullismo...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/intervista_a_nello_cascone_il_bullismo_puo_uccidere_la_tragedia_di_alessandro_e_stata_gia_dimenticata-9937497.html",
+    "pubblicato": "2026-12-07T23:35:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4607f45964e59eef",
+     "fonte": "repubblicasud",
+     "titolo": "Bullismo e cyberbullismo, vittime sempre più giovani: “Casi aumentati nelle scuole”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/08/news/bullismo_e_cyberbullismo_vittime_sempre_piu_giovani_casi_aumentati_nelle_scuole-425780167/",
+     "pubblicato": "2026-12-08T09:51:36Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "98cd0711d9381d14",
+    "4607f45964e59eef"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cascone Alessandro dimenticata bullismo uccidere | Cascone Alessandro dimenticata bullismo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-08T10:43:59Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "65dbbfd54f7076cb": {
+   "id": "65dbbfd54f7076cb",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "65dbbfd54f7076cb",
+    "fonte": "cncmedia",
+    "titolo": "Non poterci permettere una casa significa anche rinunciare a una parte della nostra vita sociale.",
+    "estratto": "In Italia, quasi 8 giovani su 10 tra i 20 e i 29 anni vivono ancora con i genitori. E anche quando riescono ad andare via di casa, spesso si ritrovano in appartamenti minuscoli o condivisi. Invitare",
+    "link": "https://www.instagram.com/reel/DgkI0O3KTzN/",
+    "pubblicato": "2026-12-05T11:16:59Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "65dbbfd54f7076cb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "permettere rinunciare significa poterci sociale | permettere rinunciare significa poterci",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:07Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "53abe01e439e1d89": {
+   "id": "53abe01e439e1d89",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "53abe01e439e1d89",
+    "fonte": "progressista",
+    "titolo": "Serve davvero un deposito nazionale per i rifiuti radioattivi?",
+    "estratto": "A Stand Up for Nuclear, a Napoli, un attivista pro-nucleare ci ha risposto di sì: oggi i rifiuti di industria, energia e ospedali sono distribuiti in tanti piccoli siti, più costosi e meno sicuri di",
+    "link": "https://www.instagram.com/reel/DgkOzCDTM3q/",
+    "pubblicato": "2026-12-05T12:03:01Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "53abe01e439e1d89"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "radioattivi nazionale deposito davvero rifiuti | radioattivi nazionale deposito davvero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:15Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "205e59d78e6db8ab": {
+   "id": "205e59d78e6db8ab",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "205e59d78e6db8ab",
+    "fonte": "torcha",
+    "titolo": "Si dice spesso che le donne soffrano il freddo più degli uomini, ma la realtà è più articolata di quanto si possa pensare.",
+    "estratto": "La percezione delle basse temperature dipende infatti da una combinazione di fattori biologici, fisiologici e ambientali che non si limitano alle differenze tra uomini e donne. Il nostro organismo è",
+    "link": "https://www.instagram.com/p/DgkqL5RDU9N/",
+    "pubblicato": "2026-12-05T16:00:03Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "205e59d78e6db8ab"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "articolata soffrano pensare spesso freddo | articolata soffrano pensare spesso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:23Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "9aa94bc4bc880f3f": {
+   "id": "9aa94bc4bc880f3f",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "9aa94bc4bc880f3f",
+    "fonte": "nxwss",
+    "titolo": "Continua a combattere le fiamme nonostante la sua tuta protettiva abbia preso fuoco.",
+    "estratto": "Le immagini di Dauren Tungatov, vigile del fuoco di 28 anni, hanno fatto il giro dei social. È accaduto il 4 dicembre ad Astana, capitale del Kazakistan, durante un incendio scoppiato in un edificio",
+    "link": "https://www.instagram.com/reel/Dgk2SFICtlR/",
+    "pubblicato": "2026-12-05T17:47:07Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "9aa94bc4bc880f3f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "combattere nonostante protettiva Continua fiamme | combattere nonostante protettiva Continua",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Avvolto dalle fiamme continua a combattere l'incendio: l'eroico gesto del vigile del fuoco kazako",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM3RFVUN1Zk16cklZelEzOTU2S2hxX0Uzc3J5VExnRUxSX2hTSVFob2Nha09tR0ZjeG55QTFyVk9VQjl6VFN3WS1qN0lPSExCTDlmeUhkVEhlMnJyZ2FmeUp3NXVlZjFna0pqOWQtUWRKeURRTy1hZHZDbTZYNHFaWHdNaEJNZUpQdTBxbFBSZFU1djFfZzRJNXJLUHFLV0VpRzlQTW5OR19fWTZkTFJMWlN3eFVTOVNxanB2eWVPQnMwX2dBTzhwWEhUWGpaa1dqUndPSlJLXzc2NU9SVU9nMVM2LWh2ckRjZ2pGZmRlcXc4ZnVBVkNuUg?oc=5",
+      "data": "2026-12-05T09:30:00Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:44:31Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Avvolto dalle fiamme continua a combattere l'incendio: l'eroico gesto del vigile del fuoco kazako",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM3RFVUN1Zk16cklZelEzOTU2S2hxX0Uzc3J5VExnRUxSX2hTSVFob2Nha09tR0ZjeG55QTFyVk9VQjl6VFN3WS1qN0lPSExCTDlmeUhkVEhlMnJyZ2FmeUp3NXVlZjFna0pqOWQtUWRKeURRTy1hZHZDbTZYNHFaWHdNaEJNZUpQdTBxbFBSZFU1djFfZzRJNXJLUHFLV0VpRzlQTW5OR19fWTZkTFJMWlN3eFVTOVNxanB2eWVPQnMwX2dBTzhwWEhUWGpaa1dqUndPSlJLXzc2NU9SVU9nMVM2LWh2ckRjZ2pGZmRlcXc4ZnVBVkNuUg?oc=5",
+     "data": "2026-12-05T09:30:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "e0f66d43554e0f6e": {
+   "id": "e0f66d43554e0f6e",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "e0f66d43554e0f6e",
+    "fonte": "factanza",
+    "titolo": "Abbiamo un dovere morale a consumare? Ogni Natale sembra sempre di tornare alla stessa storia: dovunque ci giriamo ci viene chiesto di comprare e consumare.",
+    "estratto": "Il problema è che se smettiamo di farlo, la società rischia di collassare.",
+    "link": "https://www.instagram.com/reel/Dgk2zjKMp09/",
+    "pubblicato": "2026-12-05T17:55:49Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "e0f66d43554e0f6e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natale consumare dovunque comprare tornare | Natale consumare dovunque comprare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:39Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bfd0a9966076c8a6": {
+   "id": "bfd0a9966076c8a6",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "bfd0a9966076c8a6",
+    "fonte": "progressista",
+    "titolo": "Un rischio di suicidio fino a 4 volte più alto rispetto ai coetanei etero e cisgender, e 1 persona LGBT+ su 3 discriminata già sul luogo di lavoro.",
+    "estratto": "Non è «propaganda»: sono i numeri reali di un'emergenza che in Italia continua a essere minimizzata. Nel video di rastelling (Matteo Rastelli), alla retorica di chi liquida",
+    "link": "https://www.instagram.com/reel/DglF3CcRnzW/",
+    "pubblicato": "2026-12-05T20:03:08Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "bfd0a9966076c8a6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "LGBT discriminata cisgender suicidio rispetto | LGBT discriminata cisgender suicidio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:47Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0a2672a498f5d402": {
+   "id": "0a2672a498f5d402",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "0a2672a498f5d402",
+    "fonte": "theperiod",
+    "titolo": "No, non è un destino. Per Natale, regala o regalati thePeriod!",
+    "estratto": "Abbonati alla newsletter e sostieni il nostro lavoro su theperiod.it",
+    "link": "https://www.instagram.com/p/DgmYJcwiBBs/",
+    "pubblicato": "2026-12-06T08:01:27Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "0a2672a498f5d402"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natale thePeriod regalati destino regala | Natale thePeriod regalati destino",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:44:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6241bca7a11a5f04": {
+   "id": "6241bca7a11a5f04",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6241bca7a11a5f04",
+    "fonte": "torcha",
+    "titolo": "A volte ci basta vedere una persona a noi vicina diventare genitore per accorgerci di non volerlo diventare.",
+    "estratto": "In psicologia si parla di apprendimento vicario, o apprendimento per osservazione. Ed è un concetto studiato dallo psicologo Albert Bandura. Negli ultimi decenni in Italia le nascite sono diminuite",
+    "link": "https://www.instagram.com/p/Dgme4WoDeVp/",
+    "pubblicato": "2026-12-06T09:00:03Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "6241bca7a11a5f04"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "accorgerci diventare genitore persona volerlo | accorgerci diventare genitore persona",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "13377ce6a34a2d87": {
+   "id": "13377ce6a34a2d87",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "13377ce6a34a2d87",
+    "fonte": "will",
+    "titolo": "Dall’Italia alla Polonia, passando per Scozia, Germania e Francia: i labirinti europei hanno una grandissima varietà di forme, dimensioni e contesti.",
+    "estratto": "Si va dai percorsi storici del XVII secolo progettati secondo schemi simbolici alle installazioni stagionali legate al turismo, fino alle opere di Land Art nate per riqualificare interi",
+    "link": "https://www.instagram.com/p/Dgme7NJjBJe/",
+    "pubblicato": "2026-12-06T09:01:07Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "13377ce6a34a2d87"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Italia Polonia Scozia Germania Francia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Euro 2028, il sorteggio per le qualificazioni con l’Italia: come funziona, fasce e gironi",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1MwLWFmSC1vdF94QVh5ZFJydWRLNnhOUGpJTllaWmlPNXYzUlVYWjhCZXJBRjRFcVJDaHU4UUNvNDlvZUs2ZzZTRGZET0NJSkU0VkRLWG9hV1ZXQ19MMTN1Qk9zZG9pTWJ4eEIxeTdpY2JXaGdhRGpRVDdNUWxZaGw5YzBKV09mWlo0aDJCVjBNN3F4WExrM2E4SFFYSGdDOVF0cmFXdFB0WldZWFkzcDVXX2t0VzRiRUFmeVZkbw?oc=5",
+      "data": "2026-12-05T07:00:20Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Euro 2028, domani il sorteggio dei gironi di qualificazione: orario e dove vedere la cerimonia in chiaro (gratis)",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlFWHdfakJMTU5TVlJNbTNtaFlBdGNvSTloRVduNG9jNXEwSHNabzhMamt1d1JwZ2ppMjJrNmxxRF9EMUtiX1k1U0p3X3hYTi1EVGNDNWc2cFQxcVdYQ0MwcGVMYXRmdnh2aFY1VW14WTNoTnI0WnM5a0J0c2Jyc3hlSDhsMGQ0UlRTbVNWVzlOVXdoVzBteDYzSTd3N00wLUc0amxNdDlRS3paSVJwNWQzS3VmTTRjUlJlQjVLSktiMWNCQmJKZFFQdzFoemZUUUc1NdIBzAFBVV95cUxPZld5LUFUbWo5YlQ0TkltZC05MkxZeVhlR1RoUExoczBKdGZ3MHk3TWpyY3VNUngyT2ZzUlZOeFBtSjVIa1JBMlhNanJId1RCRS1UckdRVGdra3I4MTk2aDl5VTI3cnJEY2hPRDhFZmNkZ193SjJVcEltNXJzLWpudnl2bEhSQXNzZGVMT3gyLVNfdUxGd0wzdWJSejhfQTVubFdhVjJpNDJteEZuV0RabDk5V096V2ZKSkpJQUhSR3Rub3l1ekpWbDlEYWc?oc=5",
+      "data": "2026-12-05T21:15:12Z"
+     },
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Qualificazioni Europei 2028, Italia in prima fascia: ecco le possibili avversarie degli azzurri",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaU5YcWprX3V0YkxRN0pfaFdJcWxReC1ubzNQMHU0QnNTd3BSbW9tQ085YVZZQlpTOUctdjBmVVFTaDZKX3Nwek5nalFCbFU2RU5vVU9CMmstU1l4Nk41Zmd1ZWtHS08xS0xmMjFkamtzNnprQW5iakJIbGxabXpLblF1UWdsM3Z0Q09NYm5Xc1BOUXROVUlfOUtvMURsenI4OTZobjNrU2F6S0J0bVNpeXVKU1d3LXdxZXRvU3lCNTZidXVrQ192SU5oZmVUSG5oZ2w0VGg2VlZNV1RLVFVnNk5yakXSAeQBQVVfeXFMT2lOWHFqa191dGJMUTdKX2hXSXFsUXgtbm8zUDB1NEJzU3dwUm1vbUNPOWFWWUJaUzlHLXYwZlVRU2g2Sl9zcHpOZ2pRQmxVNkVOb1VPQjJrLVNZeDZONWZndWVrR0tPMUtMZjIxZGprczZ6a0FuYmpCSGxsWm16S25RdVFnbDN2dENPTWJuV3NQTlF0TlVJXzlLbzFEbHpyODk2aG4za1NhektCdG1TaXl1SlNXdy13cWV0b1N5QjU2YnV1a0NfdklOaGZlVEhuaGdsNFRoNlZWTVdUS1RVZzZOcmpF?oc=5",
+      "data": "2026-12-06T09:39:50Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:45:11Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Euro 2028, il sorteggio per le qualificazioni con l’Italia: come funziona, fasce e gironi",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1MwLWFmSC1vdF94QVh5ZFJydWRLNnhOUGpJTllaWmlPNXYzUlVYWjhCZXJBRjRFcVJDaHU4UUNvNDlvZUs2ZzZTRGZET0NJSkU0VkRLWG9hV1ZXQ19MMTN1Qk9zZG9pTWJ4eEIxeTdpY2JXaGdhRGpRVDdNUWxZaGw5YzBKV09mWlo0aDJCVjBNN3F4WExrM2E4SFFYSGdDOVF0cmFXdFB0WldZWFkzcDVXX2t0VzRiRUFmeVZkbw?oc=5",
+     "data": "2026-12-05T07:00:20Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Euro 2028, domani il sorteggio dei gironi di qualificazione: orario e dove vedere la cerimonia in chiaro (gratis)",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbTlFWHdfakJMTU5TVlJNbTNtaFlBdGNvSTloRVduNG9jNXEwSHNabzhMamt1d1JwZ2ppMjJrNmxxRF9EMUtiX1k1U0p3X3hYTi1EVGNDNWc2cFQxcVdYQ0MwcGVMYXRmdnh2aFY1VW14WTNoTnI0WnM5a0J0c2Jyc3hlSDhsMGQ0UlRTbVNWVzlOVXdoVzBteDYzSTd3N00wLUc0amxNdDlRS3paSVJwNWQzS3VmTTRjUlJlQjVLSktiMWNCQmJKZFFQdzFoemZUUUc1NdIBzAFBVV95cUxPZld5LUFUbWo5YlQ0TkltZC05MkxZeVhlR1RoUExoczBKdGZ3MHk3TWpyY3VNUngyT2ZzUlZOeFBtSjVIa1JBMlhNanJId1RCRS1UckdRVGdra3I4MTk2aDl5VTI3cnJEY2hPRDhFZmNkZ193SjJVcEltNXJzLWpudnl2bEhSQXNzZGVMT3gyLVNfdUxGd0wzdWJSejhfQTVubFdhVjJpNDJteEZuV0RabDk5V096V2ZKSkpJQUhSR3Rub3l1ekpWbDlEYWc?oc=5",
+     "data": "2026-12-05T21:15:12Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Qualificazioni Europei 2028, Italia in prima fascia: ecco le possibili avversarie degli azzurri",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPaU5YcWprX3V0YkxRN0pfaFdJcWxReC1ubzNQMHU0QnNTd3BSbW9tQ085YVZZQlpTOUctdjBmVVFTaDZKX3Nwek5nalFCbFU2RU5vVU9CMmstU1l4Nk41Zmd1ZWtHS08xS0xmMjFkamtzNnprQW5iakJIbGxabXpLblF1UWdsM3Z0Q09NYm5Xc1BOUXROVUlfOUtvMURsenI4OTZobjNrU2F6S0J0bVNpeXVKU1d3LXdxZXRvU3lCNTZidXVrQ192SU5oZmVUSG5oZ2w0VGg2VlZNV1RLVFVnNk5yakXSAeQBQVVfeXFMT2lOWHFqa191dGJMUTdKX2hXSXFsUXgtbm8zUDB1NEJzU3dwUm1vbUNPOWFWWUJaUzlHLXYwZlVRU2g2Sl9zcHpOZ2pRQmxVNkVOb1VPQjJrLVNZeDZONWZndWVrR0tPMUtMZjIxZGprczZ6a0FuYmpCSGxsWm16S25RdVFnbDN2dENPTWJuV3NQTlF0TlVJXzlLbzFEbHpyODk2aG4za1NhektCdG1TaXl1SlNXdy13cWV0b1N5QjU2YnV1a0NfdklOaGZlVEhuaGdsNFRoNlZWTVdUS1RVZzZOcmpF?oc=5",
+     "data": "2026-12-06T09:39:50Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "1f13ffb2cdfd3631": {
+   "id": "1f13ffb2cdfd3631",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1f13ffb2cdfd3631",
+    "fonte": "valigiablu",
+    "titolo": "Dalla maschiosfera al voto per le estreme destre: come odio e rancore diventano consenso politico contro i diritti delle donne",
+    "estratto": "Dai tempi di Berlusconi, il sessismo ha cambiato pelle reagendo alle conquiste femministe. Tra propaganda anti-gender, guru della grift economy come Tate, chat Telegram di donne spogliate con l'AI e…",
+    "link": "https://www.valigiablu.it/maschiosfera-politica-contro-diritti-donne/",
+    "pubblicato": "2026-12-06T09:07:08Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "1f13ffb2cdfd3631"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "maschiosfera diventano consenso politico estreme | maschiosfera diventano consenso politico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:15Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8093ec4b09eaaf47": {
+   "id": "8093ec4b09eaaf47",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "8093ec4b09eaaf47",
+    "fonte": "progressista",
+    "titolo": "Il governo italiano è complice di Israele? Per Dario Carotenuto la risposta è sì.",
+    "estratto": "Deputato del Movimento 5 Stelle, Carotenuto era a bordo della Global Sumud Flotilla fermata dalla marina israeliana nel maggio 2026. Nell'intervista racconta",
+    "link": "https://www.instagram.com/reel/DgmznwdybW3/",
+    "pubblicato": "2026-12-06T12:02:33Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "8093ec4b09eaaf47"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Israele Dario Carotenuto italiano complice | Israele Dario Carotenuto italiano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:23Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "9b1c442936f2555a": {
+   "id": "9b1c442936f2555a",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "9b1c442936f2555a",
+    "fonte": "scomodo",
+    "titolo": "Il primo incontro con la sessualità avviene in uno spazio frammentato: da una parte la solitudine di uno schermo e la pornografia mainstream, dall’altra il…",
+    "estratto": "silenzio e la reticenza della sfera familiare. In questo contesto è evidente come a mancare sia il fattore educazione: da giugno 2026, con la trasformazione in legge del",
+    "link": "https://www.instagram.com/p/Dgm0a0JCIAO/",
+    "pubblicato": "2026-12-06T12:08:29Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "9b1c442936f2555a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "frammentato pornografia sessualità solitudine mainstream | frammentato pornografia sessualità solitudine",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:31Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "414807a705eb5882": {
+   "id": "414807a705eb5882",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "414807a705eb5882",
+    "fonte": "torcha",
+    "titolo": "Alcuni avvenimenti storici sembrano inventati. Decisioni insolite, esperimenti imprevedibili e incidenti fuori dal comune possono apparire poco credibili…",
+    "estratto": "anche quando sono documentati. Nel passato trovano spazio episodi che difficilmente",
+    "link": "https://www.instagram.com/p/Dgm6VIEjbA-/",
+    "pubblicato": "2026-12-06T13:00:01Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "414807a705eb5882"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Decisioni imprevedibili avvenimenti esperimenti inventati | Decisioni imprevedibili avvenimenti esperimenti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:39Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7b4f4bba8ad191ba": {
+   "id": "7b4f4bba8ad191ba",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "7b4f4bba8ad191ba",
+    "fonte": "cncmedia",
+    "titolo": "Tra qualche settimana c’è il cenone, e puntuale qualcuno ti chiederà cosa stai combinando nella vita.",
+    "estratto": "Siamo cresciuti con l’idea che se non diventi ricco o famoso hai fallito. Ce l’hanno ripetuto lo zio, la scuola, i film e pure i social. Solo che, a forza di guardare chi sta in cima, ci siamo",
+    "link": "https://www.instagram.com/p/Dgm6ewFiGjp/",
+    "pubblicato": "2026-12-06T13:01:27Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "7b4f4bba8ad191ba"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "combinando puntuale qualcuno chiederà qualche | combinando puntuale qualcuno chiederà",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:45:47Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "46b21cf61e14c79e": {
+   "id": "46b21cf61e14c79e",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "46b21cf61e14c79e",
+    "fonte": "actamedia",
+    "titolo": "Il sessantesimo Rapporto Censis sulla situazione sociale del Paese restituisce l’immagine di una società italiana attraversata da trasformazioni profonde, ma…",
+    "estratto": "apparentemente incapace di tradurle in",
+    "link": "https://www.instagram.com/p/DgnCH2nCE4u/",
+    "pubblicato": "2026-12-06T14:08:14Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "46b21cf61e14c79e"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rapporto Censis Paese trasformazioni sessantesimo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [
+     {
+      "testata": "Avvenire",
+      "dominio": "avvenire.it",
+      "titolo": "Sfiduciati e impoveriti: gli italiani si sentono alla periferia dell'impero",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzNiSHBHVnJfRzA3SWdJS3JMRE9OSlY5cnhPemxsQU81TW1SdTBfZWw0ajJZeGZpdXRMLW51QnkzX0lXS2EwM2RUVlJFQl9XazlmNXh1b2JMQ3Zxcm5RSDUybjBLRDlzamkxLXhoNjdtbW1qSXdmc2ZRZUxQajBwRl9lMTVPa0poU0M0dGhKMk9RRWprN24teVdCN0ZieS1TV3Vld05xT3BUVzR4TXJxR0x5eEU?oc=5",
+      "data": "2026-12-04T10:05:00Z"
+     },
+     {
+      "testata": "QuiFinanza",
+      "dominio": "quifinanza.it",
+      "titolo": "Censis, il 5% delle famiglie più ricche detiene quasi la metà della ricchezza nazionale",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1hua2xBMnBybmtoU01kTS1JRFNXTFFaNHNzeDNPY3hKdUZnSERkdzJjQnRiVnJIbGpOVF91eHk5OWRPLXhPWkZOSzEtNTF1aDFwdGZsUWs0MW43Q2F3OTFCbmJIUUJnU0MwVHVLWWwwb3o3eW5EdTNpM3BENUtwNzlzMkdMTmRDTWJxdzdCME1vY1Nm0gGaAUFVX3lxTE9uTElUN1F0MVZ1V2NMYXI4bmxLS1BJUjRwcFpYSG04ZkhBVlE3cnIyQlVnWVNDYVdWRmM0Q0pGQ2FOTS1KNWIyVFhHMFhHbVBzVndpbElJbHZ4c1pqblpYVUoxX1R3d0MtOTZCdnUxc0FSU2RxS0hzUVFuaTJWbjYyNFZCUHlIRDlqUUc2REJrbUkza0NsUUh1VGc?oc=5",
+      "data": "2026-12-04T16:10:36Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:45:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Avvenire",
+     "titolo": "Sfiduciati e impoveriti: gli italiani si sentono alla periferia dell'impero",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzNiSHBHVnJfRzA3SWdJS3JMRE9OSlY5cnhPemxsQU81TW1SdTBfZWw0ajJZeGZpdXRMLW51QnkzX0lXS2EwM2RUVlJFQl9XazlmNXh1b2JMQ3Zxcm5RSDUybjBLRDlzamkxLXhoNjdtbW1qSXdmc2ZRZUxQajBwRl9lMTVPa0poU0M0dGhKMk9RRWprN24teVdCN0ZieS1TV3Vld05xT3BUVzR4TXJxR0x5eEU?oc=5",
+     "data": "2026-12-04T10:05:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "QuiFinanza",
+     "titolo": "Censis, il 5% delle famiglie più ricche detiene quasi la metà della ricchezza nazionale",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS1hua2xBMnBybmtoU01kTS1JRFNXTFFaNHNzeDNPY3hKdUZnSERkdzJjQnRiVnJIbGpOVF91eHk5OWRPLXhPWkZOSzEtNTF1aDFwdGZsUWs0MW43Q2F3OTFCbmJIUUJnU0MwVHVLWWwwb3o3eW5EdTNpM3BENUtwNzlzMkdMTmRDTWJxdzdCME1vY1Nm0gGaAUFVX3lxTE9uTElUN1F0MVZ1V2NMYXI4bmxLS1BJUjRwcFpYSG04ZkhBVlE3cnIyQlVnWVNDYVdWRmM0Q0pGQ2FOTS1KNWIyVFhHMFhHbVBzVndpbElJbHZ4c1pqblpYVUoxX1R3d0MtOTZCdnUxc0FSU2RxS0hzUVFuaTJWbjYyNFZCUHlIRDlqUUc2REJrbUkza0NsUUh1VGc?oc=5",
+     "data": "2026-12-04T16:10:36Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "a0a0e85597c591fc": {
+   "id": "a0a0e85597c591fc",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a0a0e85597c591fc",
+    "fonte": "nxwss",
+    "titolo": "Troppe donne russe su Tinder nelle vicinanze di una delle principali fabbriche di munizioni della Norvegia.",
+    "estratto": "A lanciare l’allarme sono i dirigenti della Nammo, azienda che ha fornito all’Ucraina munizioni per oltre 408 milioni di dollari. Il timore è che dietro l’improvviso aumento dei profili femminili",
+    "link": "https://www.instagram.com/p/DgnJLaqN0lM/",
+    "pubblicato": "2026-12-06T15:10:00Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "a0a0e85597c591fc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Tinder Norvegia principali vicinanze fabbriche | Tinder Norvegia principali vicinanze",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Troppe russe su Tinder, allarme in Norvegia nella fabbrica che produce munizioni per Kiev: «Sono spie». Cos'è la tattica honey trap",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUVENXNraGE4NnJGT1V5QkdEcjR5Y0Nvd0twSU9qZWZ5eEJiN2xJX256WDM4enVUb1c1VUhKUUY2WWNkcEVyU3NVLUJvUXVBRVAxUjgtcFhDaXUyUS1hRWl4R280dkZrdUdxX1kyYWs1STRrOGdmNC1SUTlydkRET2o5X05nOE5SYU4xNXQtYU5ZTjFHdTA3cmh5OF9qQdIBowFBVV95cUxNOXh1R2Mtd3JvXzlhWVpYUlI5MmQtekFXaDV4T1NiRWNLVTVUOTlFX3Bmb3Ffb3BPcS1CYW1tLVFtQklFUXhvVG02eVZPMk5GWVJPWGRjeTRzV1dnenQ4VVRZclNsMUJkYjZ0c2lSOXpBX0RySGM5OTRDdzExQjJ3OXRSMnExRjVrUHVqZkVFREFaUjNqemM5VTY4LUJzZDFuZ0JN?oc=5",
+      "data": "2026-12-06T13:43:17Z"
+     }
+    ],
+    "controllato": "2026-12-08T10:45:59Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Troppe russe su Tinder, allarme in Norvegia nella fabbrica che produce munizioni per Kiev: «Sono spie». Cos'è la tattica honey trap",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUVENXNraGE4NnJGT1V5QkdEcjR5Y0Nvd0twSU9qZWZ5eEJiN2xJX256WDM4enVUb1c1VUhKUUY2WWNkcEVyU3NVLUJvUXVBRVAxUjgtcFhDaXUyUS1hRWl4R280dkZrdUdxX1kyYWs1STRrOGdmNC1SUTlydkRET2o5X05nOE5SYU4xNXQtYU5ZTjFHdTA3cmh5OF9qQdIBowFBVV95cUxNOXh1R2Mtd3JvXzlhWVpYUlI5MmQtekFXaDV4T1NiRWNLVTVUOTlFX3Bmb3Ffb3BPcS1CYW1tLVFtQklFUXhvVG02eVZPMk5GWVJPWGRjeTRzV1dnenQ4VVRZclNsMUJkYjZ0c2lSOXpBX0RySGM5OTRDdzExQjJ3OXRSMnExRjVrUHVqZkVFREFaUjNqemM5VTY4LUJzZDFuZ0JN?oc=5",
+     "data": "2026-12-06T13:43:17Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "14647350824606d9": {
+   "id": "14647350824606d9",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "14647350824606d9",
+    "fonte": "torcha",
+    "titolo": "Spesso si attribuisce gran parte dei problemi di sonno all’uso degli schermi prima di andare a dormire, soprattutto per la luce blu emessa da smartphone…",
+    "estratto": ", tablet e computer. Per anni ci siamo sentiti dire che guardare uno schermo la sera blocca la melatonina, altera l’orologio biologico e rende più difficile addormentarsi. Eppure, le",
+    "link": "https://www.instagram.com/p/DgnPAbGjZzw/",
+    "pubblicato": "2026-12-06T16:00:02Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "14647350824606d9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "attribuisce soprattutto smartphone problemi schermi | attribuisce soprattutto smartphone problemi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:07Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "be4c4e08803732a7": {
+   "id": "be4c4e08803732a7",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "be4c4e08803732a7",
+    "fonte": "factanza",
+    "titolo": "Dopo le forti proteste che a ottobre hanno scosso la Francia, il collettivo francese “Lacrymos de sang” ha raccolto quasi 10.000 testimonianze di donne e…",
+    "estratto": "ragazze che hanno riportato disturbi ginecologici in seguito al contatto con i gas lacrimogeni usati dalla polizia. È risultato anche che delle 47 donne incinte, 15 hanno",
+    "link": "https://www.instagram.com/reel/DgnVy0IsUKp/",
+    "pubblicato": "2026-12-06T17:00:08Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "be4c4e08803732a7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Francia Lacrymos testimonianze collettivo proteste | Francia Lacrymos testimonianze collettivo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:15Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "4d3abfd5a02f858a": {
+   "id": "4d3abfd5a02f858a",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "4d3abfd5a02f858a",
+    "fonte": "progressista",
+    "titolo": "Perché basta saltare un appello per sentirsi indietro rispetto a tutti gli altri?",
+    "estratto": "Emma Ruzzon (emmaruzzon), presidente di UDU Padova (udupadova), racconta cosa succede quando anche tra compagni di corso ci si sente in gara. Salti un appello e ti sembra che tutti vadano avanti",
+    "link": "https://www.instagram.com/reel/Dgnqin4B2v1/",
+    "pubblicato": "2026-12-06T20:02:30Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "4d3abfd5a02f858a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "sentirsi indietro rispetto saltare appello | sentirsi indietro rispetto saltare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:23Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "4e15f8b659c82d14": {
+   "id": "4e15f8b659c82d14",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "4e15f8b659c82d14",
+    "fonte": "irpimedia",
+    "titolo": "Come funzionano i “falsi aiuti”: fondi per lo sviluppo spesi per fermare i migranti",
+    "estratto": "L’Italia e l’Ue conteggiano come fondi pubblici per la cooperazione risorse che, in realtà, vengono usate per controllare le frontiere. I dati preoccupanti di ActionAid e i motivi per cui la…",
+    "link": "https://www.irpimedia.eu/falsi-aiuti-fondi-per-lo-sviluppo-spesi-per-fermare-i-migranti/",
+    "pubblicato": "2026-12-07T04:00:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "4e15f8b659c82d14"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "funzionano sviluppo migranti fermare falsi | funzionano sviluppo migranti fermare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:31Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "1f8fb25d51659757": {
+   "id": "1f8fb25d51659757",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1f8fb25d51659757",
+    "fonte": "nxwss",
+    "titolo": "In Italia oltre 650 mila famiglie sono in graduatoria per ottenere una casa popolare.",
+    "estratto": "Solo in Campania sono 45 mila, con un Isee medio di poco superiore ai 4 mila euro. A lanciare l’allarme è Federcasa, che boccia il Piano casa del ministro Salvini, criticando la scelta di",
+    "link": "https://www.instagram.com/p/DgpATKXjGem/",
+    "pubblicato": "2026-12-07T08:30:01Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "1f8fb25d51659757"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Italia 650 graduatoria famiglie ottenere | Italia 650 graduatoria famiglie",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:39Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d0adfb85bd03f0f1": {
+   "id": "d0adfb85bd03f0f1",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d0adfb85bd03f0f1",
+    "fonte": "torcha",
+    "titolo": "Quando pensiamo agli aiuti umanitari, probabilmente immaginiamo la distribuzione di acqua, cibo e medicinali, eppure anche un quaderno, un pallone da calcio o…",
+    "estratto": "una confezione di assorbenti possono rientrare tra le forniture destinate alle persone che vivono una situazione di emergenza. Gli aiuti umanitari hanno infatti l’obiettivo di",
+    "link": "https://www.instagram.com/p/DgpDtR9FU4x/",
+    "pubblicato": "2026-12-07T09:00:34Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "d0adfb85bd03f0f1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "probabilmente distribuzione immaginiamo medicinali umanitari | probabilmente distribuzione immaginiamo medicinali",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:47Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "b3b5c0592ae48439": {
+   "id": "b3b5c0592ae48439",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "b3b5c0592ae48439",
+    "fonte": "nxwss",
+    "titolo": "Il rumore del computer che si accendeva, il tasto Start in basso a sinistra e quella collina verde.",
+    "estratto": "Per molti di noi era la prima cosa che compariva sul PC di casa, prima di aprire MSN o fare una partita a Campo Minato. Quella collina era vera. Nel 1996 Charles O’Rear la vide dal finestrino mentre",
+    "link": "https://www.instagram.com/p/DgpPOBwtbSC/",
+    "pubblicato": "2026-12-07T10:41:15Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "b3b5c0592ae48439"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Start accendeva computer sinistra collina | Start accendeva computer sinistra",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:46:55Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c9bfb2a8618e3958": {
+   "id": "c9bfb2a8618e3958",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "c9bfb2a8618e3958",
+    "fonte": "will",
+    "titolo": "Enrico Berlinguer morì l’11 giugno del 1984, a meno di una settimana dalle elezioni europee di quell’anno.",
+    "estratto": "Durante un comizio a Padova fu colpito da un ictus e morì dopo quattro giorni di coma. Il 13 giugno le strade di Roma si riempirono di un milione e mezzo di persone. Tra loro c’erano leader",
+    "link": "https://www.instagram.com/p/DgpU2nsiHPf/",
+    "pubblicato": "2026-12-07T11:30:01Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "c9bfb2a8618e3958"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Enrico Berlinguer 1984 elezioni europee | Enrico Berlinguer 1984 elezioni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:47:03Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "b8aa38da5c907a0a": {
+   "id": "b8aa38da5c907a0a",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "b8aa38da5c907a0a",
+    "fonte": "factanza",
+    "titolo": "C’è chi prega Gesù per raggiungere un milione di visualizzazioni, chi cerca nei segnali dell’universo il momento giusto per pubblicare un video e chi ripete…",
+    "estratto": "ossessivamente la routine del giorno in cui è diventato virale. Insomma, abbiamo cominciato a essere scaramantici anche con l’algoritmo. E dal punto di vista psicologico ha",
+    "link": "https://www.instagram.com/reel/DgpRd1YsoXL/",
+    "pubblicato": "2026-12-07T12:00:02Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "b8aa38da5c907a0a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gesù visualizzazioni raggiungere pubblicare universo | Gesù visualizzazioni raggiungere pubblicare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:47:11Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "dd3707f9a05b55e5": {
+   "id": "dd3707f9a05b55e5",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "dd3707f9a05b55e5",
+    "fonte": "nxwss",
+    "titolo": "Una risposta di ChatGPT arriva in pochi secondi. Dietro ci sono computer che consumano elettricità sia per lavorare sia per raffreddarsi.",
+    "estratto": "Harvard ha stimato che 403 grandi data center americani possono arrivare a usare fino a 100 TWh in un anno",
+    "link": "https://www.instagram.com/p/DgpYYZHjHHt/",
+    "pubblicato": "2026-12-07T12:01:13Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "dd3707f9a05b55e5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "ChatGPT Dietro raffreddarsi elettricità consumano | ChatGPT Dietro raffreddarsi elettricità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:47:19Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0c75b212191d0ca3": {
+   "id": "0c75b212191d0ca3",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "0c75b212191d0ca3",
+    "fonte": "progressista",
+    "titolo": "Un posto dove chi scende in piazza possa fermarsi a discutere e costruire proposte.",
+    "estratto": "È l'idea di «Reale Europa», lo spazio che Volt sta aprendo a Torino davanti al Politecnico e che, racconta Albe Tani di Volt, sarà anche la prima sede del partito in Italia. Tani parla anche",
+    "link": "https://www.instagram.com/reel/DgpYhjMBPQd/",
+    "pubblicato": "2026-12-07T12:03:53Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "0c75b212191d0ca3"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "discutere costruire fermarsi proposte scende | discutere costruire fermarsi proposte",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-08T10:47:27Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "84659577d09579eb": {
+   "id": "84659577d09579eb",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "84659577d09579eb",
+    "fonte": "actamedia",
+    "titolo": "Via Avesella 5/a patrimonio collettivo! A soli tre giorni, l’appello pubblico per la salvaguardia dell’Archivio storico dei movimenti di via Avesella 5/a ha…",
+    "estratto": "raccolto 2000 firme e il sostegno di personalità provenienti da ambiti e",
+    "link": "https://www.instagram.com/reel/DgpcaLjxifE/",
+    "pubblicato": "2026-12-07T12:40:24Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "84659577d09579eb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Via Avesella Archivio salvaguardia patrimonio | Via Avesella Archivio salvaguardia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-08T10:47:35Z"
+   },
+   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "04450c272aeeb1a0": {
+   "id": "04450c272aeeb1a0",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "04450c272aeeb1a0",
+    "fonte": "cncmedia",
+    "titolo": "Fare la spesa in Italia può avere costi molto diversi a seconda del supermercato che si sceglie.",
+    "estratto": "Secondo la classifica di Altroconsumo 2026, Eurospin è l’insegna più economica, seguita da IN’S, Lidl e Prix Discount. Dall’altra parte della classifica troviamo Tigre, Eurospar e Carrefour Market",
+    "link": "https://www.instagram.com/p/DgpiLKLCDso/",
+    "pubblicato": "2026-12-07T13:26:47Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "04450c272aeeb1a0"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "3ffcadf7552b7a05": {
+   "id": "3ffcadf7552b7a05",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "3ffcadf7552b7a05",
+    "fonte": "torcha",
+    "titolo": "Nel 2025, in Italia, i ricavi delle organizzazioni dell’economia sociale sono cresciuti del 4,5%, contro il 2,6% del totale delle imprese.",
+    "estratto": "Parliamo di cooperative, associazioni, mutue, fondazioni e imprese sociali che svolgono attività economiche senza avere come obiettivo principale la massimizzazione del profitto. Gli utili vengono",
+    "link": "https://www.instagram.com/p/DgpmAF4jVub/",
+    "pubblicato": "2026-12-07T14:00:03Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "3ffcadf7552b7a05"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a3fd23b79b91009e": {
+   "id": "a3fd23b79b91009e",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a3fd23b79b91009e",
+    "fonte": "factanza",
+    "titolo": "Sabato eravamo in 20mila in Piazza del Popolo a Roma per chiedere al nostro governo azioni concrete per contrastare la crisi climatica.",
+    "estratto": "Attiviste, attivisti, scienziati, artisti, giovani, amministratori e persone che la crisi climatica la vivono sulla propria pelle si sono esposti per chiedere al Governo di fare la sua parte. Le",
+    "link": "https://www.instagram.com/p/Dgpv2yPlj2U/",
+    "pubblicato": "2026-12-07T15:26:20Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "a3fd23b79b91009e"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c0c2bba268d3c851": {
+   "id": "c0c2bba268d3c851",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "c0c2bba268d3c851",
+    "fonte": "factanza",
+    "titolo": "In Israele è sempre più diffuso ricorrere allo sperma dei soldati morti.",
+    "estratto": "Secondo i dati più recenti, il prelievo è stato eseguito su circa 250 soldati e membri delle forze israeliane uccisi dal 7 ottobre 2023, ed è così diffuso che, nel dibattito pubblico, è persino nato",
+    "link": "https://www.instagram.com/reel/DgdCoX1M_5E/",
+    "pubblicato": "2026-12-07T17:00:02Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "c0c2bba268d3c851"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6f7a2f22d9fb2396": {
+   "id": "6f7a2f22d9fb2396",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6f7a2f22d9fb2396",
+    "fonte": "progressista",
+    "titolo": "Perchè trasporto pubblico e raccolta rifiuti non funzionano a Roma?",
+    "estratto": "Lo abbiamo chiesto a Isabella Alfano, consigliera di Italia Viva nel Municipio VII di Roma. Per lei, sui rifiuti il problema arriva anche dopo la raccolta. Quando i camion portano i rifiuti fuori",
+    "link": "https://www.instagram.com/reel/DgqPjTaODCu/",
+    "pubblicato": "2026-12-07T20:04:01Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "6f7a2f22d9fb2396"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "1f12b4ab83dbd776": {
+   "id": "1f12b4ab83dbd776",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1f12b4ab83dbd776",
+    "fonte": "valigiablu",
+    "titolo": "Guerra ibrida russa: l’Europa smetta di contare i danni e cominci a rispondere",
+    "estratto": "Droni, sabotaggi, cyberattacchi e disinformazione: così la guerra ibrida della Russia colpisce l’Europa sotto la soglia NATO. I dati dell'escalation e le possibili risposte.",
+    "link": "https://www.valigiablu.it/guerra-ibrida-russia-europa-risposta-nato/",
+    "pubblicato": "2026-12-08T07:48:17Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "1f12b4ab83dbd776"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e4f2d7033c0b6289": {
+   "id": "e4f2d7033c0b6289",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "e4f2d7033c0b6289",
+    "fonte": "torcha",
+    "titolo": "Le festività nazionali non sono uguali in tutta Europa.",
+    "estratto": "Ogni Paese ha un proprio calendario, che riflette la sua storia, le sue tradizioni religiose e le ricorrenze legate alla sua identità nazionale. Nel 2027, tra i dieci Paesi più popolosi dell’Unione",
+    "link": "https://www.instagram.com/reel/Dgroh4qOcU1/",
+    "pubblicato": "2026-12-08T09:00:05Z",
+    "canale": "instagram"
+   },
+   "altre": [],
+   "membri": [
+    "e4f2d7033c0b6289"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-08T10:39:23Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  }
+ }
+}
