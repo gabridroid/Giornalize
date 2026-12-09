@@ -1471,6 +1471,20 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkcyQTBNMVRlZWd6bGJSb3FWYVlxamhqbDJMNWFZRzVESDZuOE00QUlENHlNcU9VQXI3LUhRVFFpYWwteXNqdFlCOGdnTmU2OVBoSTFLQm03UlczZUVydnhxTUc4cVN2aVlsTFJDVGIxT3hPYXZqWXctZTV2QTU3eG9YbGVrMlFhRnFxN1lTX2Y3YmtWbU9WTHVTNWRJcDhSUTU1ZjhaTXp3WDJlNUV3?oc=5",
      "data": "2026-12-06T12:39:29Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Campi Flegrei: scossa 3.5, epicentro a Bacoli. Sindaco: \"No danni\"",
+     "link": "https://tg24.sky.it/cronaca/2026/12/08/campi-flegrei-scossa",
+     "data": "2026-12-08T22:18:47Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Sciame sismico ai Campi Flegrei, scossa più forte di magnitudo 3.5",
+     "link": "https://www.rainews.it/articoli/2026/12/sciame-sismico-ai-campi-flegrei-scossa-piu-forte-di-magnitudo-3punto5-d93cb8f1-b163-4939-82bc-921926223028.html",
+     "data": "2026-12-08T20:43:00Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": []
@@ -3082,11 +3096,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2242121/ingoia-una-moneta-da-10-centesimi-per-gioco-bimbo-salvato-a-taranto-dopo-un-delicato-intervento.html",
      "pubblicato": "2026-12-08T18:11:41Z",
      "canale": "rss"
+    },
+    {
+     "id": "eb4e5adf10f1d367",
+     "fonte": "repubblicasud",
+     "titolo": "Ingoia una moneta da dieci centesimi e rischia di soffocare, salvo per miracolo un bimbo a Taranto",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/ingoia_una_moneta_da_dieci_centesimi_e_rischia_di_soffocare_salvo_per_miracolo_un_bimbo_a_taranto-425781184/",
+     "pubblicato": "2026-12-08T19:59:16Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "31c397736b08c644",
-    "5fb836376491c629"
+    "5fb836376491c629",
+    "eb4e5adf10f1d367"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T18:36:33Z",
@@ -3117,6 +3141,100 @@
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVZtamdNbW5DaktJYzI4OWJTd2NQZ0lPMG1JNlVaMmVlYlZ1b29aU0lHdGZGRmlDTjgwczRLUGRHMlcyUjdOdDE2NS1zUThuNU5nekxUOE5mc250YkowaC1HZXJZQWtSYVhTZGZLMkhNbldRTTgtb2lQUWFXazFPWVhlY3RkVEk1V0JQanJSQkVFcmpmNl9Cd3ZEYnVXUXY3blppWFBQZDF2bEtxT3doME5hend6VURxU2drbFdYY25ST1pjVDJMRGRKb3N1c2FXalVjQWMwUlk5Nk9YckHSAeMBQVVfeXFMTzl6VURtOHRJUzdGNUtvcldYZEFXSEFYVXNkRGhiQ19Sd1FkQjdMRzRlT2N6eVNNRnZ2ZVF4ZkRCNTlxajdaV19lSEhVU0dFbVpHazQ2YV9oOUhGdTRSY2J1c2hReXhMX0dRZkdGNHlhTkpfYzdVWVliLTlQVVc0N1ZqNHFQcmR0UThaLVR5NzJuUHRiNzhKS2d6S2xjakxOV25lRFdQQldZajc3UC15akZTQmQ2OHpIeWx6eFpFRjRCaFlyeFpMRW9vMVVqdUtmbzFTaWlncjdHR0oyWnAyb2NjdDA?oc=5",
      "data": "2026-12-08T17:08:00Z",
      "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "b16e65313412dedf": {
+   "id": "b16e65313412dedf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b16e65313412dedf",
+    "fonte": "repubblicasud",
+    "titolo": "Numero unico di emergenza 112, da mercoledì 9 attivo in tutta la Campania",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/08/news/numero_unico_di_emergenza_112_da_mercoledi_9_attivo_in_tutta_la_campania-425780267/",
+    "pubblicato": "2026-12-08T10:35:21Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "79950b506502c3b1",
+     "fonte": "ilmattino",
+     "titolo": "Numero Unico di Emergenza 112, da domani attivo in tutta la Campania: entra in funzione la Centrale di Napoli-Agnano",
+     "estratto": "Sarà attivo da domani, 9 dicembre, in tutta la Campania il Numero Unico di Emergenza 112. Con l?entrata in funzione della Centrale Unica di Risposta (CUR) di Napoli-Agnano, il...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/numero_unico_di_emergenza_112_attivo_in_tutta_la_campania_centrale_di_napoli_agnano-9939142.html",
+     "pubblicato": "2026-12-08T17:37:33Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b16e65313412dedf",
+    "79950b506502c3b1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T05:50:57Z",
+   "in_pagina_dal": "2026-12-09T05:50:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campania 112 emergenza mercoledì Numero | Campania 112 emergenza mercoledì",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 45,
+    "grandi": [],
+    "controllato": "2026-12-09T05:51:24Z"
+   },
+   "ultimo_controllo": "2026-12-09T05:50:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "27645067d081735a": {
+   "id": "27645067d081735a",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "27645067d081735a",
+    "fonte": "valigiablu",
+    "titolo": "La guerra segreta. Putin e Trump contro l’Europa",
+    "estratto": "Un estratto del libro di Antonio Talia “La guerra segreta. Putin e Trump contro l'Europa” (Fuoriscena, 2026), una delle ricompense per il crowdfunding 2027 di Valigia Blu.",
+    "link": "https://www.valigiablu.it/putin-trump-guerra-segreta-europa-crowdfunding/",
+    "pubblicato": "2026-12-06T16:03:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "27645067d081735a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T05:50:57Z",
+   "in_pagina_dal": "2026-12-09T05:50:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Putin Trump Europa segreta guerra | Putin Trump Europa segreta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Domani",
+      "dominio": "editorialedomani.it",
+      "titolo": "Abbordaggi e sequestri: la battaglia europea contro la flotta ombra russa. L’Italia tentenna",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZk9xNy05a1VhSWZHNERHZVpsTFhuN0Q4azh0anJ3UXgtcEUtY2RvNFJ6ZW9rT2xXeFBRZEtCdTZvZ2wzdmpjNjZpZ3ZTb2FnaWt3ZXFVNUJTelFpakcwVlJXRUk2QTJwMlRrOHNfVzN1NTAxZm5ZbGlQVUNySWVSUm5VQ3dUNkZJeWxwSVZOSzJ5dFI5RjlBUURMV3UxR05OV2ZsNWliZ1JUU1BRTU02cjNpUVl4LVVnMnhzcDVITndLUUpueXVpcnVGc0pvc1NrNDJ0bm1TQlJGX1dkYWJpZF90R00yOVI1ZDhwRGQybnY4NnVBMjRj?oc=5",
+      "data": "2026-12-04T18:52:00Z"
+     }
+    ],
+    "controllato": "2026-12-09T05:51:32Z"
+   },
+   "ultimo_controllo": "2026-12-09T05:50:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Domani",
+     "titolo": "Abbordaggi e sequestri: la battaglia europea contro la flotta ombra russa. L’Italia tentenna",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZk9xNy05a1VhSWZHNERHZVpsTFhuN0Q4azh0anJ3UXgtcEUtY2RvNFJ6ZW9rT2xXeFBRZEtCdTZvZ2wzdmpjNjZpZ3ZTb2FnaWt3ZXFVNUJTelFpakcwVlJXRUk2QTJwMlRrOHNfVzN1NTAxZm5ZbGlQVUNySWVSUm5VQ3dUNkZJeWxwSVZOSzJ5dFI5RjlBUURMV3UxR05OV2ZsNWliZ1JUU1BRTU02cjNpUVl4LVVnMnhzcDVITndLUUpueXVpcnVGc0pvc1NrNDJ0bm1TQlJGX1dkYWJpZF90R00yOVI1ZDhwRGQybnY4NnVBMjRj?oc=5",
+     "data": "2026-12-04T18:52:00Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []
