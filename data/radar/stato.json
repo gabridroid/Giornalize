@@ -1,9 +1,12 @@
 {
- "aggiornato": "2026-12-09T05:50:57Z",
+ "aggiornato": "2026-12-09T12:06:09Z",
  "termometro": {
-  "ultimo_successo": "2026-12-09T05:50:57Z",
+  "ultimo_successo": "2026-12-09T12:06:09Z",
   "servizio": "google_news",
-  "errori_consecutivi": 0
+  "errori_consecutivi": 0,
+  "primo_errore": "2026-12-09T12:06:09Z",
+  "ultimo_errore": "2026-12-09T12:06:09Z",
+  "errore": "google_news ha risposto 429"
  },
  "voci": {
   "15b71fc4b42e2507": {
@@ -53,9 +56,9 @@
     "errore": "",
     "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-08T10:39:51Z"
+    "controllato": "2026-12-09T12:07:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -121,11 +124,11 @@
     "domanda": "San Nicola accoglienza prepara lettera | San Nicola accoglienza prepara",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-08T10:39:55Z"
+    "controllato": "2026-12-09T12:07:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -215,9 +218,9 @@
       "data": "2026-12-07T07:59:00Z"
      }
     ],
-    "controllato": "2026-12-08T10:40:03Z"
+    "controllato": "2026-12-09T12:07:18Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -300,7 +303,7 @@
     "domanda": "San Severo Falò Immacolata anticipo | San Severo Falò Immacolata",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 33,
     "grandi": [
      {
       "testata": "Rai News",
@@ -310,9 +313,9 @@
       "data": "2026-12-07T16:15:00Z"
      }
     ],
-    "controllato": "2026-12-08T10:40:11Z"
+    "controllato": "2026-12-09T12:07:26Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -370,7 +373,7 @@
     "domanda": "Ripazecca Benevento famiglie isolate indaga | Ripazecca Benevento famiglie isolate",
     "riuscito": true,
     "errore": "",
-    "risultati": 27,
+    "risultati": 22,
     "grandi": [
      {
       "testata": "Rai News",
@@ -380,9 +383,9 @@
       "data": "2026-12-07T05:55:00Z"
      }
     ],
-    "controllato": "2026-12-08T10:40:19Z"
+    "controllato": "2026-12-09T12:07:34Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -460,9 +463,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-08T10:40:27Z"
+    "controllato": "2026-12-09T12:07:42Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -524,13 +527,13 @@
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Due casi di legionella, al via l'indagine epidemiologica al Santissima Annunziata",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Eb9IBhwJBVV95cUxNMVhtV2tnV1o4SXp3S2ltVWtZOGdjZ2dhS2JhUWpiU3RUc3htcjk3NE1IS3F2VlltR0dwWFJ1NG5CQWg2R3Q3c2NaSjh5LU53ZEpVTUNHSGZieEdoRG5sck52c1lYRjZGMGJuY1RINXJoZG5iNGtXb21zSmFudnp3WV9tUFBWa2JoWWZDTW53OEthY0hKV2tqTzdFXzZwOUcwTXM2TFJ5azBONjdnYkNJLXpKSGdBaW05WkpWVHg5VlFXU2dCS0NvZk5IZUllSkEyMlFLdXFKOGs3cE1PTFRCS3NBdnNwbExjOWJwMWpxZ1J3Si1yUlpnSFBXSWtYalVpOEFLRm9Ebw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObktvc1BtTU9kTV9tTnN6UVRwREJYZVlVUDVEaFo1X3pacW85MjBYM2JpOTZuZzFaWW1qcC1WcjEyZnZ5aDZUSXgzOGJfVEpQa2Z5Uno5bmpHMTExUkxQSnN1NDBCeDd1dk4zcXBsV1FhWko5YUxnaWM2T2pYUzRQZjE0d04xaTUwWEJtc0h3cXFmWnFmaHlvcTJYTDFfR3NtTG01dkk3b2w5TlZBUlJWZVI3WWlzNVBYendzRkREbXdHQmJ3VDNscGhIZUU3S29fV1BrSmFINUpuZnhueXo3TXhOVHQ3cTZrNGQ3X1B1bWR0eXpMc2c4eU05WUpDQzlDMHfSAYcCQVVfeXFMTTFYbVdrZ1daOEl6d0tpbVVrWThnY2dnYUtiYVFqYlN0VHN4bXI5NzRNSEtxdlZZbUdHcFhSdTRuQkFoNkd0N3NjWko4eS1Od2RKVU1DR0hmYnhHaERubHJOdnNZWEY2RjBibmNUSDVyaGRuYjRrV29tc0phbnZ6d1lfbVBQVmtiaFlmQ01udzhLYWNISldrak83RV82cDlHME1zNkxSeWswTjY3Z2JDSS16SkhnQWltOVpKVlR4OVZRV1NnQktDb2ZOSGVJZUpBMjJRS3VxSjhrN3BNT0xUQktzQXZzcGxMYzlicDFqcWdSd0otclJaZ0hQV0lrWGpVaThBS0ZvRG8?oc=5",
       "data": "2026-12-06T16:57:00Z"
      }
     ],
-    "controllato": "2026-12-08T10:40:35Z"
+    "controllato": "2026-12-09T12:07:50Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -706,9 +709,9 @@
       "data": "2026-12-07T18:06:48Z"
      }
     ],
-    "controllato": "2026-12-08T10:40:51Z"
+    "controllato": "2026-12-09T12:07:58Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -780,9 +783,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-08T10:40:59Z"
+    "controllato": "2026-12-09T12:08:06Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -822,7 +825,7 @@
     "domanda": "Condello ufficialmente provinciali presidenza candidato | Condello ufficialmente provinciali presidenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "Rai News",
@@ -832,9 +835,9 @@
       "data": "2026-12-07T12:31:40Z"
      }
     ],
-    "controllato": "2026-12-08T10:41:07Z"
+    "controllato": "2026-12-09T12:08:14Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -892,11 +895,11 @@
     "domanda": "Sicilia Express fuorisede fermata rischio | Sicilia Express fuorisede fermata",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-08T10:41:15Z"
+    "controllato": "2026-12-09T12:08:22Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -904,6 +907,13 @@
      "titolo": "Il treno di Natale, in Sicilia spesa da oltre 100mila euro",
      "link": "https://www.editorialedomani.it/politica/italia/il-treno-di-natale-in-sicilia-spesa-da-oltre-100mila-euro-aooq1zlz",
      "data": "2026-12-07T06:00:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Open",
+     "titolo": "Natale 2026, voli e treni alle stelle per tornare a casa: fino a 560 euro per la Sicilia. Con gli extra rincari del 406%",
+     "link": "https://www.open.online/2026/12/06/natale-2026-caro-voli-treni-nord-sud/",
+     "data": "2026-12-06T12:10:37Z",
      "da": "feed"
     }
    ],
@@ -952,11 +962,11 @@
     "domanda": "Villa Lebano Ministero Trecase patrimonio | Villa Lebano Ministero Trecase",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-08T10:41:23Z"
+    "controllato": "2026-12-09T12:08:30Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -998,9 +1008,9 @@
     "errore": "",
     "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-08T10:41:31Z"
+    "controllato": "2026-12-09T12:08:38Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1040,13 +1050,29 @@
     "domanda": "Regione Siciliana Fate pancreas Farmaco | Regione Siciliana Fate pancreas",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-08T10:41:39Z"
+    "risultati": 5,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "\"Fate presto!\", l'appello dei pazienti con tumore al pancreas",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajBwRWFRQ2N0SGtYWEd6RmdreG9zZjEzbFNYOE1UWFpnVmJEOWppZ2tlV2tvN09SUmpHbFBaalc2c1FsUGgyV3QwTEhNOHhTYmlQbHFsV2VuSHJPTnpCeC1WOVJpZXliQjVtTW5EQnhuc2RwZm15X3FmRjFFREZqQmNFaEZ2NmFlSjhxaHY4N2VsMWpoWEVqWWhScXc1bmRJdDMxS2hTTkxZRnVxUlMzU2RBLXVkMFdtQTZOWXlwOG40VVN5M20zS3lpUklNVS1DUUttMWlMN2l4U193T1Fj0gHkAUFVX3lxTFA5ZEE5Ri1xSkZsZVpybEZGSXV4LWNaMDAxVzN2bzlKTF92SzN6dXNFSmxqMEptajd3WW84RDVsQ3dBTzg1aFVvSDZFbm1xSmVla3hBWFZvZEpEWngtZVJNMDVrLUhzYnJNa0RmUWlHSDd5emhHODItU25oY3hLU2FXX19Fb3R6NlJxN083WThrTDNnREdkU1N3QXJEcXZSckxlZlBRd2R0TFJnU29IVFFvcFJ5Wm5IUGl1V2ViTmRjSDZ5OWZxSU5DSnNGaGs1YW1KZDg4cENqLW1YLUVvZnZidGVZWQ?oc=5",
+      "data": "2026-12-08T08:27:00Z"
+     }
+    ],
+    "controllato": "2026-12-09T12:08:46Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "\"Fate presto!\", l'appello dei pazienti con tumore al pancreas",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOajBwRWFRQ2N0SGtYWEd6RmdreG9zZjEzbFNYOE1UWFpnVmJEOWppZ2tlV2tvN09SUmpHbFBaalc2c1FsUGgyV3QwTEhNOHhTYmlQbHFsV2VuSHJPTnpCeC1WOVJpZXliQjVtTW5EQnhuc2RwZm15X3FmRjFFREZqQmNFaEZ2NmFlSjhxaHY4N2VsMWpoWEVqWWhScXc1bmRJdDMxS2hTTkxZRnVxUlMzU2RBLXVkMFdtQTZOWXlwOG40VVN5M20zS3lpUklNVS1DUUttMWlMN2l4U193T1Fj0gHkAUFVX3lxTFA5ZEE5Ri1xSkZsZVpybEZGSXV4LWNaMDAxVzN2bzlKTF92SzN6dXNFSmxqMEptajd3WW84RDVsQ3dBTzg1aFVvSDZFbm1xSmVla3hBWFZvZEpEWngtZVJNMDVrLUhzYnJNa0RmUWlHSDd5emhHODItU25oY3hLU2FXX19Fb3R6NlJxN083WThrTDNnREdkU1N3QXJEcXZSckxlZlBRd2R0TFJnU29IVFFvcFJ5Wm5IUGl1V2ViTmRjSDZ5OWZxSU5DSnNGaGs1YW1KZDg4cENqLW1YLUVvZnZidGVZWQ?oc=5",
+     "data": "2026-12-08T08:27:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "e941a0e4319b39e5": {
@@ -1084,11 +1110,11 @@
     "domanda": "Enel Corigliano Rossano ambientale sicurezza | Enel Corigliano Rossano ambientale",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-08T10:41:47Z"
+    "controllato": "2026-12-09T12:08:54Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1128,11 +1154,11 @@
     "domanda": "Bari Nicolino Oro Bottio Giannella | Bari Nicolino Oro Bottio",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-08T10:41:55Z"
+    "controllato": "2026-12-09T12:09:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1163,9 +1189,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:03Z"
+    "controllato": "2026-12-09T12:09:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1221,11 +1247,11 @@
     "domanda": "Giustizia Marcello Quercia Bari Csm | Giustizia Marcello Quercia Bari",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:07Z"
+    "controllato": "2026-12-09T12:09:14Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1267,9 +1293,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:15Z"
+    "controllato": "2026-12-09T12:09:22Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1311,9 +1337,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:23Z"
+    "controllato": "2026-12-09T12:09:30Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1355,9 +1381,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:31Z"
+    "controllato": "2026-12-09T12:09:38Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1399,9 +1425,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:47Z"
+    "controllato": "2026-12-09T12:09:46Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1449,11 +1475,11 @@
     "domanda": "Gioia Tauro Nutellone distrutto attentati | Gioia Tauro Nutellone distrutto",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-08T10:42:55Z"
+    "controllato": "2026-12-09T12:09:54Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1495,9 +1521,9 @@
     "errore": "",
     "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-08T10:43:03Z"
+    "controllato": "2026-12-09T12:10:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1609,10 +1635,10 @@
    "in_pagina_dal": "2026-12-08T10:39:23Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Campi Flegrei Monte terremoto magnitudo | Campi Flegrei Monte terremoto",
+    "domanda": "Campi Flegrei Monte terremoto magnitudo",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 34,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -1620,11 +1646,18 @@
       "titolo": "Scossa di terremoto 2.2 ai Campi Flegrei alle 12.56 di oggi domenica 6 dicembre",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRkcyQTBNMVRlZWd6bGJSb3FWYVlxamhqbDJMNWFZRzVESDZuOE00QUlENHlNcU9VQXI3LUhRVFFpYWwteXNqdFlCOGdnTmU2OVBoSTFLQm03UlczZUVydnhxTUc4cVN2aVlsTFJDVGIxT3hPYXZqWXctZTV2QTU3eG9YbGVrMlFhRnFxN1lTX2Y3YmtWbU9WTHVTNWRJcDhSUTU1ZjhaTXp3WDJlNUV3?oc=5",
       "data": "2026-12-06T12:39:29Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Terremoto ai Campi Flegrei, sciame sismico con scossa di magnitudo 3.5: il prefetto convoca i soccorsi",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjRQS2xEWTdQT3FYeHQ0YVJUVHp5WG91QzlPMGg2NlB3UHVmdEZPdE1EMzVGczZzd1pDUmpLWDJEc2lYX1FNZTdoNmlVUzFCRlQyRHFKVzhQajc4QWE2d0hyR20tdmdKYlRKUVJPdzBHdllkSTV4U1lmNFlFWkFxWVJzNmJFQmhfZDUxTVc2LXZRVmxVNjZWNnNsQ1BTTG5C?oc=5",
+      "data": "2026-12-09T08:07:13Z"
      }
     ],
-    "controllato": "2026-12-08T10:43:19Z"
+    "controllato": "2026-12-09T12:10:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1647,6 +1680,13 @@
      "link": "https://www.rainews.it/articoli/2026/12/sciame-sismico-ai-campi-flegrei-scossa-piu-forte-di-magnitudo-3punto5-d93cb8f1-b163-4939-82bc-921926223028.html",
      "data": "2026-12-08T20:43:00Z",
      "da": "feed"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Terremoto ai Campi Flegrei, sciame sismico con scossa di magnitudo 3.5: il prefetto convoca i soccorsi",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjRQS2xEWTdQT3FYeHQ0YVJUVHp5WG91QzlPMGg2NlB3UHVmdEZPdE1EMzVGczZzd1pDUmpLWDJEc2lYX1FNZTdoNmlVUzFCRlQyRHFKVzhQajc4QWE2d0hyR20tdmdKYlRKUVJPdzBHdllkSTV4U1lmNFlFWkFxWVJzNmJFQmhfZDUxTVc2LXZRVmxVNjZWNnNsQ1BTTG5C?oc=5",
+     "data": "2026-12-09T08:07:13Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": []
@@ -1672,11 +1712,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/07/news/matera_piange_angelo_sacco_maestro_pane_vittima_statale_7_cgil_basilicata-425778472/",
      "pubblicato": "2026-12-07T12:47:10Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "e6f9267d3461fefc",
+     "fonte": "quotidianodelsud",
+     "titolo": "Matera, incidente Statale 7, il dolore della figlia di Angelo Sacco",
+     "estratto": "Il Quotidiano del Sud Matera, incidente Statale 7, il dolore della figlia di Angelo Sacco Matera sotto shock per la morte di Angelo Sacco, panettiere di 54 anni, vittima di un incidente sulla…",
+     "link": "https://www.quotidianodelsud.it/basilicata/matera/cronache/nera/2026/12/08/matera-incidente-statale-7-il-dolore-della-figlia-di-angelo-sacco",
+     "pubblicato": "2026-12-08T09:43:17Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "3aac9af232916271",
-    "c9f974d6662bf65a"
+    "c9f974d6662bf65a",
+    "e6f9267d3461fefc"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1762,11 +1812,11 @@
     "domanda": "Vincenzo Fontananova Grisolia Scalo minatoria | Vincenzo Fontananova Grisolia Scalo",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-08T10:43:35Z"
+    "controllato": "2026-12-09T12:10:14Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1806,11 +1856,11 @@
     "domanda": "Crotone Tar Edison responsabilità contaminati | Crotone Tar Edison responsabilità",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-08T10:43:43Z"
+    "controllato": "2026-12-09T12:10:22Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1850,11 +1900,11 @@
     "domanda": "Milano Linate EasyJet Salento destinazione | Milano Linate EasyJet Salento",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-08T10:43:51Z"
+    "controllato": "2026-12-09T12:10:30Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1896,9 +1946,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-08T10:43:59Z"
+    "controllato": "2026-12-09T12:10:38Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1929,9 +1979,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:07Z"
+    "controllato": "2026-12-09T12:10:46Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1962,9 +2012,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:15Z"
+    "controllato": "2026-12-09T12:10:54Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1995,9 +2045,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:23Z"
+    "controllato": "2026-12-09T12:11:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2036,9 +2086,9 @@
       "data": "2026-12-05T09:30:00Z"
      }
     ],
-    "controllato": "2026-12-08T10:44:31Z"
+    "controllato": "2026-12-09T12:11:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2081,7 +2131,7 @@
     "controllato": "2026-12-08T10:44:39Z"
    },
    "ultimo_controllo": "2026-12-08T10:39:23Z",
-   "tentativi_falliti": 0,
+   "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
   },
@@ -2111,9 +2161,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:47Z"
+    "controllato": "2026-12-09T12:11:30Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2144,9 +2194,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:55Z"
+    "controllato": "2026-12-09T12:11:38Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2177,9 +2227,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:03Z"
+    "controllato": "2026-12-09T12:11:46Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2287,11 +2337,11 @@
     "domanda": "maschiosfera diventano consenso politico estreme | maschiosfera diventano consenso politico",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:15Z"
+    "controllato": "2026-12-09T12:11:54Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2322,9 +2372,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:23Z"
+    "controllato": "2026-12-09T12:12:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2355,9 +2405,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:31Z"
+    "controllato": "2026-12-09T12:12:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2388,9 +2438,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:39Z"
+    "controllato": "2026-12-09T12:12:18Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2421,9 +2471,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:45:47Z"
+    "controllato": "2026-12-09T12:12:26Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2527,9 +2577,9 @@
       "data": "2026-12-06T13:43:17Z"
      }
     ],
-    "controllato": "2026-12-08T10:45:59Z"
+    "controllato": "2026-12-09T12:12:34Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2567,11 +2617,11 @@
     "domanda": "attribuisce soprattutto smartphone problemi schermi | attribuisce soprattutto smartphone problemi",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:07Z"
+    "controllato": "2026-12-09T12:12:42Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2636,9 +2686,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:23Z"
+    "controllato": "2026-12-09T12:12:50Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2669,9 +2719,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:31Z"
+    "controllato": "2026-12-09T12:12:58Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2702,9 +2752,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:39Z"
+    "controllato": "2026-12-09T12:13:06Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2735,9 +2785,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:47Z"
+    "controllato": "2026-12-09T12:13:14Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2768,9 +2818,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:46:55Z"
+    "controllato": "2026-12-09T12:13:22Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2801,9 +2851,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:47:03Z"
+    "controllato": "2026-12-09T12:13:30Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2834,9 +2884,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:47:11Z"
+    "controllato": "2026-12-09T12:13:38Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2867,9 +2917,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:47:19Z"
+    "controllato": "2026-12-09T12:13:46Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2900,42 +2950,43 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:47:27Z"
+    "controllato": "2026-12-09T12:13:54Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
   },
   "84659577d09579eb": {
    "id": "84659577d09579eb",
-   "sezione": "inchieste",
+   "sezione": "instagram",
    "notizia": {
     "id": "84659577d09579eb",
     "fonte": "actamedia",
-    "titolo": "Via Avesella 5/a patrimonio collettivo! A soli tre giorni, l’appello pubblico per la salvaguardia dell’Archivio storico dei movimenti di via Avesella 5/a ha…",
-    "estratto": "raccolto 2000 firme e il sostegno di personalità provenienti da ambiti e",
+    "titolo": "L'appello per la salvaguardia dell'Archivio storico dei movimenti di via Avesella raccoglie 2000 firme in tre giorni",
+    "estratto": "Secondo Acta Media, in tre giorni l'appello per tutelare l'Archivio di via Avesella 5/a ha raccolto 2000 firme, tra cui storici, archivisti, docenti e sindacalisti.",
     "link": "https://www.instagram.com/reel/DgpcaLjxifE/",
-    "pubblicato": "2026-12-07T12:40:24Z",
-    "canale": "instagram"
+    "pubblicato": "2026-12-07T12:40:00Z",
+    "canale": "manuale",
+    "ai": true
    },
    "altre": [],
    "membri": [
     "84659577d09579eb"
    ],
    "stato": "in_pagina",
-   "visto_dal": "2026-12-08T10:39:23Z",
-   "in_pagina_dal": "2026-12-08T10:39:23Z",
+   "visto_dal": "2026-12-09T12:06:09Z",
+   "in_pagina_dal": "2026-12-09T12:06:09Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Via Avesella Archivio salvaguardia patrimonio | Via Avesella Archivio salvaguardia",
+    "domanda": "Archivio Avesella 2000 salvaguardia movimenti | Archivio Avesella 2000 salvaguardia",
     "riuscito": true,
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T10:47:35Z"
+    "controllato": "2026-12-09T12:06:34Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3045,9 +3096,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:55:33Z"
+    "controllato": "2026-12-09T12:14:02Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3173,9 +3224,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:55:45Z"
+    "controllato": "2026-12-09T12:14:10Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3206,9 +3257,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-08T10:55:53Z"
+    "controllato": "2026-12-09T12:14:18Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3881,6 +3932,116 @@
      "prima": true
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "b26a176fcb621504": {
+   "id": "b26a176fcb621504",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b26a176fcb621504",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Trani, 6 chili di hashish nascosti nei brick di latte per bambini: in auto con una donna e un minore, due arresti",
+    "estratto": "La droga nascosta tra le confezioni a bordo di un’auto fermata sull’A14, nei pressi del casello di Trani. Due 40enni baresi sono finiti in carcere, per la donna è scattato l’obbligo di dimora",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2243058/trani-quasi-sei-chili-di-hashish-nascosti-nei-brick-di-latte-per-bambini-arrestati-due-40enni-di-bari.html",
+    "pubblicato": "2026-12-09T10:27:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "703840d113207820",
+     "fonte": "quotidianodelsud",
+     "titolo": "Trani, hascisc nascosto tra i brick di latte per bambini, due arresti",
+     "estratto": "Il Quotidiano del Sud Trani, hascisc nascosto tra i brick di latte per bambini, due arresti Trani, tredici panetti di hascisc, quasi 6 chili, nascosti tra i brick di latte per neonati sull’A14. La…",
+     "link": "https://www.quotidianodelsud.it/puglia/bat/cronache/criminalita/2026/12/09/trani-hascisc-nascosto-tra-i-brick-di-latte-per-bambini-due-arresti",
+     "pubblicato": "2026-12-09T10:51:25Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b26a176fcb621504",
+    "703840d113207820"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T12:06:09Z",
+   "in_pagina_dal": "2026-12-09T12:06:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Trani nascosti hashish bambini arresti | Trani nascosti hashish bambini",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-09T12:06:38Z"
+   },
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "fc126f296e00decc": {
+   "id": "fc126f296e00decc",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "fc126f296e00decc",
+    "fonte": "irpimedia",
+    "titolo": "Raccolto tossico: le conseguenze dei pesticidi sulla salute delle braccianti",
+    "estratto": "In Spagna, Italia e Portogallo, le lavoratrici segnalano patologie connesse all'esposizione alle sostanze chimiche usate in agricoltura. È un problema sottostimato ma grave, che una nuova norma Ue…",
+    "link": "https://www.irpimedia.eu/raccolto-tossico-le-conseguenze-dei-pesticidi-sulla-salute-delle-braccianti/",
+    "pubblicato": "2026-12-09T08:20:53Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "fc126f296e00decc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T12:06:09Z",
+   "in_pagina_dal": "2026-12-09T12:06:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "conseguenze braccianti pesticidi Raccolto tossico | conseguenze braccianti pesticidi Raccolto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-09T12:06:46Z"
+   },
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d119ef1cd1ec1502": {
+   "id": "d119ef1cd1ec1502",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d119ef1cd1ec1502",
+    "fonte": "pagellapolitica",
+    "titolo": "Sul caso della docente di San Severo anche il governo deve rispettare le regole",
+    "estratto": "Le critiche di Meloni e Valditara all’insegnante rischiano di violare la tutela della privacy e mettono in dubbio i limiti di intervento delle autorità di governo",
+    "link": "https://pagellapolitica.it/articoli/docente-san-severo-limiti-governo",
+    "pubblicato": "2026-12-09T10:29:10Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d119ef1cd1ec1502"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T12:06:09Z",
+   "in_pagina_dal": "2026-12-09T12:06:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "San Severo rispettare docente governo | San Severo rispettare docente",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-09T12:06:54Z"
+   },
+   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
