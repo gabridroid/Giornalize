@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-09T12:06:09Z",
+ "aggiornato": "2026-12-09T21:09:59Z",
  "termometro": {
-  "ultimo_successo": "2026-12-09T12:06:09Z",
+  "ultimo_successo": "2026-12-09T21:09:59Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-09T12:06:09Z",
@@ -1036,11 +1036,21 @@
      "link": "https://www.ilmattino.it/napoli/cronaca/tumore_pancrea_farmaco_daraxonrasib_entro_fine_anno_regione_campania_medici-9935637.html",
      "pubblicato": "2026-12-06T22:50:04Z",
      "canale": "rss"
+    },
+    {
+     "id": "f09a576e35bc6032",
+     "fonte": "repubblicasud",
+     "titolo": "Sivo (Policlinico di Bari): “Sul farmaco del pancreas ha vinto il populismo ma così il banco salta”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/sul_farmaco_pancreas_ha_vinto_populismo_policlinico_bari_danny_sivo-425779436/",
+     "pubblicato": "2026-12-08T06:00:00Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "66831bc67ca25170",
-    "8539e20d89ccac0d"
+    "8539e20d89ccac0d",
+    "f09a576e35bc6032"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -2128,9 +2138,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T10:44:39Z"
+    "controllato": "2026-12-09T21:11:28Z"
    },
-   "ultimo_controllo": "2026-12-08T10:39:23Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2653,9 +2663,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T16:54:59Z"
+    "controllato": "2026-12-09T21:12:28Z"
    },
-   "ultimo_controllo": "2026-12-08T16:54:33Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3288,11 +3298,11 @@
     "domanda": "Europa rispondere contare cominci Guerra | Europa rispondere contare cominci",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-08T10:56:01Z"
+    "controllato": "2026-12-09T21:11:36Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3321,11 +3331,11 @@
     "domanda": "Europa festività nazionali uguali",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-08T10:56:09Z"
+    "controllato": "2026-12-09T21:11:44Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3351,11 +3361,21 @@
      "link": "https://palermo.repubblica.it/cronaca/2026/12/08/news/i_dati_di_libera_nel_2026_106_inchieste_per_corruzione_il_numero_piu_alto_in_sicilia-425780188/",
      "pubblicato": "2026-12-08T10:03:49Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "e408b3a67a6dffd2",
+     "fonte": "quotidianodelsud",
+     "titolo": "Corruzione, 106 inchieste nel 2026: la Puglia terza in Italia",
+     "estratto": "Il Quotidiano del Sud Corruzione, 106 inchieste nel 2026: la Puglia terza in Italia Corruzione, il dossier di Libera conta 106 inchieste in 11 mesi, una ogni tre giorni. In Puglia otto tra politici…",
+     "link": "https://www.quotidianodelsud.it/puglia/cronache/inchieste/2026/12/08/corruzione-106-inchieste-nel-2026-la-puglia-terza-in-italia",
+     "pubblicato": "2026-12-08T10:34:57Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "7a59b8333c0cdbe0",
-    "211022563b2cfe83"
+    "211022563b2cfe83",
+    "e408b3a67a6dffd2"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:55:02Z",
@@ -3365,7 +3385,7 @@
     "domanda": "Crotone Cassazione Teorema discussione corruzione | Crotone Cassazione Teorema discussione",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3375,9 +3395,9 @@
       "data": "2026-12-06T09:50:41Z"
      }
     ],
-    "controllato": "2026-12-08T10:56:13Z"
+    "controllato": "2026-12-09T21:11:48Z"
    },
-   "ultimo_controllo": "2026-12-08T10:55:02Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3401,6 +3421,20 @@
      "titolo": "Terremoto Marche, i manifestanti contestano per l’inchiesta per corruzione e l’eurodeputato Fdi grida “Scemi”. E rivendica: “In piazza c’erano terremotati mentali”",
      "link": "https://www.ilfattoquotidiano.it/2026/12/06/terremoto-marche-i-manifestanti-contestano-per-linchiesta-per-corruzione-e-leurodeputato-fdi-grida-scemi-e-rivendica-in-piazza-cerano-terremotati-mentali/8594449/",
      "data": "2026-12-06T14:13:14Z",
+     "da": "feed"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "L'allarme di Libera sulla corruzione, un'inchiesta ogni 3 giorni",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/lallarme-di-libera-sulla-corruzione-uninchiesta-ogni-3-giorni_e547a1ea-cea7-4451-a430-239abfe49d6c.html",
+     "data": "2026-12-08T16:42:33Z",
+     "da": "feed"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Il Papa, 'la prepotenza e la corruzione portano alla disumanità'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/il-papa-la-prepotenza-e-la-corruzione-portano-alla-disumanita_49c3425b-3a54-4abb-8c1f-902b28e21886.html",
+     "data": "2026-12-08T11:25:21Z",
      "da": "feed"
     }
    ]
@@ -3450,13 +3484,29 @@
     "domanda": "Foggia inseguimento distributore polizia fermata | Foggia inseguimento distributore polizia",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
-    "grandi": [],
-    "controllato": "2026-12-08T15:40:37Z"
+    "risultati": 25,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Inseguimento nella notte dopo una rapina, poliziotti feriti",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOekxycDgyTUYwVFJTeTljUkFQYmxZc2ZGRmxFdGxjTWMzb29aNmRxRGE3cHltSWozbDNkUnVlVW1MeHAxckJDOWNIWTk5cjh3TzFrVFlNQkVSdXItZHE0MTQ3bWM3bkQ0X1V4VWNyUGhZakVldUp0dVJnRElHajdvbzFwWjd6eFJBT0NIUzVfT1IyZEpxYnBhaXZsWHNYYUkweXI5MnFJZVY1dkJ1SHJ6R2VMNExQeHFjOFNSWTdnbDMzcU1reHptNnVxQkhTRnVK0gHWAUFVX3lxTFBqUjZqUkFoT0U3VUN1YW1RYjVBV0xpbTBrTzdqUUVwSU4tOXBlMUpiSVVLSkxhOEptdVdlLVZRUkt0X2w5SENTdnd3cEduZXFzVGt6a0IwaWEyTGg5ZTk5bElLZUlZTEFoSm1JNFI1SmdnOXBoaENjTDlwT1BTVG0xTG5OeW5UdnQ2SFBPOHR2RWM4UXFOWUxYSTZFNjBydE96N1pPRFhJM3NWSDl0T2I4NnA3SFFYd0lzTlB4NENuUlU5OTBOQWpMY0ZuRkFUdVhIWjVrYnc?oc=5",
+      "data": "2026-12-08T12:26:00Z"
+     }
+    ],
+    "controllato": "2026-12-09T21:11:56Z"
    },
-   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Inseguimento nella notte dopo una rapina, poliziotti feriti",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOekxycDgyTUYwVFJTeTljUkFQYmxZc2ZGRmxFdGxjTWMzb29aNmRxRGE3cHltSWozbDNkUnVlVW1MeHAxckJDOWNIWTk5cjh3TzFrVFlNQkVSdXItZHE0MTQ3bWM3bkQ0X1V4VWNyUGhZakVldUp0dVJnRElHajdvbzFwWjd6eFJBT0NIUzVfT1IyZEpxYnBhaXZsWHNYYUkweXI5MnFJZVY1dkJ1SHJ6R2VMNExQeHFjOFNSWTdnbDMzcU1reHptNnVxQkhTRnVK0gHWAUFVX3lxTFBqUjZqUkFoT0U3VUN1YW1RYjVBV0xpbTBrTzdqUUVwSU4tOXBlMUpiSVVLSkxhOEptdVdlLVZRUkt0X2w5SENTdnd3cEduZXFzVGt6a0IwaWEyTGg5ZTk5bElLZUlZTEFoSm1JNFI1SmdnOXBoaENjTDlwT1BTVG0xTG5OeW5UdnQ2SFBPOHR2RWM4UXFOWUxYSTZFNjBydE96N1pPRFhJM3NWSDl0T2I4NnA3SFFYd0lzTlB4NENuUlU5OTBOQWpMY0ZuRkFUdVhIWjVrYnc?oc=5",
+     "data": "2026-12-08T12:26:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "661211b10ec88052": {
@@ -3496,9 +3546,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-08T15:40:41Z"
+    "controllato": "2026-12-09T21:12:04Z"
    },
-   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3538,11 +3588,11 @@
     "domanda": "Verifiche riesumata impiccato giardino trovato | Verifiche riesumata impiccato giardino",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-08T15:40:49Z"
+    "controllato": "2026-12-09T21:12:12Z"
    },
-   "ultimo_controllo": "2026-12-08T15:40:16Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3582,11 +3632,11 @@
     "domanda": "Napoli Ascoltiamo sostenuto cittadini Elezioni | Napoli Ascoltiamo sostenuto cittadini",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-08T16:36:41Z"
+    "controllato": "2026-12-09T21:12:20Z"
    },
-   "ultimo_controllo": "2026-12-08T16:36:15Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3641,9 +3691,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-08T16:55:03Z"
+    "controllato": "2026-12-09T21:12:36Z"
    },
-   "ultimo_controllo": "2026-12-08T16:54:33Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3675,9 +3725,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-08T16:55:11Z"
+    "controllato": "2026-12-09T21:12:44Z"
    },
-   "ultimo_controllo": "2026-12-08T16:54:33Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3727,19 +3777,11 @@
     "domanda": "Taranto centesimi ospedale bambino salvato | Taranto centesimi ospedale bambino",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Bimbo ingoia una moneta, salvato in ospedale a Taranto",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVZtamdNbW5DaktJYzI4OWJTd2NQZ0lPMG1JNlVaMmVlYlZ1b29aU0lHdGZGRmlDTjgwczRLUGRHMlcyUjdOdDE2NS1zUThuNU5nekxUOE5mc250YkowaC1HZXJZQWtSYVhTZGZLMkhNbldRTTgtb2lQUWFXazFPWVhlY3RkVEk1V0JQanJSQkVFcmpmNl9Cd3ZEYnVXUXY3blppWFBQZDF2bEtxT3doME5hend6VURxU2drbFdYY25ST1pjVDJMRGRKb3N1c2FXalVjQWMwUlk5Nk9YckHSAeMBQVVfeXFMTzl6VURtOHRJUzdGNUtvcldYZEFXSEFYVXNkRGhiQ19Sd1FkQjdMRzRlT2N6eVNNRnZ2ZVF4ZkRCNTlxajdaV19lSEhVU0dFbVpHazQ2YV9oOUhGdTRSY2J1c2hReXhMX0dRZkdGNHlhTkpfYzdVWVliLTlQVVc0N1ZqNHFQcmR0UThaLVR5NzJuUHRiNzhKS2d6S2xjakxOV25lRFdQQldZajc3UC15akZTQmQ2OHpIeWx6eFpFRjRCaFlyeFpMRW9vMVVqdUtmbzFTaWlncjdHR0oyWnAyb2NjdDA?oc=5",
-      "data": "2026-12-08T17:08:00Z"
-     }
-    ],
-    "controllato": "2026-12-08T18:36:55Z"
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-09T21:12:52Z"
    },
-   "ultimo_controllo": "2026-12-08T18:36:33Z",
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3975,8 +4017,24 @@
    },
    "ultimo_controllo": "2026-12-09T12:06:09Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "In auto con sei chili di hascisc (nascosti tra i brick di latte per bambini): due arresti",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_09/trani-in-auto-con-sei-chili-di-hascisc-nascosti-tra-i-brick-di-latte-per-bambini-due-arresti-in-autostrada-c90a8908-1370-4750-90c2-ca7b0db9bxlk.shtml",
+     "data": "2026-12-09T11:16:16Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "In auto con sei chili di hascisc (nascosti tra i brick di latte per bambini): due arresti",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_09/trani-in-auto-con-sei-chili-di-hascisc-nascosti-tra-i-brick-di-latte-per-bambini-due-arresti-in-autostrada-c90a8908-1370-4750-90c2-ca7b0db9bxlk.shtml",
+     "data": "2026-12-09T11:16:16Z",
+     "da": "feed"
+    }
+   ]
   },
   "fc126f296e00decc": {
    "id": "fc126f296e00decc",
@@ -4040,6 +4098,448 @@
     "controllato": "2026-12-09T12:06:54Z"
    },
    "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f131bbd95e5bd4b5": {
+   "id": "f131bbd95e5bd4b5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f131bbd95e5bd4b5",
+    "fonte": "lacnews24",
+    "titolo": "Regione, via libera della Giunta a provvedimenti in tema di bilancio, sanità e welfare",
+    "estratto": "Approvati due disegni di legge da sottoporre al Consiglio. Ok anche agli accordi sulla mobilità sanitaria con Abruzzo e Piemonte, ai nuovi criteri per la Consulta del Terzo settore e alla…",
+    "link": "https://www.lacnews24.it/politica/regione-via-libera-della-giunta-a-provvedimenti-in-tema-di-bilancio-sanita-e-welfare-mcty6qtj",
+    "pubblicato": "2026-12-07T15:41:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7da60ca193c710bf",
+     "fonte": "quotidianodelsud",
+     "titolo": "Calabria, la giunta regionale delibera su bilancio, sanità e fondo “Dopo di noi”",
+     "estratto": "Il Quotidiano del Sud Calabria, la giunta regionale delibera su bilancio, sanità e fondo “Dopo di noi” La Giunta della Regione Calabria approva il bilancio 2027-2029, gli accordi sulla mobilità…",
+     "link": "https://www.quotidianodelsud.it/calabria/politica/regionale/2026/12/07/calabria-la-giunta-regionale-delibera-su-bilancio-sanita-e-fondo-dopo-di-noi",
+     "pubblicato": "2026-12-07T17:18:28Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f131bbd95e5bd4b5",
+    "7da60ca193c710bf"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Regione Giunta provvedimenti bilancio welfare | Regione Giunta provvedimenti bilancio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 37,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Regione, sì della giunta a provvedimenti in tema di bilancio e sanità",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGhjeC1FVnluMUw3T01VdWgzMEFOTnpJUnFfOXE3Q2d1Z3R2TzJxNlJRNE9LUnR6bnlvR2ZmWm9tUC1nSDlVSTZvQkwwaGdpWHNiTVhPMi05YWh6SjBpbDF0SzhPeG5naWhhbGRrTDA4WWRMcWZoTWo5OHBXZy1RRnc3Wl8xc1F0Z0gwZ0tpMzhrNUJmYXRfU2NGbGpwQjRUUTh3UmM5QVh5TkI3YmpEV0d5QlhsdFZSdDE3aVF1emFtMEE1VkVZbmc5bG54QURtekFTYldObm5xVU91X1FmdDZKY0Z6b253OG9fbWNuVdIB9AFBVV95cUxNZU9KNVhaWThlSEdZLWtHYnkwZ0JmMDJHVmNvYkYyUzJrX294eGVMdlZkbU9sY1ZVbUFVc054WmVwU295QUZTTTVRSmhQaGtKQXhWOFdGaDV3UnNHeldYVXA2MXdwOFpWUEVpdElyQ2Y3OGVoT3V2ckp2X1gwdTJGa0phSl83YkhIMkJicUVfaG1vTm1DeDE5bWRnbEpfUzZfbnNvQ09UcmIyWEllRVdTSzluYVM5NWxYOExsd0RUSGp2bjdjOWxndUo4blF2V2ExMVMtX2E0V3JFRkg0N296UnZmTV9FREllLUtQM2J6V0g2dUhs?oc=5",
+      "data": "2026-12-07T15:32:00Z"
+     }
+    ],
+    "controllato": "2026-12-09T21:10:20Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Regione, sì della giunta a provvedimenti in tema di bilancio e sanità",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRGhjeC1FVnluMUw3T01VdWgzMEFOTnpJUnFfOXE3Q2d1Z3R2TzJxNlJRNE9LUnR6bnlvR2ZmWm9tUC1nSDlVSTZvQkwwaGdpWHNiTVhPMi05YWh6SjBpbDF0SzhPeG5naWhhbGRrTDA4WWRMcWZoTWo5OHBXZy1RRnc3Wl8xc1F0Z0gwZ0tpMzhrNUJmYXRfU2NGbGpwQjRUUTh3UmM5QVh5TkI3YmpEV0d5QlhsdFZSdDE3aVF1emFtMEE1VkVZbmc5bG54QURtekFTYldObm5xVU91X1FmdDZKY0Z6b253OG9fbWNuVdIB9AFBVV95cUxNZU9KNVhaWThlSEdZLWtHYnkwZ0JmMDJHVmNvYkYyUzJrX294eGVMdlZkbU9sY1ZVbUFVc054WmVwU295QUZTTTVRSmhQaGtKQXhWOFdGaDV3UnNHeldYVXA2MXdwOFpWUEVpdElyQ2Y3OGVoT3V2ckp2X1gwdTJGa0phSl83YkhIMkJicUVfaG1vTm1DeDE5bWRnbEpfUzZfbnNvQ09UcmIyWEllRVdTSzluYVM5NWxYOExsd0RUSGp2bjdjOWxndUo4blF2V2ExMVMtX2E0V3JFRkg0N296UnZmTV9FREllLUtQM2J6V0g2dUhs?oc=5",
+     "data": "2026-12-07T15:32:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Il bilancio regionale al palo per i conti di sanità e bollo auto",
+     "link": "https://www.ilsole24ore.com/art/il-bilancio-regionale-palo-i-conti-sanita-e-bollo-auto-AJQWuweC",
+     "data": "2026-12-08T03:42:01Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "40ca94479fbd2999": {
+   "id": "40ca94479fbd2999",
+   "sezione": "territori",
+   "notizia": {
+    "id": "40ca94479fbd2999",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Melissano, arrestato 36enne ai domiciliari: sequestrati quasi 130 grammi di cocaina e oltre 3mila euro",
+    "estratto": "Nuovo intervento dei Carabinieri in meno di 24 ore nell’ambito dei controlli sui soggetti sottoposti a misure restrittive. L’uomo è accusato di detenzione ai fini di spaccio di sostanze stupefacenti",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2240847/melissano-arrestato-36enne-ai-domiciliari-sequestrati-quasi-130-grammi-di-cocaina-e-oltre-3mila-euro.html",
+    "pubblicato": "2026-12-07T17:55:49Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "53fd0fa26d1c6793",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bari, droga, munizioni e un drone nel magazzino condominiale: arrestato un 19enne",
+     "estratto": "Il Quotidiano del Sud Bari, droga, munizioni e un drone nel magazzino condominiale: arrestato un 19enne Una vera e propria base operativa dello spaccio nel magazzino condominiale, con tanto di…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/giudiziaria/2026/12/09/bari-droga-munizioni-e-un-drone-nel-magazzino-condominiale-arrestato-un-19enne",
+     "pubblicato": "2026-12-09T16:44:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "40ca94479fbd2999",
+    "53fd0fa26d1c6793"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Melissano 130 domiciliari sequestrati arrestato | Melissano 130 domiciliari sequestrati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-09T21:10:24Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Blitz anti-droga a Roma: arrestati 25 pusher e sequestrate 300 dosi",
+     "link": "https://tg24.sky.it/cronaca/2026/12/09/blitz-anti-droga-roma-pusher-arrestati",
+     "data": "2026-12-09T07:46:55Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "a321752ad78978ef": {
+   "id": "a321752ad78978ef",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a321752ad78978ef",
+    "fonte": "lacnews24",
+    "titolo": "Furto al Monastero di Seminara, portati via diversi oggetti sacri. Il sindaco: «Offesa la fede, la storia e i valori della comunità»",
+    "estratto": "L’amministrazione comunale guidata da Giovanni Piccolo ha garantito che provvederà ad acquistare e donare al Monastero tutto ciò che è stato sottratto. Padre Benedetto ha ringraziato per la…",
+    "link": "https://www.lacnews24.it/cronaca/furto-al-monastero-di-seminara-portati-via-diversi-oggetti-sacri-il-sindaco-offesa-la-fede-la-storia-e-i-valori-della-comunita-x28zsfgz",
+    "pubblicato": "2026-12-07T09:29:01Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c2868b543caf7fa6",
+     "fonte": "quotidianodelsud",
+     "titolo": "Furto monastero ortodosso di Seminara: rubati un Vangelo e arredi sacri",
+     "estratto": "Il Quotidiano del Sud Furto monastero ortodosso di Seminara: rubati un Vangelo e arredi sacri Seminara, furto nel monastero ortodosso dei Santi Elia e Filarete: rubati un Vangelo e arredi, il Comune…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/07/furto-monastero-ortodosso-di-seminara-rubati-un-vangelo-e-arredi-sacri",
+     "pubblicato": "2026-12-07T19:07:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a321752ad78978ef",
+    "c2868b543caf7fa6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Monastero Seminara Offesa comunità portati | Monastero Seminara Offesa comunità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-09T21:10:32Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a1648eb36768c89a": {
+   "id": "a1648eb36768c89a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a1648eb36768c89a",
+    "fonte": "giornaledisicilia",
+    "titolo": "Caccia in Sicilia, Germanà (Lega): «Con decisione Cga prevale il buonsenso»",
+    "estratto": "",
+    "link": "https://gds.it/articoli/politica/2026/12/07/caccia-in-sicilia-germana-lega-con-decisione-cga-prevale-il-buonsenso-2e01d018-7da1-4bd7-960c-bec53fdbac01/",
+    "pubblicato": "2026-12-07T16:33:23Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f09642277e746f01",
+     "fonte": "repubblicasud",
+     "titolo": "Caccia, la Regione plaude il Cga: “Si torna a sparare”. Wwf: “Calendario ridotto e molti vincoli”",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/07/news/caccia_la_regione_plaude_il_cga_si_torna_a_sparare_wwf_calendario_ridotto_e_molti_vincoli-425779132/",
+     "pubblicato": "2026-12-07T18:21:26Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "a1648eb36768c89a",
+    "f09642277e746f01"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Sicilia Germanà Lega Cga decisione | Sicilia Germanà Lega Cga",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-09T21:10:40Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "64b5049c2266bad1": {
+   "id": "64b5049c2266bad1",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "64b5049c2266bad1",
+    "fonte": "facta",
+    "titolo": "Questo grafico sui “mercenari europei” morti combattendo per l’Ucraina è falso",
+    "estratto": "È stato diffuso dalla propaganda russa",
+    "link": "https://www.facta.news/antibufale/grafico-mercenari-europei-morti-in-ucraina-bbc-statista",
+    "pubblicato": "2026-12-09T15:52:09Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "64b5049c2266bad1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ucraina combattendo mercenari grafico europei | Ucraina combattendo mercenari grafico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Il falso grafico sui “mercenari Ue” morti per l’Ucraina",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWWVkM05GM0ZzUjN6Zzk5YkFGZ2RKckxJMHduM2FRZV8wbHdiRmV4MnF3ZU91ZlpmTjhEZldVREFtT3NDakVMNmFYU1FibXlMdlhfTWZ4eXEtMFJHQ182aFp6eTlJZ3JOYUVLWkJoekFqSk1aX1BXSGhIcExZZkxlMEl4Q3NudDZlckJObXFjRnh6TG14SDZPck1n?oc=5",
+      "data": "2026-12-09T10:09:40Z"
+     }
+    ],
+    "controllato": "2026-12-09T21:10:48Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Il falso grafico sui “mercenari Ue” morti per l’Ucraina",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWWVkM05GM0ZzUjN6Zzk5YkFGZ2RKckxJMHduM2FRZV8wbHdiRmV4MnF3ZU91ZlpmTjhEZldVREFtT3NDakVMNmFYU1FibXlMdlhfTWZ4eXEtMFJHQ182aFp6eTlJZ3JOYUVLWkJoekFqSk1aX1BXSGhIcExZZkxlMEl4Q3NudDZlckJObXFjRnh6TG14SDZPck1n?oc=5",
+     "data": "2026-12-09T10:09:40Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Open",
+     "titolo": "Il falso grafico sui “mercenari Ue” morti per l’Ucraina",
+     "link": "https://www.open.online/2026/12/09/grafico-bbc-statista-mercenari-ue-morti-ucraina-fact-check/",
+     "data": "2026-12-09T10:09:40Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6bb3c58341cc15ec": {
+   "id": "6bb3c58341cc15ec",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6bb3c58341cc15ec",
+    "fonte": "repubblicasud",
+    "titolo": "Ripulivano i soldi dei clan di Bari con vincite alle slot, via al processo. Coinvolte 102 persone",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/09/news/ripulivano_soldi_clan_bari_vincite_slot_processo_coinvolte_102_persone-425782646/",
+    "pubblicato": "2026-12-09T13:30:12Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "884033d068ac7894",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Slot e videopoker gestiti dai clan, al via il processo a Bari: tra i 102 imputati anche professionisti e imprenditori",
+     "estratto": "È cominciata davanti al gup l’udienza preliminare: sei persone hanno chiesto abbreviato e patteggiamento. Al centro dell'inchiesta ci sono i fratelli Massimiliano, Alessandro e Antonio Snidar",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2243215/slot-e-videopoker-gestiti-dai-clan-in-102-in-processo-a-bari-tra-gli-imputati-anche-professionisti-e-imprenditori.html",
+     "pubblicato": "2026-12-09T14:08:12Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6bb3c58341cc15ec",
+    "884033d068ac7894"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Coinvolte 102 Ripulivano processo | Bari Coinvolte 102 Ripulivano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-09T21:10:56Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d8d013e51c420752": {
+   "id": "d8d013e51c420752",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d8d013e51c420752",
+    "fonte": "repubblicasud",
+    "titolo": "Vladimir Luxuria contro Salmo in concerto per il capodanno di Foggia: “Non canti il pezzo omofobo”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/09/news/vladimir_luxuria_appello_rapper_salmo_capodanno_foggia_no_pezzo_omofobo-425782733/",
+    "pubblicato": "2026-12-09T13:54:12Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4af739327e09de40",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Salmo in concerto a Foggia il 30 dicembre, l'appello di Luxuria: «Non canti quel brano sui gay»",
+     "estratto": "L'ex parlamentare chiede al rapper di togliere dalla scaletta il pezzo con la frase sui gay",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2243355/salmo-in-concerto-a-foggia-il-30-dicembre-l-appello-di-luxuria-non-canti-quel-brano-sui-gay.html",
+     "pubblicato": "2026-12-09T16:14:14Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d8d013e51c420752",
+    "4af739327e09de40"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vladimir Luxuria Salmo Foggia capodanno | Vladimir Luxuria Salmo Foggia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-09T21:11:04Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c8210b15e14a2d6f": {
+   "id": "c8210b15e14a2d6f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c8210b15e14a2d6f",
+    "fonte": "repubblicasud",
+    "titolo": "Capurso, lite per un cane tra vicini di casa finisce a colpi di pistola: grave una guardia giurata",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/09/news/capurso_lite_cane_vicini_casa_colpi_pistola_grave_guardia_giurata-425783322/",
+    "pubblicato": "2026-12-09T17:05:38Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "ce3a660851838871",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Capurso, lite per il cane finisce a colpi di pistola: ferito alle gambe un 65enne",
+     "estratto": "L'uomo, incensurato, è stato trasportato al Policlinico di Bari. All'origine della sparatoria una disputa per l'utilizzo di un'area privata durante la passeggiata con il cane",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2243592/capurso-lite-per-il-cane-finisce-a-colpi-di-pistola-ferito-alle-gambe-un-65enne.html",
+     "pubblicato": "2026-12-09T18:48:14Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c8210b15e14a2d6f",
+    "ce3a660851838871"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Capurso finisce pistola guardia giurata | Capurso finisce pistola guardia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-09T21:11:12Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "581114fe6b54a3ae": {
+   "id": "581114fe6b54a3ae",
+   "sezione": "territori",
+   "notizia": {
+    "id": "581114fe6b54a3ae",
+    "fonte": "lacnews24",
+    "titolo": "Statale 106, Occhiuto: «Dal Governo Meloni 3,8 miliardi di euro contro uno solo in 30 anni»",
+    "estratto": "Il presidente della Calabria è intervenuto ad Atreju parlando anche del taglio della tassa sui passeggeri: «Fa crescere i consumi»",
+    "link": "https://www.lacnews24.it/politica/statale-106-occhiuto-dal-governo-meloni-3-8-miliardi-di-iero-contro-per-30-anni-ne-ha-avuto-solo-uno-eyjvtmqc",
+    "pubblicato": "2026-12-09T19:17:39Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c8f52e0cbcedbbd9",
+     "fonte": "quotidianodelsud",
+     "titolo": "Roberto Occhiuto ad Atreju: dal governo Meloni 3,8 miliardi per la Statale 106",
+     "estratto": "Il Quotidiano del Sud Roberto Occhiuto ad Atreju: dal governo Meloni 3,8 miliardi per la Statale 106 Roberto Occhiuto ad Atreju per un incontro sul Sud come locomotiva d’Italia. Le lodi alla Meloni…",
+     "link": "https://www.quotidianodelsud.it/calabria/politica/infrastrutture/2026/12/09/roberto-occhiuto-ad-atreju-dal-governo-meloni-38-miliardi-per-la-statale-106",
+     "pubblicato": "2026-12-09T19:45:12Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "581114fe6b54a3ae",
+    "c8f52e0cbcedbbd9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-09T21:09:59Z",
+   "in_pagina_dal": "2026-12-09T21:09:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Occhiuto Governo Meloni 106 miliardi | Occhiuto Governo Meloni 106",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-09T21:11:20Z"
+   },
+   "ultimo_controllo": "2026-12-09T21:09:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
