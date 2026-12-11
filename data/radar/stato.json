@@ -1,11 +1,11 @@
 {
- "aggiornato": "2026-12-10T09:43:19Z",
+ "aggiornato": "2026-12-11T05:55:05Z",
  "termometro": {
-  "ultimo_successo": "2026-12-10T09:43:19Z",
+  "ultimo_successo": "2026-12-11T05:55:05Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
-  "primo_errore": "2026-12-09T12:06:09Z",
-  "ultimo_errore": "2026-12-09T12:06:09Z",
+  "primo_errore": "2026-12-11T05:55:05Z",
+  "ultimo_errore": "2026-12-11T05:55:05Z",
   "errore": "google_news ha risposto 429"
  },
  "voci": {
@@ -54,11 +54,11 @@
     "domanda": "Agnano lavoratori Ippodromo fantasma nascosti | Agnano lavoratori Ippodromo fantasma",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-09T12:07:02Z"
+    "controllato": "2026-12-11T05:57:40Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -124,11 +124,11 @@
     "domanda": "San Nicola accoglienza prepara lettera | San Nicola accoglienza prepara",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-09T12:07:10Z"
+    "controllato": "2026-12-11T05:57:48Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -208,7 +208,7 @@
     "domanda": "Napoli Fuorigrotta scooter esterno colpita | Napoli Fuorigrotta scooter esterno",
     "riuscito": true,
     "errore": "",
-    "risultati": 27,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Rai News",
@@ -218,9 +218,9 @@
       "data": "2026-12-07T07:59:00Z"
      }
     ],
-    "controllato": "2026-12-09T12:07:18Z"
+    "controllato": "2026-12-11T05:57:56Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -293,7 +293,8 @@
     "778cc3c396299a8f",
     "16c5fc1c8e00fb34",
     "90b5648a000a2a56",
-    "93f12631bf62139e"
+    "93f12631bf62139e",
+    "32ba89b74e631bf0"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -303,7 +304,7 @@
     "domanda": "San Severo Falò Immacolata anticipo | San Severo Falò Immacolata",
     "riuscito": true,
     "errore": "",
-    "risultati": 33,
+    "risultati": 40,
     "grandi": [
      {
       "testata": "Rai News",
@@ -313,9 +314,9 @@
       "data": "2026-12-07T16:15:00Z"
      }
     ],
-    "controllato": "2026-12-09T12:07:26Z"
+    "controllato": "2026-12-11T05:58:04Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -373,7 +374,7 @@
     "domanda": "Ripazecca Benevento famiglie isolate indaga | Ripazecca Benevento famiglie isolate",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Rai News",
@@ -383,9 +384,9 @@
       "data": "2026-12-07T05:55:00Z"
      }
     ],
-    "controllato": "2026-12-09T12:07:34Z"
+    "controllato": "2026-12-11T05:58:12Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -461,11 +462,11 @@
     "domanda": "Castrovillari napoletani riconosce tentativo arrestati | Castrovillari napoletani riconosce tentativo",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-09T12:07:42Z"
+    "controllato": "2026-12-11T05:58:20Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -521,19 +522,19 @@
     "domanda": "Santissima Annunziata Taranto legionella personale | Santissima Annunziata Taranto legionella",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Due casi di legionella, al via l'indagine epidemiologica al Santissima Annunziata",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObktvc1BtTU9kTV9tTnN6UVRwREJYZVlVUDVEaFo1X3pacW85MjBYM2JpOTZuZzFaWW1qcC1WcjEyZnZ5aDZUSXgzOGJfVEpQa2Z5Uno5bmpHMTExUkxQSnN1NDBCeDd1dk4zcXBsV1FhWko5YUxnaWM2T2pYUzRQZjE0d04xaTUwWEJtc0h3cXFmWnFmaHlvcTJYTDFfR3NtTG01dkk3b2w5TlZBUlJWZVI3WWlzNVBYendzRkREbXdHQmJ3VDNscGhIZUU3S29fV1BrSmFINUpuZnhueXo3TXhOVHQ3cTZrNGQ3X1B1bWR0eXpMc2c4eU05WUpDQzlDMHfSAYcCQVVfeXFMTTFYbVdrZ1daOEl6d0tpbVVrWThnY2dnYUtiYVFqYlN0VHN4bXI5NzRNSEtxdlZZbUdHcFhSdTRuQkFoNkd0N3NjWko4eS1Od2RKVU1DR0hmYnhHaERubHJOdnNZWEY2RjBibmNUSDVyaGRuYjRrV29tc0phbnZ6d1lfbVBQVmtiaFlmQ01udzhLYWNISldrak83RV82cDlHME1zNkxSeWswTjY3Z2JDSS16SkhnQWltOVpKVlR4OVZRV1NnQktDb2ZOSGVJZUpBMjJRS3VxSjhrN3BNT0xUQktzQXZzcGxMYzlicDFqcWdSd0otclJaZ0hQV0lrWGpVaThBS0ZvRG8?oc=5",
-      "data": "2026-12-06T16:57:00Z"
+      "data": "2026-12-06T17:12:10Z"
      }
     ],
-    "controllato": "2026-12-09T12:07:50Z"
+    "controllato": "2026-12-11T05:58:28Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -699,7 +700,7 @@
     "domanda": "Napoli Santobono Policlinico neurologici indagano | Napoli Santobono Policlinico neurologici",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -709,9 +710,9 @@
       "data": "2026-12-07T18:06:48Z"
      }
     ],
-    "controllato": "2026-12-09T12:07:58Z"
+    "controllato": "2026-12-11T05:58:36Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -781,13 +782,29 @@
     "domanda": "Bari Migliorano collegamenti Aeroporto accesso | Bari Migliorano collegamenti Aeroporto",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-09T12:08:06Z"
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Inaugurata la nuova strada di accesso all'aeroporto di Bari",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkJVNlBlNlJ5Um90Q3lLQTI5b1ZYX3JxRGdheTdDMVNnWTl2TXJaMnZRemIxQ1JSZHlsQWo3LUNCQkJCbGJqZXV5X3lYMzZBeTNRV1d5Z2daek1zOXRVYm1KX1VrblZ0NzUyRGNSdU5OeXhlVkhqWE9VeWdVNlpQYjRNM0N3UlFjVktQWWdpNVVLbFRmbDVjWi0yWG1Ia0pwaFBGZTNMV2R5b201Sy1RcVBoTzVxa2FrWlZlZVlqbmd0UFNXZWNnVXZQTTdmUHlHdjk0MmI5aVNpZUVSUVAw0gHkAUFVX3lxTE9VRUdtVUlfX09iOXdiYmxIenhaWUktOGVzQ0xTRDY2bC01VVROSWlnc21qY2VaSGc3akdacXM0aktSaWk4TVZRWDlkRXA0bHRrU0hNb1VxNkVEMXB6Z3diSTZhT0tHUGZHYkIyaXNCd1hWajktVTZVNUJIbVBOa1Z0WXBFTUNwMVM0djAtMFgyUjRzeVZZZ0ZPOGFQQTI3RGZHbndPQVVGR18wR1BmZDRTUXRiQy16T2ZYa2dhclo5YzlISFlHS3E5Z0JhUUFIQk04QUd5WHJyV1hCcTk4R3BZdGtkWQ?oc=5",
+      "data": "2026-12-05T11:56:00Z"
+     }
+    ],
+    "controllato": "2026-12-11T05:58:44Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Inaugurata la nuova strada di accesso all'aeroporto di Bari",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkJVNlBlNlJ5Um90Q3lLQTI5b1ZYX3JxRGdheTdDMVNnWTl2TXJaMnZRemIxQ1JSZHlsQWo3LUNCQkJCbGJqZXV5X3lYMzZBeTNRV1d5Z2daek1zOXRVYm1KX1VrblZ0NzUyRGNSdU5OeXhlVkhqWE9VeWdVNlpQYjRNM0N3UlFjVktQWWdpNVVLbFRmbDVjWi0yWG1Ia0pwaFBGZTNMV2R5b201Sy1RcVBoTzVxa2FrWlZlZVlqbmd0UFNXZWNnVXZQTTdmUHlHdjk0MmI5aVNpZUVSUVAw0gHkAUFVX3lxTE9VRUdtVUlfX09iOXdiYmxIenhaWUktOGVzQ0xTRDY2bC01VVROSWlnc21qY2VaSGc3akdacXM0aktSaWk4TVZRWDlkRXA0bHRrU0hNb1VxNkVEMXB6Z3diSTZhT0tHUGZHYkIyaXNCd1hWajktVTZVNUJIbVBOa1Z0WXBFTUNwMVM0djAtMFgyUjRzeVZZZ0ZPOGFQQTI3RGZHbndPQVVGR18wR1BmZDRTUXRiQy16T2ZYa2dhclo5YzlISFlHS3E5Z0JhUUFIQk04QUd5WHJyV1hCcTk4R3BZdGtkWQ?oc=5",
+     "data": "2026-12-05T11:56:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "f139edf176921ba8": {
@@ -825,7 +842,7 @@
     "domanda": "Condello ufficialmente provinciali presidenza candidato | Condello ufficialmente provinciali presidenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Rai News",
@@ -835,9 +852,9 @@
       "data": "2026-12-07T12:31:40Z"
      }
     ],
-    "controllato": "2026-12-09T12:08:14Z"
+    "controllato": "2026-12-11T05:58:52Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -897,9 +914,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-09T12:08:22Z"
+    "controllato": "2026-12-11T05:59:00Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -964,9 +981,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-09T12:08:30Z"
+    "controllato": "2026-12-11T05:59:08Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1006,11 +1023,11 @@
     "domanda": "Calabria Comuni 100 rischiano dissesto | Calabria Comuni 100 rischiano",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-09T12:08:38Z"
+    "controllato": "2026-12-11T05:59:16Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1054,13 +1071,33 @@
      "link": "https://www.ilmattino.it/napoli/area_metropolitana/renato_lascialfari_morto_infermiere_gragnano_daraxonrasib-9940529.html",
      "pubblicato": "2026-12-09T07:47:34Z",
      "canale": "rss"
+    },
+    {
+     "id": "78d3cb8c3eaa4cb4",
+     "fonte": "quotidianodelsud",
+     "titolo": "Tumore al Pancreas, passa la mozione Barbuto: Daraxonrasib subito disponibile negli ospedali calabresi",
+     "estratto": "Il Quotidiano del Sud Tumore al Pancreas, passa la mozione Barbuto: Daraxonrasib subito disponibile negli ospedali calabresi Daraxonrasib immediatamente accessibile negli ospedali calabresi. Via…",
+     "link": "https://www.quotidianodelsud.it/calabria/politica/politica/2026/12/09/tumore-al-pancreas-passa-la-mozione-barbuto-daraxonrasib-subito-disponibile-negli-ospedali-calabresi",
+     "pubblicato": "2026-12-09T17:42:34Z",
+     "canale": "rss"
+    },
+    {
+     "id": "9f67bf804dea791b",
+     "fonte": "lacnews24",
+     "titolo": "Tumore al pancreas, malattie rare e farmaci innovativi: via libera unanime della Commissione Sanità calabrese",
+     "estratto": "I provvedimenti puntano a garantire equità nell’accesso alle terapie, ridurre gli ostacoli burocratici e verificare la gestione delle risorse da parte delle aziende sanitarie regionali",
+     "link": "https://www.lacnews24.it/sanita/tumore-al-pancreas-malattie-rare-e-farmaci-innovativi-via-libera-unanime-della-commissione-sanita-calabrese-kr7llz0j",
+     "pubblicato": "2026-12-09T19:00:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "66831bc67ca25170",
     "8539e20d89ccac0d",
     "f09a576e35bc6032",
-    "7096e49d5f1c5803"
+    "7096e49d5f1c5803",
+    "78d3cb8c3eaa4cb4",
+    "9f67bf804dea791b"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1070,7 +1107,7 @@
     "domanda": "Regione Siciliana Fate pancreas Farmaco | Regione Siciliana Fate pancreas",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1080,9 +1117,9 @@
       "data": "2026-12-08T08:27:00Z"
      }
     ],
-    "controllato": "2026-12-09T12:08:46Z"
+    "controllato": "2026-12-11T05:59:24Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1093,7 +1130,15 @@
      "da": "termometro"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Nature, il matematico che sfida l'IA nella top ten dei personaggi della scienza 2026",
+     "link": "https://www.ansa.it/canale_scienza/notizie/ricerca_istituzioni/2026/12/08/nature-il-matematico-che-sfida-lia-nella-top-ten-dei-personaggi_4f110cc3-48b8-4f70-a737-ffdb45cf1310.html",
+     "data": "2026-12-08T08:28:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "e941a0e4319b39e5": {
    "id": "e941a0e4319b39e5",
@@ -1116,11 +1161,21 @@
      "link": "https://www.quotidianodelsud.it/calabria/cosenza/economia/economia/industria/2026/12/08/corigliano-rossano-arriva-la-seconda-batteria-al-litio-ditalia",
      "pubblicato": "2026-12-08T07:58:41Z",
      "canale": "rss"
+    },
+    {
+     "id": "fee35aa537b5a4cc",
+     "fonte": "lacnews24",
+     "titolo": "Corigliano-Rossano, la Dda chiede di nuovo i domiciliari per Stasi e Lucisano: udienza il 12 gennaio",
+     "estratto": "Il Riesame di Catanzaro discuterà l’appello contro le revoche disposte dal gip dopo gli interrogatori. Al centro due distinti presunti patti elettorali per le amministrative del 2024",
+     "link": "https://www.lacnews24.it/cronaca/inchiesta-ginestra-stasi-lucisano-appello-dda-domiciliari-msjusmma",
+     "pubblicato": "2026-12-10T11:16:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "e941a0e4319b39e5",
-    "be4e01224b47d931"
+    "be4e01224b47d931",
+    "fee35aa537b5a4cc"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1130,11 +1185,11 @@
     "domanda": "Enel Corigliano Rossano ambientale sicurezza | Enel Corigliano Rossano ambientale",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-09T12:08:54Z"
+    "controllato": "2026-12-11T05:59:32Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1174,11 +1229,11 @@
     "domanda": "Bari Nicolino Oro Bottio Giannella | Bari Nicolino Oro Bottio",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:02Z"
+    "controllato": "2026-12-11T05:59:40Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1209,9 +1264,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:10Z"
+    "controllato": "2026-12-11T05:59:48Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1269,9 +1324,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:14Z"
+    "controllato": "2026-12-11T05:59:52Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1311,11 +1366,11 @@
     "domanda": "Big Foot Bar distrutto notturna | Big Foot Bar distrutto",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:22Z"
+    "controllato": "2026-12-11T06:00:00Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1355,11 +1410,11 @@
     "domanda": "Bari Umberto Natale blindata vendita | Bari Umberto Natale blindata",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:30Z"
+    "controllato": "2026-12-11T06:00:08Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1399,11 +1454,11 @@
     "domanda": "Brt Melchiorre FdI Comune coinvolgerò | Brt Melchiorre FdI Comune",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:38Z"
+    "controllato": "2026-12-11T06:00:16Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1445,9 +1500,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:46Z"
+    "controllato": "2026-12-11T06:00:24Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1495,11 +1550,11 @@
     "domanda": "Gioia Tauro Nutellone distrutto attentati | Gioia Tauro Nutellone distrutto",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-09T12:09:54Z"
+    "controllato": "2026-12-11T06:00:32Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1539,11 +1594,11 @@
     "domanda": "Pollino escursionisti Recuperati pugliesi dispersi | Pollino escursionisti Recuperati pugliesi",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:02Z"
+    "controllato": "2026-12-11T06:00:40Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1569,11 +1624,21 @@
      "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/sindacati/2026/12/08/manifestazione-nazionale-della-cgil-a-cosenza-contro-autonomia-differenziata",
      "pubblicato": "2026-12-08T08:41:35Z",
      "canale": "rss"
+    },
+    {
+     "id": "7d58f63375a391c6",
+     "fonte": "lacnews24",
+     "titolo": "Bevacqua porta il suo libro alla Camera: «Sabato sarò in piazza con la Cgil a Cosenza»",
+     "estratto": "Il 16 dicembre \"Appunti su dieci anni nelle istituzioni\" viene presentato nella Sala Berlinguer di Montecitorio. L'ex capogruppo del Pd in Consiglio regionale: «Contro l'autonomia differenziata…",
+     "link": "https://www.lacnews24.it/politica/bevacqua-porta-il-suo-libro-alla-camera-sabato-saro-in-piazza-con-la-cgil-a-cosenza-lk7wslkx",
+     "pubblicato": "2026-12-10T10:34:38Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "d207f711dd78da32",
-    "36dda792ea9e2d65"
+    "36dda792ea9e2d65",
+    "7d58f63375a391c6"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1658,7 +1723,7 @@
     "domanda": "Campi Flegrei Monte terremoto magnitudo",
     "riuscito": true,
     "errore": "",
-    "risultati": 34,
+    "risultati": 45,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -1668,6 +1733,13 @@
       "data": "2026-12-06T12:39:29Z"
      },
      {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Campi Flegrei: scossa 3.5, epicentro a Bacoli. Sindaco: \"No danni\"",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16X1czQmd3SkFaVGFIc2Y1VjUtUHR4YXZwOFRsTmtEYUxjRFg0Ynk4clRBaWhkNFdFOW5UTWVBNkZZNXl1RFVGMVZUei1HVWVhVFNTSG83dldqMnRwVFM4ZjVNdDdiLUdnOEp3?oc=5",
+      "data": "2026-12-08T21:23:01Z"
+     },
+     {
       "testata": "Il Fatto Quotidiano",
       "dominio": "ilfattoquotidiano.it",
       "titolo": "Terremoto ai Campi Flegrei, sciame sismico con scossa di magnitudo 3.5: il prefetto convoca i soccorsi",
@@ -1675,9 +1747,9 @@
       "data": "2026-12-09T08:07:13Z"
      }
     ],
-    "controllato": "2026-12-09T12:10:10Z"
+    "controllato": "2026-12-11T06:00:48Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1832,11 +1904,11 @@
     "domanda": "Vincenzo Fontananova Grisolia Scalo minatoria | Vincenzo Fontananova Grisolia Scalo",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:14Z"
+    "controllato": "2026-12-11T06:00:52Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1876,11 +1948,11 @@
     "domanda": "Crotone Tar Edison responsabilità contaminati | Crotone Tar Edison responsabilità",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:22Z"
+    "controllato": "2026-12-11T06:01:00Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1920,11 +1992,11 @@
     "domanda": "Milano Linate EasyJet Salento destinazione | Milano Linate EasyJet Salento",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:30Z"
+    "controllato": "2026-12-11T06:01:08Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1966,9 +2038,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:38Z"
+    "controllato": "2026-12-11T06:01:16Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2002,7 +2074,7 @@
     "controllato": "2026-12-09T12:10:46Z"
    },
    "ultimo_controllo": "2026-12-09T12:06:09Z",
-   "tentativi_falliti": 0,
+   "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
   },
@@ -2032,9 +2104,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:10:54Z"
+    "controllato": "2026-12-11T06:01:37Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2065,9 +2137,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:11:02Z"
+    "controllato": "2026-12-11T06:01:44Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2106,9 +2178,9 @@
       "data": "2026-12-05T09:30:00Z"
      }
     ],
-    "controllato": "2026-12-09T12:11:10Z"
+    "controllato": "2026-12-11T06:01:52Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2181,9 +2253,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:11:30Z"
+    "controllato": "2026-12-11T06:02:00Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2214,9 +2286,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:11:38Z"
+    "controllato": "2026-12-11T06:02:08Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2247,9 +2319,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:11:46Z"
+    "controllato": "2026-12-11T06:02:16Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2357,11 +2429,11 @@
     "domanda": "maschiosfera diventano consenso politico estreme | maschiosfera diventano consenso politico",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-09T12:11:54Z"
+    "controllato": "2026-12-11T06:02:24Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2392,9 +2464,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:12:02Z"
+    "controllato": "2026-12-11T06:02:32Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2425,9 +2497,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:12:10Z"
+    "controllato": "2026-12-11T06:02:40Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2458,9 +2530,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:12:18Z"
+    "controllato": "2026-12-11T06:02:48Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2491,9 +2563,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-09T12:12:26Z"
+    "controllato": "2026-12-11T06:02:56Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2597,9 +2669,9 @@
       "data": "2026-12-06T13:43:17Z"
      }
     ],
-    "controllato": "2026-12-09T12:12:34Z"
+    "controllato": "2026-12-11T06:03:04Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2639,9 +2711,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-09T12:12:42Z"
+    "controllato": "2026-12-11T06:03:12Z"
    },
-   "ultimo_controllo": "2026-12-09T12:06:09Z",
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4657,11 +4729,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/agente_della_digos_ferito_con_una_bomba_carta_a_bisceglie_arrestato_un_ultra_della_turris-425780083/",
      "pubblicato": "2026-12-08T08:39:42Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "b9e69ccdc49fcb4e",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Poliziotto colpito da bomba carta dopo il match Bisceglie-Turris: arrestato un ultras campano",
+     "estratto": "Un agente della Digos della Questura Bat è stato ricoverato d'urgenza presso l'ospedale di Andria. Continuano le indagini sui disordini post partita",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2241654/poliziotto-colpito-da-bomba-carta-dopo-il-match-bisceglie-turris-arrestato-un-ultras.html",
+     "pubblicato": "2026-12-08T09:21:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "ba8627546c67c930",
-    "d28afd0b79bc3bbe"
+    "d28afd0b79bc3bbe",
+    "b9e69ccdc49fcb4e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-10T09:43:19Z",
@@ -4788,6 +4870,757 @@
     "controllato": "2026-12-10T09:44:04Z"
    },
    "ultimo_controllo": "2026-12-10T09:43:19Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "715092a4616cb2ff": {
+   "id": "715092a4616cb2ff",
+   "sezione": "territori",
+   "notizia": {
+    "id": "715092a4616cb2ff",
+    "fonte": "quotidianodelsud",
+    "titolo": "Catanzaro, inaugurata la Linea C della metropolitana",
+    "estratto": "Il Quotidiano del Sud Catanzaro, inaugurata la Linea C della metropolitana Aperta la nuova Linea C della Metropolitana di Catanzaro, collega Dulcino a Germaneto con due fermate. Servizio regolare da…",
+    "link": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/viabilita-e-trasporti/2026/12/08/catanzaro-inaugurata-la-linea-c-della-metropolitana",
+    "pubblicato": "2026-12-08T11:21:42Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "bad2920d0ba1a2cc",
+     "fonte": "ilmattino",
+     "titolo": "Metropolitana Linea 6, sprint sui trasporti. Arrivano due nuovi treni: «Si parte in primavera»",
+     "estratto": "Da Italia ?90 all?America?s Cup: sono passati 36 anni ma finalmente la Linea 6 della metro torna a vivere e con una prospettiva ancora miglior del servizio attuale. Dalla...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/metropolitana_linea_6_sprint_sui_trasporti_arrivano_due_nuovi_treni_si_parte_in_primavera-9943420.html",
+     "pubblicato": "2026-12-10T22:45:44Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "715092a4616cb2ff",
+    "bad2920d0ba1a2cc"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Linea metropolitana inaugurata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 38,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Inaugurata questa mattina a Catanzaro la Linea C della metropolitana",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUUtuWDlwUDB3Z1RCd3ZVbXZxT2NCbjhMTmxKVm1GU1VzQW44TTl6RklXamk0bE02bGFOZGdJeEthUnZJRHNudnNPTl8ySjRhMjdRR2tsM2pkVGpINE5TeHltc3VrYjRhVGN5aW5JOHE1cUt1RzZHbFNMaTlld1Fwc2tCSm1ORDZjR0VNNlVDOGhfS1U2TUJnYlpTUmNES2hrSjJEYy1hLV90Mk5MckRlTTdHS2haZ0pBcGxSRmtvZ25JQVZkSlAzWHVyRjV3Yy1Tbi02RzhZdnlfcW5hOHdFVnFMSGZvdHJMTEV3T2hZMU02V2N4MEHSAfsBQVVfeXFMUEcxdlBqWFNTQjNqWG1oWURHcWhtbnpnYW9WTHduUVl3N2hGMjUxOUtEVG9pN3J3OU1qbmQwd3pjZmpQX1F3eGdJekdadnFNQl9NaHUyZHJIenU0SlNnempGYzJOZkJvR3ZPS1lpTjNGWVI2R2Z4MFRpYnZFaG5FSDE2VmdBekx6bkstRW10ZFd4MUNISDBNOEpObnBRZ0Y1RVBUcDV3NVZYR0p3M2VyUF9XVm1meTZCaGVpdk5xWE5FZ2lWdjI5eGw5bDN5bG9rakN3T2dyd2Y0T2x2ekZmRHJxb05Za1ZsLThuQkxkU0RacWNSelRiTGFPTGs?oc=5",
+      "data": "2026-12-08T10:54:00Z"
+     },
+     {
+      "testata": "Il Post",
+      "dominio": "ilpost.it",
+      "titolo": "È pronta la metro C, di Catanzaro",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nM2ZJRkVFdFFrMmtabER5NEljczJvR3BjUVBuVlNZbkIxclllMVhMQVN1aEpzbjE3SlViVnladXdoNEZfZEo4YVVHcXlLbi1OU3NqcnA1OHhydzNHU1NJMHlSaHRlSzRSdkE?oc=5",
+      "data": "2026-12-09T14:44:10Z"
+     }
+    ],
+    "controllato": "2026-12-11T05:55:32Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Inaugurata questa mattina a Catanzaro la Linea C della metropolitana",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUUtuWDlwUDB3Z1RCd3ZVbXZxT2NCbjhMTmxKVm1GU1VzQW44TTl6RklXamk0bE02bGFOZGdJeEthUnZJRHNudnNPTl8ySjRhMjdRR2tsM2pkVGpINE5TeHltc3VrYjRhVGN5aW5JOHE1cUt1RzZHbFNMaTlld1Fwc2tCSm1ORDZjR0VNNlVDOGhfS1U2TUJnYlpTUmNES2hrSjJEYy1hLV90Mk5MckRlTTdHS2haZ0pBcGxSRmtvZ25JQVZkSlAzWHVyRjV3Yy1Tbi02RzhZdnlfcW5hOHdFVnFMSGZvdHJMTEV3T2hZMU02V2N4MEHSAfsBQVVfeXFMUEcxdlBqWFNTQjNqWG1oWURHcWhtbnpnYW9WTHduUVl3N2hGMjUxOUtEVG9pN3J3OU1qbmQwd3pjZmpQX1F3eGdJekdadnFNQl9NaHUyZHJIenU0SlNnempGYzJOZkJvR3ZPS1lpTjNGWVI2R2Z4MFRpYnZFaG5FSDE2VmdBekx6bkstRW10ZFd4MUNISDBNOEpObnBRZ0Y1RVBUcDV3NVZYR0p3M2VyUF9XVm1meTZCaGVpdk5xWE5FZ2lWdjI5eGw5bDN5bG9rakN3T2dyd2Y0T2x2ekZmRHJxb05Za1ZsLThuQkxkU0RacWNSelRiTGFPTGs?oc=5",
+     "data": "2026-12-08T10:54:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "È pronta la metro C, di Catanzaro",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nM2ZJRkVFdFFrMmtabER5NEljczJvR3BjUVBuVlNZbkIxclllMVhMQVN1aEpzbjE3SlViVnladXdoNEZfZEo4YVVHcXlLbi1OU3NqcnA1OHhydzNHU1NJMHlSaHRlSzRSdkE?oc=5",
+     "data": "2026-12-09T14:44:10Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "È pronta la metro C, di Catanzaro",
+     "link": "https://www.ilpost.it/2026/12/09/metro-c-catanzaro-pronta/",
+     "data": "2026-12-09T14:44:10Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "d04ba83fccf8ff57": {
+   "id": "d04ba83fccf8ff57",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d04ba83fccf8ff57",
+    "fonte": "repubblicasud",
+    "titolo": "Musei del Vomero, accese le luci di Natale. Festa a San Martino, Sant’Elmo e Floridiana",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/09/news/napoli_musei_del_vomero_accese_le_luci_di_natale_festa_a_san_martino_sant_elmo_e_floridiana-425781148/",
+    "pubblicato": "2026-12-09T00:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "5fb696a7b96eaf50",
+     "fonte": "ilmattino",
+     "titolo": "Vomero, giochi di luci sulle strade dei musei: «Qui cultura e folklore». Alla scoperta dell?antica Certosa",
+     "estratto": "Tre alberi accesi alla stessa ora, un concerto gospel in Floridiana e un mese di appuntamenti tra Castel Sant?Elmo, la Certosa di San Martino e il Museo Duca di Martina. È partito...",
+     "link": "https://www.ilmattino.it/napoli/citta/vomero_giochi_di_luci_sulle_strade_dei_musei_qui_cultura_e_folklore_alla_scoperta_dell_antica_certosa-9939274.html",
+     "pubblicato": "2026-12-09T00:00:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d04ba83fccf8ff57",
+    "5fb696a7b96eaf50"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vomero Natale Festa San Martino | Vomero Natale Festa San",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-11T05:55:32Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5ac1dcddd067a33b": {
+   "id": "5ac1dcddd067a33b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5ac1dcddd067a33b",
+    "fonte": "giornaledisicilia",
+    "titolo": "Schifani: «La cittadella giudiziaria di Catania si completerà, le risorse ci sono»",
+    "estratto": "Per il governatore si tratta di «un impegno che vogliamo mantenere»",
+    "link": "https://gds.it/articoli/politica/2026/12/08/schifani-la-cittadella-giudiziaria-di-catania-si-completera-le-risorse-ci-sono-3cbd3340-2f1e-4567-ba90-576b58435593/",
+    "pubblicato": "2026-12-08T15:26:08Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "81f16bd135d2775d",
+     "fonte": "repubblicasud",
+     "titolo": "Termovalorizzatori a Palermo e Catania, Schifani: “Gare a inizio 2027”",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/termovalorizzatori_a_palermo_e_catania_schifani_gare_a_inizio_2027-425786402/",
+     "pubblicato": "2026-12-10T18:54:06Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "5ac1dcddd067a33b",
+    "81f16bd135d2775d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Schifani Catania giudiziaria cittadella completerà | Schifani Catania giudiziaria cittadella",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-11T05:55:40Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ffe5a030d3327c0d": {
+   "id": "ffe5a030d3327c0d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ffe5a030d3327c0d",
+    "fonte": "giornaledisicilia",
+    "titolo": "«Il centro di cardiochirurgia di Taormina cesserà i rapporti con il Bambin Gesù»",
+    "estratto": "Le dichiarazioni di Tommaso Calderone, presidente della commissione bicamerale Insularità, dopo l'audizione dell'assessore regionale alla Salute, Marcello Caruso",
+    "link": "https://gds.it/articoli/politica/2026/12/09/il-centro-di-cardiochirurgia-di-taormina-cessera-i-rapporti-con-il-bambin-gesu-e87b8dee-5e12-442e-a974-27600099fbec/",
+    "pubblicato": "2026-12-09T17:47:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "41339569d89c64dd",
+     "fonte": "repubblicasud",
+     "titolo": "Cardiochirurgia pediatrica a Taormina, reparto declassato. Bambino Gesù verso l’addio dopo 16 anni",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/cardiochirurgia_pediatrica_a_taormina_reparto_declassato_bambino_gesu_verso_l_addio_dopo_16_anni-425784359/",
+     "pubblicato": "2026-12-10T06:30:14Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ffe5a030d3327c0d",
+    "41339569d89c64dd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taormina Bambin Gesù cardiochirurgia rapporti | Taormina Bambin Gesù cardiochirurgia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-11T05:55:48Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6a2a87b6f8ea558c": {
+   "id": "6a2a87b6f8ea558c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6a2a87b6f8ea558c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Brindisi, chiesto il processo per l'anestesista accusato di aver ucciso i gatti. L'Asl: chiederemo 100mila euro",
+    "estratto": "Tra il 2023 e il 2025 i fatti contestati, la prima udienza si terrà il 17 dicembre",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2243601/brindisi-chiesto-il-processo-per-l-anestesista-accusato-di-aver-ucciso-i-gatti-l-asl-chiederemo-100mila-euro.html",
+    "pubblicato": "2026-12-10T05:05:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9cd57b509c00ad1b",
+     "fonte": "repubblicasud",
+     "titolo": "L’anestesista che torturava i gatti, l’Asl chiede risarcimento di 100mila euro: “Danni d’immagine”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/10/news/l_anestesista_che_torturava_i_gatti_l_asl_chiede_risarcimento_di_100mila_euro_danni_d_immagine-425785168/",
+     "pubblicato": "2026-12-10T11:35:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6a2a87b6f8ea558c",
+    "9cd57b509c00ad1b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Brindisi Asl 100 anestesista chiederemo | Brindisi Asl 100 anestesista",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-11T05:55:56Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d6c9cc9334cf8f10": {
+   "id": "d6c9cc9334cf8f10",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d6c9cc9334cf8f10",
+    "fonte": "repubblicasud",
+    "titolo": "“Gesù, Giuseppe e Maria una famiglia irregolare”: bufera social sul messaggio del sindaco di Corato",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/10/news/gesu_giuseppe_maria_famiglia_irregolare_post_sindaco_corato_de_benedittis_polemica-425784562/",
+    "pubblicato": "2026-12-10T08:12:59Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "87f60bbad4a90b65",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Gesù, Giuseppe e Maria una famiglia irregolare»: bufera social sul post del sindaco di Corato. «Da scomunica»",
+     "estratto": "Gli auguri di Corrado De Benedittis per l'Immacolata hanno dato il via al dibattito acceso",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2244658/gesu-giuseppe-e-maria-una-famiglia-irregolare-bufera-social-sul-post-del-sindaco-di-corato-da-scomunica.html",
+     "pubblicato": "2026-12-10T14:40:34Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d6c9cc9334cf8f10",
+    "87f60bbad4a90b65"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gesù Giuseppe Maria Corato irregolare | Gesù Giuseppe Maria Corato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:04Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7698b9c282a47b49": {
+   "id": "7698b9c282a47b49",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7698b9c282a47b49",
+    "fonte": "repubblicasud",
+    "titolo": "Floriana Calcagno, l’insegnante amante di Messina Denaro, condannata a 4 anni e 8 mesi",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/floriana_calcagno_amante_messina_denaro_condannata-425785769/",
+    "pubblicato": "2026-12-10T15:06:33Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "a1ffab3528fad02f",
+     "fonte": "giornaledisicilia",
+     "titolo": "Messina Denaro, condannata a 4 anni e 8 mesi Floriana Calcagno, era la donna del boss",
+     "estratto": "Le indagini del Ros raccontano una storia diversa: l’insegnante negli ultimi due anni di latitanza del boss avrebbe svolto un altro ruolo. Lei e Diabolik si sarebbero frequentati a lungo e…",
+     "link": "https://gds.it/articoli/cronaca/2026/12/10/messina-denaro-condannata-a-4-anni-e-8-mesi-floriana-calcagno-era-la-donna-del-boss-10be9703-cb62-4322-a84c-aa5617b08978/",
+     "pubblicato": "2026-12-10T15:27:18Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "7698b9c282a47b49",
+    "a1ffab3528fad02f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Floriana Calcagno Messina Denaro insegnante | Floriana Calcagno Messina Denaro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 29,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:12Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8c86314b9e091b20": {
+   "id": "8c86314b9e091b20",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8c86314b9e091b20",
+    "fonte": "lacnews24",
+    "titolo": "Consegnati a 168 Comuni calabresi 25 milioni per opere rurali in grado di favore lo sviluppo socio-economico – ELENCO",
+    "estratto": "Nella Sala Verde della Cittadella di Catanzaro l’assessore Gallo ha dettagliato i particolari del bando assieme ai dirigenti Iritano, Chiellino e Leto. Presenti pure i consiglieri regionali…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/consegnati-a-168-comuni-calabresi-25-milioni-per-opere-rurali-in-grado-di-favore-lo-sviluppo-socio-economico-delle-aree-n6r6rnry",
+    "pubblicato": "2026-12-10T16:03:32Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3a9a6cee9f91859e",
+     "fonte": "quotidianodelsud",
+     "titolo": "Infrastrutture rurali, 25milioni di di euro per 168 Comuni calabresi",
+     "estratto": "Il Quotidiano del Sud Infrastrutture rurali, 25milioni di di euro per 168 Comuni calabresi Fino a 200mila euro per le infrastrutture rurali di 168 Comuni calabresi. L’assessore Gallo: «Adesso la…",
+     "link": "https://www.quotidianodelsud.it/calabria/economia/infrastrutture/2026/12/10/infrastrutture-rurali-25milioni-di-di-euro-per-168-comuni-calabresi",
+     "pubblicato": "2026-12-10T17:50:15Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "8c86314b9e091b20",
+    "3a9a6cee9f91859e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Comuni ELENCO 168 Consegnati calabresi | Comuni ELENCO 168 Consegnati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:20Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "908a2d7b758a55d3": {
+   "id": "908a2d7b758a55d3",
+   "sezione": "territori",
+   "notizia": {
+    "id": "908a2d7b758a55d3",
+    "fonte": "repubblicasud",
+    "titolo": "Nuove regole a Bari vecchia: “Banchetti delle orecchiette espositivi, stop a vendite senza licenza”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/10/news/bari_vecchia_banchetti_orecchiette_espositivi_stop_vendita_senza_licenza-425786280/",
+    "pubblicato": "2026-12-10T18:15:25Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "1ee9bcb21e87e3bf",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari Vecchia, ordinanza per le orecchiette: sì ai banchetti in strada, ma non per la vendita",
+     "estratto": "Il sindaco Leccese rende più semplice autorizzare le occupazioni di suolo pubblico: «L'attività può continuare ma nel rispetto delle regole»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2244892/bari-vecchia-il-sindaco-leccese-firma-l-ordinanza-per-disciplinare-i-banchetti-dimostrativi-delle-orecchiette.html",
+     "pubblicato": "2026-12-10T18:56:07Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "908a2d7b758a55d3",
+    "1ee9bcb21e87e3bf"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Banchetti orecchiette espositivi vecchia | Bari Banchetti orecchiette espositivi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:28Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "fdc3ca7f6902379b": {
+   "id": "fdc3ca7f6902379b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fdc3ca7f6902379b",
+    "fonte": "repubblicasud",
+    "titolo": "È morto a 94 anni Gustavo Delgado: raccontò Mennea e Moro. “Giornalista sempre in prima linea”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/10/news/morto_anni_gustavo_delgado_racconto_mennea_moro_giornalista_in_prima_linea-425786319/",
+    "pubblicato": "2026-12-10T18:29:17Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "21ef335eab9f632c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, addio a Gustavo Delgado: è morto a 94 anni il decano dei giornalisti pugliesi",
+     "estratto": "Ha lavorato per Rai, Telenorba, Corriere dello Sport e Messaggero. Ha intervistato Mennea dopo il trionfo olimpico e fu il primo a raggiungere il Petruzzelli in fiamme. . Il cordoglio del…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2244907/bari-addio-a-gustavo-delgado-e-morto-a-94-anni-il-decano-dei-giornalisti-pugliesi-il-cordoglio-del-governatore-decaro-e-del-sindaco-leccese.html",
+     "pubblicato": "2026-12-10T20:04:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "fdc3ca7f6902379b",
+    "21ef335eab9f632c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gustavo Delgado Mennea Moro Giornalista | Gustavo Delgado Mennea Moro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:36Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a3c482bb36e2513a": {
+   "id": "a3c482bb36e2513a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a3c482bb36e2513a",
+    "fonte": "ilmattino",
+    "titolo": "Riciclaggio di denaro, assolto il cantante Tony Colombo: il ricorso è inammissibile, niente processo d'appello",
+    "estratto": "Niente processo d'appello per Tony Colombo. Lo hanno stabilito i giudici della seconda sezione di corte di appello, in favore del cantante che qualche anno fa venne coinvolto in una...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/riciclaggio_di_denaro_assolto_il_cantante_tony_colombo_il_ricorso_e_inammissibile_niente_processo_d_appello-9943460.html",
+    "pubblicato": "2026-12-10T18:45:40Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e68ea85374981600",
+     "fonte": "repubblicasud",
+     "titolo": "Camorra, assoluzione anche in appello per il cantante Tony Colombo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/10/news/camorra_assoluzione_anche_in_appello_per_il_cantante_tony_colombo-425786705/",
+     "pubblicato": "2026-12-10T20:28:39Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "a3c482bb36e2513a",
+    "e68ea85374981600"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Tony Colombo inammissibile Riciclaggio cantante | Tony Colombo inammissibile Riciclaggio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-11T05:56:44Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7295fe1f0eee9cd3": {
+   "id": "7295fe1f0eee9cd3",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "7295fe1f0eee9cd3",
+    "fonte": "facta",
+    "titolo": "Questo video di coloni israeliani che rubano un raccolto di banane ai palestinesi è falso",
+    "estratto": "È un contenuto realizzato con l’intelligenza artificiale",
+    "link": "https://www.facta.news/antibufale/coloni-israeliani-rubano-banane-cisgiordania",
+    "pubblicato": "2026-12-09T14:08:08Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "7295fe1f0eee9cd3"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "palestinesi israeliani raccolto coloni rubano | palestinesi israeliani raccolto coloni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "HuffPost Italia",
+      "dominio": "huffingtonpost.it",
+      "titolo": "La guerra delle olive: la violenza dei coloni israeliani dilaga in Cisgiordania e spacca lo Shin Bet",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUXVfcVBJbkh0VDd2eHFGWjVIUkRHWlQ3dmEwUDgtSThuMWRnZmdBMFNSTEk5eExOaEpjTGdfZVo3SmVlMGZNVDltX0ktOXdLMXhRVzNoLU8wVG1kcmdJbTFQekpQTmRFWXN3b2pBNTZwd2tVMVZMUV83VUZQZVB4OC0wRmoxNnVmLTllczdlY0N1aG5hZG1HMnBUb0FnZGlRcVh5WHFhLXp1OWVpSk1SX2U5azh2YzdHNjdEdnpxY1o3MXpuemMzWGY3ZU1vSlBKdDV1c0pSSEdDSW5QR0hLdmVpTElYUlBFaXBNa0dzSERHYU5l?oc=5",
+      "data": "2026-12-07T16:24:00Z"
+     },
+     {
+      "testata": "il manifesto",
+      "dominio": "ilmanifesto.it",
+      "titolo": "In Cisgiordania il raccolto delle olive 2026 è il più devastante",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0FmekJKcHpBQWs0dHNxSjBwSXBZZlRyZkh0Wm8xS21nZEp2SDUyVU1EbThxRUI2ZFk2Mkc1dEIxWjVNVGZZdHk3WW42VndYeGV4NkpUa2ZIMzFqVExWVmlhcG0zc1kwUExtbW1DTmtLWm5oQWpMdm9XMnotSFZ0SFFjbDBFRmE3enVvUVNnMlc?oc=5",
+      "data": "2026-12-09T23:12:57Z"
+     }
+    ],
+    "controllato": "2026-12-11T05:56:52Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "HuffPost Italia",
+     "titolo": "La guerra delle olive: la violenza dei coloni israeliani dilaga in Cisgiordania e spacca lo Shin Bet",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUXVfcVBJbkh0VDd2eHFGWjVIUkRHWlQ3dmEwUDgtSThuMWRnZmdBMFNSTEk5eExOaEpjTGdfZVo3SmVlMGZNVDltX0ktOXdLMXhRVzNoLU8wVG1kcmdJbTFQekpQTmRFWXN3b2pBNTZwd2tVMVZMUV83VUZQZVB4OC0wRmoxNnVmLTllczdlY0N1aG5hZG1HMnBUb0FnZGlRcVh5WHFhLXp1OWVpSk1SX2U5azh2YzdHNjdEdnpxY1o3MXpuemMzWGY3ZU1vSlBKdDV1c0pSSEdDSW5QR0hLdmVpTElYUlBFaXBNa0dzSERHYU5l?oc=5",
+     "data": "2026-12-07T16:24:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "In Cisgiordania il raccolto delle olive 2026 è il più devastante",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0FmekJKcHpBQWs0dHNxSjBwSXBZZlRyZkh0Wm8xS21nZEp2SDUyVU1EbThxRUI2ZFk2Mkc1dEIxWjVNVGZZdHk3WW42VndYeGV4NkpUa2ZIMzFqVExWVmlhcG0zc1kwUExtbW1DTmtLWm5oQWpMdm9XMnotSFZ0SFFjbDBFRmE3enVvUVNnMlc?oc=5",
+     "data": "2026-12-09T23:12:57Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "d8b119e5282e41cc": {
+   "id": "d8b119e5282e41cc",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "d8b119e5282e41cc",
+    "fonte": "facta",
+    "titolo": "Non è vero che AVS ha candidato Youssef Siher alle prossime elezioni politiche",
+    "estratto": "È una notizia priva di qualsiasi riscontro, smentita dagli stessi partiti che formano l’alleanza progressista",
+    "link": "https://www.facta.news/antibufale/youssef-siher-candidato-alle-elezioni-politiche-con-avs",
+    "pubblicato": "2026-12-09T14:19:49Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d8b119e5282e41cc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "AVS Youssef Siher candidato politiche | AVS Youssef Siher candidato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-11T05:57:00Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "3d8d87ebc29505ce": {
+   "id": "3d8d87ebc29505ce",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "3d8d87ebc29505ce",
+    "fonte": "facta",
+    "titolo": "La slopaganda sta spostando i confini del pensabile",
+    "estratto": "Sempre di più con l’intelligenza artificiale si punta a manipolare l’opinione pubblica a fini politici e a normalizzare agende autoritarie",
+    "link": "https://www.facta.news/articoli/slopaganda-manipolazione-opinione-pubblica",
+    "pubblicato": "2026-12-10T12:24:50Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "3d8d87ebc29505ce"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "slopaganda spostando pensabile confini sta | slopaganda spostando pensabile confini",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-11T05:57:08Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "b04333f9d7e76d76": {
+   "id": "b04333f9d7e76d76",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "b04333f9d7e76d76",
+    "fonte": "facta",
+    "titolo": "Questa foto di soldati russi con prigionieri ucraini tatuati con simboli nazisti è falsa",
+    "estratto": "È un’immagine generata con l’intelligenza artificiale",
+    "link": "https://www.facta.news/antibufale/foto-prigionieri-ucraini-tautati-con-simboli-nazisti",
+    "pubblicato": "2026-12-10T12:55:16Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "b04333f9d7e76d76"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "prigionieri soldati ucraini tatuati simboli | prigionieri soldati ucraini tatuati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-11T05:57:16Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "612bfce2469d82eb": {
+   "id": "612bfce2469d82eb",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "612bfce2469d82eb",
+    "fonte": "irpimedia",
+    "titolo": "L’origine dei profumi: sfruttamento del lavoro nei campi di gelsomini in Egitto",
+    "estratto": "Profumi da centinaia di euro derivano dallo sfruttamento nei campi di Shubra Beloula, delta del Nilo, dove le lavoratrici raccolgono i fiori utilizzati per gli oli essenziali, il tutto per poco più…",
+    "link": "https://www.irpimedia.eu/origine-profumi-sfruttamento-lavoro-campi-di-gelsomini-egitto/",
+    "pubblicato": "2026-12-10T13:10:12Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "612bfce2469d82eb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Egitto sfruttamento gelsomini origine profumi | Egitto sfruttamento gelsomini origine",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-11T05:57:24Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "97c3e8e447b75266": {
+   "id": "97c3e8e447b75266",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "97c3e8e447b75266",
+    "fonte": "facta",
+    "titolo": "Non è vero che questa chiesa ad Amsterdam è stata incendiata da immigrati musulmani",
+    "estratto": "La stessa polizia olandese ha definito questa affermazione un classico esempio di disinformazione",
+    "link": "https://www.facta.news/antibufale/chiesa-amsterdam-incendiata-da-immigrati-musulmani",
+    "pubblicato": "2026-12-10T15:25:40Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "97c3e8e447b75266"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-11T05:55:05Z",
+   "in_pagina_dal": "2026-12-11T05:55:05Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Amsterdam incendiata immigrati musulmani chiesa | Amsterdam incendiata immigrati musulmani",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-11T05:57:32Z"
+   },
+   "ultimo_controllo": "2026-12-11T05:55:05Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
