@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-12T14:51:46Z",
+ "aggiornato": "2026-12-13T05:58:43Z",
  "termometro": {
-  "ultimo_successo": "2026-12-12T14:51:46Z",
+  "ultimo_successo": "2026-12-13T05:58:43Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-11T23:38:04Z",
@@ -1704,12 +1704,22 @@
      "link": "https://www.lacnews24.it/politica/bevacqua-porta-il-suo-libro-alla-camera-sabato-saro-in-piazza-con-la-cgil-a-cosenza-lk7wslkx",
      "pubblicato": "2026-12-10T10:34:38Z",
      "canale": "rss"
+    },
+    {
+     "id": "11a1cd8445fda5dd",
+     "fonte": "quotidianodelsud",
+     "titolo": "Cgil, Landini a Cosenza: «L’autonomia differenziata è una pura follia»",
+     "estratto": "Il Quotidiano del Sud Cgil, Landini a Cosenza: «L’autonomia differenziata è una pura follia» Il segretario confederale della Cgil, Maurizio Landini, da Cosenza rilancia la contrarietà della Cgil…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/sindacati/2026/12/12/cgil-landini-a-cosenza-lautonomia-differenziata-e-una-pura-follia",
+     "pubblicato": "2026-12-12T18:05:38Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "d207f711dd78da32",
     "36dda792ea9e2d65",
-    "7d58f63375a391c6"
+    "7d58f63375a391c6",
+    "11a1cd8445fda5dd"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-08T10:39:23Z",
@@ -1757,7 +1767,22 @@
      "da": "termometro"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "il manifesto",
+     "titolo": "Cosenza, Cgil in piazza: «Il governo ignora il Sud»",
+     "link": "https://ilmanifesto.it/cosenza-cgil-in-piazza-il-governo-ignora-il-sud",
+     "data": "2026-12-12T23:02:11Z",
+     "da": "feed"
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "«Una e indivisibile»: la Cgil a Cosenza per il Mezzogiorno",
+     "link": "https://ilmanifesto.it/una-e-indivisibile-la-cgil-a-cosenza-per-il-mezzogiorno",
+     "data": "2026-12-11T23:01:30Z",
+     "da": "feed"
+    }
+   ]
   },
   "8ada2ec3557f9902": {
    "id": "8ada2ec3557f9902",
@@ -2156,9 +2181,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:10Z"
+    "controllato": "2026-12-13T06:01:53Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2305,9 +2330,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:34Z"
+    "controllato": "2026-12-13T06:02:09Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2830,9 +2855,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:42Z"
+    "controllato": "2026-12-13T06:02:17Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2863,9 +2888,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:18Z"
+    "controllato": "2026-12-13T06:02:25Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2896,9 +2921,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:26Z"
+    "controllato": "2026-12-13T06:02:42Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2929,9 +2954,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:34Z"
+    "controllato": "2026-12-13T06:02:50Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2962,9 +2987,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:42Z"
+    "controllato": "2026-12-13T06:02:58Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2995,9 +3020,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:40:50Z"
+    "controllato": "2026-12-13T06:03:06Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3061,9 +3086,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:41:14Z"
+    "controllato": "2026-12-13T06:03:14Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3092,7 +3117,7 @@
     "domanda": "ChatGPT Dietro raffreddarsi elettricità consumano | ChatGPT Dietro raffreddarsi elettricità",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3102,9 +3127,9 @@
       "data": "2026-12-10T11:23:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:41:22Z"
+    "controllato": "2026-12-13T06:03:22Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3143,9 +3168,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:41:30Z"
+    "controllato": "2026-12-13T06:03:30Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3177,9 +3202,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:41:38Z"
+    "controllato": "2026-12-13T06:03:38Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3289,9 +3314,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:41:46Z"
+    "controllato": "2026-12-13T06:03:46Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3417,9 +3442,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:41:54Z"
+    "controllato": "2026-12-13T06:03:54Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3458,9 +3483,9 @@
       "data": "2026-12-10T20:50:31Z"
      }
     ],
-    "controllato": "2026-12-11T23:42:02Z"
+    "controllato": "2026-12-13T06:04:02Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3499,9 +3524,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:50Z"
+    "controllato": "2026-12-13T06:04:10Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3540,9 +3565,9 @@
       "data": "2026-12-09T09:04:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:42:58Z"
+    "controllato": "2026-12-13T06:04:18Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3610,9 +3635,9 @@
       "data": "2026-12-06T09:50:41Z"
      }
     ],
-    "controllato": "2026-12-11T23:43:02Z"
+    "controllato": "2026-12-13T06:04:22Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3699,7 +3724,7 @@
     "domanda": "Foggia inseguimento distributore polizia fermata | Foggia inseguimento distributore polizia",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3709,9 +3734,9 @@
       "data": "2026-12-08T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:43:12Z"
+    "controllato": "2026-12-13T06:04:30Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3761,9 +3786,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:18Z"
+    "controllato": "2026-12-13T06:04:38Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3803,11 +3828,11 @@
     "domanda": "Verifiche riesumata impiccato giardino trovato | Verifiche riesumata impiccato giardino",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:26Z"
+    "controllato": "2026-12-13T06:04:46Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3849,9 +3874,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:34Z"
+    "controllato": "2026-12-13T06:04:54Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3906,9 +3931,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:42Z"
+    "controllato": "2026-12-13T06:05:02Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3940,9 +3965,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:50Z"
+    "controllato": "2026-12-13T06:05:10Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3992,11 +4017,11 @@
     "domanda": "Taranto centesimi ospedale bambino salvato | Taranto centesimi ospedale bambino",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-11T23:43:58Z"
+    "controllato": "2026-12-13T06:05:18Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4132,13 +4157,29 @@
     "domanda": "Campania 112 emergenza mercoledì Numero | Campania 112 emergenza mercoledì",
     "riuscito": true,
     "errore": "",
-    "risultati": 80,
-    "grandi": [],
-    "controllato": "2026-12-11T23:45:18Z"
+    "risultati": 95,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Allerta meteo gialla in Campania, temporali con fulmini e pioggia tra Napoli e Salerno domani 11 dicembre",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNkZMZHlnV0JNUnJ3SGh3OGRSTVNhRV9xX2lOcnBRdGMyLU0xUENNa0IyelEzbGJwc2NkUmxJTDgzeU5qb18tblliZi11OTJVVGRUSjJzQW1iNlJTNnZRQVBmRFZvWlVOTS1xUU9KSzhtaVI1Z1NMZFZGNlBKaWlzcllwT2gtV2xJZVQzeTVvejFSUWRORlAwSlA5V0NIOGZhYVl4ZE5SdmkyVUU0SllwTlQyRi1odVo5bUo4eTVNVHhEeEdXZnJPTy1feWtWaXZX?oc=5",
+      "data": "2026-12-10T12:12:04Z"
+     }
+    ],
+    "controllato": "2026-12-13T06:05:26Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Allerta meteo gialla in Campania, temporali con fulmini e pioggia tra Napoli e Salerno domani 11 dicembre",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNkZMZHlnV0JNUnJ3SGh3OGRSTVNhRV9xX2lOcnBRdGMyLU0xUENNa0IyelEzbGJwc2NkUmxJTDgzeU5qb18tblliZi11OTJVVGRUSjJzQW1iNlJTNnZRQVBmRFZvWlVOTS1xUU9KSzhtaVI1Z1NMZFZGNlBKaWlzcllwT2gtV2xJZVQzeTVvejFSUWRORlAwSlA5V0NIOGZhYVl4ZE5SdmkyVUU0SllwTlQyRi1odVo5bUo4eTVNVHhEeEdXZnJPTy1feWtWaXZX?oc=5",
+     "data": "2026-12-10T12:12:04Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "27645067d081735a": {
@@ -4165,14 +4206,14 @@
     "domanda": "Putin Trump Europa segreta guerra",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 17,
     "grandi": [
      {
-      "testata": "Domani",
-      "dominio": "editorialedomani.it",
-      "titolo": "Abbordaggi e sequestri: la battaglia europea contro la flotta ombra russa. L’Italia tentenna",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZk9xNy05a1VhSWZHNERHZVpsTFhuN0Q4azh0anJ3UXgtcEUtY2RvNFJ6ZW9rT2xXeFBRZEtCdTZvZ2wzdmpjNjZpZ3ZTb2FnaWt3ZXFVNUJTelFpakcwVlJXRUk2QTJwMlRrOHNfVzN1NTAxZm5ZbGlQVUNySWVSUm5VQ3dUNkZJeWxwSVZOSzJ5dFI5RjlBUURMV3UxR05OV2ZsNWliZ1JUU1BRTU02cjNpUVl4LVVnMnhzcDVITndLUUpueXVpcnVGc0pvc1NrNDJ0bm1TQlJGX1dkYWJpZF90R00yOVI1ZDhwRGQybnY4NnVBMjRj?oc=5",
-      "data": "2026-12-04T18:52:00Z"
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Ucraina, una fake news accende le tensioni tra Mosca e l'Europa. Cosa sappiamo",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLTBtNS1rdEhudng4cUhxUDQyLWhCNzZTR1BNWWo4cUxsdVVwSjJfazd1RzBFNVJDMXFKN0xiTFF2bTB3cC1XclkyeXI1Y3N0UTg2TFJHRHVBQ2tRdUJFbmF5QW91OWF5bmR0NTdjSjV5R3hDTkgyUElaalR1elkydTBtSWQtd0s2VUhSSDFMa1ZYbVk?oc=5",
+      "data": "2026-12-05T09:03:52Z"
      },
      {
       "testata": "Il Messaggero",
@@ -4182,16 +4223,16 @@
       "data": "2026-12-07T03:25:02Z"
      },
      {
-      "testata": "Il Giornale",
-      "dominio": "ilgiornale.it",
-      "titolo": "Ucraina, Zelensky contro Trump: “Non vuole la nostra vittoria”. Massicci attacchi incrociati tra Mosca e Kiev",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMkg1Y0JGWGoyNjJIV0k2elhINTMzbURXeWFNenNxZTBtaTdtMGxwMTgzT3dURk5qTElZdmN4QmJ5NXFCbFU1bXJNTnJ2ZHY1NG9zREF0ck9LTUtWUmZ4UXk1cElVZEh4ZDhIVmlRUlQyMTl6QVBiVHl3YjlWVHhGUjRJcnpjM2FtaWF4T2NGaUtRc09xTy1tM2o3ZUtKZmZLUmZ2cjRzN2MzNDU1SFBUb1BSV3lhYlVaMHJEMktLcDJKNkhzSHg1QUR2Zk9BeVQ4ODUtanhFM0hpOEZZR3NLRERDLV83bnF4ZWc?oc=5",
-      "data": "2026-12-09T20:02:29Z"
+      "testata": "Domani",
+      "dominio": "editorialedomani.it",
+      "titolo": "Zelensky agli alleati: «Non ci sono più linee rosse nella guerra in Ucraina»",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDYxTDVXMmlNMjlIVVVrVno2eTlmckkxOHVMbk5pQW1Kc1g2dml4MWxFRl9PN2NlZVBudnF6aDBMY2xaa3RjeFRhTXVxdzU5M3VNVDZ6OElhOUY2UnBKWWVEdF9uQ3haUEV4cGtRZ0lJZWZHcXJ5UlV2SkJXd2IxelBLSjVyOURyUEJfZWgzdnFUa0xzRmdQb3J6Z0U3MjFWZ3BucndVdDJndXBJQTY3VkhyOUdsaHVnZVFxMHUwU09MeDFiLXJaQ2pmNlZSRndQQnlHVUNB?oc=5",
+      "data": "2026-12-08T09:43:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:45:26Z"
+    "controllato": "2026-12-13T06:05:34Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4215,6 +4256,14 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzFGbUh5VXpjWFFKcE9tbG1VUUg4WDhaZzF3SzN0WFdKdERUbTNLMjBGMUxFcFI0cS1jcFVJUkpPVHVoYk5vX0tBLVkxczJ3eUUtNnp6d213ODRtNlotRVNrZktqOUhxTlozZTFQaXo2a0p2QjVXOUpUTnY0Uktwak1LMElwVVhDRjU1dktOZWNHb1lNUDZZYUtBUWJnOFVEYW1pZldNT0draWw1NFlwSjd3c9IBuAFBVV95cUxPelRnSC1RVnk5X0FTbWp1alpHYTB5M0xpZ3VtcGpyVTNQRG5ucWx4Nzdxa2pRNTdQeU5XQk15M0hiZDFxSDluZ3RvaE9oMmdZRTMwZ0otOHRyTkhhb3NVUXJrd2NPWklsVkRfbUVEaWktcDJMWng3eFY2ZG5zUGd4ZjliTm1zOUdRTFhjQ0hfeGFuZlROLVh3Ykc4ZU5EczVtTGcxcUtudUdYM3NxN3hVTUdWU0pET01P?oc=5",
      "data": "2026-12-07T03:25:02Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Ucraina, una fake news accende le tensioni tra Mosca e l'Europa. Cosa sappiamo",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLTBtNS1rdEhudng4cUhxUDQyLWhCNzZTR1BNWWo4cUxsdVVwSjJfazd1RzBFNVJDMXFKN0xiTFF2bTB3cC1XclkyeXI1Y3N0UTg2TFJHRHVBQ2tRdUJFbmF5QW91OWF5bmR0NTdjSjV5R3hDTkgyUElaalR1elkydTBtSWQtd0s2VUhSSDFMa1ZYbVk?oc=5",
+     "data": "2026-12-05T09:03:52Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []
@@ -4274,11 +4323,11 @@
     "domanda": "Trani nascosti hashish bambini arresti | Trani nascosti hashish bambini",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:10Z"
+    "controllato": "2026-12-13T06:05:38Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4325,9 +4374,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:18Z"
+    "controllato": "2026-12-13T06:05:46Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4356,11 +4405,11 @@
     "domanda": "San Severo rispettare docente governo | San Severo rispettare docente",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-11T23:42:26Z"
+    "controllato": "2026-12-13T06:05:54Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4400,7 +4449,7 @@
     "domanda": "Regione Giunta provvedimenti bilancio welfare | Regione Giunta provvedimenti bilancio",
     "riuscito": true,
     "errore": "",
-    "risultati": 55,
+    "risultati": 52,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4410,9 +4459,9 @@
       "data": "2026-12-07T15:32:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:44:06Z"
+    "controllato": "2026-12-13T06:06:02Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4469,11 +4518,11 @@
     "domanda": "Melissano 130 domiciliari sequestrati arrestato | Melissano 130 domiciliari sequestrati",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-11T23:44:14Z"
+    "controllato": "2026-12-13T06:06:10Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4529,11 +4578,11 @@
     "domanda": "Monastero Seminara Offesa comunità portati | Monastero Seminara Offesa comunità",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:44:22Z"
+    "controllato": "2026-12-13T06:06:18Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4573,11 +4622,11 @@
     "domanda": "Sicilia Germanà Lega Cga decisione | Sicilia Germanà Lega Cga",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-11T23:44:30Z"
+    "controllato": "2026-12-13T06:06:26Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4616,9 +4665,9 @@
       "data": "2026-12-09T10:09:40Z"
      }
     ],
-    "controllato": "2026-12-11T23:44:38Z"
+    "controllato": "2026-12-13T06:06:34Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4677,9 +4726,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:44:46Z"
+    "controllato": "2026-12-13T06:06:42Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4719,11 +4768,11 @@
     "domanda": "Vladimir Luxuria Salmo Foggia capodanno | Vladimir Luxuria Salmo Foggia",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-11T23:44:54Z"
+    "controllato": "2026-12-13T06:06:50Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4765,9 +4814,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-11T23:45:03Z"
+    "controllato": "2026-12-13T06:06:58Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4807,7 +4856,7 @@
     "domanda": "Occhiuto Governo Meloni 106 miliardi | Occhiuto Governo Meloni 106",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4817,9 +4866,9 @@
       "data": "2026-12-09T20:08:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:45:10Z"
+    "controllato": "2026-12-13T06:07:06Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4867,7 +4916,7 @@
     "domanda": "Brindisi Cala Materdomini cadavere spiaggia | Brindisi Cala Materdomini cadavere",
     "riuscito": true,
     "errore": "",
-    "risultati": 58,
+    "risultati": 26,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4877,9 +4926,9 @@
       "data": "2026-12-07T09:56:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:45:31Z"
+    "controllato": "2026-12-13T06:07:14Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4947,9 +4996,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-11T23:45:38Z"
+    "controllato": "2026-12-13T06:07:22Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4997,7 +5046,7 @@
     "domanda": "Don Mimmo Battaglia Napoli superiamo | Don Mimmo Battaglia Napoli",
     "riuscito": true,
     "errore": "",
-    "risultati": 30,
+    "risultati": 26,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5007,9 +5056,9 @@
       "data": "2026-12-08T11:29:00Z"
      }
     ],
-    "controllato": "2026-12-11T23:45:50Z"
+    "controllato": "2026-12-13T06:07:30Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5059,9 +5108,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T23:45:54Z"
+    "controllato": "2026-12-13T06:07:38Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5266,11 +5315,21 @@
      "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/cardiochirurgia_pediatrica_a_taormina_reparto_declassato_bambino_gesu_verso_l_addio_dopo_16_anni-425784359/",
      "pubblicato": "2026-12-10T06:30:14Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "dbe6e5b2eca1092c",
+     "fonte": "giornaledisicilia",
+     "titolo": "«Ars faccia marcia indietro sulla Cardiochirurgia pediatrica di Taormina»",
+     "estratto": "Appello della Cisl Messina al presidente della Regione e all'assemblea regionale",
+     "link": "https://gds.it/articoli/politica/2026/12/11/ars-faccia-marcia-indietro-sulla-cardiochirurgia-pediatrica-di-taormina-34fafdba-99c1-4f08-a783-0246e8eb3aa5/",
+     "pubblicato": "2026-12-11T12:24:17Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "ffe5a030d3327c0d",
-    "41339569d89c64dd"
+    "41339569d89c64dd",
+    "dbe6e5b2eca1092c"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-11T05:55:05Z",
@@ -5562,9 +5621,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-11T05:56:36Z"
+    "controllato": "2026-12-13T06:00:49Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5604,11 +5663,11 @@
     "domanda": "Tony Colombo inammissibile Riciclaggio cantante | Tony Colombo inammissibile Riciclaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-11T05:56:44Z"
+    "controllato": "2026-12-13T06:00:57Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5703,9 +5762,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T05:57:00Z"
+    "controllato": "2026-12-13T06:01:05Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5736,9 +5795,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T05:57:08Z"
+    "controllato": "2026-12-13T06:01:13Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5769,9 +5828,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T05:57:16Z"
+    "controllato": "2026-12-13T06:01:21Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5802,9 +5861,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T05:57:24Z"
+    "controllato": "2026-12-13T06:01:29Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5835,9 +5894,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-11T05:57:32Z"
+    "controllato": "2026-12-13T06:01:37Z"
    },
-   "ultimo_controllo": "2026-12-11T05:55:05Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5879,9 +5938,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-11T23:38:26Z"
+    "controllato": "2026-12-13T06:07:46Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6089,11 +6148,11 @@
     "domanda": "Napoli Port Alba smontaggio svelarsi | Napoli Port Alba smontaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-11T23:38:38Z"
+    "controllato": "2026-12-13T06:07:54Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6209,9 +6268,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-11T23:38:54Z"
+    "controllato": "2026-12-13T06:08:02Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6267,11 +6326,11 @@
     "domanda": "Bisceglie carabinieri scortano Fermano statale | Bisceglie carabinieri scortano Fermano",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-11T23:39:02Z"
+    "controllato": "2026-12-13T06:08:10Z"
    },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6627,6 +6686,13 @@
      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb2JuemRvV1JlNXAxWm03dWV1QUdodkllQWl0YWg4WVh2aUcwSld2NjdvaDlvczVjcmhnbVAxdDZzM1JtTkVjT3RPU09oZG9wamFfcXBuaFE2RVp1Uktoa1VkRXp2OURXN1VQZlg2RzNDXzVLVk9vRTJmY0doZ0wyYjlPeFZGNndiV3c2eGExUVBYd2pna1V4SFo5Q2QxOFpaOHNoaUNGUU9WbGk4VG9QWS1FcUFTY0M2VXBkbm9WdVJKMnJmaUgyZjVvcXlPNlE3SW45QWNDblRKeUhQNmcyN1pKWllpcm9xTFRWUW1jdTRMR0hITHlhaDdn0gH_AUFVX3lxTE0zNi0wRWdwYzM4V2hpbEJnV1BRd1Fud2lVUllpZWkyV1FFU1JPNEJCX0QzR3JpWnhtbmpqMW1fdFlMcnhmRFhsTnB4XzFvX0pqdWl5V3d1NHJTbEM1bXM1VWp0OFJ0RV9qUllDczlxRFVWdWFkR2RRcVlBN1VfbF9lbDBOdlFpS3UzLXNMZmdFQ3dfMV84ck82RFZxdndFc2VSc3RvT3ZCcm1ENmRvYWM3Q1NnUTJaSTAxczJSYUE1N0VORHZtYUY3THh2WlpsT292eEpSS0YzOFpra1pobWtKelZHbGtHT0dmaWxTcWhvNTZicHlrcVNROWVOVVZfaw?oc=5",
      "data": "2026-12-10T15:30:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Maxi fabbrica illegale di sigarette nel Sannio, sequestrati 4500 kg di \"bionde\"",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/maxi-fabbrica-illegale-di-sigarette-nel-sannio-sequestrati-4500-kg-di-bionde_b74a8f37-9a5a-4638-b3b6-8663b9f0e5cd.html",
+     "data": "2026-12-12T05:07:39Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -6696,6 +6762,14 @@
      "data": "2026-12-09T08:32:17Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Ci vorrà più tempo del previsto per il divieto dei social ai minori di 13 anni",
+     "link": "https://www.ilpost.it/2026/12/10/divieto-social-minorenni-minori-13-anni-entrata-in-vigore-quando/",
+     "data": "2026-12-10T15:16:55Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -6763,7 +6837,15 @@
    },
    "ultimo_controllo": "2026-12-12T14:51:46Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Auto in bilico su scarpata, Vdf salvano conducente nel Vibonese",
+     "link": "https://tg24.sky.it/cronaca/2026/12/10/nicotera-auto-bilico-foto",
+     "data": "2026-12-10T22:40:48Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -7091,6 +7173,436 @@
    "ultimo_controllo": "2026-12-12T14:51:46Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "cb57760e71278178": {
+   "id": "cb57760e71278178",
+   "sezione": "territori",
+   "notizia": {
+    "id": "cb57760e71278178",
+    "fonte": "repubblicasud",
+    "titolo": "Capurso, arrestato l’uomo che sparò al vicino di casa: la lite nata per i bisogni del cane",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/capurso_arrestato_uomo_sparo_vicino_casa_lite_nata_per_bisogni_cane-425791040/",
+    "pubblicato": "2026-12-12T18:14:01Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "63b2e10ff098ec9f",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Capurso, lite per il cane finisce a colpi di pistola: 30enne arrestato per tentato omicidio",
+     "estratto": "La lite sarebbe nata per l’area scelta per portare a spasso l’animale. Il 55enne è stato raggiunto da tre proiettili al braccio e alla coscia. L’aggressore è finito in carcere",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2247485/capurso-lite-per-il-cane-finisce-a-colpi-di-pistola-30enne-arrestato-per-tentato-omicidio.html",
+     "pubblicato": "2026-12-12T19:29:18Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "cb57760e71278178",
+    "63b2e10ff098ec9f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "2026-12-13T05:58:43Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Capurso arrestato bisogni vicino sparò | Capurso arrestato bisogni vicino",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [
+     {
+      "testata": "Today",
+      "dominio": "today.it",
+      "titolo": "Litiga per la passeggiata con il cane e spara tre colpi di pistola a un 55enne: arrestato",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSERVaXdlaVE2QzRsOW1BQVFkRkhlUWJJR2lsY09oSk11TkY2SE9mNllVMkRmVHlyazZwZlJoMFllcEcySkxxYXdVR3BvZVpzeVJ1R1pPS1lZeWF4TGlCZFdkNFNoeXlwdlE3VXBxMnB5SVYwQ2dlVmpXdUJQcWh1OHZDYzhKQXhtRmfSAYoBQVVfeXFMTmkxQ3BlTHpnS2o2SmZBb0ZrcUNUaHJlNThUZ2Z4TnVyTVdqdmZqa3pLNE1lUVhhY1dyaW1GUUJRcHNRSEdMUkV0SWZPeDZmdkpQLWlfeXVVNXdCZGtwbHFiSFVpWk5wSEd6NThMRzJFZGZfa3htNHZna2lkX1poN3dyb0xVQkhBYzRR?oc=5",
+      "data": "2026-12-12T18:50:00Z"
+     }
+    ],
+    "controllato": "2026-12-13T06:00:09Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Today",
+     "titolo": "Litiga per la passeggiata con il cane e spara tre colpi di pistola a un 55enne: arrestato",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSERVaXdlaVE2QzRsOW1BQVFkRkhlUWJJR2lsY09oSk11TkY2SE9mNllVMkRmVHlyazZwZlJoMFllcEcySkxxYXdVR3BvZVpzeVJ1R1pPS1lZeWF4TGlCZFdkNFNoeXlwdlE3VXBxMnB5SVYwQ2dlVmpXdUJQcWh1OHZDYzhKQXhtRmfSAYoBQVVfeXFMTmkxQ3BlTHpnS2o2SmZBb0ZrcUNUaHJlNThUZ2Z4TnVyTVdqdmZqa3pLNE1lUVhhY1dyaW1GUUJRcHNRSEdMUkV0SWZPeDZmdkpQLWlfeXVVNXdCZGtwbHFiSFVpWk5wSEd6NThMRzJFZGZfa3htNHZna2lkX1poN3dyb0xVQkhBYzRR?oc=5",
+     "data": "2026-12-12T18:50:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "de620c3a1cde9cd4": {
+   "id": "de620c3a1cde9cd4",
+   "sezione": "territori",
+   "notizia": {
+    "id": "de620c3a1cde9cd4",
+    "fonte": "ilmattino",
+    "titolo": "Quartieri, caccia all?assassino: «Un?intera famiglia in fuga dopo l?omicidio del 34enne»",
+    "estratto": "Per l?omicidio di Giovanni Santuzzo, avvenuto nel pomeriggio di mercoledì in via Filippo Rega alle Mortelle, è caccia all?uomo. Anzi, alla famiglia. Il killer...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/quartieri_caccia_assassino_un_intera_famiglia_fuga_dopo_omicidio_34enne-9943528.html",
+    "pubblicato": "2026-12-10T23:00:38Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f97f83a09b4bbe59",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, omicidio ai Quartieri spagnoli per una lite: fermati un giovane e il complice",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/11/news/napoli_omicidio_ai_quartieri_spagnoli_per_una_lite_fermati_un_giovane_e_il_complice-425789417/",
+     "pubblicato": "2026-12-11T20:21:25Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "5f6f0e0e355c049e",
+     "fonte": "quotidianodelsud",
+     "titolo": "Napoli, omicidio ai Quartieri Spagnoli dopo una lite tra famiglie: fermati due uomini",
+     "estratto": "Il Quotidiano del Sud Napoli, omicidio ai Quartieri Spagnoli dopo una lite tra famiglie: fermati due uomini A Napoli, gli inquirenti hanno sottoposto a fermo due uomini per l’omicidio a colpi di…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/nera/2026/12/12/napoli-omicidio-ai-quartieri-spagnoli-dopo-una-lite-tra-famiglie-fermati-due-uomini",
+     "pubblicato": "2026-12-12T14:47:53Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "de620c3a1cde9cd4",
+    "f97f83a09b4bbe59",
+    "5f6f0e0e355c049e"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Quartieri assassino famiglia omicidio caccia | Quartieri assassino famiglia omicidio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 36,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Riccardo Argint ucciso a 16 anni a coltellate in un parco a Milano, in casa hashish e contanti: caccia al killer",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ24zZkFsdTlaa3JPVFYtb0p4OUhzMWdDODRiQXZRQ0pwQ3NzMlBFNVpHa2Fvci1LLU1QU21tY3hWcHQ1c25Zc3VkaVJZLTVvcGllajhUVHhlcTVKOEJyWEV2blBKaFd0NjBBaXBmZl95YmFZdkczaF9RbHNVVUc5SHRfX0kwRTA3SnFkUVc5bzZ2Y21nVldaa3RValPSAaIBQVVfeXFMTVM4OHdXalVNMHRVT0NTWnFHQ09kR0ViVFc0N2g3LTlpT2pLRUw2V2swQ3dmdFBwQ1J6Q2J0VXg0aDQwRnF4ZF9aX2tXZUxIeW1oSDBheGNtUXJSVUZGczFGNTRNWU9jVnBjQWM1Nk1uUTJway1tcGxWUUtLV3JuRmFQM01jUUtRSzFYeU9WNkFVSV9jZWJaZ191SzhBSUdnUUZB?oc=5",
+      "data": "2026-12-09T23:19:58Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Milano, 16enne ucciso a coltellate. In casa trovati un etto di hashish e soldi",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXBOTzBhQWwtMWJwQWFQNlhod2VaYnpid01LVjJmcHZ4aktZMWtDM3RMNnBITkxTeUlUQmUwZWh6cWtkMzRuQ25qU1J4ZnlGWjU4SElvZzRheGxOSG5nX25yVW5MUUdoTVhlTWcyMy1keXZCTVkxYzdVVy11MjA3SDdKWVZPQkNqSktRcWYyeHpSSTlpUGJrV1JKWnRnUHRIU3FScHhSSUx1Tm9NTlRpdW0zcmIwQmlBUHJBQml2V05MRWF50gHKAUFVX3lxTE1JcnFEV2NNMzRrRlJqSTU5TVhZMGFlMmlEV0hudzlnRU5iNlZmYnh6bzB2Ujl5Q09DY3VGMHl4LV9aNy1fLU5PRFh5RHNpUkFRNDI2RGhNVmRock1HTDZMVjhHa2wzWDA4SVF3SzNCalVUVm40bXBCa203Q0R3VlZ4ZXVZdnA5bTJhS0pvcWlnWEo0SGJzdDNGZkpleEpxVTZrbEVTdldLUjhadHZnZGpKb01zdnRraWJ2ZjhtZkRHTkIzYXhqZXV5OUE?oc=5",
+      "data": "2026-12-10T11:35:00Z"
+     },
+     {
+      "testata": "TGCom24",
+      "dominio": "tgcom24.mediaset.it",
+      "titolo": "\"Mamma, mi hanno ucciso\", 34enne assassinato in una lite condominiale | Fermati l'omicida e il complice",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1CbjdKOWw5Wk9rSDEtNlY3eG15NGg1VzRNbWZHei00d0RqaWViUnItRGg3RHVJSmlGQXFJbW5lX1Q0X3FZbExMeURQLVJWUkRraWpYVHNycWc1TnU4TzlWSW5Va2FRdVlqR29wQUlkTmVNQkJwWG9fWFRweHpzbGk3RjRfQ1l5aHZyTFRVbnRaZDBORTc2TXAyaXNJeG14RVHSAWhBVV95cUxQdWJwOVR2VE5VZXVNdUFKc045ekFXMHhSc0F5Y0g1cmdydVgxOGQyYV90cDRfZWprbTdOd1RGc3l4MWk2Q24yMDF0T1FDZms5ZExDYVloS1VDdEFiVUtyM3c4alBDSVE3Ug?oc=5",
+      "data": "2026-12-11T00:48:48Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXE5TmVuZWpMLTBURGJDRzFaWmxFQmFac3drUXNNc3RHYnowamVXa3FITnRCSVdvMW1Wa0NnRXhHdDV3cTRUZmJoMVRtWjd4dUxNZGdZZFU2R3NlYmozaDJTQzFYQzJUd3ZhQ0V0WXZFWERhMEhtNmQ0RnBpTGxOTkVoRW93Qzh0UXI1VnlERndWVVdEYjlaMWRocXlFem9uSDdCUDV1ZHRVb0U1QVQzbEZ1RFNrVXQzZHRlNUJPYmZKTzBx?oc=5",
+      "data": "2026-12-11T06:36:00Z"
+     }
+    ],
+    "controllato": "2026-12-13T06:00:13Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Riccardo Argint ucciso a 16 anni a coltellate in un parco a Milano, in casa hashish e contanti: caccia al killer",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ24zZkFsdTlaa3JPVFYtb0p4OUhzMWdDODRiQXZRQ0pwQ3NzMlBFNVpHa2Fvci1LLU1QU21tY3hWcHQ1c25Zc3VkaVJZLTVvcGllajhUVHhlcTVKOEJyWEV2blBKaFd0NjBBaXBmZl95YmFZdkczaF9RbHNVVUc5SHRfX0kwRTA3SnFkUVc5bzZ2Y21nVldaa3RValPSAaIBQVVfeXFMTVM4OHdXalVNMHRVT0NTWnFHQ09kR0ViVFc0N2g3LTlpT2pLRUw2V2swQ3dmdFBwQ1J6Q2J0VXg0aDQwRnF4ZF9aX2tXZUxIeW1oSDBheGNtUXJSVUZGczFGNTRNWU9jVnBjQWM1Nk1uUTJway1tcGxWUUtLV3JuRmFQM01jUUtRSzFYeU9WNkFVSV9jZWJaZ191SzhBSUdnUUZB?oc=5",
+     "data": "2026-12-09T23:19:58Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Milano, 16enne ucciso a coltellate. In casa trovati un etto di hashish e soldi",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXBOTzBhQWwtMWJwQWFQNlhod2VaYnpid01LVjJmcHZ4aktZMWtDM3RMNnBITkxTeUlUQmUwZWh6cWtkMzRuQ25qU1J4ZnlGWjU4SElvZzRheGxOSG5nX25yVW5MUUdoTVhlTWcyMy1keXZCTVkxYzdVVy11MjA3SDdKWVZPQkNqSktRcWYyeHpSSTlpUGJrV1JKWnRnUHRIU3FScHhSSUx1Tm9NTlRpdW0zcmIwQmlBUHJBQml2V05MRWF50gHKAUFVX3lxTE1JcnFEV2NNMzRrRlJqSTU5TVhZMGFlMmlEV0hudzlnRU5iNlZmYnh6bzB2Ujl5Q09DY3VGMHl4LV9aNy1fLU5PRFh5RHNpUkFRNDI2RGhNVmRock1HTDZMVjhHa2wzWDA4SVF3SzNCalVUVm40bXBCa203Q0R3VlZ4ZXVZdnA5bTJhS0pvcWlnWEo0SGJzdDNGZkpleEpxVTZrbEVTdldLUjhadHZnZGpKb01zdnRraWJ2ZjhtZkRHTkIzYXhqZXV5OUE?oc=5",
+     "data": "2026-12-10T11:35:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "TGCom24",
+     "titolo": "\"Mamma, mi hanno ucciso\", 34enne assassinato in una lite condominiale | Fermati l'omicida e il complice",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1CbjdKOWw5Wk9rSDEtNlY3eG15NGg1VzRNbWZHei00d0RqaWViUnItRGg3RHVJSmlGQXFJbW5lX1Q0X3FZbExMeURQLVJWUkRraWpYVHNycWc1TnU4TzlWSW5Va2FRdVlqR29wQUlkTmVNQkJwWG9fWFRweHpzbGk3RjRfQ1l5aHZyTFRVbnRaZDBORTc2TXAyaXNJeG14RVHSAWhBVV95cUxQdWJwOVR2VE5VZXVNdUFKc045ekFXMHhSc0F5Y0g1cmdydVgxOGQyYV90cDRfZWprbTdOd1RGc3l4MWk2Q24yMDF0T1FDZms5ZExDYVloS1VDdEFiVUtyM3c4alBDSVE3Ug?oc=5",
+     "data": "2026-12-11T00:48:48Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Chi è David Gatti, il 21enne che ha ucciso Riccardo Argint: i precedenti, le minacce e il debito",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXE5TmVuZWpMLTBURGJDRzFaWmxFQmFac3drUXNNc3RHYnowamVXa3FITnRCSVdvMW1Wa0NnRXhHdDV3cTRUZmJoMVRtWjd4dUxNZGdZZFU2R3NlYmozaDJTQzFYQzJUd3ZhQ0V0WXZFWERhMEhtNmQ0RnBpTGxOTkVoRW93Qzh0UXI1VnlERndWVVdEYjlaMWRocXlFem9uSDdCUDV1ZHRVb0U1QVQzbEZ1RFNrVXQzZHRlNUJPYmZKTzBx?oc=5",
+     "data": "2026-12-11T06:36:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "44372a738315babc": {
+   "id": "44372a738315babc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "44372a738315babc",
+    "fonte": "ilmattino",
+    "titolo": "Bacoli, ok a nuovi bandi per la gestione di 9 stabilimenti balneari: a gara anche ex Nabilah ed ex lido Turistico.",
+    "estratto": "«Approvati. Ci saranno i bandi pubblici in spiaggia. Ed è la prima volta nella storia di Bacoli». Annuncia così, in una nota, il sindaco di Bacoli Josi Gerardo Della...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/bacoli_ok_a_nuovi_bandi_per_la_gestione_di_9_stabilimenti_balneari-9942806.html",
+    "pubblicato": "2026-12-10T09:07:38Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c5e9a82f121f4f44",
+     "fonte": "repubblicasud",
+     "titolo": "Bacoli, bandi per 9 stabilimenti balneari: a gara anche ex Nabilah ed ex lido Turistico",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/11/news/bacoli_bandi_spiagge_nabilah_turistico-425788641/",
+     "pubblicato": "2026-12-11T15:56:07Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "44372a738315babc",
+    "c5e9a82f121f4f44"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "2026-12-13T05:58:43Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bacoli Nabilah Turistico stabilimenti gestione | Bacoli Nabilah Turistico stabilimenti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-13T06:00:21Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "504cb9ebaf5f4958": {
+   "id": "504cb9ebaf5f4958",
+   "sezione": "territori",
+   "notizia": {
+    "id": "504cb9ebaf5f4958",
+    "fonte": "repubblicasud",
+    "titolo": "Cerignola, pace fatta nel centrosinistra: sindaco ritira dimissioni. “Ora avanti con Pug e bilancio”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/cerignola_centrosinistra_sindaco_francesco_bonito_ritira_dimissioni-425791078/",
+    "pubblicato": "2026-12-12T18:28:16Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "a6f89e65ef351c5c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Cerignola, il sindaco Bonito ritira le dimissioni: ricompattata la maggioranza dopo il confronto con il Pd",
+     "estratto": "Il primo cittadino aveva presentato le dimissioni lo scorso 23 novembre. L'intesa raggiunta con le forze politiche riguarda alcuni punti strategici del programma, dal Piano urbanistico generale al…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2247480/cerignola-il-sindaco-bonito-ritira-le-dimissioni-ricompattata-la-maggioranza-dopo-il-confronto-con-il-pd.html",
+     "pubblicato": "2026-12-12T18:29:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "504cb9ebaf5f4958",
+    "a6f89e65ef351c5c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "2026-12-13T05:58:43Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cerignola Pug centrosinistra dimissioni bilancio | Cerignola Pug centrosinistra dimissioni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-13T06:00:29Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "3d6471c908924062": {
+   "id": "3d6471c908924062",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "3d6471c908924062",
+    "fonte": "facta",
+    "titolo": "Questo grafico secondo cui Zelensky ha trascorso in Ucraina solo 19 giorni da giugno 2026 è falso",
+    "estratto": "L’Economist, a cui è stato attribuito, non l’ha mai pubblicato in realtà",
+    "link": "https://www.facta.news/antibufale/zelensky-ha-trascorso-in-ucraina-solo-19-giorni",
+    "pubblicato": "2026-12-11T13:57:30Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "3d6471c908924062"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "2026-12-13T05:58:43Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Zelensky Ucraina 2026 trascorso grafico | Zelensky Ucraina 2026 trascorso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTJBcUFkbnNrSlJvMUctb3FsZ1NSSXhSckNaVFpnb1oxZXloR29fanhocVg2NVlDeXVkbHVVQlVEZTFxN0tiRkNCOXFDWkFWWlkzRHZEQTg0RlVLQ19WVzNVelRjUjc4eEhqOUx2NW1ZdW4wRDk1UU9lbjdvdkhtUEdwRGJfekxRMU9oTkEwbEJMNS1WbUE?oc=5",
+      "data": "2026-12-11T15:42:59Z"
+     }
+    ],
+    "controllato": "2026-12-13T06:00:37Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTJBcUFkbnNrSlJvMUctb3FsZ1NSSXhSckNaVFpnb1oxZXloR29fanhocVg2NVlDeXVkbHVVQlVEZTFxN0tiRkNCOXFDWkFWWlkzRHZEQTg0RlVLQ19WVzNVelRjUjc4eEhqOUx2NW1ZdW4wRDk1UU9lbjdvdkhtUEdwRGJfekxRMU9oTkEwbEJMNS1WbUE?oc=5",
+     "data": "2026-12-11T15:42:59Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "7f69575a0a2ad5b9": {
+   "id": "7f69575a0a2ad5b9",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "7f69575a0a2ad5b9",
+    "fonte": "pagellapolitica",
+    "titolo": "L’intelligenza artificiale di Fratelli d’Italia mette in discussione i risultati del governo",
+    "estratto": "Il partito di Meloni ha presentato Sirio, un assistente AI per «smontare la propaganda dell’opposizione», ma diverse risposte contraddicono gli annunci dell’esecutivo",
+    "link": "https://pagellapolitica.it/articoli/intelligenza-artificiale-fratelli-italia-sirio",
+    "pubblicato": "2026-12-11T15:20:40Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "7f69575a0a2ad5b9"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-13T05:58:43Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Fratelli Italia intelligenza artificiale discussione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 29,
+    "grandi": [
+     {
+      "testata": "Libero",
+      "dominio": "liberoquotidiano.it",
+      "titolo": "FdI presenta Sirio, l’IA smonta-balle: “Alleato durante le cene natalizie per smentire i parenti comunisti”",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEhxajBsY2ZRME9vQmxJMjB6SUc5cjNVUVE5WFI5dmZ3eHJlclF0c0hwZUFObHlOMzhaSmR0el9HZjBfOW9fTGc4NHlLZjJRajlJd2o3dk0xWmxmQkFuQ2EzcXhoeVhlSWVLckhWM1h6SzVIUUZzaDdrZHdpNVBpc0szRjRyN2VRV0RLMTJzeWVwNHh0czdYY25xbE1ZY1d0eVZ2MHZwcUdYVnZ3QUg0Q2hDY1dJR0FQSUU2azh3RFdpQVcybVJZX3NQWU9BRjZJeERwdk9sV0tkSTI1UVh2Vlc5Yw?oc=5",
+      "data": "2026-12-11T19:51:51Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Centrosinistra, Conte: \"Siamo al 95% di condivisione, restano Kiev e fisco\"",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnVGZFY0Q1pQUGV6WmFHc1Z0c08za2hzV2JpVDU1czVhU1BEYzlMcmRrYlI2R0tnU0ZUUHpTOXNmRVNFZGd4QU9DX01SejdSMDJWRlpwaGJJZ1pJX2RvR2RRREhpcEFzaTlpVVlmZEd2UTJUME55TkpNRkdCMVBfRWdIVUh6anF3WnIycTRvM1FwbW00RVpnSGxIVm9JbV9L?oc=5",
+      "data": "2026-12-12T16:26:00Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Guerra dei calendari ad Atreju: FdI sfotte il campo largo, Conte replica coi “disastri di Meloni”. Scontro con Donzelli",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUpDYndQaHprTVhkc0dMMkJlQmc4UWFkdXJkLWs2NDliQ2VCc3hWa2xlOTBpcEhVdE9wRGNqRHduQ3BaazlRZGRLTzlZQURRUkJrRWJ2a1Z3cFdzRXhwMW5sRFd4RnBGU09YS2s3NEY3UDFwQ1FVTTlpdl81cW5jM1FoTXVmZlk5dkppRkRNdXRQTTR6a3hUaFVCSVdfMFNr?oc=5",
+      "data": "2026-12-12T17:25:05Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Conte ad Atreju tra fischi, duelli e stoccate a Meloni: \"Primarie per il campo progressista\"",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWGxkYURmRWtNN3FwN1BiSTgwckllbHpmZEpVRlkyblJHOVZZSmJaRGt3Rm5FS1Z3anJSMTBlMjlQLVkwQTdhajR5ZUo0aHJHVkFVRmtxU1BNcmhKZU12cm05X2tpS0pIb25pRk5uajh0X3ltUGpCVUVDTlVNTUltaDh6ZmJVWG9jOGhCY0otRDlGdGhGcWZBc3ViSFNCMkdpMVppSEYteXRZZTJxZ211OTAyYW11eTFWMVZobFlYQlpUeFhvN1NPWlNMOXhIaGVST1hBU050OFV1UFBCeE1QTFBqVW84MWdzcldMXzBxSkdtSXJQeGRmODl4dHEtUFBoWm4tWnFZZm4yTGtQ0gGSAkFVX3lxTE1oaVExRENsVVBWeG1HMERKVkU3Rm1DWmludHAtWjRjYWZoZzB5WXpLQlhxc3YtZ0tGNThvdFo3ZElIbEcwU0dkZFhXQl9NSlBSbGxKdUo4WnBTaXk2a3FnS1N4bWFPTm1odGJDLUpYRmhmRFk0YWxBNmFkc0dQZkhvTFN1X0tPWUk1dHpQTTB1dGQ1T256dE5iZng2ZjY4cTdPeG80SnRQZVJjMU01Zmg3ZThWOUtiTHdqTXN3STMxRzl6TjBPaVJHWnhXNmlkOU11LUpqQ2tXaGdxR2hnek5tOVl1SU9WX1BFUGlZNVBLeGZlcjRsS3JFamtJVUdiNjVSdVlLSDQ0dG9MVkh0R1huWlE?oc=5",
+      "data": "2026-12-12T17:34:00Z"
+     },
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Meloni chiude Atreju: “Abbiamo fatto scuola in Europa”. Abascal: “All’Ue manca volontà e decisione”",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFdNSXR2RkxRa2dKeFRIMExiYjd5N0k2eWV1V0c0SXhaYUNnNk0xRXFXNExyZk5mOVU2cWdlS21ZcndaREEtRVRlbWdWOGIxTUEwcWFzTXpoMG1tYnJWbHBXWHJhVnNIaHRNYjE2aWdOa2FzV2VBZ2NtVzR5R2tkRjNJREN2dHBibENIaFBsanh1ODNuMXBacUZPWWhyX1pya3p2WFZBVU9HaXVObWRHMnUtTEJXTk4xdTBISnd5T3FFUURCdXc?oc=5",
+      "data": "2026-12-12T19:13:31Z"
+     },
+     {
+      "testata": "AGI",
+      "dominio": "agi.it",
+      "titolo": "Abascal con Meloni ad Atreju. Ovazione per il leader di Vox. E Vannacci attacca la premier",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnRxWTEtZFVadUFRcGt5SkVBQ29KLTdxRG5MT0EzaGVZcGc1bTE2TkhnUktJM2lfZ3p1SGJHaTlETUpSeDBOYmVwcXZSTmVJUXlERmtHWS04dk5mVnpRQ3k5S3paQTNsajdmNzJnX1V0aUVCMmNMSXVlWTlXSG9MYjJRSjJ3cFhpTWtadGlVRlIyQ3JYeUxj?oc=5",
+      "data": "2026-12-12T20:38:36Z"
+     }
+    ],
+    "controllato": "2026-12-13T06:00:45Z"
+   },
+   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Libero",
+     "titolo": "FdI presenta Sirio, l’IA smonta-balle: “Alleato durante le cene natalizie per smentire i parenti comunisti”",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSEhxajBsY2ZRME9vQmxJMjB6SUc5cjNVUVE5WFI5dmZ3eHJlclF0c0hwZUFObHlOMzhaSmR0el9HZjBfOW9fTGc4NHlLZjJRajlJd2o3dk0xWmxmQkFuQ2EzcXhoeVhlSWVLckhWM1h6SzVIUUZzaDdrZHdpNVBpc0szRjRyN2VRV0RLMTJzeWVwNHh0czdYY25xbE1ZY1d0eVZ2MHZwcUdYVnZ3QUg0Q2hDY1dJR0FQSUU2azh3RFdpQVcybVJZX3NQWU9BRjZJeERwdk9sV0tkSTI1UVh2Vlc5Yw?oc=5",
+     "data": "2026-12-11T19:51:51Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Centrosinistra, Conte: \"Siamo al 95% di condivisione, restano Kiev e fisco\"",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRnVGZFY0Q1pQUGV6WmFHc1Z0c08za2hzV2JpVDU1czVhU1BEYzlMcmRrYlI2R0tnU0ZUUHpTOXNmRVNFZGd4QU9DX01SejdSMDJWRlpwaGJJZ1pJX2RvR2RRREhpcEFzaTlpVVlmZEd2UTJUME55TkpNRkdCMVBfRWdIVUh6anF3WnIycTRvM1FwbW00RVpnSGxIVm9JbV9L?oc=5",
+     "data": "2026-12-12T16:26:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Guerra dei calendari ad Atreju: FdI sfotte il campo largo, Conte replica coi “disastri di Meloni”. Scontro con Donzelli",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbUpDYndQaHprTVhkc0dMMkJlQmc4UWFkdXJkLWs2NDliQ2VCc3hWa2xlOTBpcEhVdE9wRGNqRHduQ3BaazlRZGRLTzlZQURRUkJrRWJ2a1Z3cFdzRXhwMW5sRFd4RnBGU09YS2s3NEY3UDFwQ1FVTTlpdl81cW5jM1FoTXVmZlk5dkppRkRNdXRQTTR6a3hUaFVCSVdfMFNr?oc=5",
+     "data": "2026-12-12T17:25:05Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Conte ad Atreju tra fischi, duelli e stoccate a Meloni: \"Primarie per il campo progressista\"",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWGxkYURmRWtNN3FwN1BiSTgwckllbHpmZEpVRlkyblJHOVZZSmJaRGt3Rm5FS1Z3anJSMTBlMjlQLVkwQTdhajR5ZUo0aHJHVkFVRmtxU1BNcmhKZU12cm05X2tpS0pIb25pRk5uajh0X3ltUGpCVUVDTlVNTUltaDh6ZmJVWG9jOGhCY0otRDlGdGhGcWZBc3ViSFNCMkdpMVppSEYteXRZZTJxZ211OTAyYW11eTFWMVZobFlYQlpUeFhvN1NPWlNMOXhIaGVST1hBU050OFV1UFBCeE1QTFBqVW84MWdzcldMXzBxSkdtSXJQeGRmODl4dHEtUFBoWm4tWnFZZm4yTGtQ0gGSAkFVX3lxTE1oaVExRENsVVBWeG1HMERKVkU3Rm1DWmludHAtWjRjYWZoZzB5WXpLQlhxc3YtZ0tGNThvdFo3ZElIbEcwU0dkZFhXQl9NSlBSbGxKdUo4WnBTaXk2a3FnS1N4bWFPTm1odGJDLUpYRmhmRFk0YWxBNmFkc0dQZkhvTFN1X0tPWUk1dHpQTTB1dGQ1T256dE5iZng2ZjY4cTdPeG80SnRQZVJjMU01Zmg3ZThWOUtiTHdqTXN3STMxRzl6TjBPaVJHWnhXNmlkOU11LUpqQ2tXaGdxR2hnek5tOVl1SU9WX1BFUGlZNVBLeGZlcjRsS3JFamtJVUdiNjVSdVlLSDQ0dG9MVkh0R1huWlE?oc=5",
+     "data": "2026-12-12T17:34:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Meloni chiude Atreju: “Abbiamo fatto scuola in Europa”. Abascal: “All’Ue manca volontà e decisione”",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRFdNSXR2RkxRa2dKeFRIMExiYjd5N0k2eWV1V0c0SXhaYUNnNk0xRXFXNExyZk5mOVU2cWdlS21ZcndaREEtRVRlbWdWOGIxTUEwcWFzTXpoMG1tYnJWbHBXWHJhVnNIaHRNYjE2aWdOa2FzV2VBZ2NtVzR5R2tkRjNJREN2dHBibENIaFBsanh1ODNuMXBacUZPWWhyX1pya3p2WFZBVU9HaXVObWRHMnUtTEJXTk4xdTBISnd5T3FFUURCdXc?oc=5",
+     "data": "2026-12-12T19:13:31Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "AGI",
+     "titolo": "Abascal con Meloni ad Atreju. Ovazione per il leader di Vox. E Vannacci attacca la premier",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMnRxWTEtZFVadUFRcGt5SkVBQ29KLTdxRG5MT0EzaGVZcGc1bTE2TkhnUktJM2lfZ3p1SGJHaTlETUpSeDBOYmVwcXZSTmVJUXlERmtHWS04dk5mVnpRQ3k5S3paQTNsajdmNzJnX1V0aUVCMmNMSXVlWTlXSG9MYjJRSjJ3cFhpTWtadGlVRlIyQ3JYeUxj?oc=5",
+     "data": "2026-12-12T20:38:36Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
