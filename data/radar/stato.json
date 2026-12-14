@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-13T21:45:12Z",
+ "aggiornato": "2026-12-14T14:17:01Z",
  "termometro": {
-  "ultimo_successo": "2026-12-13T21:45:12Z",
+  "ultimo_successo": "2026-12-14T14:17:01Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-11T23:38:04Z",
@@ -2185,9 +2185,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:53Z"
+    "controllato": "2026-12-14T14:20:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2334,9 +2334,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:09Z"
+    "controllato": "2026-12-14T14:20:45Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2823,11 +2823,11 @@
     "domanda": "attribuisce soprattutto smartphone problemi schermi | attribuisce soprattutto smartphone problemi",
     "riuscito": true,
     "errore": "",
-    "risultati": 1,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-12T14:58:52Z"
+    "controllato": "2026-12-14T14:18:17Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2859,9 +2859,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:17Z"
+    "controllato": "2026-12-14T14:20:53Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2892,9 +2892,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:25Z"
+    "controllato": "2026-12-14T14:21:01Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2925,9 +2925,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:42Z"
+    "controllato": "2026-12-14T14:21:09Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2958,9 +2958,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:50Z"
+    "controllato": "2026-12-14T14:21:17Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2991,9 +2991,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:02:58Z"
+    "controllato": "2026-12-14T14:21:25Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3024,9 +3024,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:06Z"
+    "controllato": "2026-12-14T14:21:33Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3055,13 +3055,29 @@
     "domanda": "Enrico Berlinguer 1984 elezioni europee | Enrico Berlinguer 1984 elezioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
-    "grandi": [],
-    "controllato": "2026-12-12T14:53:23Z"
+    "risultati": 2,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Selezione avversa",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcFBHSWdiR0REQXRrdllucG52SklMbEQxTENXUnJsQ3Q1YmVTWUZNdnVxb3FubVZQd2gtcnVuZEN5NDQxUVZFZ3JnaG5WcHhBNmVuUWp3QldqTnRET01QN2c0cndIOVRNcnc?oc=5",
+      "data": "2026-12-13T06:41:28Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:18:25Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 1,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Selezione avversa",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBtcFBHSWdiR0REQXRrdllucG52SklMbEQxTENXUnJsQ3Q1YmVTWUZNdnVxb3FubVZQd2gtcnVuZEN5NDQxUVZFZ3JnaG5WcHhBNmVuUWp3QldqTnRET01QN2c0cndIOVRNcnc?oc=5",
+     "data": "2026-12-13T06:41:28Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "b8aa38da5c907a0a": {
@@ -3090,9 +3106,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:14Z"
+    "controllato": "2026-12-14T14:21:50Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3121,7 +3137,7 @@
     "domanda": "ChatGPT Dietro raffreddarsi elettricità consumano | ChatGPT Dietro raffreddarsi elettricità",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3131,9 +3147,9 @@
       "data": "2026-12-10T11:23:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:03:22Z"
+    "controllato": "2026-12-14T14:21:58Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3172,9 +3188,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:30Z"
+    "controllato": "2026-12-14T14:22:06Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3206,9 +3222,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:38Z"
+    "controllato": "2026-12-14T14:22:14Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3316,11 +3332,11 @@
     "domanda": "Italia 2025 organizzazioni cresciuti economia | Italia 2025 organizzazioni cresciuti",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:46Z"
+    "controllato": "2026-12-14T14:22:30Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3446,9 +3462,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:03:54Z"
+    "controllato": "2026-12-14T14:22:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3477,7 +3493,7 @@
     "domanda": "Roma funzionano trasporto pubblico raccolta | Roma funzionano trasporto pubblico",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -3487,9 +3503,9 @@
       "data": "2026-12-10T20:50:31Z"
      }
     ],
-    "controllato": "2026-12-13T06:04:02Z"
+    "controllato": "2026-12-14T14:22:46Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3526,11 +3542,11 @@
     "domanda": "Europa rispondere contare cominci Guerra | Europa rispondere contare cominci",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:04:10Z"
+    "controllato": "2026-12-14T14:22:54Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3559,19 +3575,19 @@
     "domanda": "Europa festività nazionali uguali",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
-      "titolo": "E' di 990 euro la spesa media delle famiglie sarde per festività natalizie",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTzRtOTEwNFZkNW5vSV96VDF5Q2ktNnF1LVBERm1CNWlkMk50aGJ4QXRzWlZUcXZ3aDFBQ2tCQnM4d1N3dmJINFd0YUxWWkZFYldTMmlQNlpkQ2Y5WDE0NFlQTUM4U2ZMWTdhYkJBQnlnRmxHNzNpYV9vQlpqLUNobkFSSXRJRFJQa1UwMnZFNHU5SV85SjhZTUhKT0NmN2o0Rlp3VGlNSHZDSFBLNWo4YlltQS1FdUF2UkZsSUlTa0VZV1RwSGVTdHRUTGc3Vl9hSnVYS1VwWlZENkZ5aVJkSkJwYWhoTkd0RWpiMDZyd3N1QU93RWfSAfsBQVVfeXFMT2pOTDdyLS1NTUpFdnQtS3djUGdyTTUyVDlTbU1HNF8yM3hJS0JkQ1J2SzZsclFqRF9rZTNIU1RQQ1hvcjkwUm1SNXZsdVM1UXQtWlkyRzNpUVlXdFpyR09HeTNKZTdlZDR5a09QMjV2QjAxbHpDdlA1WHAtTHVMN0poM3FtRnN0SFdyVzVoZk1XeEdGckZIemNxbVB3U1V2cmJWcVF6NV9qRGFjUVZiWkRjTzJUQm1xTGszQVdtZURSVnRhdFRLZHU5UElLNnlYYnFkTzlOd25NZDMxbWZpcGp3VlRYdHZULVIwY052bVFnRVo4cUY0b1JoUEk?oc=5",
-      "data": "2026-12-09T09:04:00Z"
+      "titolo": "Media, 'Zelensky favorevole a un cessate il fuoco durante le festività'",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOb2lrOFdUUkt1enVITU1GbGY4ck13dTZad0h3TkRuOXYtUjZQeV83Z0xtbk5IM3cxSU1FV3V1SFQtNXFmQXVtZ09Ga2djcURqOFNQbEg2czNUOXlveU1BTHBSclFNQ2MtTm10dW1FejJyTm5Td2FTY3hueWFLc3pNdWo5M2w0ZlVqNFpWM1VCelJlc3VPcjMyNzYxejZ2c3lmWE96UHlVQ19CM2czZXp1LUxHVU02eGQ0bExQRGtLNmVZUExIR2xnRThWRFlhc2l2SlZBZ3VyLVNXS2tmQzZucnZJV3lhSEstaXpJVjFnNUlpX1gxRVZFdEVXa9IBgAJBVV95cUxQSmJnN2h3UUU1NkQ1dXlLVVEwclFkTTE3RGZybG1CbjZIam1nejNELTdtdDJQOEhrNThHSkZpdU5pa244U2FRd0tyT0otWllNZDdvZzBpTFV0Rk5vZmlIR3ZSLWt4S21sWDduLWtFZ3BxZFh5Y3dCekQwRmt2eFc5aHV3MjZvQm1NNkRJUkFYZ3V3TEhJRkFISy1YMnBab3JsSGNPN0EtWmxXaDRSSTZ2dVhTZDhYOEZCVGZrTzhHQ1pvUURPb1R3RFNWY042clZlSzdzaEdVZ0tUcHBJaG1mRUZGSUlpWHFWR1JXTnhmZk4tYjJvY29RbVZoTDlJUVVX?oc=5",
+      "data": "2026-12-11T20:33:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:04:18Z"
+    "controllato": "2026-12-14T14:23:02Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3629,7 +3645,7 @@
     "domanda": "Crotone Cassazione Teorema discussione corruzione | Crotone Cassazione Teorema discussione",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3639,9 +3655,9 @@
       "data": "2026-12-06T09:50:41Z"
      }
     ],
-    "controllato": "2026-12-13T06:04:22Z"
+    "controllato": "2026-12-14T14:23:06Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3728,7 +3744,7 @@
     "domanda": "Foggia inseguimento distributore polizia fermata | Foggia inseguimento distributore polizia",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3738,9 +3754,9 @@
       "data": "2026-12-08T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:04:30Z"
+    "controllato": "2026-12-14T14:23:14Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3790,9 +3806,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:04:38Z"
+    "controllato": "2026-12-14T14:23:22Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3832,11 +3848,11 @@
     "domanda": "Verifiche riesumata impiccato giardino trovato | Verifiche riesumata impiccato giardino",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-13T06:04:46Z"
+    "controllato": "2026-12-14T14:23:30Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3878,9 +3894,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-13T06:04:54Z"
+    "controllato": "2026-12-14T14:23:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3935,9 +3951,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:05:02Z"
+    "controllato": "2026-12-14T14:23:46Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3969,9 +3985,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:05:10Z"
+    "controllato": "2026-12-14T14:23:54Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4021,11 +4037,11 @@
     "domanda": "Taranto centesimi ospedale bambino salvato | Taranto centesimi ospedale bambino",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-13T06:05:18Z"
+    "controllato": "2026-12-14T14:24:02Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4161,7 +4177,7 @@
     "domanda": "Campania 112 emergenza mercoledì Numero | Campania 112 emergenza mercoledì",
     "riuscito": true,
     "errore": "",
-    "risultati": 95,
+    "risultati": 83,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -4171,9 +4187,9 @@
       "data": "2026-12-10T12:12:04Z"
      }
     ],
-    "controllato": "2026-12-13T06:05:26Z"
+    "controllato": "2026-12-14T14:24:10Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4210,14 +4226,14 @@
     "domanda": "Putin Trump Europa segreta guerra",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "Sky TG24",
       "dominio": "tg24.sky.it",
       "titolo": "Ucraina, una fake news accende le tensioni tra Mosca e l'Europa. Cosa sappiamo",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLTBtNS1rdEhudng4cUhxUDQyLWhCNzZTR1BNWWo4cUxsdVVwSjJfazd1RzBFNVJDMXFKN0xiTFF2bTB3cC1XclkyeXI1Y3N0UTg2TFJHRHVBQ2tRdUJFbmF5QW91OWF5bmR0NTdjSjV5R3hDTkgyUElaalR1elkydTBtSWQtd0s2VUhSSDFMa1ZYbVk?oc=5",
-      "data": "2026-12-05T09:03:52Z"
+      "data": "2026-12-05T08:00:00Z"
      },
      {
       "testata": "Il Messaggero",
@@ -4227,16 +4243,30 @@
       "data": "2026-12-07T03:25:02Z"
      },
      {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0p4N0JaX056dzZzdUZJc3lvMWRQWUk5d2Z0Yjh4YTd6dlk1SVgtVXJSRXE5cTdOQUpFeW1TM3RXai1jVDd5RElQcHc0R1NfTXM1MmZfaGZteWU1MEhYeHB4enZseUNrY1dTVzZIMzBBRzJNZk5PaGN5U3BMcHhpQ1l0RGtlendIaGpMbzNKWEZMYlZXRUs4cVNnRksyZkt1?oc=5",
+      "data": "2026-12-07T19:26:24Z"
+     },
+     {
       "testata": "Domani",
       "dominio": "editorialedomani.it",
       "titolo": "Zelensky agli alleati: «Non ci sono più linee rosse nella guerra in Ucraina»",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTDYxTDVXMmlNMjlIVVVrVno2eTlmckkxOHVMbk5pQW1Kc1g2dml4MWxFRl9PN2NlZVBudnF6aDBMY2xaa3RjeFRhTXVxdzU5M3VNVDZ6OElhOUY2UnBKWWVEdF9uQ3haUEV4cGtRZ0lJZWZHcXJ5UlV2SkJXd2IxelBLSjVyOURyUEJfZWgzdnFUa0xzRmdQb3J6Z0U3MjFWZ3BucndVdDJndXBJQTY3VkhyOUdsaHVnZVFxMHUwU09MeDFiLXJaQ2pmNlZSRndQQnlHVUNB?oc=5",
       "data": "2026-12-08T09:43:00Z"
+     },
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Ucraina, Putin: “Pronti a respingere eventuale attacco dell’Europa”. Zelensky: “Leader del G20 non dimentichino che la Russia è il vero aggressore”",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQY3NxNElLbUlKS1M3ekptMWNROUc1OGl5d1N1VVZNZDRpaVNuNXpwREh1VEZFWmFWYlRWd0VCblBRbkdGRmwySlZiYWh0ZVE5UXU4M2NwazlNcFUzd2ZUamt5Ujloa2dVRHpIcnRNS2VqRGpnLU5GYnA4VE53aDBmOFZxQmcwLVVwa2o5YjRsTW9oblZMVndjcFQ0V1FZZTdHei0yS0NmMG9TLVZPaDItNFA5R0JISWZuMndfLVA0WWUxSnlDOTdXZ1J2NW1xWExaMnd6Z01FeWFEXzlTMWFhZFc3N09VTlF0UjdKTkZfU21DQzYxMlBjOUw5dw?oc=5",
+      "data": "2026-12-13T18:54:14Z"
      }
     ],
-    "controllato": "2026-12-13T06:05:34Z"
+    "controllato": "2026-12-14T14:24:18Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4268,6 +4298,13 @@
      "data": "2026-12-05T09:03:52Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "La minaccia di Trump: “Ritiro le truppe dall’Europa e le armi all'Ucraina se ci sarà shutdown”. Ma non può farlo",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0p4N0JaX056dzZzdUZJc3lvMWRQWUk5d2Z0Yjh4YTd6dlk1SVgtVXJSRXE5cTdOQUpFeW1TM3RXai1jVDd5RElQcHc0R1NfTXM1MmZfaGZteWU1MEhYeHB4enZseUNrY1dTVzZIMzBBRzJNZk5PaGN5U3BMcHhpQ1l0RGtlendIaGpMbzNKWEZMYlZXRUs4cVNnRksyZkt1?oc=5",
+     "data": "2026-12-07T19:26:24Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": []
@@ -4327,11 +4364,11 @@
     "domanda": "Trani nascosti hashish bambini arresti | Trani nascosti hashish bambini",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-13T06:05:38Z"
+    "controllato": "2026-12-14T14:24:22Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4378,9 +4415,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:05:46Z"
+    "controllato": "2026-12-14T14:24:30Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4409,13 +4446,29 @@
     "domanda": "San Severo rispettare docente governo | San Severo rispettare docente",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-13T06:05:54Z"
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Faro del ministero sulla prof anti governo",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWRHNWt4UEQ4RmFUYjRIaElVNmNKUjJOOUQtRnBlem9rb0tsRWZkNzZEaVdPSzF5WWJhUzlSRDd1bmFXSFp6UndmTWRIS1hRY1dCZEVrY09Uc1N3X2F6eTlUUFJqQXlXS19iZk5vVWVzSHdnRU9rbFU0aDlqSHVXZ3BScGRHalhIdFE?oc=5",
+      "data": "2026-12-14T11:10:00Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:24:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Faro del ministero sulla prof anti governo",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWRHNWt4UEQ4RmFUYjRIaElVNmNKUjJOOUQtRnBlem9rb0tsRWZkNzZEaVdPSzF5WWJhUzlSRDd1bmFXSFp6UndmTWRIS1hRY1dCZEVrY09Uc1N3X2F6eTlUUFJqQXlXS19iZk5vVWVzSHdnRU9rbFU0aDlqSHVXZ3BScGRHalhIdFE?oc=5",
+     "data": "2026-12-14T11:10:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "f131bbd95e5bd4b5": {
@@ -4453,7 +4506,7 @@
     "domanda": "Regione Giunta provvedimenti bilancio welfare | Regione Giunta provvedimenti bilancio",
     "riuscito": true,
     "errore": "",
-    "risultati": 52,
+    "risultati": 47,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4463,9 +4516,9 @@
       "data": "2026-12-07T15:32:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:06:02Z"
+    "controllato": "2026-12-14T14:24:46Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4522,11 +4575,11 @@
     "domanda": "Melissano 130 domiciliari sequestrati arrestato | Melissano 130 domiciliari sequestrati",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:10Z"
+    "controllato": "2026-12-14T14:24:54Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4582,11 +4635,11 @@
     "domanda": "Monastero Seminara Offesa comunità portati | Monastero Seminara Offesa comunità",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:18Z"
+    "controllato": "2026-12-14T14:25:02Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5255,11 +5308,11 @@
     "domanda": "Vomero Natale Festa San Martino | Vomero Natale Festa San",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:00Z"
+    "controllato": "2026-12-14T14:18:33Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5299,11 +5352,11 @@
     "domanda": "Schifani Catania giudiziaria cittadella completerà | Schifani Catania giudiziaria cittadella",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:08Z"
+    "controllato": "2026-12-14T14:18:41Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5353,11 +5406,11 @@
     "domanda": "Taormina Bambin Gesù cardiochirurgia rapporti | Taormina Bambin Gesù cardiochirurgia",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:15Z"
+    "controllato": "2026-12-14T14:18:49Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5397,11 +5450,11 @@
     "domanda": "Brindisi Asl 100 anestesista chiederemo | Brindisi Asl 100 anestesista",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:24Z"
+    "controllato": "2026-12-14T14:18:57Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5443,9 +5496,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:31Z"
+    "controllato": "2026-12-14T14:19:05Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5485,7 +5538,7 @@
     "domanda": "Floriana Calcagno Messina Denaro insegnante | Floriana Calcagno Messina Denaro",
     "riuscito": true,
     "errore": "",
-    "risultati": 42,
+    "risultati": 36,
     "grandi": [
      {
       "testata": "Il Post",
@@ -5495,9 +5548,9 @@
       "data": "2026-12-11T08:16:12Z"
      }
     ],
-    "controllato": "2026-12-12T14:59:39Z"
+    "controllato": "2026-12-14T14:19:13Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5547,9 +5600,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:48Z"
+    "controllato": "2026-12-14T14:19:22Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5591,9 +5644,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-12T14:59:55Z"
+    "controllato": "2026-12-14T14:19:29Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6689,7 +6742,7 @@
     "domanda": "Napoli Palermo denunciati sequestro Trecento | Napoli Palermo denunciati sequestro",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Rai News",
@@ -6699,9 +6752,9 @@
       "data": "2026-12-10T15:30:00Z"
      }
     ],
-    "controllato": "2026-12-12T14:52:11Z"
+    "controllato": "2026-12-14T14:19:37Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6764,7 +6817,7 @@
     "domanda": "divieto social minori punto",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 21,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -6772,11 +6825,18 @@
       "titolo": "Divieto di usare i social network fino ai 16 anni: in Gran Bretagna la stretta più dura",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObzRXeVFOQTJaZm0tZ0l0SHd0bzdkR0lCdkI3aW90WWdfaldDeWVkSnE5N01CVVhQSlloeGFtODlpRm9wTU5OV3FLM2NoOXZucTRrSngxWXIteGNhWTJRSzdSYzNzSTFidWR3ckN2SmlyZzJzMzRxRFhTWU9KRVBrMEc4ZHBnTUNXeU5KSjBtck5pTnVUd1FxWUJXYlJqY1dYa2NqQTZrdnFFSEQ2cXVhNERKMldncXIzN3V2bE90R0R1aFR1ZEpoTzhOa0drMW5qdkRBaGpPXy01ZjB5VHhLVW11eEw5bVRyT3hJeE5fRmhjcFpPZVNabkgyeHFBSG4zVG9kbV92by03dG_SAZACQVVfeXFMUERneDBxbmFYVnlxN0JQaE9MUGQ1bE9zcEFrT0VVNVJCNWRWaDVRckNhS1VOd19XMm9rSlBZWlFaYmR2MFBsdTItN3JsS3JVS0xxcGJYQlhfUG1EcW5YN0FJMm1hN25IakhRYnNiamFNeDJ0UGpRb2syamRhMlpHOFhfQzZDdW85WG1TV25oSGhZaERlNk5ZMEEyVDI3bXczTGZkMFdSeExnd0Z3RzJ6YmhHQWxrRnUtV1VVNjBwQmk5aVBwZXNVcVU4d1RkU3l6eXBWTXdxRnpOMENkR1g5ZXNlVXl1eU5TLU55M1RUWE9UQ01tMUV4ZThrRVVwM0hqSDh5c3hNODRwTzFHdXFnMUk?oc=5",
       "data": "2026-12-09T08:32:17Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Blog | Divieto social under 13: perché la legge è un'operazione di facciata",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTlMYzJlWHpKdW9iMldLYUxWTjQ0QWd6N0drYXNZbUJpWEMzUUloTlVpUFVYbnM3M3RGUW1JLUh5UnBiOGViTmt0YlVHNjF1b0NUMDItUUZsSTZaXzhwQWdmWEFueUIwUmQxVG8tSDBxYWl1Tkw3TG1jek9zb011QkFjTFc1M3Z6QUVJQnlSeDVwOFM2XzRQdFk3SDVpSThxd1JWVHpDS0VGMWZXRi0wN19pdmREX0Ex?oc=5",
+      "data": "2026-12-11T15:01:17Z"
      }
     ],
-    "controllato": "2026-12-12T14:52:24Z"
+    "controllato": "2026-12-14T14:19:46Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6794,6 +6854,13 @@
      "data": "2026-12-10T15:16:55Z",
      "da": "feed",
      "prima": true
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Blog | Divieto social under 13: perché la legge è un'operazione di facciata",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTlMYzJlWHpKdW9iMldLYUxWTjQ0QWd6N0drYXNZbUJpWEMzUUloTlVpUFVYbnM3M3RGUW1JLUh5UnBiOGViTmt0YlVHNjF1b0NUMDItUUZsSTZaXzhwQWdmWEFueUIwUmQxVG8tSDBxYWl1Tkw3TG1jek9zb011QkFjTFc1M3Z6QUVJQnlSeDVwOFM2XzRQdFk3SDVpSThxd1JWVHpDS0VGMWZXRi0wN19pdmREX0Ex?oc=5",
+     "data": "2026-12-11T15:01:17Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -6855,11 +6922,19 @@
     "domanda": "Nicotera Vigili Fuoco conducente scarpata | Nicotera Vigili Fuoco conducente",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-12T14:52:28Z"
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Auto in bilico su scarpata, Vdf salvano conducente nel Vibonese",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SlJYci1BeDRSMGhYVkp0cEdxZUZNRkJkVmhyQkR6aVVCTUlXaDhReHJMSFJuaVlqMENaWmEySVNKd1NtT3hRY0ozU0RCUWQyX3o0ZEZyZEZ3ZXFndEs3Q3NwdWNTVllxT2xPUE5KVVRuUQ?oc=5",
+      "data": "2026-12-10T21:45:22Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:19:50Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6997,11 +7072,11 @@
     "domanda": "Rosarno appartamento arrestata accusata balcone | Rosarno appartamento arrestata accusata",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-12T14:52:44Z"
+    "controllato": "2026-12-14T14:19:57Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7077,13 +7152,43 @@
     "domanda": "carabiniere domiciliari Tentata persone truffa | carabiniere domiciliari Tentata persone",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
-    "grandi": [],
-    "controllato": "2026-12-12T14:52:51Z"
+    "risultati": 30,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Viola più volte i domiciliari in Sabina, arrestato",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpaUTFsUjRycVlOeGpnMVdydlRwOVJ5ajhBYjBaYlNWOVZ5WXFnMjdPMDJXZ1hDMHRMYmtPRWZLMHYwV3B1Sk9JSldHWl9aNmc2UWlVWnQzejJSelo1U2hvY1NoWmZ2TGsyMlluclVwSm91Rk9tM3RrNjZOLVoxYVNENkRqalJCdTlYRVllREhncnlpU1p3elh0eElRQ0MyUEYxX9IBqgFBVV95cUxPYzNmS2JfbmtUWW9EYjU4a3p0S0s0QTBoT19xRUdoQk5JaWFUNzVDdmstZHpBR2lzWHh6Nzl4RFZYREdLTUUxRkFmZk1xWUpnaDJwZ3Q1TTNCalNOWmlWLWpVZ3d0ZE5NNkRNQUJ1amxiaTNDdHBlNFgzd21fLUFqNW5DdkI2WUdRQ29aMWZNazZpOFoxa0FXQ09GSXc2aVBrZzVkQUhwV2xaQQ?oc=5",
+      "data": "2026-12-13T10:56:02Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Tentato furto in un capannone a Pasian di Prato, due arresti",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFdxODctdjdRd1NfbnhNb281Ynoxd3NnUTJleG5PdGREOVlxRGhpTmxWYjJaVmhJalN6LWswVFhoQXJjd1ItYmIwZ3B1ajNicXFURVIyTWRsSWpXZ0RuOWlncXRESHc5TWxEUmxHM29YOTlQc2t4S1dCaS1RTjd6QUxnclRXRDZ5MDV6aGhEQ3czTDRLRWFmOTdIaXVfcXEtWGdPSWRYajlSZzRBeGl5UjhjU1hCTVl0akVnaVZuN2twWDdLdFZIbm0xbGlNSVNtRFFNWGdwTXRySmNNcVlGa1hOa9IB6AFBVV95cUxOcUNPUkVyc3F6UV9Mcko5dC1XOWxPY25xRWtiai1wcy1PUGpFZUVMS0U5NmFFUVQ2MS02OU9PSl82XzRDNzVheFhYT0tEVnZrSXJaWnFVX1J0cUFuRnJnbEhtNzJpMU45QzBOUWlOYm5JYmFPUG94bzdUNzRPYVAwdG9kUURILUgzYU9acUFQeEM4Q3p5TnRqNHEzQ0RnZ3VFYno4blpJTHBLNGg4dFYzbEowUHJhakV0OGUyUWI4cmtVcnlRZXl1bzNzc2diUnlJbDFUOF93andMTnIwbjRscDFobWVHQ2Nw?oc=5",
+      "data": "2026-12-14T12:03:00Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:20:05Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Viola più volte i domiciliari in Sabina, arrestato",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpaUTFsUjRycVlOeGpnMVdydlRwOVJ5ajhBYjBaYlNWOVZ5WXFnMjdPMDJXZ1hDMHRMYmtPRWZLMHYwV3B1Sk9JSldHWl9aNmc2UWlVWnQzejJSelo1U2hvY1NoWmZ2TGsyMlluclVwSm91Rk9tM3RrNjZOLVoxYVNENkRqalJCdTlYRVllREhncnlpU1p3elh0eElRQ0MyUEYxX9IBqgFBVV95cUxPYzNmS2JfbmtUWW9EYjU4a3p0S0s0QTBoT19xRUdoQk5JaWFUNzVDdmstZHpBR2lzWHh6Nzl4RFZYREdLTUUxRkFmZk1xWUpnaDJwZ3Q1TTNCalNOWmlWLWpVZ3d0ZE5NNkRNQUJ1amxiaTNDdHBlNFgzd21fLUFqNW5DdkI2WUdRQ29aMWZNazZpOFoxa0FXQ09GSXc2aVBrZzVkQUhwV2xaQQ?oc=5",
+     "data": "2026-12-13T10:56:02Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Tentato furto in un capannone a Pasian di Prato, due arresti",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFdxODctdjdRd1NfbnhNb281Ynoxd3NnUTJleG5PdGREOVlxRGhpTmxWYjJaVmhJalN6LWswVFhoQXJjd1ItYmIwZ3B1ajNicXFURVIyTWRsSWpXZ0RuOWlncXRESHc5TWxEUmxHM29YOTlQc2t4S1dCaS1RTjd6QUxnclRXRDZ5MDV6aGhEQ3czTDRLRWFmOTdIaXVfcXEtWGdPSWRYajlSZzRBeGl5UjhjU1hCTVl0akVnaVZuN2twWDdLdFZIbm0xbGlNSVNtRFFNWGdwTXRySmNNcVlGa1hOa9IB6AFBVV95cUxOcUNPUkVyc3F6UV9Mcko5dC1XOWxPY25xRWtiai1wcy1PUGpFZUVMS0U5NmFFUVQ2MS02OU9PSl82XzRDNzVheFhYT0tEVnZrSXJaWnFVX1J0cUFuRnJnbEhtNzJpMU45QzBOUWlOYm5JYmFPUG94bzdUNzRPYVAwdG9kUURILUgzYU9acUFQeEM4Q3p5TnRqNHEzQ0RnZ3VFYno4blpJTHBLNGg4dFYzbEowUHJhakV0OGUyUWI4cmtVcnlRZXl1bzNzc2diUnlJbDFUOF93andMTnIwbjRscDFobWVHQ2Nw?oc=5",
+     "data": "2026-12-14T12:03:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "f62f7ff22f3f7bc4": {
@@ -7121,7 +7226,7 @@
     "domanda": "Lecce Bari Regione aeroporto stazione | Lecce Bari Regione aeroporto",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 11,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7131,9 +7236,9 @@
       "data": "2026-12-10T11:54:00Z"
      }
     ],
-    "controllato": "2026-12-12T14:53:00Z"
+    "controllato": "2026-12-14T14:20:14Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7184,9 +7289,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-12T14:53:08Z"
+    "controllato": "2026-12-14T14:20:22Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7226,11 +7331,11 @@
     "domanda": "Taranto Boschi Puglia 150 garantiamo | Taranto Boschi Puglia 150",
     "riuscito": true,
     "errore": "",
-    "risultati": 1,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-12T14:53:15Z"
+    "controllato": "2026-12-14T14:20:29Z"
    },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7293,7 +7398,15 @@
      "da": "termometro"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lite in strada tra parenti finisce in sparatoria: un ferito e 4 persone arrestate",
+     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_14/a-lucera-lite-in-strada-tra-parenti-finisce-in-sparatoria-un-ferito-e-quattro-persone-arrestate-be145195-d87f-4ea5-95ec-6bf015666xlk.shtml",
+     "data": "2026-12-14T11:06:26Z",
+     "da": "feed"
+    }
+   ]
   },
   "de620c3a1cde9cd4": {
    "id": "de620c3a1cde9cd4",
@@ -7330,7 +7443,8 @@
    "membri": [
     "de620c3a1cde9cd4",
     "f97f83a09b4bbe59",
-    "5f6f0e0e355c049e"
+    "5f6f0e0e355c049e",
+    "ec91dacfaffde18d"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-13T05:58:43Z",
@@ -8225,6 +8339,488 @@
    "ultimo_controllo": "2026-12-13T21:45:12Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "3aba9042f657aa5b": {
+   "id": "3aba9042f657aa5b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "3aba9042f657aa5b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Foggia, auto ferma per un'avaria viene tamponata da un tir: morta un'anziana, ferita una 78enne",
+    "estratto": "L'incidente è avvenuto ieri sera lungo la statale 16 in agro di borgo Incoronata",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2246975/foggia-auto-ferma-per-un-avaria-viene-tamponata-da-un-tir-morta-un-anziana-ferita-una-78enne.html",
+    "pubblicato": "2026-12-12T09:43:33Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "fb79e0153a164ab0",
+     "fonte": "repubblicasud",
+     "titolo": "Foggia, auto ferma sulla statale 16 tamponata da camion: donna muore, ferita 78enne che era con lei",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/foggia_auto_ferma_statale_16_tamponata_camion_donna_muore-425790296/",
+     "pubblicato": "2026-12-12T10:20:06Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "a68a6f2845ce321f",
+     "fonte": "quotidianodelsud",
+     "titolo": "Incidente sulla statale 16 a Foggia, muore una donna di 82 anni",
+     "estratto": "Il Quotidiano del Sud Incidente sulla statale 16 a Foggia, muore una donna di 82 anni Tamponamento tra un’auto ferma e un tir a Borgo Incoronata, sulla statale 16 a Foggia. Morta un’82enne di…",
+     "link": "https://www.quotidianodelsud.it/puglia/foggia/cronache/nera/2026/12/12/incidente-sulla-statale-16-a-foggia-muore-una-donna-di-82-anni",
+     "pubblicato": "2026-12-12T11:12:49Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "3aba9042f657aa5b",
+    "fb79e0153a164ab0",
+    "a68a6f2845ce321f"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Foggia tamponata anziana avaria ferita",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Auto ferma per un'avaria tamponata da un tir, morta un'anziana",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcU15V0IxRmR0RTVoSmQ4OFhuUURoeXlNNWRfUVk5cmFTQzcyWHd0MHBSeW1SWWIwM0RiUTlRV1Y5MkFTNEpsWlhfVXpsNnk3OXZNWnRyRzFabkRtd1RVX1BjdksxWktPZXcxb0dDaThFcE8yU3VXN05Xcm1uak9TNDkycThOOTNSVzZJR2w2eVA1bDRMVV9ZOEFjbHVrS08wR25lelo5Zk9rLS0wR3FnQVFDR0tlOFFXVXowSFJJQ3hPSFFCSURoZHdCV3hma1l0OHgwTlFSTkVhVWJ4THVaZtIB5gFBVV95cUxNMExMM1Z3REFBUWZjd2RPbDBybWhJQkd6aWc1aUNZeTJFeWdlemRiTUoxS0xVa3pOMDdoMDdJcmNUNjU5WHZYRDkzSF9MTzIwR0VLd2dTeU51cmZ4UHcyclpTSnVxQjhQTUdFa0ZBWXJXa2hna2cwTGFFSlZqZ2xqUVh1LU5yclpyVEpSeEw0VnJoLUt0Qk1MTTc1cEJydUNjUS1FcjQ4and2TjZ5TUd4RnJUTHRKTXEwQ1o5X2tXVktKLW53MEg4QTNhR3JjU1E4Z1Z0TUxpbEtYa29PX09KMldJMkhVQQ?oc=5",
+      "data": "2026-12-12T08:28:00Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Auto ferma per un'avaria tamponata da un tir, morta un'anziana",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQkNpRGs5UTl3WDROd3pWWlQzUk5jSnc0aTFDMVZ4TmtDd2twNHU0N1k2eFkwOXBxYjN5bGptZkFkU0FmZVU1YXU5dGRNb3Itd21HOWZfN1BMdGdKVllkOEpwbWluUzdSLXRoSGxjT3AzeHl2cHhWODg0dzJZRUxIS3F3QjZxS2Z0ZXh1Sm53djVCdl8xMm1WdllBQUQ0RnhVNHJUMkhmT2JjSkxsSkt0OGxLZ2l4S2tUamZGdGg0azlxVzNzbHN3UHVNMDdvaXd0eFREVkpzTFRpN01FbkJwbUxfb2Mxdk3SAewBQVVfeXFMT25FSzh0UnM4a01valZ6ZjZPSHVld2tlMUNudkVOOVhGUjhpQ3lINFBZaWRyVXpHSjNhLVlNQV9CYUw5RVhOUWpTUUUwUWFEZlowVXZUUUZWdlZrdjc3OU81bGFjMnU3eFd6cWdHQmhuS1VhdWtnMjR5d0VvYjRfSFFKUGZBSlN2RzUzSjdyOFBFYjlOd294TUgzRHpjMmZ1ZC05VDBfVmJuLVktVXl3S2hZdkNoU3hEZXJDa2xnbldEbXFoQmpVNDR6anBHR2J3Q01GTE1SbzB0QmVWcnk5STdkdElLeVdYdzJlTVQ?oc=5",
+      "data": "2026-12-12T12:42:28Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:17:25Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Auto ferma per un'avaria tamponata da un tir, morta un'anziana",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcU15V0IxRmR0RTVoSmQ4OFhuUURoeXlNNWRfUVk5cmFTQzcyWHd0MHBSeW1SWWIwM0RiUTlRV1Y5MkFTNEpsWlhfVXpsNnk3OXZNWnRyRzFabkRtd1RVX1BjdksxWktPZXcxb0dDaThFcE8yU3VXN05Xcm1uak9TNDkycThOOTNSVzZJR2w2eVA1bDRMVV9ZOEFjbHVrS08wR25lelo5Zk9rLS0wR3FnQVFDR0tlOFFXVXowSFJJQ3hPSFFCSURoZHdCV3hma1l0OHgwTlFSTkVhVWJ4THVaZtIB5gFBVV95cUxNMExMM1Z3REFBUWZjd2RPbDBybWhJQkd6aWc1aUNZeTJFeWdlemRiTUoxS0xVa3pOMDdoMDdJcmNUNjU5WHZYRDkzSF9MTzIwR0VLd2dTeU51cmZ4UHcyclpTSnVxQjhQTUdFa0ZBWXJXa2hna2cwTGFFSlZqZ2xqUVh1LU5yclpyVEpSeEw0VnJoLUt0Qk1MTTc1cEJydUNjUS1FcjQ4and2TjZ5TUd4RnJUTHRKTXEwQ1o5X2tXVktKLW53MEg4QTNhR3JjU1E4Z1Z0TUxpbEtYa29PX09KMldJMkhVQQ?oc=5",
+     "data": "2026-12-12T08:28:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Auto ferma per un'avaria tamponata da un tir, morta un'anziana",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQkNpRGs5UTl3WDROd3pWWlQzUk5jSnc0aTFDMVZ4TmtDd2twNHU0N1k2eFkwOXBxYjN5bGptZkFkU0FmZVU1YXU5dGRNb3Itd21HOWZfN1BMdGdKVllkOEpwbWluUzdSLXRoSGxjT3AzeHl2cHhWODg0dzJZRUxIS3F3QjZxS2Z0ZXh1Sm53djVCdl8xMm1WdllBQUQ0RnhVNHJUMkhmT2JjSkxsSkt0OGxLZ2l4S2tUamZGdGg0azlxVzNzbHN3UHVNMDdvaXd0eFREVkpzTFRpN01FbkJwbUxfb2Mxdk3SAewBQVVfeXFMT25FSzh0UnM4a01valZ6ZjZPSHVld2tlMUNudkVOOVhGUjhpQ3lINFBZaWRyVXpHSjNhLVlNQV9CYUw5RVhOUWpTUUUwUWFEZlowVXZUUUZWdlZrdjc3OU81bGFjMnU3eFd6cWdHQmhuS1VhdWtnMjR5d0VvYjRfSFFKUGZBSlN2RzUzSjdyOFBFYjlOd294TUgzRHpjMmZ1ZC05VDBfVmJuLVktVXl3S2hZdkNoU3hEZXJDa2xnbldEbXFoQmpVNDR6anBHR2J3Q01GTE1SbzB0QmVWcnk5STdkdElLeVdYdzJlTVQ?oc=5",
+     "data": "2026-12-12T12:42:28Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Tragico schianto sulla statale 106: muore coppia di 80enni. Feriti due ragazzi, uno è grave",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_14/taranto-tragico-schianto-sulla-statale-106-muore-una-coppia-feriti-due-ragazzi-uno-e-grave-51bca695-db26-47b1-b7e5-878768cbdxlk.shtml",
+     "data": "2026-12-14T07:39:15Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "346d9faf797eaf97": {
+   "id": "346d9faf797eaf97",
+   "sezione": "territori",
+   "notizia": {
+    "id": "346d9faf797eaf97",
+    "fonte": "giornaledisicilia",
+    "titolo": "Diffida della Questura, salta un evento della tiktoker De Crescenzo",
+    "estratto": "",
+    "link": "https://gds.it/articoli/cronaca/2026/12/13/diffida-della-questura-salta-un-evento-della-tiktoker-de-crescenzo-79c1ad99-add0-4e13-9d21-981854cdf606/",
+    "pubblicato": "2026-12-13T09:57:12Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e3b369dc9eb78a6d",
+     "fonte": "repubblicasud",
+     "titolo": "Rita De Crescenzo, la questura di Padova ferma il concerto. Lei: “Quel che tocco diventa oro”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/rita_de_crescenzo_padova_concerto_questura-425793995/",
+     "pubblicato": "2026-12-14T10:24:40Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "346d9faf797eaf97",
+    "e3b369dc9eb78a6d"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Questura Crescenzo tiktoker Diffida evento",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Diffida della Questura, salta evento della tiktoker De Crescenzo",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFFFZHZqeGZtdHFiQTNzaFJoZmJ1Q0tiMG84eFFOUGloZW9LdVBjWnYwQ0JyTUVOR0ZjNW8yUnhWM25ZaDJFelRXbGZ4R0J0cmZ3dE1HaElUOERRV0JEZzZRUEdtdVcwU0lTeXZmTVlvSmgtNUkxdDM3VFFkNDNwTlpnWTIxd1NVOV9jUUptU2FLX1I4ZjVCeDdKTnpRN2EyZy1Tb0Z5OXlNcVV5bkNTUHFnRzdra1hZNENsM2ZkbXl4NWVYSXNXSUY0R0Q5dEc5blFXUEFuSWNlODkyVmdhNEF0SmNScFZ4dkFDaDJn0gHzAUFVX3lxTFBMOFhJb2xDZFZEYy1DX29DbGI3VmVUb1lyRk9ybzR4UkdVdXlOUVl4bnJnVk9mTWxfa1Z0UFI2YURaWFN1dzBncVE0cFk4ejBMTFByejRqQzUzVE9zb2xTbEJzc2VvamcwdGpRRGdCalVyUjh3OGVFNG1IX1hIbGstcExrcFMtMkVsWkhRMEVqcGp0N09Ra0djNGMxQkVQdmZvOHphQ0l6NDIxOHRVTl9vZDRqblIwYzlCSXdldXNicFg1bWRua1NQNkFvQzR5SnpDSEVBMnV0V0dTSkhqZlJkTmtZNTRZRmhlM2NrX2R2NGVsdw?oc=5",
+      "data": "2026-12-13T09:39:00Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Rita De Crescenzo, la Questura vieta la cena-evento neomelodico dell'influencer a Padova: «No garanzie di sicurezza»",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFdCS3lnS2FWdGx0NXNGaFY0NkFLYkJyUlpLMm5ZWHVMSXZoaExMUi0wbnBJT19aeW83MGNmY3JFUFU1QjlZM0NOaWVzSHRzN1lMREllZE9vcTl6UkF3SjRoN2FuRFNDdjNoLW9qNks5R3RGbHVGRDU4NTRpRnNIWnNFbFYxTXVMNVN6WlV2RXI3cWt5QXN6MWdRZjZJX2xiMkpEc9IBqgFBVV95cUxOWnZQMXlLSm9NaVl6SEtvc3UtQlJwV3dRTzl1YkZBMWE2d2c4WmNCTEZNdi1jWHd0c2hfRW01RGJSWnB6OGlybndjbk5uYTRpNG1IWVZYX2hBX1VZN1NhX25MSEFJRjRfR2pxd0t3U0JERmo4RTJsVUJGNHh2Q1dGRmZuMmlQdUlfVThiV0p3Q2VVVmRpYkQzRzQtX3h1MkpwdWYzUl95VUtpdw?oc=5",
+      "data": "2026-12-13T13:20:51Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:17:26Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Diffida della Questura, salta evento della tiktoker De Crescenzo",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFFFZHZqeGZtdHFiQTNzaFJoZmJ1Q0tiMG84eFFOUGloZW9LdVBjWnYwQ0JyTUVOR0ZjNW8yUnhWM25ZaDJFelRXbGZ4R0J0cmZ3dE1HaElUOERRV0JEZzZRUEdtdVcwU0lTeXZmTVlvSmgtNUkxdDM3VFFkNDNwTlpnWTIxd1NVOV9jUUptU2FLX1I4ZjVCeDdKTnpRN2EyZy1Tb0Z5OXlNcVV5bkNTUHFnRzdra1hZNENsM2ZkbXl4NWVYSXNXSUY0R0Q5dEc5blFXUEFuSWNlODkyVmdhNEF0SmNScFZ4dkFDaDJn0gHzAUFVX3lxTFBMOFhJb2xDZFZEYy1DX29DbGI3VmVUb1lyRk9ybzR4UkdVdXlOUVl4bnJnVk9mTWxfa1Z0UFI2YURaWFN1dzBncVE0cFk4ejBMTFByejRqQzUzVE9zb2xTbEJzc2VvamcwdGpRRGdCalVyUjh3OGVFNG1IX1hIbGstcExrcFMtMkVsWkhRMEVqcGp0N09Ra0djNGMxQkVQdmZvOHphQ0l6NDIxOHRVTl9vZDRqblIwYzlCSXdldXNicFg1bWRua1NQNkFvQzR5SnpDSEVBMnV0V0dTSkhqZlJkTmtZNTRZRmhlM2NrX2R2NGVsdw?oc=5",
+     "data": "2026-12-13T09:39:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Rita De Crescenzo, la Questura vieta la cena-evento neomelodico dell'influencer a Padova: «No garanzie di sicurezza»",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNFdCS3lnS2FWdGx0NXNGaFY0NkFLYkJyUlpLMm5ZWHVMSXZoaExMUi0wbnBJT19aeW83MGNmY3JFUFU1QjlZM0NOaWVzSHRzN1lMREllZE9vcTl6UkF3SjRoN2FuRFNDdjNoLW9qNks5R3RGbHVGRDU4NTRpRnNIWnNFbFYxTXVMNVN6WlV2RXI3cWt5QXN6MWdRZjZJX2xiMkpEc9IBqgFBVV95cUxOWnZQMXlLSm9NaVl6SEtvc3UtQlJwV3dRTzl1YkZBMWE2d2c4WmNCTEZNdi1jWHd0c2hfRW01RGJSWnB6OGlybndjbk5uYTRpNG1IWVZYX2hBX1VZN1NhX25MSEFJRjRfR2pxd0t3U0JERmo4RTJsVUJGNHh2Q1dGRmZuMmlQdUlfVThiV0p3Q2VVVmRpYkQzRzQtX3h1MkpwdWYzUl95VUtpdw?oc=5",
+     "data": "2026-12-13T13:20:51Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Diffida della Questura, salta evento della tiktoker De Crescenzo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/diffida-della-questura-salta-evento-della-tiktoker-de-crescenzo_ed91bc2b-9b9c-4083-9fe3-e29ce91335cf.html",
+     "data": "2026-12-13T09:40:32Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "a717b3810780a956": {
+   "id": "a717b3810780a956",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a717b3810780a956",
+    "fonte": "ilmattino",
+    "titolo": "Scontro tra minicar e moto a Marigliano, un 16enne al pronto soccorso dell'ospedale di Nola in codice rosso",
+    "estratto": "Questa notte una minicar e una moto si sono scontrate in corso Umberto I a Marigliano. Alla guida della minicar un 17enne che non ha riportato ferite. Il motociclista, di 33 anni, ha riportato...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/scontro_tra_minicar_e_moto_a_marigliano_un_16enne_in_codice_rosso-9950570.html",
+    "pubblicato": "2026-12-14T08:50:58Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d67309aa7ce7c03e",
+     "fonte": "repubblicasud",
+     "titolo": "Scontro tra minicar e moto a Marigliano, un 16enne in codice rosso",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/scontro_tra_minicar_e_moto_a_marigliano_un_16enne_in_codice_rosso-425793732/",
+     "pubblicato": "2026-12-14T09:00:09Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "a717b3810780a956",
+    "d67309aa7ce7c03e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Marigliano Nola soccorso ospedale Scontro | Marigliano Nola soccorso ospedale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-14T14:17:30Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c13f9b1fcb630ced": {
+   "id": "c13f9b1fcb630ced",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c13f9b1fcb630ced",
+    "fonte": "repubblicasud",
+    "titolo": "Molfetta, la destra insorge contro la frase di Caparezza nelle luminarie: “Blasfema, non natalizia”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/molfetta_la_destra_insorge_contro_la_frase_di_caparezza_nelle_luminarie_blasfema_non_natalizia-425793925/",
+    "pubblicato": "2026-12-14T09:58:17Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "31e92c3c2b732681",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "A Molfetta è polemica per le luminarie con la frase di Caparezza: «Dov'è il Natale?». Minervini: «Un invito al dialogo»",
+     "estratto": "«Trovo inopportuna la paura per una cultura diversa» illumina da sabato sera Piazza Minuto Pesce: l'opposizione attacca",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2249712/a-molfetta-e-polemica-per-le-luminarie-con-la-frase-di-caparezza-dov-e-il-natale-minervini-e-un-invito-al-dialogo.html",
+     "pubblicato": "2026-12-14T13:31:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c13f9b1fcb630ced",
+    "31e92c3c2b732681"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Molfetta Caparezza Blasfema luminarie natalizia | Molfetta Caparezza Blasfema luminarie",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-14T14:17:37Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "47907d6f2881a279": {
+   "id": "47907d6f2881a279",
+   "sezione": "territori",
+   "notizia": {
+    "id": "47907d6f2881a279",
+    "fonte": "repubblicasud",
+    "titolo": "Benevento: bufera giudiziaria in comune, si dimette presidente del consiglio comunale dopo inchiesta",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/benevento_presidente_consiglio_comunale_renato_parente-425793967/",
+    "pubblicato": "2026-12-14T10:13:47Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "9acf358bfcb10981",
+     "fonte": "ilmattino",
+     "titolo": "Benevento, Renato Parente si dimette da Presidente del Consiglio comunale e da consigliere",
+     "estratto": "Renato Parente ha rassegnato le dimissioni dalla carica di Presidente del Consiglio comunale di Benevento e da consigliere, in seguito al prosieguo dell?inchiesta giudiziaria, nata con...",
+     "link": "https://www.ilmattino.it/benevento/benevento_renato_parente_si_dimette-9950734.html",
+     "pubblicato": "2026-12-14T11:26:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "47907d6f2881a279",
+    "9acf358bfcb10981"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Benevento giudiziaria presidente consiglio inchiesta | Benevento giudiziaria presidente consiglio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Benvento: si dimette il presidente del Consiglio Comunale",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQk5RUGRoaTBVTnY0NXBpTUhVaTBHaFFaUFhmNWhOemktcmdmeWdtLURsUUtsdUt6d3FJQ3BncmgxMmdwUVdzN3V6WnFrbEs3SHh6bmFwUjZHekthQkxTazZRYWRWRVFPa3hFak9ZMW1ibmQtU0pIenFsYUhzYWRXVURweDlyeWFMMHh6cUgtcGxYVVJCemlDYzEybHp6SVFZQzFHeUYzakpEbWZDZ1EtVVByYWpQdHkwZ1FvWExfUmFBNlp4QjhhQVhBRzljb3dYWW04b1FEX3FHZ2FacXhOOHU2V3NGbEHSAewBQVVfeXFMT1ZEVDhYaHBXbUN2dTdmNldYXzEzTmR2TVI5YlRackxnVjNYRTd1MlVJeFJ4V1ZwMFRCMDYwVVcweS02Um80RXVjYXVFbmhTbV9hWEhvVnhHNTVZbUFCRlp6eGR6emU5YWJOaG11LWVPd3dQX2FVWmZ0VEk1S3BpNW1wQU84QXF0S3dEUFBfTDNEMVRVLTJvM0hXNGlLU0lLZUVXYU80VjBtYnh1SDJhWmFOYUpCVHc0eThOWldkTlM3ZkdlTU9lSzlHY1pmTEticTRWZHMyZlZfRmJZX09GQUUtOUdxQlZrMVh1X2Q?oc=5",
+      "data": "2026-12-14T11:54:00Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:17:45Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Benvento: si dimette il presidente del Consiglio Comunale",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQk5RUGRoaTBVTnY0NXBpTUhVaTBHaFFaUFhmNWhOemktcmdmeWdtLURsUUtsdUt6d3FJQ3BncmgxMmdwUVdzN3V6WnFrbEs3SHh6bmFwUjZHekthQkxTazZRYWRWRVFPa3hFak9ZMW1ibmQtU0pIenFsYUhzYWRXVURweDlyeWFMMHh6cUgtcGxYVVJCemlDYzEybHp6SVFZQzFHeUYzakpEbWZDZ1EtVVByYWpQdHkwZ1FvWExfUmFBNlp4QjhhQVhBRzljb3dYWW04b1FEX3FHZ2FacXhOOHU2V3NGbEHSAewBQVVfeXFMT1ZEVDhYaHBXbUN2dTdmNldYXzEzTmR2TVI5YlRackxnVjNYRTd1MlVJeFJ4V1ZwMFRCMDYwVVcweS02Um80RXVjYXVFbmhTbV9hWEhvVnhHNTVZbUFCRlp6eGR6emU5YWJOaG11LWVPd3dQX2FVWmZ0VEk1S3BpNW1wQU84QXF0S3dEUFBfTDNEMVRVLTJvM0hXNGlLU0lLZUVXYU80VjBtYnh1SDJhWmFOYUpCVHc0eThOWldkTlM3ZkdlTU9lSzlHY1pmTEticTRWZHMyZlZfRmJZX09GQUUtOUdxQlZrMVh1X2Q?oc=5",
+     "data": "2026-12-14T11:54:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "c493a66132dfd8ad": {
+   "id": "c493a66132dfd8ad",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c493a66132dfd8ad",
+    "fonte": "ilmattino",
+    "titolo": "Caserta, chiede il «pizzo» in un'azienda a nome del boss Michele Zagaria: arrestato dalla polizia",
+    "estratto": "Si era presentato all'interno di un'azienda per pretendere il pagamento del «pizzo» spendendo il nome del boss Michele Zagaria. Nella mattinata di oggi, lunedì 14...",
+    "link": "https://www.ilmattino.it/caserta/caserta_chiede_il_pizzo_a_nome_del_boss_zagaria_arrestato-9950752.html",
+    "pubblicato": "2026-12-14T11:40:06Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ec61e5a39d1f6329",
+     "fonte": "quotidianodelsud",
+     "titolo": "Caserta, si presenta in azienda per chiedere il pizzo, arrestato",
+     "estratto": "Il Quotidiano del Sud Caserta, si presenta in azienda per chiedere il pizzo, arrestato Si sarebbe presentato in una azienda per chiedere il pizzo per conto dei Casalesi, arrestato un uomo a Caserta…",
+     "link": "https://www.quotidianodelsud.it/campania/caserta/cronache/giudiziaria/2026/12/14/caserta-si-presenta-in-azienda-per-chiedere-il-pizzo-arrestato",
+     "pubblicato": "2026-12-14T12:52:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c493a66132dfd8ad",
+    "ec61e5a39d1f6329"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Caserta Michele Zagaria arrestato azienda | Caserta Michele Zagaria arrestato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-14T14:17:53Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "acf063a6a7ec8229": {
+   "id": "acf063a6a7ec8229",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "acf063a6a7ec8229",
+    "fonte": "valigiablu",
+    "titolo": "Perché imparare se le macchine sanno già tutto?",
+    "estratto": "Se l'AI sa già tutto, che senso ha imparare? Dal saggio di Klingberg e Wikforss, perché la conoscenza umana resta cruciale per pensiero critico e democrazia.",
+    "link": "https://www.valigiablu.it/perche-imparare-era-intelligenza-artificiale-klingberg-wikforss/",
+    "pubblicato": "2026-12-13T10:36:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "acf063a6a7ec8229"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "imparare macchine sanno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-14T14:18:01Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "fbd8f4797868f039": {
+   "id": "fbd8f4797868f039",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "fbd8f4797868f039",
+    "fonte": "valigiablu",
+    "titolo": "Potere e misteri: il caso De Gennaro. Viaggio nella politica italiana #22",
+    "estratto": "La morte di Gianni De Gennaro, le carte sul 1994 e lo scontro tra procure, Polizia e Antimafia sulle stragi. Ne parliamo con Emiliano Fittipaldi, direttore di Domani.",
+    "link": "https://www.valigiablu.it/caso-de-gennaro-fittipaldi-podcast-valigia-blu/",
+    "pubblicato": "2026-12-14T07:54:13Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "fbd8f4797868f039"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gennaro Viaggio politica italiana misteri | Gennaro Viaggio politica italiana",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-14T14:18:05Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "87b2a4ab4d01582f": {
+   "id": "87b2a4ab4d01582f",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "87b2a4ab4d01582f",
+    "fonte": "pagellapolitica",
+    "titolo": "L’euro digitale è una questione geopolitica",
+    "estratto": "Si è raggiunto un accordo per la sua implementazione e potrebbe essere un primo passo importante verso l’autonomia strategica europea",
+    "link": "https://pagellapolitica.it/articoli/euro-digitale-geopolitica",
+    "pubblicato": "2026-12-14T11:14:13Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "87b2a4ab4d01582f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-14T14:17:01Z",
+   "in_pagina_dal": "2026-12-14T14:17:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "geopolitica questione digitale euro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "L'Europa dopo il voto vista da Giulio Tremonti",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdkVtMW1jdlc4UkVBaGFrQU96cXBDWHAxM0xOX0RvQ3lGOC1tS0FuM1d3QkNURlJTdkNTU2RwMXBXSkwxb3dvX2RLelQ4NFBWZGpROUdFaVBNRHh4Vjh6YTJRcWp1cmFhVzdnTmpQM1hwRDloQUVlRHM2ZGg5RGFyblZFNXBxNFZINFZhUUtxU3J0OXU5dHh5ZFRjN2diamFhTDVzSjlBZlp1MkJOTDFQMmthbk1WcjBldjRSaDlWZTcyZEhWSDYyWjFTdkRPZDM4WERpcDZPU3laWlU?oc=5",
+      "data": "2026-12-14T12:47:26Z"
+     }
+    ],
+    "controllato": "2026-12-14T14:18:14Z"
+   },
+   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Adnkronos",
+     "titolo": "L'Europa dopo il voto vista da Giulio Tremonti",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdkVtMW1jdlc4UkVBaGFrQU96cXBDWHAxM0xOX0RvQ3lGOC1tS0FuM1d3QkNURlJTdkNTU2RwMXBXSkwxb3dvX2RLelQ4NFBWZGpROUdFaVBNRHh4Vjh6YTJRcWp1cmFhVzdnTmpQM1hwRDloQUVlRHM2ZGg5RGFyblZFNXBxNFZINFZhUUtxU3J0OXU5dHh5ZFRjN2diamFhTDVzSjlBZlp1MkJOTDFQMmthbk1WcjBldjRSaDlWZTcyZEhWSDYyWjFTdkRPZDM4WERpcDZPU3laWlU?oc=5",
+     "data": "2026-12-14T12:47:26Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
