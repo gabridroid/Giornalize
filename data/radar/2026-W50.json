@@ -46,11 +46,11 @@
     "domanda": "Agnano lavoratori Ippodromo fantasma nascosti | Agnano lavoratori Ippodromo fantasma",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-13T21:48:00Z"
+    "controllato": "2026-12-15T12:08:06Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -118,9 +118,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-13T21:48:08Z"
+    "controllato": "2026-12-15T12:08:14Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -200,7 +200,7 @@
     "domanda": "Napoli Fuorigrotta scooter esterno colpita | Napoli Fuorigrotta scooter esterno",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Rai News",
@@ -210,9 +210,9 @@
       "data": "2026-12-07T07:59:00Z"
      }
     ],
-    "controllato": "2026-12-13T21:48:16Z"
+    "controllato": "2026-12-15T12:08:22Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -296,7 +296,7 @@
     "domanda": "San Severo Falò Immacolata anticipo | San Severo Falò Immacolata",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -306,9 +306,9 @@
       "data": "2026-12-07T16:15:00Z"
      }
     ],
-    "controllato": "2026-12-13T21:48:24Z"
+    "controllato": "2026-12-15T12:08:30Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -366,19 +366,26 @@
     "domanda": "Ripazecca Benevento famiglie isolate indaga | Ripazecca Benevento famiglie isolate",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 12,
     "grandi": [
+     {
+      "testata": "TGCom24",
+      "dominio": "tgcom24.mediaset.it",
+      "titolo": "Una frana isola una contrada nel Beneventano: 70 residenti tagliati fuori",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWN4WFhQRDhaZlFwZHg1dmhJWEtTZzl4akllSUtkbWctOW03VFlnLWtLZjZMazdjSTFva0E5aTYzRk91T1VSVEluQ3dLOFQzd0FUcXNBdWZxMFBPY21WUkx5endNZGZNYzlpcUc3ckFiOVczR0ZDQjU3dWRxa0huT2w0S19OSG1UazdfUUN5QU9IOFU1XzVKd00xYjRUUjN3OWxqVlduUXM5OUlMU2dkRUtnM3Atd0pBQkdF0gFmQVVfeXFMUFg0b2hPcmtrdlp1N0xtUUxtYy1ISVA5X0NzOEx0ZHc2M1lMTVJkQ2VMTTVFQmxUSmVmV0Q4TXRsZ3NsYU9RcnVoOHQ2d2Y5RndrbzFWTjg2ZlpGcnVHTG9CcnVYU0NR?oc=5",
+      "data": "2026-12-06T08:00:00Z"
+     },
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Frana di Benevento, ancora isolate 22 famiglie",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDc2VTZIa2ZsV18ydU9xQ0IxbVF0bklkMlhlRHpVbzgyLTVmanV3RlotakxxYTA3ZG9UUTl5NWRKY3djdXhhd2VYbWRiX01zeFJXblh0UERBT1habnZRN3EtOXN2dXJHQzhRcXBMQlJrQlZiVGNkSE5NZXhNWXBMY3dhSVZvTHZzNmZPV1NiQ3dWcmJOVzJKQVE1M3RqMEFYcG1KTzJsckZTdEJhWUo2VF9JQzdORGxvVGhCOU5jSHJsSnU2ZE1ZQ0IzY2kwUdIB0wFBVV95cUxQZnFFVW1rb1lmMjY1YnB0UVBXVUF2TXZiVFd3T3ZZTHNqZ05yQmNKd29tdkhHbWYteGtJV2xKNkdLUkZhbEV2MFg0MUstNGFKSUN2eGdiMGwyQnBfNWhTV050Y05TRTRjRnZmdVVXOUFFekI5QW9EVkRuWUc4VzB3SU4yXzF0SDI2VnZpcm94OTVyX0swMWdvU3RWWDRCemxGNEp1aGtMMnFoejVXUG5NQnBDelZxNVVxTHFSQ0xrU3pKS2doazluM2VXRzFTTWI2TkNN?oc=5",
-      "data": "2026-12-07T05:55:00Z"
+      "data": "2026-12-07T06:43:09Z"
      }
     ],
-    "controllato": "2026-12-13T21:48:32Z"
+    "controllato": "2026-12-15T12:08:38Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -386,6 +393,13 @@
      "titolo": "Frana di Benevento, ancora isolate 22 famiglie",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDc2VTZIa2ZsV18ydU9xQ0IxbVF0bklkMlhlRHpVbzgyLTVmanV3RlotakxxYTA3ZG9UUTl5NWRKY3djdXhhd2VYbWRiX01zeFJXblh0UERBT1habnZRN3EtOXN2dXJHQzhRcXBMQlJrQlZiVGNkSE5NZXhNWXBMY3dhSVZvTHZzNmZPV1NiQ3dWcmJOVzJKQVE1M3RqMEFYcG1KTzJsckZTdEJhWUo2VF9JQzdORGxvVGhCOU5jSHJsSnU2ZE1ZQ0IzY2kwUdIB0wFBVV95cUxQZnFFVW1rb1lmMjY1YnB0UVBXVUF2TXZiVFd3T3ZZTHNqZ05yQmNKd29tdkhHbWYteGtJV2xKNkdLUkZhbEV2MFg0MUstNGFKSUN2eGdiMGwyQnBfNWhTV050Y05TRTRjRnZmdVVXOUFFekI5QW9EVkRuWUc4VzB3SU4yXzF0SDI2VnZpcm94OTVyX0swMWdvU3RWWDRCemxGNEp1aGtMMnFoejVXUG5NQnBDelZxNVVxTHFSQ0xrU3pKS2doazluM2VXRzFTTWI2TkNN?oc=5",
      "data": "2026-12-07T05:55:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "TGCom24",
+     "titolo": "Una frana isola una contrada nel Beneventano: 70 residenti tagliati fuori",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTWN4WFhQRDhaZlFwZHg1dmhJWEtTZzl4akllSUtkbWctOW03VFlnLWtLZjZMazdjSTFva0E5aTYzRk91T1VSVEluQ3dLOFQzd0FUcXNBdWZxMFBPY21WUkx5endNZGZNYzlpcUc3ckFiOVczR0ZDQjU3dWRxa0huT2w0S19OSG1UazdfUUN5QU9IOFU1XzVKd00xYjRUUjN3OWxqVlduUXM5OUlMU2dkRUtnM3Atd0pBQkdF0gFmQVVfeXFMUFg0b2hPcmtrdlp1N0xtUUxtYy1ISVA5X0NzOEx0ZHc2M1lMTVJkQ2VMTTVFQmxUSmVmV0Q4TXRsZ3NsYU9RcnVoOHQ2d2Y5RndrbzFWTjg2ZlpGcnVHTG9CcnVYU0NR?oc=5",
+     "data": "2026-12-06T08:00:00Z",
      "da": "termometro"
     }
    ],
@@ -456,9 +470,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T21:48:40Z"
+    "controllato": "2026-12-15T12:08:46Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -524,9 +538,9 @@
       "data": "2026-12-06T17:12:10Z"
      }
     ],
-    "controllato": "2026-12-13T21:48:48Z"
+    "controllato": "2026-12-15T12:08:54Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -620,9 +634,9 @@
       "data": "2026-12-07T18:06:48Z"
      }
     ],
-    "controllato": "2026-12-13T21:48:56Z"
+    "controllato": "2026-12-15T12:09:02Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -692,19 +706,11 @@
     "domanda": "Bari Migliorano collegamenti Aeroporto accesso | Bari Migliorano collegamenti Aeroporto",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Inaugurata la nuova strada di accesso all'aeroporto di Bari",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUkJVNlBlNlJ5Um90Q3lLQTI5b1ZYX3JxRGdheTdDMVNnWTl2TXJaMnZRemIxQ1JSZHlsQWo3LUNCQkJCbGJqZXV5X3lYMzZBeTNRV1d5Z2daek1zOXRVYm1KX1VrblZ0NzUyRGNSdU5OeXhlVkhqWE9VeWdVNlpQYjRNM0N3UlFjVktQWWdpNVVLbFRmbDVjWi0yWG1Ia0pwaFBGZTNMV2R5b201Sy1RcVBoTzVxa2FrWlZlZVlqbmd0UFNXZWNnVXZQTTdmUHlHdjk0MmI5aVNpZUVSUVAw0gHkAUFVX3lxTE9VRUdtVUlfX09iOXdiYmxIenhaWUktOGVzQ0xTRDY2bC01VVROSWlnc21qY2VaSGc3akdacXM0aktSaWk4TVZRWDlkRXA0bHRrU0hNb1VxNkVEMXB6Z3diSTZhT0tHUGZHYkIyaXNCd1hWajktVTZVNUJIbVBOa1Z0WXBFTUNwMVM0djAtMFgyUjRzeVZZZ0ZPOGFQQTI3RGZHbndPQVVGR18wR1BmZDRTUXRiQy16T2ZYa2dhclo5YzlISFlHS3E5Z0JhUUFIQk04QUd5WHJyV1hCcTk4R3BZdGtkWQ?oc=5",
-      "data": "2026-12-05T11:56:00Z"
-     }
-    ],
-    "controllato": "2026-12-13T21:49:04Z"
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-15T12:09:10Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -752,7 +758,7 @@
     "domanda": "Condello ufficialmente provinciali presidenza candidato | Condello ufficialmente provinciali presidenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "Rai News",
@@ -762,9 +768,9 @@
       "data": "2026-12-07T12:31:40Z"
      }
     ],
-    "controllato": "2026-12-13T21:49:12Z"
+    "controllato": "2026-12-15T12:09:18Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -822,11 +828,11 @@
     "domanda": "Sicilia Express fuorisede fermata rischio | Sicilia Express fuorisede fermata",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-13T21:49:20Z"
+    "controllato": "2026-12-15T12:09:26Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -889,11 +895,11 @@
     "domanda": "Villa Lebano Ministero Trecase patrimonio | Villa Lebano Ministero Trecase",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-13T21:49:28Z"
+    "controllato": "2026-12-15T12:09:34Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -935,9 +941,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-13T21:49:36Z"
+    "controllato": "2026-12-15T12:09:42Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1057,7 +1063,7 @@
     "domanda": "Regione Siciliana Fate pancreas Farmaco | Regione Siciliana Fate pancreas",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1067,9 +1073,9 @@
       "data": "2026-12-08T08:27:00Z"
      }
     ],
-    "controllato": "2026-12-13T21:49:44Z"
+    "controllato": "2026-12-15T12:09:50Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1159,11 +1165,11 @@
     "domanda": "Enel Corigliano Rossano ambientale sicurezza | Enel Corigliano Rossano ambientale",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-13T21:49:52Z"
+    "controllato": "2026-12-15T12:09:58Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1203,11 +1209,11 @@
     "domanda": "Bari Nicolino Oro Bottio Giannella | Bari Nicolino Oro Bottio",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-13T21:50:00Z"
+    "controllato": "2026-12-15T12:10:06Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1238,9 +1244,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T21:50:08Z"
+    "controllato": "2026-12-15T12:10:14Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1298,9 +1304,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T21:50:12Z"
+    "controllato": "2026-12-15T12:10:18Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1340,11 +1346,11 @@
     "domanda": "Big Foot Bar distrutto notturna | Big Foot Bar distrutto",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-13T21:50:20Z"
+    "controllato": "2026-12-15T12:10:26Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1386,9 +1392,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T21:50:28Z"
+    "controllato": "2026-12-15T12:10:34Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3986,11 +3992,11 @@
     "domanda": "Sicilia Germanà Lega Cga decisione | Sicilia Germanà Lega Cga",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:26Z"
+    "controllato": "2026-12-15T12:04:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4029,9 +4035,9 @@
       "data": "2026-12-09T10:09:40Z"
      }
     ],
-    "controllato": "2026-12-13T06:06:34Z"
+    "controllato": "2026-12-15T12:04:46Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4088,11 +4094,11 @@
     "domanda": "Bari Coinvolte 102 Ripulivano processo | Bari Coinvolte 102 Ripulivano",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:42Z"
+    "controllato": "2026-12-15T12:04:54Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4134,9 +4140,9 @@
     "errore": "",
     "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:50Z"
+    "controllato": "2026-12-15T12:05:02Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4176,11 +4182,11 @@
     "domanda": "Capurso finisce pistola guardia giurata | Capurso finisce pistola guardia",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-13T06:06:58Z"
+    "controllato": "2026-12-15T12:05:10Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4230,9 +4236,9 @@
       "data": "2026-12-09T20:08:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:07:06Z"
+    "controllato": "2026-12-15T12:05:18Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4280,19 +4286,19 @@
     "domanda": "Brindisi Cala Materdomini cadavere spiaggia | Brindisi Cala Materdomini cadavere",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
-      "titolo": "Ritrovato un cadavere in spiaggia, forse di un pescatore disperso in Abruzzo",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOLWJ0eC1uNGV3cFNYd3NmYkQ5TWJQZmwtZUtUSG5NMjBOY2J5djZmTGZrOF8xNmhXUmdIS3FsWjRTeW1McXNYa0E2VGpjc3V5VW1SUW5hS1hXdUtnVS1HcFF3WXlQaHN6clFrbnNKd09UTW9UcGc0bHhvZHhrR1pvbDJIbXZkUGdreVlPcTBQNzlEaVZxZlppOXBJVG9mc05wOVlyei1oLV9VNUtvUHNqcldONG0yeVowcjZzNHV5OW82X2NiRTFQLUdJdGtHRzNJTW1NWWc3WG5Jd2Q3dnRUZkhIdFZNdVNnTXczRFFKX1pnVjNoT3BDTHBZZW7SAYICQVVfeXFMTUJsLXJ4bGQtdHhtNHF4a1ZKMHFiVEM0emhrVG9xR0RLam1rLUVjVVZLSkR3YTdJZGllVDkwWmpIeDhqVjlxQ3BUcGJSN2l3Rm8wUHBOMFJWcGUxVzNOSFdMMDBubUpoQmJQbjl2ZEhESFF6d3F3R1hfdUoyWmFFUGc2WU91ZE96NlhURk1OcF9KaVg5WTI1SHdsMTNBaHlvVm1zSjBmX3d4MDEyRFhzYWdlZUdMTFFibHFSX3BWeW9ncnNrdDJ4aEtOUDNKUGotVlE2dkZIRU4zdm1GZEY5dms5S3RKRlBhTWxDSGRSbE1VMG5CQ2RDdXlkOG1aZ3Vrb01R?oc=5",
-      "data": "2026-12-07T09:56:00Z"
+      "titolo": "Brindisi, trovato cadavere in spiaggia",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUFuRXhlTWRtRDl5cm1uQ0FRelVvUDh6cTdRMENhQjhUVjl4SWFIdzA3OEUyTjZtNXJWYmRhcFVPTnZxcmQ2M0syRUxyQWdGcDhFV0dpSTdKNWE5ZDExbUxKUVZZNkpGYW5meW8yeldXNk51bTlmR3hEWFNEZHpYWnZxbDZ0MzJZN1dVRDNRTnQ0cmtWT3l6bmpzT1FvMVZydDRKQ1RYb1FYYlZRMnpwZDdGdU5HNEVHTjhQbDd0QdIBxAFBVV95cUxOR2ZmWDRuRExfRzNhODFqdnpIZ1hlRFU0VGdfNnJpU3BHSG01My1PcGljODRkWHIxTFd1MTlFSlV1bnQwQ2tHczVpSDd6QUdfTFpJNEY1dXFnTl9MMnFLelZVNUJYUVV1MjhaT04zVnRWcUF0V0hRRDhXWjR3cmFNd252S1FkM1l3OWxMdVdVcVpvSUs1eFRBTWtobW9vNmlZNU9TLWtwbHE3VVV6ZUlTSUhOcXlZWWl0eDFZNDN6aUYwVV9P?oc=5",
+      "data": "2026-12-07T09:22:22Z"
      }
     ],
-    "controllato": "2026-12-13T06:07:14Z"
+    "controllato": "2026-12-15T12:05:26Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4358,11 +4364,11 @@
     "domanda": "Bisceglie Turris migliorano condizioni poliziotto | Bisceglie Turris migliorano condizioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-13T06:07:22Z"
+    "controllato": "2026-12-15T12:05:34Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4410,7 +4416,7 @@
     "domanda": "Don Mimmo Battaglia Napoli superiamo | Don Mimmo Battaglia Napoli",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
+    "risultati": 21,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4420,9 +4426,9 @@
       "data": "2026-12-08T11:29:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:07:30Z"
+    "controllato": "2026-12-15T12:05:42Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4472,9 +4478,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:07:38Z"
+    "controllato": "2026-12-15T12:05:50Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4900,11 +4906,11 @@
     "domanda": "Gustavo Delgado Mennea Moro Giornalista | Gustavo Delgado Mennea Moro",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-13T06:00:49Z"
+    "controllato": "2026-12-15T12:05:58Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4944,11 +4950,11 @@
     "domanda": "Tony Colombo inammissibile Riciclaggio cantante | Tony Colombo inammissibile Riciclaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-13T06:00:57Z"
+    "controllato": "2026-12-15T12:06:06Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4979,9 +4985,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:05Z"
+    "controllato": "2026-12-15T12:06:14Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5012,9 +5018,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:13Z"
+    "controllato": "2026-12-15T12:06:22Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5045,9 +5051,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:21Z"
+    "controllato": "2026-12-15T12:06:30Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5078,9 +5084,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:29Z"
+    "controllato": "2026-12-15T12:06:38Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5111,9 +5117,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-13T06:01:37Z"
+    "controllato": "2026-12-15T12:06:54Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5153,11 +5159,11 @@
     "domanda": "Trani Dta 715 commercialista sequestrati | Trani Dta 715 commercialista",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:07:46Z"
+    "controllato": "2026-12-15T12:07:02Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5213,11 +5219,11 @@
     "domanda": "Napoli Port Alba smontaggio svelarsi | Napoli Port Alba smontaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-13T06:07:54Z"
+    "controllato": "2026-12-15T12:07:10Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5257,11 +5263,11 @@
     "domanda": "Gennaro Capitale pedinamenti depistaggio riservati | Gennaro Capitale pedinamenti depistaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-13T06:08:02Z"
+    "controllato": "2026-12-15T12:07:18Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5319,9 +5325,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:08:10Z"
+    "controllato": "2026-12-15T12:07:26Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6217,7 +6223,7 @@
     "domanda": "Capurso arrestato bisogni vicino sparò | Capurso arrestato bisogni vicino",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "Today",
@@ -6227,9 +6233,9 @@
       "data": "2026-12-12T18:50:00Z"
      }
     ],
-    "controllato": "2026-12-13T06:00:09Z"
+    "controllato": "2026-12-15T12:07:34Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6285,11 +6291,11 @@
     "domanda": "Bacoli Nabilah Turistico stabilimenti gestione | Bacoli Nabilah Turistico stabilimenti",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-13T06:00:21Z"
+    "controllato": "2026-12-15T12:07:42Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6331,9 +6337,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T06:00:29Z"
+    "controllato": "2026-12-15T12:07:50Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6362,7 +6368,7 @@
     "domanda": "Zelensky Ucraina 2026 trascorso grafico | Zelensky Ucraina 2026 trascorso",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "Open",
@@ -6372,9 +6378,9 @@
       "data": "2026-12-11T15:42:59Z"
      }
     ],
-    "controllato": "2026-12-13T06:00:37Z"
+    "controllato": "2026-12-15T12:07:58Z"
    },
-   "ultimo_controllo": "2026-12-13T05:58:43Z",
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
    "tentativi_falliti": 0,
    "riprese": [
     {

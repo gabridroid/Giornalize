@@ -22,11 +22,22 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/scontro_tra_minicar_e_moto_a_marigliano_un_16enne_in_codice_rosso-425793732/",
      "pubblicato": "2026-12-14T09:00:09Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "9bb57a5047eb57aa",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, scontro tra auto e moto in corso Cavour: traffico in tilt e centro bloccato",
+     "estratto": "Incidente nel pomeriggio nel centro cittadino, disagi alla circolazione anche nelle strade limitrofe. In attesa di chiarire la dinamica e le condizioni delle persone coinvolte",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2250103/bari-scontro-tra-auto-e-moto-in-corso-cavour-traffico-in-tilt-e-centro-bloccato.html",
+     "pubblicato": "2026-12-14T18:32:29Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "a717b3810780a956",
-    "d67309aa7ce7c03e"
+    "d67309aa7ce7c03e",
+    "f7ea5613c7386ca4",
+    "9bb57a5047eb57aa"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-14T14:17:01Z",
@@ -306,6 +317,683 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "35647e144e2ce84e": {
+   "id": "35647e144e2ce84e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "35647e144e2ce84e",
+    "fonte": "quotidianodelsud",
+    "titolo": "Minacce di morte via posta elettronica, il sindaco di Bari Vito Leccese presenta querela",
+    "estratto": "Il Quotidiano del Sud Minacce di morte via posta elettronica, il sindaco di Bari Vito Leccese presenta querela Dopo le minacce di morte ricevute via mail, il sindaco di Bari, Vito Leccese, decide di…",
+    "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/nera/2026/12/12/minacce-di-morte-via-posta-elettronica-il-sindaco-di-bari-vito-leccese-presenta-querela",
+    "pubblicato": "2026-12-12T12:18:46Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "6f70515ac917b82e",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Minacce al sindaco di Bari, massima allerta in Prefettura: la denuncia già trasmessa agli uffici giudiziari",
+     "estratto": "Testimonianze di solidarietà a Vito Leccese. «Ma non mi sento sotto tiro»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2248218/minacce-al-sindaco-di-bari-massima-allerta-in-prefettura-la-denuncia-gia-trasmessa-agli-uffici-giudiziari.html",
+     "pubblicato": "2026-12-13T08:34:55Z",
+     "canale": "rss"
+    },
+    {
+     "id": "406d8c750c5c8bb4",
+     "fonte": "repubblicasud",
+     "titolo": "Bari, il sindaco Leccese e l’ipotesi scorta dopo le minacce: “Dirò di no, non mi sento sotto tiro”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/13/news/bari_il_sindaco_leccese_e_l_ipotesi_scorta_dopo_le_minacce_diro_di_no_non_mi_sento_sotto_tiro-425792086/",
+     "pubblicato": "2026-12-13T10:09:09Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "35647e144e2ce84e",
+    "6f70515ac917b82e",
+    "406d8c750c5c8bb4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Vito Leccese elettronica presenta | Bari Vito Leccese elettronica",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-15T12:02:37Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Minacce di morte a Leccese, la prefettura dispone la scorta ma sindaco di Bari pronto a rifiutarla",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_13/la-prefettura-dispone-la-scorta-per-leccese-ma-sindaco-di-bari-orientato-a-non-accettarla-il-suo-staff-non-si-sente-sotto-tiro-617892c8-6fd1-4cd3-a1c8-bc1b91174xlk.shtml",
+     "data": "2026-12-13T07:21:02Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "2b8fa060c466c959": {
+   "id": "2b8fa060c466c959",
+   "sezione": "territori",
+   "notizia": {
+    "id": "2b8fa060c466c959",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Tragico schianto sulla statale 106 allo svincolo per Chiatona, muore una coppia: altri due feriti, uno è grave",
+    "estratto": "Le due vittime, originarie della provincia di Bari, sarebbero rimaste incastrate nell'abitacolo dopo un violento tamponamento",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2248788/tragico-schianto-sulla-statale-106-allo-svincolo-per-chiatona-muore-una-coppia-gravissimo-un-altro-ferito.html",
+    "pubblicato": "2026-12-13T20:19:01Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "8db46a8e4ea24bb1",
+     "fonte": "repubblicasud",
+     "titolo": "Terribile scontro tra due auto sulla statale 106: muore sul colpo coppia del Barese. Due i feriti",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/terribile_scontro_auto_statale_106_muore_coppia_barese_due_feriti-425793572/",
+     "pubblicato": "2026-12-14T08:10:10Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "2b8fa060c466c959",
+    "8db46a8e4ea24bb1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Chiatona 106 schianto svincolo Tragico | Chiatona 106 schianto svincolo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 48,
+    "grandi": [],
+    "controllato": "2026-12-15T12:02:42Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Tragico schianto sulla statale 106: muore coppia di 80enni. Feriti due ragazzi, uno è grave",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_14/taranto-tragico-schianto-sulla-statale-106-muore-una-coppia-feriti-due-ragazzi-uno-e-grave-51bca695-db26-47b1-b7e5-878768cbdxlk.shtml",
+     "data": "2026-12-14T07:39:15Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "4ad29fb1e6f96271": {
+   "id": "4ad29fb1e6f96271",
+   "sezione": "territori",
+   "notizia": {
+    "id": "4ad29fb1e6f96271",
+    "fonte": "repubblicasud",
+    "titolo": "Fuochi d'artificio nascosti sotto una coperta in camera da letto, coniugi denunciati",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/trentola_ducenta_fuochi_d_artificio_nascosti_sotto_una_coperta_in_camera_da_letto-425794129/",
+    "pubblicato": "2026-12-14T11:11:07Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "48356a984670d771",
+     "fonte": "ilmattino",
+     "titolo": "Terra dei fuochi, giù i roghi: ora via alle grandi bonifiche. «Ma ci vorranno degli anni»",
+     "estratto": "Nel solo 2026 sono 77 gli arresti, 1515 le persone denunciate, 601 i siti produttivi sequestrati o interdetti. E negli ultimi quindici mesi, quelli trascorsi dopo l?entrata in vigore del...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/terra_dei_fuochi_roghi_bonifiche_tempistiche-9951456.html",
+     "pubblicato": "2026-12-14T23:50:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "4ad29fb1e6f96271",
+    "48356a984670d771"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "denunciati artificio nascosti coperta coniugi | denunciati artificio nascosti coperta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-15T12:02:50Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Terra dei Fuochi, 1.515 denunce, 77 arresti e 601 siti sequestrati",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terra-dei-fuochi-1.515-denunce-77-arresti-e-601-siti-sequestrati_bae7eec0-2460-4dbf-95a1-0230f0c5d434.html",
+     "data": "2026-12-14T13:29:17Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "cb870c549efa7f65": {
+   "id": "cb870c549efa7f65",
+   "sezione": "territori",
+   "notizia": {
+    "id": "cb870c549efa7f65",
+    "fonte": "ilmattino",
+    "titolo": "La banda del buco torna a colpire, furto in gioielleria: colpo messo a segno durante la chiusura nel Napoletano",
+    "estratto": "Furto alla gioielleria Esposito, in via Roma a Giugliano. Durante la pausa pranzo, quando il negozio era vuoto, i ladri sono entrati dalle fogne attraverso un foro nel pavimento. Hanno portato via...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_banda_del_buco_furto_gioielleria-9947144.html",
+    "pubblicato": "2026-12-12T17:39:24Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d8673d5d1db9883b",
+     "fonte": "repubblicasud",
+     "titolo": "Giugliano, colpo della banda del buco in gioielleria",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/13/news/giuglia_colpo_della_banda_del_buco_in_gioielleria-425792023/",
+     "pubblicato": "2026-12-13T09:41:33Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "cb870c549efa7f65",
+    "d8673d5d1db9883b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoletano gioielleria chiusura colpire banda | Napoletano gioielleria chiusura colpire",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-15T12:02:58Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "2845645aeb7e9f2c": {
+   "id": "2845645aeb7e9f2c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "2845645aeb7e9f2c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Lecce, chirurgo accusato di aver provocato lesioni con un intervento al seno",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2247498/lecce-chirurgo-accusato-di-aver-provocato-lesioni-con-un-intervento-al-seno.html",
+    "pubblicato": "2026-12-13T04:18:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "febfbf9b1cc9c70f",
+     "fonte": "repubblicasud",
+     "titolo": "Paziente rischiò di morire dopo intervento estetico al seno: medico a processo per lesioni a Lecce",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/paziente_rischio_di_morire_dopo_intervento_estetico_al_seno_medico_a_processo_per_lesioni_a_lecce-425794954/",
+     "pubblicato": "2026-12-14T16:36:54Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "2845645aeb7e9f2c",
+    "febfbf9b1cc9c70f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce intervento provocato chirurgo accusato | Lecce intervento provocato chirurgo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-15T12:03:06Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "917e3c890141ee7b": {
+   "id": "917e3c890141ee7b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "917e3c890141ee7b",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, Port?Alba ritrova il suo arco monumentale: il sopralluogo del sindaco Gaetano Manfredi",
+    "estratto": "Port?Alba ritrova il suo arco monumentale. Dopo quasi due anni di lavori di restauro e messa in sicurezza, curati dal Comune di Napoli in collaborazione con la Soprintendenza, questa mattina...",
+    "link": "https://www.ilmattino.it/napoli/citta/napoli_port_alba_arco_monumentale_manfredi-9949016.html",
+    "pubblicato": "2026-12-13T11:45:29Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e4a79fe86347247c",
+     "fonte": "repubblicasud",
+     "titolo": "La città ritrova l’Arco di Port’Alba “Ora diventi come Montmartre”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/napoli_la_citta_ritrova_l_arco_di_port_alba_ora_diventi_come_montmartre-425792836/",
+     "pubblicato": "2026-12-14T00:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "917e3c890141ee7b",
+    "e4a79fe86347247c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Port Alba Gaetano Manfredi | Napoli Port Alba Gaetano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnEzUmxZZWhud1pHZTk0Mmw1b2lLWUx0M1RTOHUzOEM0RTcwTFhfNzdPSTFjQk45OFZFZ3ljTlpJeXJYMnZIVTZSS1JXVE9DOVowQkRIMmhPWVNhcDJoaERoUEhRR3ViUGR4WGhySTI1dmJCTWVCbnlXNktiR2dVWVFEa2J5dGtDOFkzNU5WaGJVOVNXSXA3cGVueVlILU1vMzY0VFVTWUdNaW9wbUxtUi1COHNiUFFNSGNseVZVa254OWc5b3V4SEIzS2NSQko2X2lrejZDMzdZQ056NmfSAeMBQVVfeXFMTU84clJQYWYxRm9JVlBUQ05zWU1DWUJPaVpBTTU0d24wb1lGV2QweWZZbUlpejlHbHl4azNNWExSUzIyZTRzeW45WjBjd0Z4eTRHUUVzUDk5Sk5QSVFwMWUyMVFBWFY3VU9ERDJ2T3FxS25hX2JrT3EwVGtmWnItRmU1eGlqRkZiMkwwUFBkNG1QSTBzelFQRExGRmFmQkVsdTl3RUNNU1IzQ1otWXkzTEtQSVpUWjNMM1plaDh2NEtGNkMyLW9rSXQxb19JSmdxdk8ybWNySHhwcTZLRmNYWjdxQ1U?oc=5",
+      "data": "2026-12-13T12:45:00Z"
+     }
+    ],
+    "controllato": "2026-12-15T12:03:14Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnEzUmxZZWhud1pHZTk0Mmw1b2lLWUx0M1RTOHUzOEM0RTcwTFhfNzdPSTFjQk45OFZFZ3ljTlpJeXJYMnZIVTZSS1JXVE9DOVowQkRIMmhPWVNhcDJoaERoUEhRR3ViUGR4WGhySTI1dmJCTWVCbnlXNktiR2dVWVFEa2J5dGtDOFkzNU5WaGJVOVNXSXA3cGVueVlILU1vMzY0VFVTWUdNaW9wbUxtUi1COHNiUFFNSGNseVZVa254OWc5b3V4SEIzS2NSQko2X2lrejZDMzdZQ056NmfSAeMBQVVfeXFMTU84clJQYWYxRm9JVlBUQ05zWU1DWUJPaVpBTTU0d24wb1lGV2QweWZZbUlpejlHbHl4azNNWExSUzIyZTRzeW45WjBjd0Z4eTRHUUVzUDk5Sk5QSVFwMWUyMVFBWFY3VU9ERDJ2T3FxS25hX2JrT3EwVGtmWnItRmU1eGlqRkZiMkwwUFBkNG1QSTBzelFQRExGRmFmQkVsdTl3RUNNU1IzQ1otWXkzTEtQSVpUWjNMM1plaDh2NEtGNkMyLW9rSXQxb19JSmdxdk8ybWNySHhwcTZLRmNYWjdxQ1U?oc=5",
+     "data": "2026-12-13T12:45:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "60b1d3ceb09b608e": {
+   "id": "60b1d3ceb09b608e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "60b1d3ceb09b608e",
+    "fonte": "quotidianodelsud",
+    "titolo": "Intimidazione a Rombiolo, incendiato l’escavatore di un imprenditore agricolo. Danni ingenti",
+    "estratto": "Il Quotidiano del Sud Intimidazione a Rombiolo, incendiato l’escavatore di un imprenditore agricolo. Danni ingenti Per l’imprenditore agricolo di Rombiolo è il quinto episodio intimidatorio in…",
+    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/nera/2026/12/14/intimidazione-a-rombiolo-incendiato-lescavatore-di-un-imprenditore-agricolo-danni-ingenti",
+    "pubblicato": "2026-12-14T12:21:15Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "df90e2b34b1b98ad",
+     "fonte": "lacnews24",
+     "titolo": "Incendiato l'escavatore di un imprenditore nel vibonese: è il quinto attentato in cinque anni",
+     "estratto": "Il mezzo, di proprietà di Fabio De Gaetano, è stato distrutto dalle fiamme a Presinaci. Danni per oltre 15mila euro. Indagano i carabinieri, al vaglio l'ipotesi intimidatoria",
+     "link": "https://www.lacnews24.it/cronaca/incendiato-lescavatore-di-un-imprenditore-nel-vibonese-e-il-quinto-attentato-in-cinque-anni-b34uyt0e",
+     "pubblicato": "2026-12-14T17:06:27Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "60b1d3ceb09b608e",
+    "df90e2b34b1b98ad"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rombiolo Danni Intimidazione imprenditore incendiato | Rombiolo Danni Intimidazione imprenditore",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-15T12:03:22Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "cc518bc3df060022": {
+   "id": "cc518bc3df060022",
+   "sezione": "territori",
+   "notizia": {
+    "id": "cc518bc3df060022",
+    "fonte": "giornaledisicilia",
+    "titolo": "Ars, comincia la maratona per la Finanziaria",
+    "estratto": "Approvato dall'aula il bilancio consolidato",
+    "link": "https://gds.it/articoli/politica/2026/12/14/ars-comincia-la-maratona-per-la-finanziaria-1eb8a9c4-28f5-4d11-a63a-4a0d563eaafa/",
+    "pubblicato": "2026-12-14T16:10:31Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f614f2febe40b9fd",
+     "fonte": "repubblicasud",
+     "titolo": "Ars, via all’esame della Finanziaria in aula: scontro tra M5s e Galvagno sulle mancette",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/politica/2026/12/14/news/ars_via_all_esame_della_finanziaria_in_aula_scontro_tra_m5s_e_galvagno_sulle_mancette-425795104/",
+     "pubblicato": "2026-12-14T17:23:24Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "cc518bc3df060022",
+    "f614f2febe40b9fd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ars Finanziaria comincia maratona",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-15T12:03:30Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ff2a25f67ac3afdc": {
+   "id": "ff2a25f67ac3afdc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ff2a25f67ac3afdc",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Taranto diventa sempre più universitaria: Uniba apre un secondo dipartimento entro il 2027",
+    "estratto": "Primo risultato del tavolo con i rettori pugliesi: arriva Scienze Biomediche. Sul tavolo nuovi corsi, professioni sanitarie e un hub internazionale per trattenere i giovani e attrarre studenti",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2249926/taranto-diventa-sempre-piu-universitaria-uniba-apre-un-secondo-dipartimento-entro-il-2027.html",
+    "pubblicato": "2026-12-14T17:25:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4f1dae346d0e98ff",
+     "fonte": "repubblicasud",
+     "titolo": "A Taranto apre nuovo dipartimento di Scienze biomediche Uniba: “Rilanciamo la città universitaria”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/a_taranto_apre_nuovo_dipartimento_di_scienze_biomediche_uniba_rilanciamo_la_citta_universitaria-425795185/",
+     "pubblicato": "2026-12-14T17:42:59Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ff2a25f67ac3afdc",
+    "4f1dae346d0e98ff"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Uniba 2027 universitaria dipartimento Taranto | Uniba 2027 universitaria dipartimento",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Uniba raddoppia a Taranto, nel 2027 nuovo dipartimento di Scienze Biomediche",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwY9IB-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwYw?oc=5",
+      "data": "2026-12-14T16:59:51Z"
+     }
+    ],
+    "controllato": "2026-12-15T12:03:34Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Uniba raddoppia a Taranto, nel 2027 nuovo dipartimento di Scienze Biomediche",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwY9IB-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwYw?oc=5",
+     "data": "2026-12-14T16:59:51Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "00a186233c9f3142": {
+   "id": "00a186233c9f3142",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "00a186233c9f3142",
+    "fonte": "valigiablu",
+    "titolo": "Dal caos del Campo largo ad Atreju antiwoke – Viaggio nella politica italiana #23",
+    "estratto": "Meloni, Atreju, l'antiwoke e le crepe nelle destre europee, la lettera di Francesca Mannocchi al PD sull'Ucraina e la crisi del campo largo: il punto con Emiliano Fittipaldi, Karma B e Giulia Blasi.",
+    "link": "https://www.valigiablu.it/campo-largo-ucraina-atreje-antiwoke-podcast/",
+    "pubblicato": "2026-12-14T08:08:54Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "00a186233c9f3142"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campo Atreju Viaggio antiwoke politica | Campo Atreju Viaggio antiwoke",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-15T12:03:42Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d8de62f08d33102a": {
+   "id": "d8de62f08d33102a",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d8de62f08d33102a",
+    "fonte": "pagellapolitica",
+    "titolo": "Le armi all’Ucraina dividono il centrosinistra anche fuori dall’Italia",
+    "estratto": "In Germania e in Spagna i socialdemocratici si dividono dalla sinistra radicale, mentre in Francia gli ecologisti hanno trovato un accordo con il partito di Mélenchon",
+    "link": "https://pagellapolitica.it/articoli/armi-ucraina-divisioni-centrosinistra-europa",
+    "pubblicato": "2026-12-14T14:39:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d8de62f08d33102a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ucraina Italia centrosinistra dividono armi | Ucraina Italia centrosinistra dividono",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Aiuti a Kiev dividono i poli, salta tavolo centrosinistra",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkFaWGc4Ujd4aDhFSEVOOFZkWDRnTmtOVE8yT1dXeWZvbXl0YUtxQ3RGN1dybXJkZ1BCV2xDcXl5UnItVThEMmQ0Ql9LY3dZNnNkM3hLNjZ6ejZwZWtBNTZLcjdXMGNzZkZVLXRMV3hRTWFOX2xHb2pvNTIxT2o2TEFLeWd1UQ?oc=5",
+      "data": "2026-12-12T20:28:56Z"
+     }
+    ],
+    "controllato": "2026-12-15T12:03:50Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Aiuti a Kiev dividono i poli, salta tavolo centrosinistra",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkFaWGc4Ujd4aDhFSEVOOFZkWDRnTmtOVE8yT1dXeWZvbXl0YUtxQ3RGN1dybXJkZ1BCV2xDcXl5UnItVThEMmQ0Ql9LY3dZNnNkM3hLNjZ6ejZwZWtBNTZLcjdXMGNzZkZVLXRMV3hRTWFOX2xHb2pvNTIxT2o2TEFLeWd1UQ?oc=5",
+     "data": "2026-12-12T20:28:56Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "9d2d437b7456d558": {
+   "id": "9d2d437b7456d558",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "9d2d437b7456d558",
+    "fonte": "facta",
+    "titolo": "Non è vero che il segretario generale della NATO ha detto a Macron di smettere di dare all’Ucraina false speranze di vittoria",
+    "estratto": "È un deepfake realizzato per diffondere una notizia del tutto inventata",
+    "link": "https://www.facta.news/antibufale/segretario-nato-rutte-macron-soldi-ucraina",
+    "pubblicato": "2026-12-15T07:59:55Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "9d2d437b7456d558"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "NATO Macron Ucraina segretario generale | NATO Macron Ucraina segretario",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-15T12:04:06Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "85cf4230149c328c": {
+   "id": "85cf4230149c328c",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "85cf4230149c328c",
+    "fonte": "facta",
+    "titolo": "Non è vero che Xi Jinping ha minacciato di attaccare la NATO e difeso la Russia",
+    "estratto": "È una notizia infondata",
+    "link": "https://www.facta.news/antibufale/xi-jinping-minaccia-nato-difendere-russia",
+    "pubblicato": "2026-12-15T08:03:23Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "85cf4230149c328c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Jinping NATO Russia minacciato attaccare | Jinping NATO Russia minacciato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-15T12:04:14Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "1592038af78e931a": {
+   "id": "1592038af78e931a",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "1592038af78e931a",
+    "fonte": "facta",
+    "titolo": "La “sostituzione etnica” è una teoria del complotto letale",
+    "estratto": "Si è ormai trasformata in un «mito politico» utilizzato da attentatori neonazisti sempre più giovani. L’ultimo caso è l’attacco mortale alla moschea di Milwaukee",
+    "link": "https://www.facta.news/articoli/sostituzione-etnica-teoria-del-complotto-letale",
+    "pubblicato": "2026-12-15T10:01:36Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "1592038af78e931a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "sostituzione complotto etnica teoria letale | sostituzione complotto etnica teoria",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [],
+    "controllato": "2026-12-15T12:04:22Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bdf7662958881923": {
+   "id": "bdf7662958881923",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "bdf7662958881923",
+    "fonte": "pagellapolitica",
+    "titolo": "Piantedosi esagera i meriti del governo sulla sicurezza",
+    "estratto": "Ospite di Atreju, il ministro dell’Interno ha parlato di diversi temi, dalla criminalità minorile ai centri in Albania, commettendo diverse imprecisioni",
+    "link": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
+    "pubblicato": "2026-12-15T10:13:24Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "bdf7662958881923"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-15T12:02:09Z",
+   "in_pagina_dal": "2026-12-15T12:02:09Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Piantedosi sicurezza esagera governo meriti | Piantedosi sicurezza esagera governo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-15T12:04:30Z"
+   },
+   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
