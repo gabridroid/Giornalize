@@ -4003,9 +4003,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:04:38Z"
+    "controllato": "2026-12-16T17:22:40Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4044,9 +4044,9 @@
       "data": "2026-12-09T10:09:40Z"
      }
     ],
-    "controllato": "2026-12-15T12:04:46Z"
+    "controllato": "2026-12-16T17:22:48Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4105,9 +4105,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-15T12:04:54Z"
+    "controllato": "2026-12-16T17:22:56Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4147,11 +4147,11 @@
     "domanda": "Vladimir Luxuria Salmo Foggia capodanno | Vladimir Luxuria Salmo Foggia",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-15T12:05:02Z"
+    "controllato": "2026-12-16T17:23:04Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4191,11 +4191,11 @@
     "domanda": "Capurso finisce pistola guardia giurata | Capurso finisce pistola guardia",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-15T12:05:10Z"
+    "controllato": "2026-12-16T17:23:12Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4245,9 +4245,9 @@
       "data": "2026-12-09T20:08:00Z"
      }
     ],
-    "controllato": "2026-12-15T12:05:18Z"
+    "controllato": "2026-12-16T17:23:20Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4292,11 +4292,18 @@
    "in_pagina_dal": "2026-12-10T09:43:19Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Brindisi Cala Materdomini cadavere spiaggia | Brindisi Cala Materdomini cadavere",
+    "domanda": "Brindisi Cala Materdomini cadavere spiaggia",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 9,
     "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Cadavere in spiaggia a Brindisi, forse è il pescatore scomparso in Molise",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0WtIB-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0Wg?oc=5",
+      "data": "2026-12-07T08:00:00Z"
+     },
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
@@ -4305,9 +4312,9 @@
       "data": "2026-12-07T09:22:22Z"
      }
     ],
-    "controllato": "2026-12-15T12:05:26Z"
+    "controllato": "2026-12-16T17:23:28Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4316,6 +4323,14 @@
      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQmwtcnhsZC10eG00cXhrVkowcWJUQzR6aGtUb3FHREtqbWstRWNVVktKRHdhN0lkaWVUOTBaakh4OGpWOXFDcFRwYlI3aXdGbzBQcE4wUlZwZTFXM05IV0wwMG5tSmhCYlBuOXZkSERIUXp3cXdHWF91SjJaYUVQZzZZT3VkT3o2WFRGTU5wX0ppWDlZMjVId2wxM0FoeW9WbXNKMGZfd3gwMTJEWHNhZ2VlR0xMUWJscVJfcFZ5b2dyc2t0MnhoS05QM0pQai1WUTZ2RkhFTjN2bUZkRjl2azlLdEpGUGFNbENIZFJsTVUwbkJDZEN1eWQ4bVpndWtvTVHSAYICQVVfeXFMTUJsLXJ4bGQtdHhtNHF4a1ZKMHFiVEM0emhrVG9xR0RLam1rLUVjVVZLSkR3YTdJZGllVDkwWmpIeDhqVjlxQ3BUcGJSN2l3Rm8wUHBOMFJWcGUxVzNOSFdMMDBubUpoQmJQbjl2ZEhESFF6d3F3R1hfdUoyWmFFUGc2WU91ZE96NlhURk1OcF9KaVg5WTI1SHdsMTNBaHlvVm1zSjBmX3d4MDEyRFhzYWdlZUdMTFFibHFSX3BWeW9ncnNrdDJ4aEtOUDNKUGotVlE2dkZIRU4zdm1GZEY5dms5S3RKRlBhTWxDSGRSbE1VMG5CQ2RDdXlkOG1aZ3Vrb01R?oc=5",
      "data": "2026-12-07T09:56:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Cadavere in spiaggia a Brindisi, forse è il pescatore scomparso in Molise",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0WtIB-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0Wg?oc=5",
+     "data": "2026-12-07T08:00:00Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -4373,11 +4388,11 @@
     "domanda": "Bisceglie Turris migliorano condizioni poliziotto | Bisceglie Turris migliorano condizioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:05:34Z"
+    "controllato": "2026-12-16T17:23:32Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4425,7 +4440,7 @@
     "domanda": "Don Mimmo Battaglia Napoli superiamo | Don Mimmo Battaglia Napoli",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 22,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4435,9 +4450,9 @@
       "data": "2026-12-08T11:29:00Z"
      }
     ],
-    "controllato": "2026-12-15T12:05:42Z"
+    "controllato": "2026-12-16T17:23:40Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4487,9 +4502,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-15T12:05:50Z"
+    "controllato": "2026-12-16T17:23:48Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4915,11 +4930,11 @@
     "domanda": "Gustavo Delgado Mennea Moro Giornalista | Gustavo Delgado Mennea Moro",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-15T12:05:58Z"
+    "controllato": "2026-12-16T17:23:56Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4959,11 +4974,11 @@
     "domanda": "Tony Colombo inammissibile Riciclaggio cantante | Tony Colombo inammissibile Riciclaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:06Z"
+    "controllato": "2026-12-16T17:24:04Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4994,9 +5009,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:14Z"
+    "controllato": "2026-12-16T17:24:12Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5027,9 +5042,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:22Z"
+    "controllato": "2026-12-16T17:24:20Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5058,11 +5073,11 @@
     "domanda": "prigionieri soldati ucraini tatuati simboli | prigionieri soldati ucraini tatuati",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:30Z"
+    "controllato": "2026-12-16T17:24:28Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5091,11 +5106,11 @@
     "domanda": "Egitto sfruttamento gelsomini origine profumi | Egitto sfruttamento gelsomini origine",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:38Z"
+    "controllato": "2026-12-16T17:24:36Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5126,9 +5141,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-15T12:06:54Z"
+    "controllato": "2026-12-16T17:24:44Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5170,9 +5185,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:02Z"
+    "controllato": "2026-12-16T17:24:52Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5228,11 +5243,11 @@
     "domanda": "Napoli Port Alba smontaggio svelarsi | Napoli Port Alba smontaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:10Z"
+    "controllato": "2026-12-16T17:25:00Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5272,11 +5287,11 @@
     "domanda": "Gennaro Capitale pedinamenti depistaggio riservati | Gennaro Capitale pedinamenti depistaggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:18Z"
+    "controllato": "2026-12-16T17:25:08Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5334,9 +5349,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:26Z"
+    "controllato": "2026-12-16T17:25:16Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5447,7 +5462,7 @@
     "controllato": "2026-12-13T21:47:16Z"
    },
    "ultimo_controllo": "2026-12-13T21:45:12Z",
-   "tentativi_falliti": 1,
+   "tentativi_falliti": 2,
    "riprese": [],
    "grandi_nei_feed": []
   },
@@ -5541,11 +5556,11 @@
     "domanda": "Storia giornalisti davanti",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-13T21:47:40Z"
+    "controllato": "2026-12-16T17:21:16Z"
    },
-   "ultimo_controllo": "2026-12-13T21:45:12Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6093,9 +6108,9 @@
       "data": "2026-12-10T11:54:00Z"
      }
     ],
-    "controllato": "2026-12-14T14:20:14Z"
+    "controllato": "2026-12-16T17:21:20Z"
    },
-   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6146,9 +6161,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-14T14:20:22Z"
+    "controllato": "2026-12-16T17:21:28Z"
    },
-   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6190,9 +6205,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-14T14:20:29Z"
+    "controllato": "2026-12-16T17:21:36Z"
    },
-   "ultimo_controllo": "2026-12-14T14:17:01Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6242,9 +6257,9 @@
       "data": "2026-12-12T18:50:00Z"
      }
     ],
-    "controllato": "2026-12-15T12:07:34Z"
+    "controllato": "2026-12-16T17:25:24Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6302,9 +6317,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:42Z"
+    "controllato": "2026-12-16T17:25:32Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6346,9 +6361,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-15T12:07:50Z"
+    "controllato": "2026-12-16T17:25:40Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6377,7 +6392,7 @@
     "domanda": "Zelensky Ucraina 2026 trascorso grafico | Zelensky Ucraina 2026 trascorso",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Open",
@@ -6385,11 +6400,18 @@
       "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTJBcUFkbnNrSlJvMUctb3FsZ1NSSXhSckNaVFpnb1oxZXloR29fanhocVg2NVlDeXVkbHVVQlVEZTFxN0tiRkNCOXFDWkFWWlkzRHZEQTg0RlVLQ19WVzNVelRjUjc4eEhqOUx2NW1ZdW4wRDk1UU9lbjdvdkhtUEdwRGJfekxRMU9oTkEwbEJMNS1WbUE?oc=5",
       "data": "2026-12-11T15:42:59Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
+      "data": "2026-12-16T11:25:00Z"
      }
     ],
-    "controllato": "2026-12-15T12:07:58Z"
+    "controllato": "2026-12-16T17:25:48Z"
    },
-   "ultimo_controllo": "2026-12-15T12:02:09Z",
+   "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6397,6 +6419,13 @@
      "titolo": "Questo grafico su Zelensky non risulta pubblicato da The Economist",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdTJBcUFkbnNrSlJvMUctb3FsZ1NSSXhSckNaVFpnb1oxZXloR29fanhocVg2NVlDeXVkbHVVQlVEZTFxN0tiRkNCOXFDWkFWWlkzRHZEQTg0RlVLQ19WVzNVelRjUjc4eEhqOUx2NW1ZdW4wRDk1UU9lbjdvdkhtUEdwRGJfekxRMU9oTkEwbEJMNS1WbUE?oc=5",
      "data": "2026-12-11T15:42:59Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
+     "data": "2026-12-16T11:25:00Z",
      "da": "termometro"
     }
    ],
