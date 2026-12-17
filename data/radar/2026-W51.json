@@ -2220,7 +2220,15 @@
    },
    "ultimo_controllo": "2026-12-17T00:11:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lite in strada tra parenti finisce in sparatoria: un ferito e 4 persone arrestate",
+     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_14/a-lucera-lite-in-strada-tra-parenti-finisce-in-sparatoria-un-ferito-e-quattro-persone-arrestate-be145195-d87f-4ea5-95ec-6bf015666xlk.shtml",
+     "data": "2026-12-14T11:06:26Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -2342,7 +2350,16 @@
    },
    "ultimo_controllo": "2026-12-17T00:11:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "“Vogliamo tornare a casa per sempre”, la commovente letterina a Babbo Natale dei bambini della famiglia nel bosco",
+     "link": "https://www.ilgiornale.it/news/nazionale/vogliamo-tornare-a-casa-per-sempre-la-commovente-letterina-a-babbo-natale-dei-bambini-della-famiglia-nel-bosco/",
+     "data": "2026-12-15T08:37:58Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
@@ -2464,6 +2481,169 @@
      "prima": true
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "1c61d85e274d22c5": {
+   "id": "1c61d85e274d22c5",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1c61d85e274d22c5",
+    "fonte": "vdnews",
+    "titolo": "\"Avengers: Doomsday\" ha incassato 400 milioni prima ancora di uscire",
+    "estratto": "grazie alle prevendite, che sono state talmente tante da far aggiungere proiezioni alle 5:00 di mattina",
+    "link": "https://www.vdnews.it/intrattenimento/2026/12/16/news/avengers-doomsday-ha-incassato-400-milioni-prima-ancora-di-uscire-23755481/",
+    "pubblicato": "2026-12-16T08:35:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "37f60f6fe2e808dc",
+     "fonte": "linkiesta",
+     "titolo": "Avengers: Doomsday è un divertente mappazzone per nerd, con un gran cattivo dentro",
+     "estratto": "Ci voleva il ritorno di Robert Downey Jr. per rilanciare la Marvel. Tra morti eccellenti e sensi di colpa paterni, i fratelli Russo costruiscono una storia attorno al primo gesto egoistico di…",
+     "link": "https://www.linkiesta.it/2026/12/avengers-doomsday-recensione-marvel-robert-downey-jr/",
+     "pubblicato": "2026-12-17T03:45:59Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "1c61d85e274d22c5",
+    "37f60f6fe2e808dc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T05:57:57Z",
+   "in_pagina_dal": "2026-12-17T05:57:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Avengers Doomsday 400 incassato milioni | Avengers Doomsday 400 incassato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [
+     {
+      "testata": "TGCom24",
+      "dominio": "tgcom24.mediaset.it",
+      "titolo": "Ecco il \"Dunesday\": previsto il box office più ricco della storia con 500 milioni",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkw5N0dqRFY4aFIwMlRMSnRLSnhxVGp4YjFWV2U3cTV2cjhJdjRad2ZiVVpDLVU3akdnSkpoSU5lS3NmV1hsTVU5ZEt4dGdxY25xTUNjU0ExU29sM0JsSkc4Ykp6ZTE5YmlJTlNCMVZVckprVURxTUc5b2NsU0NaVU1oV3ZHODhQUFBFaHRkeXc0QUl0M2fSAWhBVV95cUxOei0wTm9mN2JkNGxCSGNKQ2lBNS1zNDAwdXdJeTlBYXVrQXB3cGMzXzZVV2cwVng3dVRtTDZkY1pHMHNUb0FUQ1loa0oxSElVeHZNb0NkdnpmZk1DSTFBMTRiSEYyYXpKMQ?oc=5",
+      "data": "2026-12-16T12:15:34Z"
+     }
+    ],
+    "controllato": "2026-12-17T05:58:22Z"
+   },
+   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "TGCom24",
+     "titolo": "Ecco il \"Dunesday\": previsto il box office più ricco della storia con 500 milioni",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkw5N0dqRFY4aFIwMlRMSnRLSnhxVGp4YjFWV2U3cTV2cjhJdjRad2ZiVVpDLVU3akdnSkpoSU5lS3NmV1hsTVU5ZEt4dGdxY25xTUNjU0ExU29sM0JsSkc4Ykp6ZTE5YmlJTlNCMVZVckprVURxTUc5b2NsU0NaVU1oV3ZHODhQUFBFaHRkeXc0QUl0M2fSAWhBVV95cUxOei0wTm9mN2JkNGxCSGNKQ2lBNS1zNDAwdXdJeTlBYXVrQXB3cGMzXzZVV2cwVng3dVRtTDZkY1pHMHNUb0FUQ1loa0oxSElVeHZNb0NkdnpmZk1DSTFBMTRiSEYyYXpKMQ?oc=5",
+     "data": "2026-12-16T12:15:34Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "La Marvel voleva rinnovarsi, ma è dovuta tornare indietro",
+     "link": "https://www.ilpost.it/2026/12/15/avengers-doomsday-marvel/",
+     "data": "2026-12-15T15:56:35Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Un ripasso prima di “Avengers: Doomsday”",
+     "link": "https://www.ilpost.it/2026/12/14/guida-avengers-doomsday/",
+     "data": "2026-12-14T15:37:27Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "5cda8f6135b65c62": {
+   "id": "5cda8f6135b65c62",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5cda8f6135b65c62",
+    "fonte": "repubblicasud",
+    "titolo": "Bagnoli, nessun contaminante nelle acque dragate",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/bagnoli_nessun_contaminante_nelle_acque_dragate-425800039/",
+    "pubblicato": "2026-12-16T13:12:23Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "52bffca1c5e79645",
+     "fonte": "ilmattino",
+     "titolo": "Bagnoli, cozze commestibili. Le analisi dell'Istituto Zooprofilattico: «Il dragaggio non inquina»",
+     "estratto": "Due chili di cozze pescate fino a 15 metri di profondità nelle acque di Bagnoli - dove si è fatto il dragaggio marino per l?America?s Cup - erano così pulite, pure...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/bagnoli_cozze_commestibili_le_analisi_dell_istituto_zooprofilattico_il_dragaggio_non_inquina-9955726.html",
+     "pubblicato": "2026-12-16T22:55:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5cda8f6135b65c62",
+    "52bffca1c5e79645"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T05:57:57Z",
+   "in_pagina_dal": "2026-12-17T05:57:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bagnoli contaminante dragate nessun acque | Bagnoli contaminante dragate nessun",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-17T05:58:26Z"
+   },
+   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "abd7ddfd54646b7c": {
+   "id": "abd7ddfd54646b7c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "abd7ddfd54646b7c",
+    "fonte": "repubblicasud",
+    "titolo": "Morì in moto a 17 anni per asfalto dissestato a Bari: a processo due direttori dei lavori",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/mori_moto_a_17_anni_per_asfalto_dissestato_bari_processo_direttori_lavori-425801424/",
+    "pubblicato": "2026-12-16T19:55:11Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "33547614dc9ab688",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Matteo morì a 17 anni per l'asfalto rovinato», i titolari di due ditte a processo: omicidio stradale",
+     "estratto": "Lo studente sbalzato dalla moto su corso Alcide de Gasperi a novembre 2023: andava troppo forte, ma per la Procura i lavori in corso furono concausa della tragedia",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2252949/matteo-mori-a-17-anni-per-l-asfalto-rovinato-i-titolari-di-due-ditte-a-processo-omicidio-stradale.html",
+     "pubblicato": "2026-12-17T05:45:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "abd7ddfd54646b7c",
+    "33547614dc9ab688"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T05:57:57Z",
+   "in_pagina_dal": "2026-12-17T05:57:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari dissestato direttori processo asfalto | Bari dissestato direttori processo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-17T05:58:35Z"
+   },
+   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
