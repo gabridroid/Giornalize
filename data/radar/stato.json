@@ -1,271 +1,14 @@
 {
- "aggiornato": "2026-12-17T05:57:57Z",
+ "aggiornato": "2026-12-17T13:14:28Z",
  "termometro": {
   "ultimo_successo": "2026-12-17T05:57:57Z",
   "servizio": "google_news",
-  "errori_consecutivi": 0,
-  "primo_errore": "2026-12-16T17:18:37Z",
-  "ultimo_errore": "2026-12-16T17:18:37Z",
-  "errore": "google_news ha risposto 429"
+  "errori_consecutivi": 5,
+  "primo_errore": "2026-12-17T13:14:28Z",
+  "ultimo_errore": "2026-12-17T13:14:28Z",
+  "errore": "google_news ha risposto 503"
  },
  "voci": {
-  "6510eb006fc2c1cc": {
-   "id": "6510eb006fc2c1cc",
-   "sezione": "territori",
-   "notizia": {
-    "id": "6510eb006fc2c1cc",
-    "fonte": "quotidianodelsud",
-    "titolo": "Brindisi, cadavere su una spiaggia a Cala Materdomini",
-    "estratto": "Il Quotidiano del Sud Brindisi, cadavere su una spiaggia a Cala Materdomini Un uomo trovato morto a Cala Materdomini, a Brindisi. I carabinieri indagano. Tra le ipotesi si pensa possa essere il…",
-    "link": "https://www.quotidianodelsud.it/puglia/brindisi/cronache/nera/2026/12/07/brindisi-cadavere-su-una-spiaggia-a-cala-materdomini",
-    "pubblicato": "2026-12-07T10:08:18Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "8a89c27424ec2533",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Un cadavere ritrovato in spiaggia a Brindisi, forse è il pescatore scomparso in Molise",
-     "estratto": "Il corpo rinvenuto a Cala Materdomini. Sono in corso accertamenti per verificare che si tratti del 65enne",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2240403/un-cadavere-ritrovato-in-spiaggia-a-brindisi-forse-e-il-pescatore-scomparso-in-molise.html",
-     "pubblicato": "2026-12-07T10:19:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "6510eb006fc2c1cc",
-    "8a89c27424ec2533"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-10T09:43:19Z",
-   "in_pagina_dal": "2026-12-10T09:43:19Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Brindisi Cala Materdomini cadavere spiaggia",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Cadavere in spiaggia a Brindisi, forse è il pescatore scomparso in Molise",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0WtIB-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0Wg?oc=5",
-      "data": "2026-12-07T08:00:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Brindisi, trovato cadavere in spiaggia",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUFuRXhlTWRtRDl5cm1uQ0FRelVvUDh6cTdRMENhQjhUVjl4SWFIdzA3OEUyTjZtNXJWYmRhcFVPTnZxcmQ2M0syRUxyQWdGcDhFV0dpSTdKNWE5ZDExbUxKUVZZNkpGYW5meW8yeldXNk51bTlmR3hEWFNEZHpYWnZxbDZ0MzJZN1dVRDNRTnQ0cmtWT3l6bmpzT1FvMVZydDRKQ1RYb1FYYlZRMnpwZDdGdU5HNEVHTjhQbDd0QdIBxAFBVV95cUxOR2ZmWDRuRExfRzNhODFqdnpIZ1hlRFU0VGdfNnJpU3BHSG01My1PcGljODRkWHIxTFd1MTlFSlV1bnQwQ2tHczVpSDd6QUdfTFpJNEY1dXFnTl9MMnFLelZVNUJYUVV1MjhaT04zVnRWcUF0V0hRRDhXWjR3cmFNd252S1FkM1l3OWxMdVdVcVpvSUs1eFRBTWtobW9vNmlZNU9TLWtwbHE3VVV6ZUlTSUhOcXlZWWl0eDFZNDN6aUYwVV9P?oc=5",
-      "data": "2026-12-07T09:22:22Z"
-     }
-    ],
-    "controllato": "2026-12-16T17:23:28Z"
-   },
-   "ultimo_controllo": "2026-12-16T17:18:37Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Ritrovato un cadavere in spiaggia, forse di un pescatore disperso in Abruzzo",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQmwtcnhsZC10eG00cXhrVkowcWJUQzR6aGtUb3FHREtqbWstRWNVVktKRHdhN0lkaWVUOTBaakh4OGpWOXFDcFRwYlI3aXdGbzBQcE4wUlZwZTFXM05IV0wwMG5tSmhCYlBuOXZkSERIUXp3cXdHWF91SjJaYUVQZzZZT3VkT3o2WFRGTU5wX0ppWDlZMjVId2wxM0FoeW9WbXNKMGZfd3gwMTJEWHNhZ2VlR0xMUWJscVJfcFZ5b2dyc2t0MnhoS05QM0pQai1WUTZ2RkhFTjN2bUZkRjl2azlLdEpGUGFNbENIZFJsTVUwbkJDZEN1eWQ4bVpndWtvTVHSAYICQVVfeXFMTUJsLXJ4bGQtdHhtNHF4a1ZKMHFiVEM0emhrVG9xR0RLam1rLUVjVVZLSkR3YTdJZGllVDkwWmpIeDhqVjlxQ3BUcGJSN2l3Rm8wUHBOMFJWcGUxVzNOSFdMMDBubUpoQmJQbjl2ZEhESFF6d3F3R1hfdUoyWmFFUGc2WU91ZE96NlhURk1OcF9KaVg5WTI1SHdsMTNBaHlvVm1zSjBmX3d4MDEyRFhzYWdlZUdMTFFibHFSX3BWeW9ncnNrdDJ4aEtOUDNKUGotVlE2dkZIRU4zdm1GZEY5dms5S3RKRlBhTWxDSGRSbE1VMG5CQ2RDdXlkOG1aZ3Vrb01R?oc=5",
-     "data": "2026-12-07T09:56:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Cadavere in spiaggia a Brindisi, forse è il pescatore scomparso in Molise",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0WtIB-AFBVV95cUxNbWk4TWRJYWpucGV6cktMVFc2SlVzSzRfT3VDSlBwSzdJbUhFU3VFQ0FfVm1OOVVPYUQ4Ql9tanJQdzZHYTlHdm1STnlDdWx4c3VZZUc5YU9aYkN2OEtDSmdDcUQxbUh2aDRZY3ZhQ2pTZmNfYXNWLTVNQzBvZHJvSkVVRDVxM0pFOVRBemotZ0tLSDZxd0tCUTQwOTJ3M2tJVWo0RF8xaG55MlN3SnhkVnliazVtOVZJRkt3cUZXbVdtbHRhZERybC0weFFxcUhCaTUyaUZPRjh4NnhVMnNIRjYtT3N1YXVEdGdIbGtpYTlIYU4zOTQ0Wg?oc=5",
-     "data": "2026-12-07T08:00:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Rai News",
-     "titolo": "Brindisi, cadavere trovato sulla spiaggia: forse è il pescatore di Termoli disperso in Abruzzo",
-     "link": "https://www.rainews.it/articoli/2026/12/brindisi-cadavere-trovato-sulla-spiaggia-forse-e-il-pescatore-di-termoli-disperso-in-abruzzo-f21e3bc4-654f-45b9-a18d-6f16bd771ba5.html",
-     "data": "2026-12-07T11:33:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "ba8627546c67c930": {
-   "id": "ba8627546c67c930",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ba8627546c67c930",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Bisceglie, migliorano le condizioni del poliziotto ferito da un petardo durante la partita tra la formazione di casa e la Turris",
-    "estratto": "L'episodio è condannato da parte dell’amministrazione comunale e della squadra ospite",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2240407/bisceglie-migliorano-le-condizioni-del-poliziotto-ferito-da-un-petardo-durante-la-partita-tra-la-formazione-di-casa-e-la-turris.html",
-    "pubblicato": "2026-12-07T10:42:45Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "d28afd0b79bc3bbe",
-     "fonte": "repubblicasud",
-     "titolo": "Agente della Digos ferito con una bomba carta a Bisceglie, arrestato un ultrà della Turris",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/08/news/agente_della_digos_ferito_con_una_bomba_carta_a_bisceglie_arrestato_un_ultra_della_turris-425780083/",
-     "pubblicato": "2026-12-08T08:39:42Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "b9e69ccdc49fcb4e",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Poliziotto colpito da bomba carta dopo il match Bisceglie-Turris: arrestato un ultras campano",
-     "estratto": "Un agente della Digos della Questura Bat è stato ricoverato d'urgenza presso l'ospedale di Andria. Continuano le indagini sui disordini post partita",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2241654/poliziotto-colpito-da-bomba-carta-dopo-il-match-bisceglie-turris-arrestato-un-ultras.html",
-     "pubblicato": "2026-12-08T09:21:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "ba8627546c67c930",
-    "d28afd0b79bc3bbe",
-    "b9e69ccdc49fcb4e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-10T09:43:19Z",
-   "in_pagina_dal": "2026-12-10T09:43:19Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bisceglie Turris migliorano condizioni poliziotto | Bisceglie Turris migliorano condizioni",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-16T17:23:32Z"
-   },
-   "ultimo_controllo": "2026-12-16T17:18:37Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Grosso petardo lanciato dai tifosi a fine partia col Turris: ferito alla testa agente della Digos",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_07/bisceglie-grosso-petardo-lanciato-dai-tifosi-a-fine-partia-col-turris-ferito-alla-testa-un-poliziotto-della-digos-0413a74c-57e5-41c8-b48a-ccf37051cxlk.shtml",
-     "data": "2026-12-07T10:35:12Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "65a9f9c0ac994342": {
-   "id": "65a9f9c0ac994342",
-   "sezione": "territori",
-   "notizia": {
-    "id": "65a9f9c0ac994342",
-    "fonte": "ilmattino",
-    "titolo": "L'omelia di Don Mimmo Battaglia: «?Napoli bene?, scendi da quelle finestre, vieni in strada, superiamo i confini»",
-    "estratto": "Don Mimmo Battaglia legge la sua omelia in una chiesa affollatissima e, come sempre, nel Giorno dell?Immacolata entra nei temi dell?attualità: «Voi sapete bene...",
-    "link": "https://www.ilmattino.it/napoli/citta/napoli_immacolata_8_dicembre_omelia_don_mimmo_battaglia-9938823.html",
-    "pubblicato": "2026-12-08T10:19:01Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "9631dfe8c97c2f32",
-     "fonte": "repubblicasud",
-     "titolo": "Il cardinale: \"Dico alla Napoli bene alla finestra: venite in strada, scendete nelle periferie\"",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/08/news/napoli_cardinale_immacolata_criminalita_borghesia-425780249/",
-     "pubblicato": "2026-12-08T10:24:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "65a9f9c0ac994342",
-    "9631dfe8c97c2f32"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-10T09:43:19Z",
-   "in_pagina_dal": "2026-12-10T09:43:19Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Don Mimmo Battaglia Napoli superiamo | Don Mimmo Battaglia Napoli",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 22,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "L'omelia di Battaglia: \"Napoletani, facciamo una cordata per salvare la città\"",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUtKWWpJUVVGYkZjanlpQ1B2WU5XcHpOOVk3QkJKZFk5SzZCU3NVWGhjWlFxbldReEREUjdNTkRybkNVNnNkckZfM2xmQ2h5M1RxUm1PSnJ3eDloNVNVSTdYLTFORlRlNlZ0ODBxVnBlWkxOaTVZY0puNWZaV2k1QW05ak5DX0RTcENBMkF0TVVBS1hvUlA0NHFxSHdmN3VwR1o1YjF6Nk94MUM3ZWY0NVRYNmZXSzh4Wi01U1NMbmlUdHFkLWNUTUIySlNTZnZMclI1V1ZFUTBTUHJkSms4MWVCNVJSRVhLSWJWQWpBLWdabmticEMtQm8yWGvSAYICQVVfeXFMUDQ5S1FCajdza0FtWENONnVSUFFqRGRMTW10LVFOZjhkVl9ndU13WG1jZVlWR0laTldyVF8tSDdodkJtQVFHR1dRNWwxd2FHVDdXcGFBaGNzSGpYN2g0WUlnMVdVRkJtZ1NiYTN1Yjl4QTNqRm0talVSeTRjOTBOdXB4bXpNOFgtUlhSMVlyR2xVXzcxWDlJdlBabmVWQ05HLV9xVGRFUTFRSDM5b0g2cXpzYmF2V1R0M0VNTElfMnQ1NGVhTkE0a01waDU4ekZzamFZYTJjRnRKaG9fcldNYTZvc2xwbFRETDRGYnNTZzFLUE1oZkxFRHRKQXA1WEF5UW9B?oc=5",
-      "data": "2026-12-08T11:29:00Z"
-     }
-    ],
-    "controllato": "2026-12-16T17:23:40Z"
-   },
-   "ultimo_controllo": "2026-12-16T17:18:37Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "L'omelia di Battaglia: \"Napoletani, facciamo una cordata per salvare la città\"",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbUtKWWpJUVVGYkZjanlpQ1B2WU5XcHpOOVk3QkJKZFk5SzZCU3NVWGhjWlFxbldReEREUjdNTkRybkNVNnNkckZfM2xmQ2h5M1RxUm1PSnJ3eDloNVNVSTdYLTFORlRlNlZ0ODBxVnBlWkxOaTVZY0puNWZaV2k1QW05ak5DX0RTcENBMkF0TVVBS1hvUlA0NHFxSHdmN3VwR1o1YjF6Nk94MUM3ZWY0NVRYNmZXSzh4Wi01U1NMbmlUdHFkLWNUTUIySlNTZnZMclI1V1ZFUTBTUHJkSms4MWVCNVJSRVhLSWJWQWpBLWdabmticEMtQm8yWGvSAYICQVVfeXFMUDQ5S1FCajdza0FtWENONnVSUFFqRGRMTW10LVFOZjhkVl9ndU13WG1jZVlWR0laTldyVF8tSDdodkJtQVFHR1dRNWwxd2FHVDdXcGFBaGNzSGpYN2g0WUlnMVdVRkJtZ1NiYTN1Yjl4QTNqRm0talVSeTRjOTBOdXB4bXpNOFgtUlhSMVlyR2xVXzcxWDlJdlBabmVWQ05HLV9xVGRFUTFRSDM5b0g2cXpzYmF2V1R0M0VNTElfMnQ1NGVhTkE0a01waDU4ekZzamFZYTJjRnRKaG9fcldNYTZvc2xwbFRETDRGYnNTZzFLUE1oZkxFRHRKQXA1WEF5UW9B?oc=5",
-     "data": "2026-12-08T11:29:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "3e5a26b5fc57b817": {
-   "id": "3e5a26b5fc57b817",
-   "sezione": "territori",
-   "notizia": {
-    "id": "3e5a26b5fc57b817",
-    "fonte": "ilmattino",
-    "titolo": "Abusi su un 12enne a Casalnuovo, sei anni e mezzo all'imputato: le violenze avvennero nel retrobottega di un negozio",
-    "estratto": "Il tribunale di Nola ha condannato a sei anni e sei mesi di reclusione il 46enne arrestato lo scorso 2 giugno dalla Polizia di Stato a Casalnuovo, in provincia di Napoli, con l'accusa di avere...",
-    "link": "https://www.ilmattino.it/napoli/area_metropolitana/abusi_12enne_casalnuovo_pm_chiede_9_anni_reclusione_violenza_sessuale_sei_anni_imputato-9940968.html",
-    "pubblicato": "2026-12-09T15:18:58Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "96bbd3df6c6a74dd",
-     "fonte": "repubblicasud",
-     "titolo": "Abusi su 12enne nel Napoletano, sei anni e mezzo all'imputato",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/09/news/abusi_su_12enne_nel_napoletano_sei_anni_e_mezzo_all_imputato-425783070/",
-     "pubblicato": "2026-12-09T15:45:17Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "3e5a26b5fc57b817",
-    "96bbd3df6c6a74dd"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-10T09:43:19Z",
-   "in_pagina_dal": "2026-12-10T09:43:19Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Casalnuovo retrobottega avvennero imputato violenze | Casalnuovo retrobottega avvennero imputato",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-16T17:23:48Z"
-   },
-   "ultimo_controllo": "2026-12-16T17:18:37Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Imprenditore imputato per 15 anni per un crac che non c'era",
-     "link": "https://www.ilgiornale.it/news/cronaca-giudiziaria/imprenditore-imputato-per-15-anni-per-un-crac-che-non-cera/",
-     "data": "2026-12-11T11:30:00Z",
-     "da": "feed"
-    }
-   ]
-  },
   "715092a4616cb2ff": {
    "id": "715092a4616cb2ff",
    "sezione": "territori",
@@ -3656,13 +3399,23 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2250103/bari-scontro-tra-auto-e-moto-in-corso-cavour-traffico-in-tilt-e-centro-bloccato.html",
      "pubblicato": "2026-12-14T18:32:29Z",
      "canale": "rss"
+    },
+    {
+     "id": "bcde2d2179e6a2f2",
+     "fonte": "ilmattino",
+     "titolo": "Incidente in Tangenziale, scontro tra auto e moto a Corso Malta: riaperto lo svincolo, traffico in tilt",
+     "estratto": "Incidente in Tangenziale a Napoli. Un sinistro ha coinvolto un'auto e una moto all'altezza dello svincolo del Corso Malta e, per facilitare le operazioni di messa in sicurezza,...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/incidente_in_tangenziale_scontro_tra_auto_e_moto_a_corso_malta_chiuso_lo_svincolo_traffico_in_tilt-9952799.html",
+     "pubblicato": "2026-12-15T09:48:59Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "a717b3810780a956",
     "d67309aa7ce7c03e",
     "f7ea5613c7386ca4",
-    "9bb57a5047eb57aa"
+    "9bb57a5047eb57aa",
+    "bcde2d2179e6a2f2"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-14T14:17:01Z",
@@ -5330,7 +5083,15 @@
    },
    "ultimo_controllo": "2026-12-16T05:58:37Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Grave incidente stradale nella notte a Roma: morti due giovani di 21 e 23 anni, tre feriti",
+     "link": "https://www.rainews.it/articoli/2026/12/grave-incidente-stradale-nella-notte-a-roma-morti-due-giovani-di-23-e-25-anni-13f6ce9e-f807-4d0c-9ec4-bfccb4afd47b.html",
+     "data": "2026-12-17T11:01:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "0cbd4b780f8ef7d6": {
@@ -6233,7 +5994,15 @@
    },
    "ultimo_controllo": "2026-12-17T00:11:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Regione Lazio stanzia 20 milioni per potenziare il Fondo di Garanzia a favore delle PMI locali",
+     "link": "https://www.ilsole24ore.com/art/regione-lazio-stanzia-20-milioni-potenziare-fondo-garanzia-favore-pmi-locali-AJaEB8mC",
+     "data": "2026-12-15T17:02:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Sole 24 Ore",
@@ -6361,6 +6130,14 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkw5N0dqRFY4aFIwMlRMSnRLSnhxVGp4YjFWV2U3cTV2cjhJdjRad2ZiVVpDLVU3akdnSkpoSU5lS3NmV1hsTVU5ZEt4dGdxY25xTUNjU0ExU29sM0JsSkc4Ykp6ZTE5YmlJTlNCMVZVckprVURxTUc5b2NsU0NaVU1oV3ZHODhQUFBFaHRkeXc0QUl0M2fSAWhBVV95cUxOei0wTm9mN2JkNGxCSGNKQ2lBNS1zNDAwdXdJeTlBYXVrQXB3cGMzXzZVV2cwVng3dVRtTDZkY1pHMHNUb0FUQ1loa0oxSElVeHZNb0NkdnpmZk1DSTFBMTRiSEYyYXpKMQ?oc=5",
      "data": "2026-12-16T12:15:34Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Un ripasso prima di “Avengers: Doomsday”",
+     "link": "https://www.ilpost.it/2026/12/14/guida-avengers-doomsday/",
+     "data": "2026-12-14T15:37:27Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -6464,6 +6241,214 @@
     "controllato": "2026-12-17T05:58:35Z"
    },
    "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "849441b31f1bacdc": {
+   "id": "849441b31f1bacdc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "849441b31f1bacdc",
+    "fonte": "lacnews24",
+    "titolo": "Alta velocità in Calabria, Occhiuto: «Al lavoro per il primo miliardo, così riusciamo già a ottenere un risparmio di mezz'ora»",
+    "estratto": "Il governatore guarda alle risorse europee del Dual Use per finanziare il prolungamento fino a Praia a Mare e punta a ulteriori risparmi di tempo verso Reggio Calabria. I dettagli illustrati nel…",
+    "link": "https://www.lacnews24.it/politica/alta-velocita-in-calabria-occhiuto-al-lavoro-per-il-primo-miliardo-cosi-riusciamo-gia-a-ottenere-un-risparmio-di-mezzora-wl8k86d7",
+    "pubblicato": "2026-12-16T12:28:01Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "994458c4c2cf45c5",
+     "fonte": "quotidianodelsud",
+     "titolo": "Alta velocità fino a Praia a Mare: si cerca un miliardo per mezz’ora in meno tra Lamezia e Roma",
+     "estratto": "Il Quotidiano del Sud Alta velocità fino a Praia a Mare: si cerca un miliardo per mezz’ora in meno tra Lamezia e Roma Alta velocità fino a Praia a Mare: si cerca un miliardo per tagliare mezz’ora di…",
+     "link": "https://www.quotidianodelsud.it/calabria/politica/viabilita-e-trasporti/2026/12/17/alta-velocita-fino-a-praia-a-mare-si-cerca-un-miliardo-per-mezzora-in-meno-tra-lamezia-e-roma",
+     "pubblicato": "2026-12-17T08:13:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "849441b31f1bacdc",
+    "994458c4c2cf45c5"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6bc75a4efcd8ca11": {
+   "id": "6bc75a4efcd8ca11",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6bc75a4efcd8ca11",
+    "fonte": "quotidianodelsud",
+    "titolo": "Omicidi “Rinascita Scott”, ergastolo definitivo per Bonavota, appello bis per sei imputati",
+    "estratto": "Il Quotidiano del Sud Omicidi “Rinascita Scott”, ergastolo definitivo per Bonavota, appello bis per sei imputati Sentenza della Corte di Cassazione nel filone degli omicidi del processo Rinascita…",
+    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/2026/12/16/omicidi-rinascita-scott-ergastolo-definitivo-per-bonavota-appello-bis-per-sei-imputati",
+    "pubblicato": "2026-12-16T22:00:18Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b1b39a5290ddf9cb",
+     "fonte": "lacnews24",
+     "titolo": "Rinascita Scott: ergastolo in Cassazione per Bonavota, processo da rifare per Accorinti e Razionale",
+     "estratto": "Annullamento con rinvio anche per tre imputati accusati di un sequestro di persona. Accolto il ricorso della Procura Generale avverso l’assoluzione del presunto killer degli omicidi Cracolici e…",
+     "link": "https://www.lacnews24.it/cronaca/rinascita-scott-ergastolo-in-cassazione-per-bonavota-processo-da-rifare-per-accorinti-e-razionale-np03la96",
+     "pubblicato": "2026-12-17T06:21:33Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6bc75a4efcd8ca11",
+    "b1b39a5290ddf9cb"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bf2ace5402fffc9a": {
+   "id": "bf2ace5402fffc9a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bf2ace5402fffc9a",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Furto di cavi di rame: sospesi tutti i treni sulla linea Brindisi-Taranto",
+    "estratto": "Ferrovie dello Stato: «L'intervento dei tecnici si protrarrà per tutta la giornata»",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2253734/furto-di-cavi-di-rame-sospesi-tutti-i-treni-sulla-linea-brindisi-taranto.html",
+    "pubblicato": "2026-12-17T10:58:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4ba77fbcbce016ad",
+     "fonte": "repubblicasud",
+     "titolo": "Treni, circolazione sospesa sulla Bari-Taranto per furto di rame. Da inizio anno oltre 30 episodi",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/17/news/treni_circolazione_sospesa_bari-taranto_furto_di_rame_cancellazioni_ritardi-425803127/",
+     "pubblicato": "2026-12-17T11:43:15Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bf2ace5402fffc9a",
+    "4ba77fbcbce016ad"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "510b8177dde07121": {
+   "id": "510b8177dde07121",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "510b8177dde07121",
+    "fonte": "pagellapolitica",
+    "titolo": "Come funziona il nuovo accordo tra i Popolari, Socialisti e Liberali",
+    "estratto": "L’intesa rafforza il coordinamento tra i tre gruppi in Unione europea, ma non esclude maggioranza alternative con la destra",
+    "link": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
+    "pubblicato": "2026-12-16T09:02:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "510b8177dde07121"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "3ac9d2637d6735a2": {
+   "id": "3ac9d2637d6735a2",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "3ac9d2637d6735a2",
+    "fonte": "facta",
+    "titolo": "Come ogni anno è tornata la bufala immortale della tredicesima concessa dal regime fascista",
+    "estratto": "Fa parte di un filone revisionista che punta a inquadrare le dittature come epoche di ordine e prosperità, normalizzando l’estremismo e mettendo in dubbio la democrazia odierna",
+    "link": "https://www.facta.news/articoli/bufala-immortale-tredicesima-concessa-dal-fascismo",
+    "pubblicato": "2026-12-16T13:00:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "3ac9d2637d6735a2"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "69a90b64ffc0f94d": {
+   "id": "69a90b64ffc0f94d",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "69a90b64ffc0f94d",
+    "fonte": "pagellapolitica",
+    "titolo": "Sì, anche i partigiani hanno ricevuto armi dagli Alleati",
+    "estratto": "Il vicepresidente del Movimento 5 Stelle Stefano Patuanelli ha espresso dei dubbi al riguardo, ma le fonti storiche lo testimoniano ampiamente",
+    "link": "https://pagellapolitica.it/articoli/partigiani-armi-alleati",
+    "pubblicato": "2026-12-16T13:28:25Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "69a90b64ffc0f94d"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "07a3c05cf953af53": {
+   "id": "07a3c05cf953af53",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "07a3c05cf953af53",
+    "fonte": "facta",
+    "titolo": "No, questo parlamentare scozzese musulmano non ha detto che la Scozia dovrebbe eliminare l’alcol dai pub",
+    "estratto": "Si tratta di un intervento di Irshad Ahmed presentato in maniera fuorviante per alimentare islamofobia",
+    "link": "https://www.facta.news/antibufale/parlamentare-scozzese-musulmano-non-ha-detto-che-la-scozia-chiede-di-elimare-alcol-dai-pub",
+    "pubblicato": "2026-12-17T10:44:08Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "07a3c05cf953af53"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-17T13:14:28Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

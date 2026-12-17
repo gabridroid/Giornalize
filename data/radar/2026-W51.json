@@ -31,13 +31,23 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2250103/bari-scontro-tra-auto-e-moto-in-corso-cavour-traffico-in-tilt-e-centro-bloccato.html",
      "pubblicato": "2026-12-14T18:32:29Z",
      "canale": "rss"
+    },
+    {
+     "id": "bcde2d2179e6a2f2",
+     "fonte": "ilmattino",
+     "titolo": "Incidente in Tangenziale, scontro tra auto e moto a Corso Malta: riaperto lo svincolo, traffico in tilt",
+     "estratto": "Incidente in Tangenziale a Napoli. Un sinistro ha coinvolto un'auto e una moto all'altezza dello svincolo del Corso Malta e, per facilitare le operazioni di messa in sicurezza,...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/incidente_in_tangenziale_scontro_tra_auto_e_moto_a_corso_malta_chiuso_lo_svincolo_traffico_in_tilt-9952799.html",
+     "pubblicato": "2026-12-15T09:48:59Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "a717b3810780a956",
     "d67309aa7ce7c03e",
     "f7ea5613c7386ca4",
-    "9bb57a5047eb57aa"
+    "9bb57a5047eb57aa",
+    "bcde2d2179e6a2f2"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-14T14:17:01Z",
@@ -1604,7 +1614,15 @@
    },
    "ultimo_controllo": "2026-12-16T05:58:37Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Grave incidente stradale nella notte a Roma: morti due giovani di 21 e 23 anni, tre feriti",
+     "link": "https://www.rainews.it/articoli/2026/12/grave-incidente-stradale-nella-notte-a-roma-morti-due-giovani-di-23-e-25-anni-13f6ce9e-f807-4d0c-9ec4-bfccb4afd47b.html",
+     "data": "2026-12-17T11:01:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "0cbd4b780f8ef7d6": {
@@ -2411,7 +2429,15 @@
    },
    "ultimo_controllo": "2026-12-17T00:11:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Regione Lazio stanzia 20 milioni per potenziare il Fondo di Garanzia a favore delle PMI locali",
+     "link": "https://www.ilsole24ore.com/art/regione-lazio-stanzia-20-milioni-potenziare-fondo-garanzia-favore-pmi-locali-AJaEB8mC",
+     "data": "2026-12-15T17:02:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Sole 24 Ore",
@@ -2539,6 +2565,14 @@
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkw5N0dqRFY4aFIwMlRMSnRLSnhxVGp4YjFWV2U3cTV2cjhJdjRad2ZiVVpDLVU3akdnSkpoSU5lS3NmV1hsTVU5ZEt4dGdxY25xTUNjU0ExU29sM0JsSkc4Ykp6ZTE5YmlJTlNCMVZVckprVURxTUc5b2NsU0NaVU1oV3ZHODhQUFBFaHRkeXc0QUl0M2fSAWhBVV95cUxOei0wTm9mN2JkNGxCSGNKQ2lBNS1zNDAwdXdJeTlBYXVrQXB3cGMzXzZVV2cwVng3dVRtTDZkY1pHMHNUb0FUQ1loa0oxSElVeHZNb0NkdnpmZk1DSTFBMTRiSEYyYXpKMQ?oc=5",
      "data": "2026-12-16T12:15:34Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Un ripasso prima di “Avengers: Doomsday”",
+     "link": "https://www.ilpost.it/2026/12/14/guida-avengers-doomsday/",
+     "data": "2026-12-14T15:37:27Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
