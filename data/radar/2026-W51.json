@@ -1769,7 +1769,15 @@
    },
    "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Laurea falsa per diventare manager dell'aeroporto: ora Carmen Fiorella sarà addetta a bagagli o pulizie",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_16/laurea-falsa-per-vincere-il-bando-come-manager-dell-aeroporto-ora-carmen-fiorella-dovra-fare-le-pulizie-o-l-addetta-ai-bagagli-96bfeff1-7411-4bf5-99ce-ed99f6df4xlk.shtml",
+     "data": "2026-12-16T13:20:05Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -1925,7 +1933,16 @@
    },
    "ultimo_controllo": "2026-12-16T17:18:37Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Dagli affitti brevi al salario minimo: Laforgia sfida Leccese sulla mini-crisi",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-dagli-affitti-brevi-al-salario-minimo-laforgia-sfida-leccese-sulla-mini-crisi-5614ea87-47d2-4212-9d44-78c48784exlk.shtml",
+     "data": "2026-12-15T08:51:40Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -1964,11 +1981,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/scontro_tra_decaro_e_i_medici_di_base_meno_fondi_per_loro_servono_per_offrire_servizi_innovativi-425798218/",
      "pubblicato": "2026-12-16T06:00:00Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "38cc44ed9494533a",
+     "fonte": "giornaledisicilia",
+     "titolo": "Sanità: rivoluzione nelle liste d'attesa, adesso tocca ai medici prenotare le visite",
+     "estratto": "In giunta di governo arriva la delibera dell'assessore Caruso per cambiare il sistema di prenotazione per le liste d'attesa",
+     "link": "https://gds.it/articoli/politica/2026/12/16/sanita-rivoluzione-nelle-liste-dattesa-adesso-tocca-ai-medici-52b7109d-e7ba-4083-b3d6-3f795d9d4548/",
+     "pubblicato": "2026-12-16T14:28:58Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "56103f4bcfde4c7c",
-    "7a9eebb7939210fa"
+    "7a9eebb7939210fa",
+    "38cc44ed9494533a"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T17:18:37Z",
@@ -2146,6 +2173,293 @@
      "titolo": "'Sentinella nella nebbia-faro di Bari' è lo scatto che vince Wiki Loves Puglia",
      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNFZ0T3drYThRNlBLaWh5TzBXRkdBczBpb2lMTE1fcFhZbGUzWlVnTElEU0ZNX0tjUE9JaG1yUXFoLTJQMWxNSTBvbFM1dmVXYjhWenc1SFNZOWs2VVRNSWpYSXZpOXlkT2hEZTB3UzlJOGxzRDJpSEtIakEzUHBPWmkxODhGSjNJanRqRExvZWRyd0taSFdMQU9BUEdrZVh3VVJfTVJiWG52NlRiemV1VGR2ZkhvSWJGUmdtUGdSNnpiTlZMc184UUktOWpfWkRxdnFCSmVSX2hGeEVyQ1J1YjV4dkpLSVpWcUFWeU1MYlN0Z3l4M3EtTDkzS25mUl80MTJ4VXJUX0ZZd9IBigJBVV95cUxPNFZ0T3drYThRNlBLaWh5TzBXRkdBczBpb2lMTE1fcFhZbGUzWlVnTElEU0ZNX0tjUE9JaG1yUXFoLTJQMWxNSTBvbFM1dmVXYjhWenc1SFNZOWs2VVRNSWpYSXZpOXlkT2hEZTB3UzlJOGxzRDJpSEtIakEzUHBPWmkxODhGSjNJanRqRExvZWRyd0taSFdMQU9BUEdrZVh3VVJfTVJiWG52NlRiemV1VGR2ZkhvSWJGUmdtUGdSNnpiTlZMc184UUktOWpfWkRxdnFCSmVSX2hGeEVyQ1J1YjV4dkpLSVpWcUFWeU1MYlN0Z3l4M3EtTDkzS25mUl80MTJ4VXJUX0ZZdw?oc=5",
      "data": "2026-12-16T13:34:45Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "7215beb3171e7c75": {
+   "id": "7215beb3171e7c75",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7215beb3171e7c75",
+    "fonte": "repubblicasud",
+    "titolo": "Lucera, lite familiare in strada finisce in sparatoria fra la gente: un ferito. Arrestati in quattro",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/lucera_lite_familiare_sparatoria_un_ferito_quattro_arresti-425793667/",
+    "pubblicato": "2026-12-14T08:36:30Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "aa9b72c3b3cac875",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "La lite in famiglia degenera in una sparatoria in strada: quattro arresti a Lucera per tentato omicidio",
+     "estratto": "In carcere due uomini che avrebbero esploso complessivamente circa una decina di colpi d’arma da fuoco, ai domiciliari invece la moglie e il padre dell’uomo ferito",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2249436/la-lite-in-famiglia-degenera-in-una-sparatoria-in-strada-quattro-arresti-a-lucera-per-tentato-omicidio.html",
+     "pubblicato": "2026-12-14T09:00:10Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "7215beb3171e7c75",
+    "aa9b72c3b3cac875"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T00:11:14Z",
+   "in_pagina_dal": "2026-12-17T00:11:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lucera Arrestati sparatoria familiare finisce | Lucera Arrestati sparatoria familiare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-17T00:12:41Z"
+   },
+   "ultimo_controllo": "2026-12-17T00:11:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lite in strada tra parenti finisce in sparatoria: un ferito e 4 persone arrestate",
+     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_14/a-lucera-lite-in-strada-tra-parenti-finisce-in-sparatoria-un-ferito-e-quattro-persone-arrestate-be145195-d87f-4ea5-95ec-6bf015666xlk.shtml",
+     "data": "2026-12-14T11:06:26Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "0d135da3d994f868": {
+   "id": "0d135da3d994f868",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0d135da3d994f868",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Carmiano, blitz antimafia dei Carabinieri: tre arresti per estorsione aggravata dal metodo mafioso",
+    "estratto": "Operazione del Nucleo Investigativo, coordinata dalla Direzione Distrettuale Antimafia: nel mirino tre soggetti gravemente indiziati di aver costretto un imprenditore a pagare rilevanti somme di…",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2250717/carmiano-blitz-antimafia-dei-carabinieri-tre-arresti-per-estorsione-aggravata-dal-metodo-mafioso.html",
+    "pubblicato": "2026-12-15T07:39:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "37f50471c2a62e9a",
+     "fonte": "repubblicasud",
+     "titolo": "Area flegrea, tre arresti per maltrattamenti in famiglia",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/area_flegrea_tre_arresti_per_maltrattamenti_in_famiglia-425796256/",
+     "pubblicato": "2026-12-15T08:06:22Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "0d135da3d994f868",
+    "37f50471c2a62e9a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T00:11:14Z",
+   "in_pagina_dal": "2026-12-17T00:11:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Carmiano Carabinieri estorsione antimafia aggravata | Carmiano Carabinieri estorsione antimafia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Estorsione con metodo mafioso a un imprenditore: tre arresti",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlIzSVlmeTNVSkZiX3BaZk9hZ3hUVHMydmZjQUtWUUQ1T0hvVlZ6cFppd3JmZFJxd0NVdzVoZEJzWjJxaVJnUnVZcnV2QjdRc1NHSHhzVnRydklOTmQ3QXBXLVhSN1RjN0xtTUlBWDVSVEc5ODJSVUR6NURrMEpHUmVoV2Z6Vms1YTY3cTdRdFhMcUwyclNfVzB2MldaUS1MbEF1R0R0ZFdoNENTZ0ttbVlEWTZWUzhHYXhTdS13dlU1QVduN3dXQ3JqUWxIQ3l1QXNYdGVnbUJTNmNUc00zZGdUV0TSAeoBQVVfeXFMTXNsMTFJZ0U2S1F2VEUxdEZfYi1uN3pUQUEwOGNnQm5aQkloenhiZFk5bnhmSlRBQUEyem5Ob1luT2tQVEN2bklNUDlSbEdUUGF0V3lzVHBiWVR6MHEtLUV2Vk1Sd0F0TzZaY1dLdmpveDBJVHBtRHMwUTZHRWlnRmpTSy1veE4tN1FXanRnTnpFWVdyM1VZcmtyNmg2TVFCX3MzY2tIUm9WM3ZYa0psUVBYQXcxeDhTOGtzU0JkMHphTGo4T0wybThYcEh3b3JELXlfVkMtbjlGSV95eDhIVnVKUzJIRGVoMFlB?oc=5",
+      "data": "2026-12-15T12:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T00:12:53Z"
+   },
+   "ultimo_controllo": "2026-12-17T00:11:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Estorsione con metodo mafioso a un imprenditore: tre arresti",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlIzSVlmeTNVSkZiX3BaZk9hZ3hUVHMydmZjQUtWUUQ1T0hvVlZ6cFppd3JmZFJxd0NVdzVoZEJzWjJxaVJnUnVZcnV2QjdRc1NHSHhzVnRydklOTmQ3QXBXLVhSN1RjN0xtTUlBWDVSVEc5ODJSVUR6NURrMEpHUmVoV2Z6Vms1YTY3cTdRdFhMcUwyclNfVzB2MldaUS1MbEF1R0R0ZFdoNENTZ0ttbVlEWTZWUzhHYXhTdS13dlU1QVduN3dXQ3JqUWxIQ3l1QXNYdGVnbUJTNmNUc00zZGdUV0TSAeoBQVVfeXFMTXNsMTFJZ0U2S1F2VEUxdEZfYi1uN3pUQUEwOGNnQm5aQkloenhiZFk5bnhmSlRBQUEyem5Ob1luT2tQVEN2bklNUDlSbEdUUGF0V3lzVHBiWVR6MHEtLUV2Vk1Sd0F0TzZaY1dLdmpveDBJVHBtRHMwUTZHRWlnRmpTSy1veE4tN1FXanRnTnpFWVdyM1VZcmtyNmg2TVFCX3MzY2tIUm9WM3ZYa0psUVBYQXcxeDhTOGtzU0JkMHphTGo4T0wybThYcEh3b3JELXlfVkMtbjlGSV95eDhIVnVKUzJIRGVoMFlB?oc=5",
+     "data": "2026-12-15T12:44:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ddc5d80575acff9a": {
+   "id": "ddc5d80575acff9a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ddc5d80575acff9a",
+    "fonte": "ilmattino",
+    "titolo": "Ospedale Santobono di Napoli, Babbo Natale si cala dall'alto e consegna i regali ai bambini",
+    "estratto": "«All'Ospedale Pediatrico Santobono di Napoli la magia del Natale ha preso il volo. Babbo Natale si è calato dall'alto per consegnare regali e portare un momento di...",
+    "link": "https://www.ilmattino.it/napoli/citta/ospedale_santobono_napoli_babbo_natale_regali_video-9954739.html",
+    "pubblicato": "2026-12-16T06:40:49Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "8c71fc548b62f457",
+     "fonte": "nicolaporro",
+     "titolo": "La letterina a Babbo Natale dei bimbi nel bosco: “Vogliamo tornare a casa per sempre”",
+     "estratto": "Dopo oltre un anno lontani dai genitori, i tre piccoli affidano a una letterina il loro desiderio più semplice. Ma il tribunale prende tempo e rimanda la decisione sulle feste di Natale",
+     "link": "https://www.nicolaporro.it/la-letterina-a-babbo-natale-dei-bimbi-nel-bosco-vogliamo-tornare-a-casa-per-sempre/",
+     "pubblicato": "2026-12-15T20:00:24Z",
+     "canale": "rss"
+    },
+    {
+     "id": "0a8479726b8582d2",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, al Santobono Babbo Natale si cala dal tetto: doni ai piccoli pazienti in ospedale",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/napoli_al_santobono_babbo_natale_si_cala_dal_tetto_doni_ai_piccoli_pazienti_in_ospedale-425799659/",
+     "pubblicato": "2026-12-16T11:10:19Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ddc5d80575acff9a",
+    "8c71fc548b62f457",
+    "0a8479726b8582d2"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T00:11:14Z",
+   "in_pagina_dal": "2026-12-17T00:11:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ospedale Santobono Napoli Babbo Natale | Ospedale Santobono Napoli Babbo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [],
+    "controllato": "2026-12-17T00:13:01Z"
+   },
+   "ultimo_controllo": "2026-12-17T00:11:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "“Vogliamo tornare a casa per sempre”, la commovente letterina a Babbo Natale dei bambini della famiglia nel bosco",
+     "link": "https://www.ilgiornale.it/news/nazionale/vogliamo-tornare-a-casa-per-sempre-la-commovente-letterina-a-babbo-natale-dei-bambini-della-famiglia-nel-bosco/",
+     "data": "2026-12-15T08:37:58Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "c84c1e8594580009": {
+   "id": "c84c1e8594580009",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c84c1e8594580009",
+    "fonte": "repubblicasud",
+    "titolo": "Gela, la beffa dei fondi ambientali: è un’area a rischio, ma la Regione la esclude dai finanziamenti",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/15/news/gela_la_beffa_dei_fondi_ambientali_e_un_area_a_rischio_ma_la_regione_la_esclude_dai_finanziamenti-425797878/",
+    "pubblicato": "2026-12-15T17:40:28Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "1b0da2d23c4bf2b8",
+     "fonte": "giornaledisicilia",
+     "titolo": "Ospedale di Gela: la Regione stanzia altri 104 milioni adesso ci sono i fondi per realizzarlo",
+     "estratto": "",
+     "link": "https://gds.it/articoli/politica/2026/12/16/ospedale-di-gela-la-regione-stanzia-altri-104-milioni-adesso-ci-sono-i-fondi-per-realizzarlo-e37b1c06-1b0a-470e-8383-97e462142296/",
+     "pubblicato": "2026-12-16T17:27:30Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c84c1e8594580009",
+    "1b0da2d23c4bf2b8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T00:11:14Z",
+   "in_pagina_dal": "2026-12-17T00:11:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gela Regione finanziamenti ambientali rischio | Gela Regione finanziamenti ambientali",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-17T00:13:09Z"
+   },
+   "ultimo_controllo": "2026-12-17T00:11:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Regione Lazio stanzia 20 milioni per potenziare il Fondo di Garanzia a favore delle PMI locali",
+     "link": "https://www.ilsole24ore.com/art/regione-lazio-stanzia-20-milioni-potenziare-fondo-garanzia-favore-pmi-locali-AJaEB8mC",
+     "data": "2026-12-15T17:02:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "7eb8bb2e539ccec1": {
+   "id": "7eb8bb2e539ccec1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7eb8bb2e539ccec1",
+    "fonte": "lacnews24",
+    "titolo": "Polizia, rivoluzione ai vertici in Calabria: cambiano i questori di Cosenza e Crotone",
+    "estratto": "Angela Lauretta arriva a Cosenza al posto di Antonio Borelli, destinato a Caltanissetta. A Crotone Francesco Marino raccoglie il testimone di Renato Panvino, che guiderà la Questura di Rimini. I…",
+    "link": "https://www.lacnews24.it/cronaca/polizia-rivoluzione-ai-vertici-in-calabria-cambiano-i-questori-di-cosenza-e-crotone-hvnfdsw9",
+    "pubblicato": "2026-12-16T18:58:46Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "935797bc632efad9",
+     "fonte": "quotidianodelsud",
+     "titolo": "Cambio al vertice delle Questure di Crotone e Cosenza, trasferiti Panvino e Borelli, arrivano Marino e Lauretta",
+     "estratto": "Il Quotidiano del Sud Cambio al vertice delle Questure di Crotone e Cosenza, trasferiti Panvino e Borelli, arrivano Marino e Lauretta Cambio alla guida delle Questure calabresi, Panvino da Crotone a…",
+     "link": "https://www.quotidianodelsud.it/calabria/cronache/criminalita/2026/12/16/cambio-al-vertice-delle-questure-di-crotone-e-cosenza-trasferiti-panvino-e-borelli-arrivano-marino-e-lauretta",
+     "pubblicato": "2026-12-16T19:11:29Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "7eb8bb2e539ccec1",
+    "935797bc632efad9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T00:11:14Z",
+   "in_pagina_dal": "2026-12-17T00:11:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Polizia Calabria Cosenza Crotone rivoluzione | Polizia Calabria Cosenza Crotone",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 29,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Polizia, cambio in Questura a Crotone, arriva Francesco Marino, Panvino a Rimini",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS3U4SFV2b1h2c3hRZmNSTG11aThfZ3pLU1dMUUtBQXBMTDdWWjJYRjJrR012MHl2dV9KUFNTaWR0ZXpUcDVMeUc4cEJkQjV3REMxaHpUSnZlQzJ4eFJ5RnE5YlZYb0lKYkdENzhLT29fYmd2bkFtdGhub2NpZVZmQm5IeUlEUTRub3hPYmpsaUZWejhoWjRWNmNjNklZdDdEanBpTFRlR3pCR3RIZFpwcWpuMjNLWnUycUZ0N0xmVmtRdmRRbnVvamw5Vi1tREVCOEo2aFpRQ1FkWjlQNDBudThaZlZTVnlfRVQ5bVY3Q051ckN3QXFPVWhOTdIBgAJBVV95cUxOb3cxOGFDTFRjN3JoQ283SEIxbDh3S1ZfS0FoaGlOQm1US0otNDlja01aTllQaVRMMTA3Rk84SkNvOHNqbTBfa0ctVmJaMk9teF8yampoU0NfVDBhY2pSLUpVbUQ3QjRmbUZkOTRZVlprUW0wdy1oNEJYWXlQbEREOTd0LTk4S0ZGZ3FaM3MtTHlfM3E5ank5Zkw0NW56OUNfMnYwZWkzVTNwZTRrLTV5ZTVTc0s5VXFTNVVteG1wUnczMDZpNUtrWGdhcVRINWZFNnhnQjhJcjlwZ2Y0YjhwenNVekVJNGgzcnB4WUpORHBscjRoSHlaT2h0Vl9UaWlO?oc=5",
+      "data": "2026-12-16T17:51:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T00:13:17Z"
+   },
+   "ultimo_controllo": "2026-12-17T00:11:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Polizia, cambio in Questura a Crotone, arriva Francesco Marino, Panvino a Rimini",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS3U4SFV2b1h2c3hRZmNSTG11aThfZ3pLU1dMUUtBQXBMTDdWWjJYRjJrR012MHl2dV9KUFNTaWR0ZXpUcDVMeUc4cEJkQjV3REMxaHpUSnZlQzJ4eFJ5RnE5YlZYb0lKYkdENzhLT29fYmd2bkFtdGhub2NpZVZmQm5IeUlEUTRub3hPYmpsaUZWejhoWjRWNmNjNklZdDdEanBpTFRlR3pCR3RIZFpwcWpuMjNLWnUycUZ0N0xmVmtRdmRRbnVvamw5Vi1tREVCOEo2aFpRQ1FkWjlQNDBudThaZlZTVnlfRVQ5bVY3Q051ckN3QXFPVWhOTdIBgAJBVV95cUxOb3cxOGFDTFRjN3JoQ283SEIxbDh3S1ZfS0FoaGlOQm1US0otNDlja01aTllQaVRMMTA3Rk84SkNvOHNqbTBfa0ctVmJaMk9teF8yampoU0NfVDBhY2pSLUpVbUQ3QjRmbUZkOTRZVlprUW0wdy1oNEJYWXlQbEREOTd0LTk4S0ZGZ3FaM3MtTHlfM3E5ank5Zkw0NW56OUNfMnYwZWkzVTNwZTRrLTV5ZTVTc0s5VXFTNVVteG1wUnczMDZpNUtrWGdhcVRINWZFNnhnQjhJcjlwZ2Y0YjhwenNVekVJNGgzcnB4WUpORHBscjRoSHlaT2h0Vl9UaWlO?oc=5",
+     "data": "2026-12-16T17:51:00Z",
      "da": "termometro",
      "prima": true
     }
