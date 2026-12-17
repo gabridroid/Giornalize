@@ -1,9 +1,9 @@
 {
- "aggiornato": "2026-12-17T13:14:28Z",
+ "aggiornato": "2026-12-17T19:45:55Z",
  "termometro": {
-  "ultimo_successo": "2026-12-17T05:57:57Z",
+  "ultimo_successo": "2026-12-17T19:45:55Z",
   "servizio": "google_news",
-  "errori_consecutivi": 5,
+  "errori_consecutivi": 0,
   "primo_errore": "2026-12-17T13:14:28Z",
   "ultimo_errore": "2026-12-17T13:14:28Z",
   "errore": "google_news ha risposto 503"
@@ -139,9 +139,9 @@
     "errore": "",
     "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-16T06:05:44Z"
+    "controllato": "2026-12-17T19:48:25Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -183,9 +183,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-16T06:05:52Z"
+    "controllato": "2026-12-17T19:48:33Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -237,9 +237,9 @@
     "errore": "",
     "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-16T06:06:00Z"
+    "controllato": "2026-12-17T19:48:41Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -279,11 +279,11 @@
     "domanda": "Brindisi Asl 100 anestesista chiederemo | Brindisi Asl 100 anestesista",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-16T06:06:17Z"
+    "controllato": "2026-12-17T19:48:49Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -325,9 +325,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-16T06:06:25Z"
+    "controllato": "2026-12-17T19:48:57Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -367,7 +367,7 @@
     "domanda": "Floriana Calcagno Messina Denaro insegnante | Floriana Calcagno Messina Denaro",
     "riuscito": true,
     "errore": "",
-    "risultati": 32,
+    "risultati": 24,
     "grandi": [
      {
       "testata": "Il Post",
@@ -377,9 +377,9 @@
       "data": "2026-12-11T08:16:12Z"
      }
     ],
-    "controllato": "2026-12-16T06:06:32Z"
+    "controllato": "2026-12-17T19:49:05Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -429,9 +429,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-16T06:06:41Z"
+    "controllato": "2026-12-17T19:49:30Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -471,11 +471,11 @@
     "domanda": "Bari Banchetti orecchiette espositivi vecchia | Bari Banchetti orecchiette espositivi",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-16T06:06:57Z"
+    "controllato": "2026-12-17T19:49:38Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -517,9 +517,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-16T17:23:56Z"
+    "controllato": "2026-12-17T19:53:54Z"
    },
-   "ultimo_controllo": "2026-12-16T17:18:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1266,11 +1266,11 @@
     "domanda": "Angela Consalvo Bari Buon storica | Angela Consalvo Bari Buon",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:46Z"
+    "controllato": "2026-12-17T19:49:46Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1299,11 +1299,11 @@
     "domanda": "Italia quarant'anni discute condoni edilizi | Italia quarant'anni discute condoni",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:54Z"
+    "controllato": "2026-12-17T19:49:54Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1367,9 +1367,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-16T06:01:15Z"
+    "controllato": "2026-12-17T19:50:02Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1400,9 +1400,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-16T06:01:23Z"
+    "controllato": "2026-12-17T19:50:10Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1466,9 +1466,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-16T06:01:43Z"
+    "controllato": "2026-12-17T19:50:18Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1499,9 +1499,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-16T06:01:51Z"
+    "controllato": "2026-12-17T19:50:26Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1579,11 +1579,18 @@
       "titolo": "300 chilogrammi di fuochi d'artificio pericolosi sequestrati a Palermo",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb2JuemRvV1JlNXAxWm03dWV1QUdodkllQWl0YWg4WVh2aUcwSld2NjdvaDlvczVjcmhnbVAxdDZzM1JtTkVjT3RPU09oZG9wamFfcXBuaFE2RVp1Uktoa1VkRXp2OURXN1VQZlg2RzNDXzVLVk9vRTJmY0doZ0wyYjlPeFZGNndiV3c2eGExUVBYd2pna1V4SFo5Q2QxOFpaOHNoaUNGUU9WbGk4VG9QWS1FcUFTY0M2VXBkbm9WdVJKMnJmaUgyZjVvcXlPNlE3SW45QWNDblRKeUhQNmcyN1pKWllpcm9xTFRWUW1jdTRMR0hITHlhaDdn0gH_AUFVX3lxTE0zNi0wRWdwYzM4V2hpbEJnV1BRd1Fud2lVUllpZWkyV1FFU1JPNEJCX0QzR3JpWnhtbmpqMW1fdFlMcnhmRFhsTnB4XzFvX0pqdWl5V3d1NHJTbEM1bXM1VWp0OFJ0RV9qUllDczlxRFVWdWFkR2RRcVlBN1VfbF9lbDBOdlFpS3UzLXNMZmdFQ3dfMV84ck82RFZxdndFc2VSc3RvT3ZCcm1ENmRvYWM3Q1NnUTJaSTAxczJSYUE1N0VORHZtYUY3THh2WlpsT292eEpSS0YzOFpra1pobWtKelZHbGtHT0dmaWxTcWhvNTZicHlrcVNROWVOVVZfaw?oc=5",
       "data": "2026-12-10T15:30:00Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Commercio abusivo di fuochi di artificio, sequestro e denuncia a Napoli",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVEI1eThpWDlwT1Q3Wk1MZ2Q2SmQ0RzJldHRHaFZvOF9OU1lKbE1ZOE16Qm03ZVFHOGlPeTJmcDZ3aHJOSzlTNmNyUWQzVkM3Y09CMHZqaGZQWlhuTk0zWWpQdFpQZ2ZFdzZFbnpVMFdfNzdhZU9uSlA1M0pqMVZCUFJqTGdRazVpT3dlcVduRHVDZzdtT1ZJVFFPdnduRUU0MzZmb3ZPX2hseExGTk94a2xfeGVrc25uMFJlcDgyWnpkdndoNU4zNElWRVFXRkpsWU9UbFhuNlhKajFNaTVNRmVIUlU3eF82aENYWUFSc2hhZ9IB9wFBVV95cUxOV1JFbUJDU01NNnEwUW1QQjZVZVR3blJjUms3Qng0Yjg1Qm8yMnN1RFlrV1BENHZEMGx5dzl6LVdFMkF3d184RE9QTzhxZjlxbHZNQk5RcmZYbGdJWTZ1R0Rzcmw0cGNuLTZlQ052cnZnQU0tYWJLWllXeVd5WVVBSHp5eUhYc0hyc0VTU3VZaTkyOFUzZjFIY1ptN1BfYTgyQTFfa2hWUmVhdUJ1TXhma01UbTNPTUQ3ZWtmSUFxRFRGbW9EMkxpeXJDR21rcDROaTh4LTI2UGNURGIwUG5ueEhnTDJ4SklCMWZ4Q1BBZEluS1VxaDhB?oc=5",
+      "data": "2026-12-17T07:06:00Z"
      }
     ],
-    "controllato": "2026-12-16T06:07:05Z"
+    "controllato": "2026-12-17T19:50:34Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1646,7 +1653,7 @@
     "domanda": "divieto social minori punto",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 36,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -1656,13 +1663,6 @@
       "data": "2026-12-09T08:32:17Z"
      },
      {
-      "testata": "Il Post",
-      "dominio": "ilpost.it",
-      "titolo": "TikTok è la prima piattaforma multata dall'Australia in base alla legge che vieta i social ai minori di 16 anni",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXNoRDg4Q2l2aWtJaXZkSzZWREVkeEhPaDNFUHJrS2JoT20zZmY5dHAyQmwtUjcyb3JMX2RCbHA0RHYyRWNaaHFCSTZkSzRFRkpxWURyZnBqUTMwXzYwdkM2amRSVXVtcnpWUkk2SVJCclZEQl9GUlFhUFVIdGhsT3E3YkpicGh4TGJiX2VPdFo?oc=5",
-      "data": "2026-12-09T17:54:43Z"
-     },
-     {
       "testata": "Il Fatto Quotidiano",
       "dominio": "ilfattoquotidiano.it",
       "titolo": "Blog | Divieto social under 13: perché la legge è un'operazione di facciata",
@@ -1670,9 +1670,9 @@
       "data": "2026-12-11T15:01:17Z"
      }
     ],
-    "controllato": "2026-12-16T06:07:13Z"
+    "controllato": "2026-12-17T19:50:42Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1758,7 +1758,7 @@
     "domanda": "Nicotera Vigili Fuoco conducente scarpata | Nicotera Vigili Fuoco conducente",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 11,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -1768,9 +1768,9 @@
       "data": "2026-12-10T21:45:22Z"
      }
     ],
-    "controllato": "2026-12-16T06:07:17Z"
+    "controllato": "2026-12-17T19:50:46Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1908,11 +1908,11 @@
     "domanda": "Rosarno appartamento arrestata accusata balcone | Rosarno appartamento arrestata accusata",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-16T06:07:25Z"
+    "controllato": "2026-12-17T19:50:54Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1988,7 +1988,7 @@
     "domanda": "carabiniere domiciliari Tentata persone truffa | carabiniere domiciliari Tentata persone",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 28,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1998,9 +1998,9 @@
       "data": "2026-12-14T12:03:00Z"
      }
     ],
-    "controllato": "2026-12-16T06:07:33Z"
+    "controllato": "2026-12-17T19:51:02Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2857,9 +2857,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:07Z"
+    "controllato": "2026-12-17T19:51:10Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2901,9 +2901,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:20Z"
+    "controllato": "2026-12-17T19:51:14Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2943,11 +2943,11 @@
     "domanda": "Santa Lucia Bari Vecchia fiaccolata | Santa Lucia Bari Vecchia",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:28Z"
+    "controllato": "2026-12-17T19:51:22Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2989,9 +2989,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:36Z"
+    "controllato": "2026-12-17T19:51:30Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3033,9 +3033,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:44Z"
+    "controllato": "2026-12-17T19:51:38Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3077,9 +3077,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-16T06:02:52Z"
+    "controllato": "2026-12-17T19:51:46Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3119,11 +3119,11 @@
     "domanda": "Taranto Indagano Carabinieri pistola ferito | Taranto Indagano Carabinieri pistola",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-16T06:03:08Z"
+    "controllato": "2026-12-17T19:51:54Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3152,11 +3152,11 @@
     "domanda": "AfD italiana destra fiori rose | AfD italiana destra fiori",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-16T06:03:16Z"
+    "controllato": "2026-12-17T19:52:02Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3185,11 +3185,11 @@
     "domanda": "Sassonia Anhalt Russia decisivo servizi | Sassonia Anhalt Russia decisivo",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-16T06:03:24Z"
+    "controllato": "2026-12-17T19:52:10Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3880,12 +3880,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2252301/lecce-fuochi-d-artificio-illegali-sequestrata-una-tonnellata-di-prodotti.html",
      "pubblicato": "2026-12-16T09:03:17Z",
      "canale": "rss"
+    },
+    {
+     "id": "bfb998b279dd8994",
+     "fonte": "repubblicasud",
+     "titolo": "Nel furgone trasporta 825 kg di botti illegali, denunciato al casello di Catania",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/nel_furgone_trasporta_825_kg_di_botti_illegali_denunciato_al_casello_di_catania-425799412/",
+     "pubblicato": "2026-12-16T09:59:53Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "4ad29fb1e6f96271",
     "48356a984670d771",
-    "90115fafb24887a3"
+    "90115fafb24887a3",
+    "bfb998b279dd8994"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-15T12:02:09Z",
@@ -3916,6 +3926,13 @@
      "titolo": "Terra dei Fuochi, 1.515 denunce, 77 arresti e 601 siti sequestrati",
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terra-dei-fuochi-1.515-denunce-77-arresti-e-601-siti-sequestrati_bae7eec0-2460-4dbf-95a1-0230f0c5d434.html",
      "data": "2026-12-14T13:29:17Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Capodanno a Olbia con Moby: mini crociera, concerti e fuochi d’artificio sul mare",
+     "link": "https://www.ilgiornale.it/news/viaggi/capodanno-a-olbia-con-moby-mini-crociera-concerti-e-fuochi-dartificio-sul-mare/",
+     "data": "2026-12-17T13:51:44Z",
      "da": "feed"
     }
    ]
@@ -4512,9 +4529,9 @@
       "data": "2026-12-15T10:30:00Z"
      }
     ],
-    "controllato": "2026-12-16T05:59:02Z"
+    "controllato": "2026-12-17T19:52:18Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4577,7 +4594,7 @@
     "domanda": "Centrosinistra Gratteri Napoli procuratore politica | Centrosinistra Gratteri Napoli procuratore",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -4587,9 +4604,9 @@
       "data": "2026-12-12T12:10:00Z"
      }
     ],
-    "controllato": "2026-12-16T05:59:06Z"
+    "controllato": "2026-12-17T19:52:26Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4754,11 +4771,11 @@
     "domanda": "Capodichino viaggiatore aeroporto tassista ospedale | Capodichino viaggiatore aeroporto tassista",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-16T05:59:18Z"
+    "controllato": "2026-12-17T19:52:34Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4808,11 +4825,11 @@
     "domanda": "Bilancio Puglia Tesoretto consiglieri dimezzato | Bilancio Puglia Tesoretto consiglieri",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-16T05:59:26Z"
+    "controllato": "2026-12-17T19:52:42Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4859,9 +4876,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-16T05:59:34Z"
+    "controllato": "2026-12-17T19:52:50Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4895,11 +4912,31 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/giugliano_e_pozzuoli_droga_acquistata_dal_clan_11_arresti-425796461/",
      "pubblicato": "2026-12-15T09:21:31Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "2e11e35eecaec3ff",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bisceglie, tentato omicidio di un 18enne nel 2024: cinque arresti",
+     "estratto": "Il Quotidiano del Sud Bisceglie, tentato omicidio di un 18enne nel 2024: cinque arresti Bisceglie, svolta sul tentato omicidio di un 18enne avvenuto due anni fa: cinque arresti nell’operazione…",
+     "link": "https://www.quotidianodelsud.it/puglia/bat/cronache/nera/2026/12/17/bisceglie-tentato-omicidio-di-un-18enne-nel-2024-cinque-arresti",
+     "pubblicato": "2026-12-17T09:07:00Z",
+     "canale": "rss"
+    },
+    {
+     "id": "5c1b3dc99849c486",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bisceglie, tentato omicidio di un 18enne: cinque arresti dopo due anni",
+     "estratto": "I fatti risalgono ad ottobre 2024: il movente sarebbe una faida tra clan per lo spaccio di droga",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2253632/bisceglie-tentato-omicidio-di-un-18enne-cinque-arresti-dopo-due-anni.html",
+     "pubblicato": "2026-12-17T09:11:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "9a42da7bf8b1d5de",
-    "6766ef602c1e4cb1"
+    "6766ef602c1e4cb1",
+    "2e11e35eecaec3ff",
+    "5c1b3dc99849c486"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T05:58:37Z",
@@ -4909,7 +4946,7 @@
     "domanda": "Giugliano Pozzuoli Longobardi Beneduce anticamorra | Giugliano Pozzuoli Longobardi Beneduce",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -4919,9 +4956,9 @@
       "data": "2026-12-15T09:05:29Z"
      }
     ],
-    "controllato": "2026-12-16T05:59:42Z"
+    "controllato": "2026-12-17T19:52:58Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4930,9 +4967,24 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo3NGNBSFJxazI5YTBWY01jandRdTNPa3dfNzV5RmI0MFVoN0hVT1hyRWdad0JqTS1maGt1Ums5aEdLSFc2NF9tRFdPcUJrMGUwak55TXZhaXVXY0dyaE1vbWhSOHl5RGt6UG5JVWRaZDgwUUZrbE5BSUhBMkdGbzR0SWxveVJnVDIzU0N2YlRwM1VoMzA4ZUE4RnYtSWx1dnV0cE5PVmR5c2FKQjBnUzc3VFIyQlhJZl90RnBIdVFrRFY4dmdj?oc=5",
      "data": "2026-12-15T09:05:29Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Scontro tra gruppi legati ai clan baresi: 18enne ferito in centro, cinque arresti",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/bisceglie-scontro-tra-gruppi-legati-ai-clan-baresi-18enne-ferito-in-storico-5-arresti-fu-una-spedizione-punitiva-3ac6ceb1-2d35-406a-b6ce-dcc1d6d97xlk.shtml",
+     "data": "2026-12-17T13:44:23Z",
+     "da": "feed"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Scontro tra gruppi legati ai clan baresi: 18enne ferito in centro, cinque arresti",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/bisceglie-scontro-tra-gruppi-legati-ai-clan-baresi-18enne-ferito-in-storico-5-arresti-fu-una-spedizione-punitiva-3ac6ceb1-2d35-406a-b6ce-dcc1d6d97xlk.shtml",
+     "data": "2026-12-17T13:44:23Z",
+     "da": "feed"
+    }
+   ]
   },
   "e57d24078ca99984": {
    "id": "e57d24078ca99984",
@@ -4969,11 +5021,11 @@
     "domanda": "Reggio Cappuccinelli Comune operazioni assistenza | Reggio Cappuccinelli Comune operazioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 28,
     "grandi": [],
-    "controllato": "2026-12-16T05:59:50Z"
+    "controllato": "2026-12-17T19:53:06Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5013,11 +5065,11 @@
     "domanda": "Bari Palaflorio 344 avvocatura candidati | Bari Palaflorio 344 avvocatura",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-16T05:59:58Z"
+    "controllato": "2026-12-17T19:53:14Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5079,9 +5131,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:06Z"
+    "controllato": "2026-12-17T19:53:22Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5131,9 +5183,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:14Z"
+    "controllato": "2026-12-17T19:53:30Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5173,11 +5225,11 @@
     "domanda": "Tarantino rientrando frontale Scontro dialisi | Tarantino rientrando frontale Scontro",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:22Z"
+    "controllato": "2026-12-17T19:53:38Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5208,9 +5260,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-16T06:00:38Z"
+    "controllato": "2026-12-17T19:53:46Z"
    },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5843,11 +5895,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/area_flegrea_tre_arresti_per_maltrattamenti_in_famiglia-425796256/",
      "pubblicato": "2026-12-15T08:06:22Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "370ab27dbc05205e",
+     "fonte": "repubblicasud",
+     "titolo": "“Ti brucio vivo, oggi me ne devi due ma domani sono quattro”: tre arresti per estorsione a Carmiano",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/ti_brucio_vivo_oggi_me_ne_devi_due_ma_domani_sono_quattro_due_arresti_per_estorsione_a_carmiano-425797124/",
+     "pubblicato": "2026-12-15T13:39:38Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "0d135da3d994f868",
-    "37f50471c2a62e9a"
+    "37f50471c2a62e9a",
+    "370ab27dbc05205e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-17T00:11:14Z",
@@ -6272,13 +6334,37 @@
     "849441b31f1bacdc",
     "994458c4c2cf45c5"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Calabria Occhiuto riusciamo risparmio velocità | Calabria Occhiuto riusciamo risparmio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Alta velocità in Calabria, Occhiuto 'al lavoro per il primo miliardo'",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaUtiakNzaEVnUldsbURkS2ZreU1NaVZReUJlWUFhczFiMzdmcHlSVlJucmxFNzFsNjdzNGpNQTRvaEY1TUMzNWgxdDNUcDlaNTRBSk94UkN0cjNSTFBPVHVlcF81WWFBMlI2MEE3ZmQwc3ZsZC16Y1cwS3RyTTdiak5XR3JaZEpIS3h5Zll3VF9fNnBNM3NHUFh3V3ZBTmFnZ2pzbklRanR0SU5lZ09YMjVKbGg4VUp4Vjc1MW1jQVhnWm1PeXhzOFdpWTdiNnRUa0Qta2tSN3R3ckpTd2hBMVVjRFZLeG4zeGxIWdIB8gFBVV95cUxPb1RqNF9QSWQydGdRbGRXRmpnRkZaWEJhUVNuX3MxcVhtaXB5a1BnOGt6WnREeWt3b2F4UUpuVnZ1cFROWDZBa0dUZlZzTWhvV2t6YmFtWXd1MEJVT1FNcEx1VVBiVXlpZUdPT1g2bHYyRk1fRXY3aTlfZEhaZlpYV1Y5UmtDZ0xoTWM3ZUNDSlctRG9vd2RzY3ktZEhkeVR1MG1yeXpURUdJTC15Zk5feXRzOWFnNFJ0aGRwR3FyOVVjNHhEV0pIN0NxOVNvMHlZX3E4YWhXZ3RPVzBzTVl3Sy1XVDN3UnJkNGMyRGx4RW9KUQ?oc=5",
+      "data": "2026-12-16T12:14:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:46:17Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 1,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Alta velocità in Calabria, Occhiuto 'al lavoro per il primo miliardo'",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaUtiakNzaEVnUldsbURkS2ZreU1NaVZReUJlWUFhczFiMzdmcHlSVlJucmxFNzFsNjdzNGpNQTRvaEY1TUMzNWgxdDNUcDlaNTRBSk94UkN0cjNSTFBPVHVlcF81WWFBMlI2MEE3ZmQwc3ZsZC16Y1cwS3RyTTdiak5XR3JaZEpIS3h5Zll3VF9fNnBNM3NHUFh3V3ZBTmFnZ2pzbklRanR0SU5lZ09YMjVKbGg4VUp4Vjc1MW1jQVhnWm1PeXhzOFdpWTdiNnRUa0Qta2tSN3R3ckpTd2hBMVVjRFZLeG4zeGxIWdIB8gFBVV95cUxPb1RqNF9QSWQydGdRbGRXRmpnRkZaWEJhUVNuX3MxcVhtaXB5a1BnOGt6WnREeWt3b2F4UUpuVnZ1cFROWDZBa0dUZlZzTWhvV2t6YmFtWXd1MEJVT1FNcEx1VVBiVXlpZUdPT1g2bHYyRk1fRXY3aTlfZEhaZlpYV1Y5UmtDZ0xoTWM3ZUNDSlctRG9vd2RzY3ktZEhkeVR1MG1yeXpURUdJTC15Zk5feXRzOWFnNFJ0aGRwR3FyOVVjNHhEV0pIN0NxOVNvMHlZX3E4YWhXZ3RPVzBzTVl3Sy1XVDN3UnJkNGMyRGx4RW9KUQ?oc=5",
+     "data": "2026-12-16T12:14:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "6bc75a4efcd8ca11": {
@@ -6308,11 +6394,19 @@
     "6bc75a4efcd8ca11",
     "b1b39a5290ddf9cb"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rinascita Scott Bonavota definitivo ergastolo | Rinascita Scott Bonavota definitivo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 22,
+    "grandi": [],
+    "controllato": "2026-12-17T19:46:21Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6344,13 +6438,38 @@
     "bf2ace5402fffc9a",
     "4ba77fbcbce016ad"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Brindisi Taranto sospesi Furto treni | Brindisi Taranto sospesi Furto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Furto di cavi di rame, sospesi i treni sulla linea Brindisi-Taranto",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQejVtQmRzb1pyOWxBWTB0c0dNc01DSjRtMTg5bGtTc2dZTWUzY3pJeGMxMnYyQldqeHRGOGtUUGg3d2Nkakw3aW9tVW9ZY3JvZVpsLWtIeTRwVzNJTzNuZTFyZmR5d0pPTmlPT1BfSmlXdTVEQXJveVJKVXRkMDJONkpxa0dPeTRrbVNfd2NDY1p4UmFwb2NiLUtMb212TUNWQ19rREs4c0s4TjdFV2dnRl9qRDdGdkVaLXAzUDUtd1VhaWdkVWg0elpucHByeEdKd1JEbm8wcS1GR24tTEExLVFCbmsxcy1BU0HSAe8BQVVfeXFMT1FvYjV1Z19fVklEVEE2cGk2U0ZMdlEtdHI0bmlwcnY3R1VUbUExcl9aSExKNURXbnVTWWNXbG9FRDNzY284a2MyODNCSXlCdkNnaDhfOVpWdTZaT0ZJUlBXR3JxbHpBaC1SbmU4MVNPd0Z6RnQ1RnV4VVI1UmtLWnI1S3JmamxhdXlQRmpfVXZhaS1GYm40aWZBRXI4WkhaeTlUZDU0a2NxdF9ESXVTUE9DUUpORkwwekJhYmVXbGZMS0ZqN2l6azhKalRWNjhUWlU0TzNQWVdYWC1aR0xjMVhFWFBJU1NoYV9nM2FxaUU?oc=5",
+      "data": "2026-12-17T09:50:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:46:29Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 1,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Furto di cavi di rame, sospesi i treni sulla linea Brindisi-Taranto",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQejVtQmRzb1pyOWxBWTB0c0dNc01DSjRtMTg5bGtTc2dZTWUzY3pJeGMxMnYyQldqeHRGOGtUUGg3d2Nkakw3aW9tVW9ZY3JvZVpsLWtIeTRwVzNJTzNuZTFyZmR5d0pPTmlPT1BfSmlXdTVEQXJveVJKVXRkMDJONkpxa0dPeTRrbVNfd2NDY1p4UmFwb2NiLUtMb212TUNWQ19rREs4c0s4TjdFV2dnRl9qRDdGdkVaLXAzUDUtd1VhaWdkVWg0elpucHByeEdKd1JEbm8wcS1GR24tTEExLVFCbmsxcy1BU0HSAe8BQVVfeXFMT1FvYjV1Z19fVklEVEE2cGk2U0ZMdlEtdHI0bmlwcnY3R1VUbUExcl9aSExKNURXbnVTWWNXbG9FRDNzY284a2MyODNCSXlCdkNnaDhfOVpWdTZaT0ZJUlBXR3JxbHpBaC1SbmU4MVNPd0Z6RnQ1RnV4VVI1UmtLWnI1S3JmamxhdXlQRmpfVXZhaS1GYm40aWZBRXI4WkhaeTlUZDU0a2NxdF9ESXVTUE9DUUpORkwwekJhYmVXbGZMS0ZqN2l6azhKalRWNjhUWlU0TzNQWVdYWC1aR0xjMVhFWFBJU1NoYV9nM2FxaUU?oc=5",
+     "data": "2026-12-17T09:50:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": []
   },
   "510b8177dde07121": {
@@ -6369,13 +6488,52 @@
    "membri": [
     "510b8177dde07121"
    ],
-   "stato": "in_attesa",
+   "stato": "coperta",
    "visto_dal": "2026-12-17T13:14:28Z",
    "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Popolari Socialisti Liberali funziona accordo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Vox minaccia di restare fuori dal governo di Feijóo, e la colpa sarebbe del Ppe",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0I0SHNhSG1aYndnQjZYOWRoYTFLTUNMX0hSY2U0OFVxS1VpQXV2MDVpbVFyZUJfaWxOT2xmWGllTDhZajN6dkZLOS1UemJ4TWE4Um1RNE1UTlNjdXE3Q2UzN3VhYXJSd3BXT2JrcWlYSGdSYS1uOUdqMjZDWk9RQjRmTkFTMEFMRDE3Q2pEWUt5YW9FNFp0c2l3UGNkZzZ1X1lCNkVIeXp0SUdnRVQycVFTb180dU9VY1FBb2wtRnhPTVVhVGNnZGVZZThLQQ?oc=5",
+      "data": "2026-12-15T10:09:00Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Ue, Corrado (Pd): 'no a strategia due forni, Ppe rispetti patti con lealtà'",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXAzSkRWYzN6Z1FWZ05PWW5yaUZCS29QTXJ6VnMwSXdQRXJxVTA3c1BwUmhHMS1hX293c2VTVmVUa2hVbG1COVVYM0F4UFRyTmk2RjJVSzhVZjhfM19pM3hDM0RJc3JQb0pCb1Nrbi1YeDRCMWhNclJodExZWWlRaFF1czFYVXZ4U1lUbnlDamV0cGwtZklCLVBHNHpxRFdMamRpR0E3SnRNNWZxNUtvbU9NdW9hV2pERjg4S0VRUUtJVkxRbDRzRHVLUUVyNGlXYk95aEJR?oc=5",
+      "data": "2026-12-16T17:38:48Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:46:37Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 1,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Foglio",
+     "titolo": "Vox minaccia di restare fuori dal governo di Feijóo, e la colpa sarebbe del Ppe",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0I0SHNhSG1aYndnQjZYOWRoYTFLTUNMX0hSY2U0OFVxS1VpQXV2MDVpbVFyZUJfaWxOT2xmWGllTDhZajN6dkZLOS1UemJ4TWE4Um1RNE1UTlNjdXE3Q2UzN3VhYXJSd3BXT2JrcWlYSGdSYS1uOUdqMjZDWk9RQjRmTkFTMEFMRDE3Q2pEWUt5YW9FNFp0c2l3UGNkZzZ1X1lCNkVIeXp0SUdnRVQycVFTb180dU9VY1FBb2wtRnhPTVVhVGNnZGVZZThLQQ?oc=5",
+     "data": "2026-12-15T10:09:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Ue, Corrado (Pd): 'no a strategia due forni, Ppe rispetti patti con lealtà'",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXAzSkRWYzN6Z1FWZ05PWW5yaUZCS29QTXJ6VnMwSXdQRXJxVTA3c1BwUmhHMS1hX293c2VTVmVUa2hVbG1COVVYM0F4UFRyTmk2RjJVSzhVZjhfM19pM3hDM0RJc3JQb0pCb1Nrbi1YeDRCMWhNclJodExZWWlRaFF1czFYVXZ4U1lUbnlDamV0cGwtZklCLVBHNHpxRFdMamRpR0E3SnRNNWZxNUtvbU9NdW9hV2pERjg4S0VRUUtJVkxRbDRzRHVLUUVyNGlXYk95aEJR?oc=5",
+     "data": "2026-12-16T17:38:48Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "3ac9d2637d6735a2": {
@@ -6394,11 +6552,19 @@
    "membri": [
     "3ac9d2637d6735a2"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "tredicesima immortale concessa fascista tornata | tredicesima immortale concessa fascista",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-17T19:46:41Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6419,11 +6585,19 @@
    "membri": [
     "69a90b64ffc0f94d"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Alleati partigiani ricevuto armi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-17T19:46:49Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6444,13 +6618,612 @@
    "membri": [
     "07a3c05cf953af53"
    ],
-   "stato": "in_attesa",
+   "stato": "in_pagina",
    "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {},
-   "ultimo_controllo": "",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Scozia parlamentare musulmano eliminare scozzese | Scozia parlamentare musulmano eliminare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-17T19:46:53Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f708b398c91806e5": {
+   "id": "f708b398c91806e5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f708b398c91806e5",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Torna il volo Bari-Podgorica, il Montenegro rilancia i rapporti con la Puglia: due giorni di incontri istituzionali",
+    "estratto": "Il 18 e 19 dicembre una delegazione di dieci rappresentanti delle istituzioni e del mondo economico montenegrino sarà in regione per avviare nuove collaborazioni nei settori del turismo, degli…",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2252746/torna-il-volo-bari-podgorica-il-montenegro-rilancia-i-rapporti-con-la-puglia-due-giorni-di-incontri-istituzionali.html",
+    "pubblicato": "2026-12-16T16:30:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b3ad237b9dcab344",
+     "fonte": "repubblicasud",
+     "titolo": "Riparte il volo Bari-Podgorica: due giorni di summit con il Montenegro, ospite speciale Al Bano",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/17/news/volo_bari_podgorica_summit_montenegro_al_bano-425803749/",
+     "pubblicato": "2026-12-17T14:34:13Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "f708b398c91806e5",
+    "b3ad237b9dcab344"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Podgorica Montenegro Puglia istituzionali | Bari Podgorica Montenegro Puglia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-17T19:47:01Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Bari-Podgorica, torna il volo diretto: tre collegamenti alla settimana per avvicinare la Puglia al Montenegro",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_16/bari-podgorica-torna-il-volo-diretto-tre-collegamenti-alla-settimana-per-avvicinare-puglia-e-montenegro-fcaad45b-a17c-4b23-8d5e-efd788773xlk.shtml",
+     "data": "2026-12-16T18:20:11Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "64906e3712da1f51": {
+   "id": "64906e3712da1f51",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "64906e3712da1f51",
+    "fonte": "nicolaporro",
+    "titolo": "Lombardia, ipotesi election day nel 2027: l’apertura cauta di Fontana e la frenata di Fratelli d’Italia. Rumor",
+    "estratto": "E’ uscita la nuova puntata di “Frontale”, newsletter di Fabio Massa con riflessioni (su Milano e non solo), inside e racconti di quello che accade in città. Ci si può iscrivere qui: L’idea di far…",
+    "link": "https://www.nicolaporro.it/milanoquotidiano/lombardia-ipotesi-election-day-nel-2027-lapertura-cauta-di-fontana-e-la-frenata-di-fratelli-ditalia-rumor/",
+    "pubblicato": "2026-12-16T11:32:44Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "1905dd37aefd876b",
+     "fonte": "espresso",
+     "titolo": "Fontana: \"La Consulta deciderà al meglio. La Russa? Non commento le sue parole. L'election day non è da escludere\". E sugli aiuti a Kiev: \"Non aspetta armi italiane\"",
+     "estratto": "Non poteva mancare il capitolo Ucraina. \"Sono passati quasi 5 anni dall'inizio della guerra e la situazione sia di stallo e di progresso della distruzione. Spiace un pò perchè mi pare che…",
+     "link": "https://lespresso.it/c/politica/2026/12/17/lorenzo-fontana-discorso-camera-corte-costituzionale-afd-bicameralismo-guerra/66533",
+     "pubblicato": "2026-12-17T16:08:50Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "64906e3712da1f51",
+    "1905dd37aefd876b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Commemorazione di Pinelli, polemiche sulle frasi di De Corato",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjFYbHVRcjcybU1iOENMWTB0cDNaWmZQVDNwQmxmWFNJREc5VEh6U0RzWUZlSGpFOUhhTjR4bUFFWWdPRS1HRUNyS1Bnd3BDUHE5SDlHWmFWZXVSaTR1eDhhWkROSnhVRWV5TWtSdVZQdEp3OTlvbTlRMFJwZUo0bEVIR0Vnd2xVMzdwWkFNQ052cFY4Tml3YlJTWE83VzVFSnBrTXJVTWtsckRIcmVfdUR1X25KeGlaYTY5dE9UeW9Hdm5OZW5jQVdac0tEMXFoN1HSAdcBQVVfeXFMTjFPSi1GN2c5R0d1QU8xQTRJbFVWaXZrdlNJS2MyUVFYV2lTR0M1bmUySVFFUUlfTnlBeU9la29wTUdCcmNRSUt5Qmhqek1YeTB5elNFbUtoLVA4RkNvdnp1dmFmT3VhR21iQmthSkd5M0FHRFc1TDNERG10OWlhUEZoMXpUX2FqYzVmTmJubV9wOFdpQkkza2NPdjNRUEwtbUJ5Y21ya0NVLTRkbDFSTmthMXdBelNjNkF4bUdKNmpoYUVQT2VKaHZLOXVMcnViNHU4WWFqUkk?oc=5",
+      "data": "2026-12-15T20:11:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:47:09Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Commemorazione di Pinelli, polemiche sulle frasi di De Corato",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjFYbHVRcjcybU1iOENMWTB0cDNaWmZQVDNwQmxmWFNJREc5VEh6U0RzWUZlSGpFOUhhTjR4bUFFWWdPRS1HRUNyS1Bnd3BDUHE5SDlHWmFWZXVSaTR1eDhhWkROSnhVRWV5TWtSdVZQdEp3OTlvbTlRMFJwZUo0bEVIR0Vnd2xVMzdwWkFNQ052cFY4Tml3YlJTWE83VzVFSnBrTXJVTWtsckRIcmVfdUR1X25KeGlaYTY5dE9UeW9Hdm5OZW5jQVdac0tEMXFoN1HSAdcBQVVfeXFMTjFPSi1GN2c5R0d1QU8xQTRJbFVWaXZrdlNJS2MyUVFYV2lTR0M1bmUySVFFUUlfTnlBeU9la29wTUdCcmNRSUt5Qmhqek1YeTB5elNFbUtoLVA4RkNvdnp1dmFmT3VhR21iQmthSkd5M0FHRFc1TDNERG10OWlhUEZoMXpUX2FqYzVmTmJubV9wOFdpQkkza2NPdjNRUEwtbUJ5Y21ya0NVLTRkbDFSTmthMXdBelNjNkF4bUdKNmpoYUVQT2VKaHZLOXVMcnViNHU4WWFqUkk?oc=5",
+     "data": "2026-12-15T20:11:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Fontana non esclude l'election day in primavera, 'ma si dovrà valutare'",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/fontana-attendere-consulta-sulla-legge-elettorale-election-day-e-da-valutare_8f0bd43a-b0c9-4349-aea5-8feb22d9a8f8.html",
+     "data": "2026-12-17T19:22:49Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "d7c21e54758cb4c2": {
+   "id": "d7c21e54758cb4c2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d7c21e54758cb4c2",
+    "fonte": "repubblicasud",
+    "titolo": "Bari, sul lungomare c’è la nuova segnaletica: sull’asfalto la corsia riservata del Brt",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/bari_sul_lungomare_c_e_la_nuova_segnaletica_sull_asfalto_la_corsia_riservata_del_brt-425795502/",
+    "pubblicato": "2026-12-15T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "82af950228855a61",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Fs, slitta al 2031 il completamento della linea ad Alta capacità Napoli-Bari",
+     "estratto": "Presentato il nuovo piano. Nei conti del gruppo perdita di 350 milioni. Strisciuglio: torneremo all’utile",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2251554/fs-slitta-al-2031-il-completamento-della-linea-ad-alta-capacita-napoli-bari.html",
+     "pubblicato": "2026-12-16T05:00:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d7c21e54758cb4c2",
+    "82af950228855a61"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Brt segnaletica lungomare riservata | Bari Brt segnaletica lungomare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-17T19:47:17Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "aaf07cfb882d165d": {
+   "id": "aaf07cfb882d165d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "aaf07cfb882d165d",
+    "fonte": "lacnews24",
+    "titolo": "Catanzaro, il bilancio dei Carabinieri: 295 arresti e nove omicidi di ’ndrangheta risolti dopo anni",
+    "estratto": "Il comandante provinciale Giovanni Pellegrino traccia il consuntivo del 2026: 2.509 persone denunciate, 34mila servizi e sequestri per cinque milioni di euro. Riflettori sulle indagini della Dda che…",
+    "link": "https://www.lacnews24.it/cronaca/catanzaro-il-bilancio-dei-carabinieri-295-arresti-e-nove-omicidi-di-ndrangheta-risolti-dopo-anni-mvxun8sy",
+    "pubblicato": "2026-12-17T11:42:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "84c8408cc21e3f02",
+     "fonte": "quotidianodelsud",
+     "titolo": "Carabinieri Catanzaro, il bilancio del 2026: 295 arresti e fatta luce su 9 omicidi di mafia",
+     "estratto": "Il Quotidiano del Sud Carabinieri Catanzaro, il bilancio del 2026: 295 arresti e fatta luce su 9 omicidi di mafia Il generale di Brigata, Giovanni Pellegrino, ha definito il 2026 «un anno…",
+     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/regionale/2026/12/17/carabinieri-catanzaro-il-bilancio-del-2026-295-arresti-e-fatta-luce-su-9-omicidi-di-mafia",
+     "pubblicato": "2026-12-17T16:49:35Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "aaf07cfb882d165d",
+    "84c8408cc21e3f02"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Carabinieri 295 ndrangheta bilancio | Catanzaro Carabinieri 295 ndrangheta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Carabinieri Catanzaro, 9 omicidi di 'ndrangheta scoperti e 295 arresti nel 2026",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTXlsLTdjNFJVM0JSR1FTLXc2NGpqMmFLLU9laHJ2MzJHVjZGWXF1VzFqejZtV21IU3J1TkJpSFczcU0xZl9lUU53SzQxaVQ1ZkJOdjB6Y1dBWGhJdmFqWHMzaTAtMzlmTGlDbmlhV3NfTXdyRlhBdGlBbjRFMk81R29IQm5LMmNTcUpfckdvNTRKdjE4S05vQlZqLXZUTEpUenA1TlRwc21mUkRnWW9uOVNUQUNMajhOWkg1NVdLUUY4VUMyS3BIcVI4RzV3aG1abUFnWDQ4Qjh2RDhBbTlUVUNTM2dDeGU0STlJTjUya3FOYjR6SV9IWEJVNlNvV0pk0gGAAkFVX3lxTFBNeWwtN2M0UlUzQlJHUVMtdzY0amoyYUstT2VocnYzMkdWNkZZcXVXMWp6Nm1XbUhTcnVOQmlIVzNxTTFmX2VRTndLNDFpVDVmQk52MHpjV0FYaEl2YWpYczNpMC0zOWZMaUNuaWFXc19Nd3JGWEF0aUFuNEUyTzVHb0hCbksyY1NxSl9yR281NEp2MThLTm9CVmotdlRMSlR6cDVOVHBzbWZSRGdZb245U1RBQ0xqOE5aSDU1V0tRRjhVQzJLcEhxUjhHNXdobVptQWdYNDhCOHZEOEFtOVRVQ1MzZ0N4ZTRJOUlONTJrcU5iNHpJX0hYQlU2U29XSmQ?oc=5",
+      "data": "2026-12-17T11:32:38Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:47:25Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Carabinieri Catanzaro, 9 omicidi di 'ndrangheta scoperti e 295 arresti nel 2026",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTXlsLTdjNFJVM0JSR1FTLXc2NGpqMmFLLU9laHJ2MzJHVjZGWXF1VzFqejZtV21IU3J1TkJpSFczcU0xZl9lUU53SzQxaVQ1ZkJOdjB6Y1dBWGhJdmFqWHMzaTAtMzlmTGlDbmlhV3NfTXdyRlhBdGlBbjRFMk81R29IQm5LMmNTcUpfckdvNTRKdjE4S05vQlZqLXZUTEpUenA1TlRwc21mUkRnWW9uOVNUQUNMajhOWkg1NVdLUUY4VUMyS3BIcVI4RzV3aG1abUFnWDQ4Qjh2RDhBbTlUVUNTM2dDeGU0STlJTjUya3FOYjR6SV9IWEJVNlNvV0pk0gGAAkFVX3lxTFBNeWwtN2M0UlUzQlJHUVMtdzY0amoyYUstT2VocnYzMkdWNkZZcXVXMWp6Nm1XbUhTcnVOQmlIVzNxTTFmX2VRTndLNDFpVDVmQk52MHpjV0FYaEl2YWpYczNpMC0zOWZMaUNuaWFXc19Nd3JGWEF0aUFuNEUyTzVHb0hCbksyY1NxSl9yR281NEp2MThLTm9CVmotdlRMSlR6cDVOVHBzbWZSRGdZb245U1RBQ0xqOE5aSDU1V0tRRjhVQzJLcEhxUjhHNXdobVptQWdYNDhCOHZEOEFtOVRVQ1MzZ0N4ZTRJOUlONTJrcU5iNHpJX0hYQlU2U29XSmQ?oc=5",
+     "data": "2026-12-17T11:32:38Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "eabba64aff3dcacb": {
+   "id": "eabba64aff3dcacb",
+   "sezione": "territori",
+   "notizia": {
+    "id": "eabba64aff3dcacb",
+    "fonte": "ilmattino",
+    "titolo": "Spogliato e picchiato in strada dal branco a Castellammare di Stabia, le violenze in un video sui social",
+    "estratto": "Clochard denudato e deriso in pieno centro a Castellammare, indagini in corso per individuare la banda di giovani che ha ripreso l?aggressione, tra scherni e risate, e poi diffuso il video...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/spogliato_picchiato_branco_castellammare_di_stabia_violenze_video_social-9957539.html",
+    "pubblicato": "2026-12-17T13:51:18Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d3a404deefd82d69",
+     "fonte": "repubblicasud",
+     "titolo": "Castellammare, clochard denudato dal branco e filmato con i cellulari: nessuno interviene",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/castellammare_clochard_picchiato_indagini-425804162/",
+     "pubblicato": "2026-12-17T15:54:12Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "eabba64aff3dcacb",
+    "d3a404deefd82d69"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Castellammare Stabia Spogliato picchiato violenze",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Uomo picchiato, spogliato e trascinato in strada a Castellammare: i ragazzi lo filmano durante l'aggressione",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWV9jWHY5MC1IVklMUHo5T2RDMUx0TGozaXpXOF9idnRvLUF3MHR3ZUFoTDRZRllTTzlsSDg4TFp4aTVDZUFZWS1iallJMkEtOXdJWWI4ZGxnWHFlem9EME95RWI3RmZ0b3Utem5aRUFZaEYwSzhDamdxQi1BMVJnaWZMbXJMMXdYNzJrVFExWEk3UGRkT2hZVGV1elFieDRydjFaOWYwN2x5anJubHFZUjhQTkcyM244LWs4bnY0cTJ4N1JWSnNRYl9CTkxSalpEQ1pF?oc=5",
+      "data": "2026-12-17T10:15:19Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Spogliato e picchiato in strada dal branco, le violenze in un video",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmtySTIzZmw3UFpjYTU5SndsblV3cTR5d0hfTlA5c2pwMEh3ME1CUExJdFlFYTFYVUZjOFBOTGNqdUlpcTIyWnJ4MUdQMDRnb1Q0R3ZycmZpVXZISDlKRmprbVZVMFhDb0JNeVBiX3Q3SXVmYVZQOTFoX1VDWlBwOGljc1NDR3NvSnJfV3E4YWlXOVlwbVNvci1fdllHN0NmaE5XNGp3YTYyYjhwNXRnYWJmMnlQa0JCd0RlMVZucXlWNG9QYVdKdGlkZkFub1g4eVVCVlJHVlV5RFRVaXRNby12Ml9vWkZlRWZmMtIB8gFBVV95cUxPb3Y0c0dfaW9rQ3NUckVFV0xFSWpzdkZ3U2VrWU9JYXBHeDNTX19MSTh3aWJlNkNQd1BCNlljMllKX19iMnhFWUVaSUdiR0x2UGJtLTRoWTh1RFc4SU9QUTVWeTI5RDFIMXFGU1VnUnptMGZacFNnZzlXRlVHVkVUc0NDSGltbzlCR2lmdXpwY1gxR0s5dlp3VGdMUWZOblVqdkRRRndONE90QnZKdGp6ZF9KVW1lTHVLTVU5dm5PNVVnblFELWtnOWZlM1pKMDN6a2FTUU5oTTdWcGVRRjQwOHZWN3BkNGFILVhkRDJHVnBCdw?oc=5",
+      "data": "2026-12-17T13:12:00Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:47:33Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Uomo picchiato, spogliato e trascinato in strada a Castellammare: i ragazzi lo filmano durante l'aggressione",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWV9jWHY5MC1IVklMUHo5T2RDMUx0TGozaXpXOF9idnRvLUF3MHR3ZUFoTDRZRllTTzlsSDg4TFp4aTVDZUFZWS1iallJMkEtOXdJWWI4ZGxnWHFlem9EME95RWI3RmZ0b3Utem5aRUFZaEYwSzhDamdxQi1BMVJnaWZMbXJMMXdYNzJrVFExWEk3UGRkT2hZVGV1elFieDRydjFaOWYwN2x5anJubHFZUjhQTkcyM244LWs4bnY0cTJ4N1JWSnNRYl9CTkxSalpEQ1pF?oc=5",
+     "data": "2026-12-17T10:15:19Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Spogliato e picchiato in strada dal branco, le violenze in un video",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZmtySTIzZmw3UFpjYTU5SndsblV3cTR5d0hfTlA5c2pwMEh3ME1CUExJdFlFYTFYVUZjOFBOTGNqdUlpcTIyWnJ4MUdQMDRnb1Q0R3ZycmZpVXZISDlKRmprbVZVMFhDb0JNeVBiX3Q3SXVmYVZQOTFoX1VDWlBwOGljc1NDR3NvSnJfV3E4YWlXOVlwbVNvci1fdllHN0NmaE5XNGp3YTYyYjhwNXRnYWJmMnlQa0JCd0RlMVZucXlWNG9QYVdKdGlkZkFub1g4eVVCVlJHVlV5RFRVaXRNby12Ml9vWkZlRWZmMtIB8gFBVV95cUxPb3Y0c0dfaW9rQ3NUckVFV0xFSWpzdkZ3U2VrWU9JYXBHeDNTX19MSTh3aWJlNkNQd1BCNlljMllKX19iMnhFWUVaSUdiR0x2UGJtLTRoWTh1RFc4SU9QUTVWeTI5RDFIMXFGU1VnUnptMGZacFNnZzlXRlVHVkVUc0NDSGltbzlCR2lmdXpwY1gxR0s5dlp3VGdMUWZOblVqdkRRRndONE90QnZKdGp6ZF9KVW1lTHVLTVU5dm5PNVVnblFELWtnOWZlM1pKMDN6a2FTUU5oTTdWcGVRRjQwOHZWN3BkNGFILVhkRDJHVnBCdw?oc=5",
+     "data": "2026-12-17T13:12:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "82b439ae6ee691e8": {
+   "id": "82b439ae6ee691e8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "82b439ae6ee691e8",
+    "fonte": "quotidianodelsud",
+    "titolo": "Petilia, l’ex sindaco Nicolazzi assolto dall’accusa di tentata concussione sessuale",
+    "estratto": "Il Quotidiano del Sud Petilia, l’ex sindaco Nicolazzi assolto dall’accusa di tentata concussione sessuale Per il Tribunale di Crotone il fatto non sussiste, assolto l’ex sindaco di Petilia Nicolazzi…",
+    "link": "https://www.quotidianodelsud.it/calabria/crotone/cronache/giudiziaria/2026/12/17/petilia-lex-sindaco-nicolazzi-assolto-dallaccusa-di-tentata-concussione-sessuale",
+    "pubblicato": "2026-12-17T18:26:07Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9d413ac392ef2260",
+     "fonte": "lacnews24",
+     "titolo": "Petilia Policastro, assolto l’ex sindaco Amedeo Nicolazzi dalle accuse di tentata violenza sessuale e tentata concussione",
+     "estratto": "La sentenza pronunciata dal Tribunale di Crotone al termine del dibattimento. I fatti contestati risalivano al 2017, quando l’imputato era primo cittadino. Anche il pubblico ministero aveva chiesto…",
+     "link": "https://www.lacnews24.it/cronaca/petilia-policastro-assolto-lex-sindaco-amedeo-nicolazzi-dalle-accuse-di-tentata-violenza-sessuale-e-tentata-concussione-hwya2uw5",
+     "pubblicato": "2026-12-17T18:51:33Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "82b439ae6ee691e8",
+    "9d413ac392ef2260"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Petilia Nicolazzi concussione sessuale sindaco | Petilia Nicolazzi concussione sessuale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-17T19:47:37Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "57ab83929f6b7475": {
+   "id": "57ab83929f6b7475",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "57ab83929f6b7475",
+    "fonte": "pagellapolitica",
+    "titolo": "Il governo continua a riscrivere la manovra come se niente fosse",
+    "estratto": "Pur non presentando più il “maxiemendamento”, l’esecutivo ha avanzato decine di proposte di modifica della legge di Bilancio, che anche quest’anno è destinata a cambiare",
+    "link": "https://pagellapolitica.it/articoli/emendamenti-governo-legge-di-bilancio-2027",
+    "pubblicato": "2026-12-17T08:41:29Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "57ab83929f6b7475"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "riscrivere continua governo manovra niente | riscrivere continua governo manovra",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-17T19:47:45Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "03c9653a93a8928f": {
+   "id": "03c9653a93a8928f",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "03c9653a93a8928f",
+    "fonte": "facta",
+    "titolo": "Questo video (falso) non mostra la sgombero dell’accampamento di Madrid dopo le elezioni spagnole vinte dai partiti di destra",
+    "estratto": "È stato creato con l’IA e lo sgombero è avvenuto diverse settimane prima della tornata elettorale",
+    "link": "https://www.facta.news/antibufale/sgombero-accampamento-madrid-elezioni-spagnole-destra",
+    "pubblicato": "2026-12-17T14:01:38Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "03c9653a93a8928f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Madrid accampamento sgombero elezioni spagnole | Madrid accampamento sgombero elezioni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-17T19:47:53Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ffe99c1a5d28b4db": {
+   "id": "ffe99c1a5d28b4db",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "ffe99c1a5d28b4db",
+    "fonte": "facta",
+    "titolo": "La foto di McTominay che abbraccia Pulisic durante Napoli Milan è falsa",
+    "estratto": "È stata creata con l’intelligenza artificiale",
+    "link": "https://www.facta.news/antibufale/mctominay-abbraccia-pulisic-napoli-milan",
+    "pubblicato": "2026-12-17T14:05:12Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "ffe99c1a5d28b4db"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "McTominay Pulisic Napoli Milan abbraccia | McTominay Pulisic Napoli Milan",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 58,
+    "grandi": [
+     {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "Napoli - Milan: 1-1 | Serie A - Risultati | Corriere della Sera",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWpYRWE4ZjVJclZRelBrd2RIUkhXeEp4N0FXZHpGWDlIazBhcC0tXzV6RFlZTWF5TnpHTDk4NVBBeXVTUzFPOUF4VEVNSjZYQmZKQmRkUW5xUDc4MlZxQ29Cd3c4YlJRLTF3YVNOb1NvVk91TURFR1hBOTJWbE5mU2V5anpreFY4SFE?oc=5",
+      "data": "2026-12-17T01:26:45Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:48:01Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Napoli - Milan: 1-1 | Serie A - Risultati | Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWpYRWE4ZjVJclZRelBrd2RIUkhXeEp4N0FXZHpGWDlIazBhcC0tXzV6RFlZTWF5TnpHTDk4NVBBeXVTUzFPOUF4VEVNSjZYQmZKQmRkUW5xUDc4MlZxQ29Cd3c4YlJRLTF3YVNOb1NvVk91TURFR1hBOTJWbE5mU2V5anpreFY4SFE?oc=5",
+     "data": "2026-12-17T01:26:45Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ed9aea390c536049": {
+   "id": "ed9aea390c536049",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "ed9aea390c536049",
+    "fonte": "facta",
+    "titolo": "Questo video non dimostra che l’allunaggio è stato una messinscena",
+    "estratto": "Il filmato è stato presentato in maniera fuorviante per alimentare la teoria del complotto lunare",
+    "link": "https://www.facta.news/antibufale/video-allunaggio-messinscena-apollo-13-coperta-termica",
+    "pubblicato": "2026-12-17T14:09:16Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "ed9aea390c536049"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "messinscena allunaggio dimostra",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-17T19:48:09Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "af9d22817b4c8e44": {
+   "id": "af9d22817b4c8e44",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "af9d22817b4c8e44",
+    "fonte": "facta",
+    "titolo": "Davvero Taylor Swift ha scritto una delle più famose fanfiction di Harry Potter?",
+    "estratto": "A diffondere questa ipotesi fantasiosa sono stati i fan della popstar che hanno collegato alcuni dettagli del testo e una serie di coincidenze",
+    "link": "https://www.facta.news/articoli/taylor-swift-fanfiction-harry-potter",
+    "pubblicato": "2026-12-17T14:46:01Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "af9d22817b4c8e44"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "2026-12-17T19:45:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Davvero Taylor Swift Harry Potter | Davvero Taylor Swift Harry",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-17T19:48:13Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8caf8e2cb4834b97": {
+   "id": "8caf8e2cb4834b97",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "8caf8e2cb4834b97",
+    "fonte": "valigiablu",
+    "titolo": "Il caso De Gennaro: le stragi di mafia, il depistaggio, l’inchiesta giudiziaria e lo scontro politico",
+    "estratto": "Dalle stragi di mafia al suicidio di Gianni De Gennaro: guida all’inchiesta di Caltanissetta sul depistaggio, allo scoop del 1994 e allo scontro politico.",
+    "link": "https://www.valigiablu.it/caso-de-gennaro-stragi-mafia-inchiesta-politica/",
+    "pubblicato": "2026-12-17T15:14:08Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "8caf8e2cb4834b97"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-17T19:45:55Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gennaro depistaggio giudiziaria inchiesta politico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Antimafia spaccata sulle stragi del '92: il M5S abbandona le plenarie",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVTRzSTVmNDZLbm14MGhrSjE5Y2NEeWhZM0hjVTlzcVNxU0pjNUFwTHVPQnplOTlJb2szQk5HckpNOGFONFlyM1FvQXFhNi12dld2Q2dVRjA3ZmJDVl8wa0FaS3BNQkdhSGhZVGM1bEZuSGV0UGZOdnNCeElabE9lM0dnWTR4SXRpXzVFa1NqYWd1MDFiaEwyRXEzVWdKVjlVSThQWmxzM0ZGSTRUZDFzZEhKazJNcmFmeWE5ZGJFcG9hNUIybTg2QVlRdHBiMVpCRWwtYVJDUndEQVdUVnJaRVhOMNIB6AFBVV95cUxPS3NqaVN0OE51UEtRblZYSHFBTVJZa05ZUmdlYW85SjZoR29qTC1uU000VFJBdDQ2RTg0N0xfcXBsakU3bTdQLU0yb1ZBT3ZBSzgyaVhVa0NJSXFWUV8zNEVJb3NSOHREdlJXRHB2RWJQdW1iaDFTNEswV1NZMGlwYWJFZjhuM0xaM05hRWgzUHpQam1nZUJVbDNUV2lmRVNtbnktTFhBVGlCMWZxQk1Pd3p2T0VUd1l1Tng1UFAyRmZta2ZnSkRoa21pblJ3YW1NVFc2dGpFME1aYlA5UTN4cXN1U2xHdGNq?oc=5",
+      "data": "2026-12-16T01:36:00Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Antimafia, la relazione della presidente Colosimo su via d’Amelio",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2ZtLVJMeUdxZVBQTHJKSVRCRWQteWMtVDh1OG8wNXItQTZpc1JDeldBUXhzR0NMUUZzc3dxQ1dCN2FnOS1BZEY5NUJEV0hjLS01ckZHellwSEFQUjV5WUFrWmR5aEM5NjU4Sk1LbEhyY1p5WHF4aDVtQmp0SE1PSzJEWmpHLVlj?oc=5",
+      "data": "2026-12-16T16:35:59Z"
+     }
+    ],
+    "controllato": "2026-12-17T19:48:21Z"
+   },
+   "ultimo_controllo": "2026-12-17T19:45:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Antimafia spaccata sulle stragi del '92: il M5S abbandona le plenarie",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVTRzSTVmNDZLbm14MGhrSjE5Y2NEeWhZM0hjVTlzcVNxU0pjNUFwTHVPQnplOTlJb2szQk5HckpNOGFONFlyM1FvQXFhNi12dld2Q2dVRjA3ZmJDVl8wa0FaS3BNQkdhSGhZVGM1bEZuSGV0UGZOdnNCeElabE9lM0dnWTR4SXRpXzVFa1NqYWd1MDFiaEwyRXEzVWdKVjlVSThQWmxzM0ZGSTRUZDFzZEhKazJNcmFmeWE5ZGJFcG9hNUIybTg2QVlRdHBiMVpCRWwtYVJDUndEQVdUVnJaRVhOMNIB6AFBVV95cUxPS3NqaVN0OE51UEtRblZYSHFBTVJZa05ZUmdlYW85SjZoR29qTC1uU000VFJBdDQ2RTg0N0xfcXBsakU3bTdQLU0yb1ZBT3ZBSzgyaVhVa0NJSXFWUV8zNEVJb3NSOHREdlJXRHB2RWJQdW1iaDFTNEswV1NZMGlwYWJFZjhuM0xaM05hRWgzUHpQam1nZUJVbDNUV2lmRVNtbnktTFhBVGlCMWZxQk1Pd3p2T0VUd1l1Tng1UFAyRmZta2ZnSkRoa21pblJ3YW1NVFc2dGpFME1aYlA5UTN4cXN1U2xHdGNq?oc=5",
+     "data": "2026-12-16T01:36:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Antimafia, la relazione della presidente Colosimo su via d’Amelio",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2ZtLVJMeUdxZVBQTHJKSVRCRWQteWMtVDh1OG8wNXItQTZpc1JDeldBUXhzR0NMUUZzc3dxQ1dCN2FnOS1BZEY5NUJEV0hjLS01ckZHellwSEFQUjV5WUFrWmR5aEM5NjU4Sk1LbEhyY1p5WHF4aDVtQmp0SE1PSzJEWmpHLVlj?oc=5",
+     "data": "2026-12-16T16:35:59Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
