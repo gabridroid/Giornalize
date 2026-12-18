@@ -2663,7 +2663,7 @@
     "domanda": "Avengers Doomsday 400 incassato milioni | Avengers Doomsday 400 incassato",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "TGCom24",
@@ -2673,9 +2673,9 @@
       "data": "2026-12-16T12:15:34Z"
      }
     ],
-    "controllato": "2026-12-17T05:58:22Z"
+    "controllato": "2026-12-18T09:43:45Z"
    },
-   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2746,11 +2746,11 @@
     "domanda": "Bagnoli contaminante dragate nessun acque | Bagnoli contaminante dragate nessun",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-17T05:58:26Z"
+    "controllato": "2026-12-18T09:43:53Z"
    },
-   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2790,11 +2790,11 @@
     "domanda": "Bari dissestato direttori processo asfalto | Bari dissestato direttori processo",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-17T05:58:35Z"
+    "controllato": "2026-12-18T09:44:01Z"
    },
-   "ultimo_controllo": "2026-12-17T05:57:57Z",
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3354,8 +3354,24 @@
    },
    "ultimo_controllo": "2026-12-17T19:45:55Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Tentata violenza sessuale, assolto l’ex sindaco di Petilia Policastro Amedeo Nicolazzi",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/18/nicolazzi-tentata-violenza-sessuale-assoluzione-notizie/8606655/",
+     "data": "2026-12-18T09:16:58Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Tentata violenza sessuale, assolto l’ex sindaco di Petilia Policastro Amedeo Nicolazzi",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/18/nicolazzi-tentata-violenza-sessuale-assoluzione-notizie/8606655/",
+     "data": "2026-12-18T09:16:58Z",
+     "da": "feed"
+    }
+   ]
   },
   "57ab83929f6b7475": {
    "id": "57ab83929f6b7475",
@@ -3580,7 +3596,15 @@
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Operaio morto cadendo da capannone, altri due ai domiciliari",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/17/operaio-morto-cadendo-da-capannone-altri-due-ai-domiciliari_5e16388f-200e-4218-a913-b90c2fc75a47.html",
+     "data": "2026-12-17T12:08:08Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -3812,6 +3836,318 @@
     "controllato": "2026-12-18T00:40:49Z"
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "34f135b41f4870ca": {
+   "id": "34f135b41f4870ca",
+   "sezione": "territori",
+   "notizia": {
+    "id": "34f135b41f4870ca",
+    "fonte": "ilmattino",
+    "titolo": "Mercato, raffica di spari: in due finiscono in cella. «Fermati padre e figlio, armi sequestrate»",
+    "estratto": "Succede tutto in trenta minuti. Rione Mercato da una parte, quartiere Secondigliano dall?altra. Nel mezzo una città che a fasi alterne continua imperterrita a trasformarsi in un...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/mercato_raffica_di_spari_in_due_finiscono_in_cella_fermati_padre_e_figlio_armi_sequestrate-9958012.html",
+    "pubblicato": "2026-12-17T23:20:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "6f5b759fc7965ae2",
+     "fonte": "repubblicasud",
+     "titolo": "Spari nel centro di Napoli, arresti e sequestri di armi: padre e figlio si nascondevano su un tetto",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/spari_nel_centro_di_napoli_arresti_e_sequestri_di_armi_padre_e_figlio_si_nascondevano_su_un_tetto-425805968/",
+     "pubblicato": "2026-12-18T08:12:41Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "2bce7408a1bac869",
+     "fonte": "quotidianodelsud",
+     "titolo": "Napoli, stesa al rione Mercato: 2 arresti, trovati armi e 1,7 milioni di euro in assegni",
+     "estratto": "Il Quotidiano del Sud Napoli, stesa al rione Mercato: 2 arresti, trovati armi e 1,7 milioni di euro in assegni Napoli, dopo la stesa al rione Mercato i Carabinieri arrestano padre e figlio…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/nera/2026/12/18/napoli-stesa-al-rione-mercato-2-arresti-trovati-armi-e-17-milioni-di-euro-in-assegni",
+     "pubblicato": "2026-12-18T08:43:31Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "34f135b41f4870ca",
+    "6f5b759fc7965ae2",
+    "2bce7408a1bac869"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Mercato Fermati sequestrate finiscono raffica | Mercato Fermati sequestrate finiscono",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-18T09:43:01Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Napoli, mitra, pistola e 1,7 milioni in assegni postdatati: 2 arresti",
+     "link": "https://tg24.sky.it/cronaca/2026/12/18/napoli-arresti",
+     "data": "2026-12-18T07:09:31Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "5668b08a3dde4a00": {
+   "id": "5668b08a3dde4a00",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5668b08a3dde4a00",
+    "fonte": "lacnews24",
+    "titolo": "Tar sospende in via cautelare il commissariamento del comune di Riace: accolto il ricorso dei consiglieri comunali",
+    "estratto": "Contestata la mancata notifica della diffida al sindaco Mimmo Lucano e a una consigliera. Udienza di merito fissata al 15 luglio 2027",
+    "link": "https://www.lacnews24.it/politica/tar-sospende-in-via-cautelare-il-commissariamento-del-comune-di-riace-accolto-il-ricorso-dei-consiglieri-comunali-oo2vzupy",
+    "pubblicato": "2026-12-17T15:23:25Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "603f4bbc9cf129a4",
+     "fonte": "quotidianodelsud",
+     "titolo": "Riace, il Tar sospende lo scioglimento Mimmo Lucano torna sindaco",
+     "estratto": "Il Quotidiano del Sud Riace, il Tar sospende lo scioglimento Mimmo Lucano torna sindaco Riace, il Tar sospende lo scioglimento Mimmo Lucano torna sindaco. I giudici amministrativi accolgono la…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/giudiziaria/2026/12/18/riace-il-tar-sospende-lo-scioglimento-mimmo-lucano-torna-sindaco",
+     "pubblicato": "2026-12-18T08:19:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5668b08a3dde4a00",
+    "603f4bbc9cf129a4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Riace commissariamento consiglieri cautelare sospende | Riace commissariamento consiglieri cautelare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 32,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Riace, il Tar sospende il commissariamento: accolto il ricorso dei consiglieri comunali",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTk1PRXlvRjVvc3FwNTZNbUZDYmV4NUtxbUhVNmhHTzB6cVJTN2t1aHFUWnRXOG51bnRaY3ZxVDA4N0VZTDZzbElQcnp6RnlJc0FqX1EtWERDc3FSMG1HVktWTTVVY3RJX0RWeHVVSllwZ3J5dTlmSjJCdHd4NWtaeVlBVDhudF91ZmhrS1FfNWcwZF9aTkdWSHJEbktBek5wSTZVT19sWEo3UFVGc2xBc0xoRzNCLU8xWHJoeWV0OG5IRDZSOWVJT1VQODg5QXVJLWdCeXRKM1pxdVFkVFdvck5aN0lZZ2kzN3VDakl3ZmJhUm5OT0tiYWlPUm9rbnh2MWQ5YWw5ODJOZkZh0gGSAkFVX3lxTE5id01sWGxodndaNzZ2OE0yWE81a2E4QU01Vm9xMWtDbmc1UU4yaDhHRWhqcUxTZjN5cW02SmlnSU5kS0hFSlpTc2ROWFpWYUFtU0hod2tTZ3lQek0xSDdMWkc3WDllVE5qNWRmU1BQRGpYNTRpV3JrQklRaUhLNHExWW9UdXl6SEVuc1I3RFY1TlpqX2ZaRnA5RGdCbng2dUVMV3A5WWNzZklBdVlmOWtESWZOV29za1dOQ3JmZUI3dVJIektpVEo4ZW5sWXN0cFFRZlhpNFBFekFuelZIR1A0Szl2UFBleWhQY2xqR25WWU84QXdPUnQ4dExDa1ozTHMzMjRYXzN1b3g2ZnFhQTBXZ2c?oc=5",
+      "data": "2026-12-17T16:42:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T09:43:05Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Riace, il Tar sospende il commissariamento: accolto il ricorso dei consiglieri comunali",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTk1PRXlvRjVvc3FwNTZNbUZDYmV4NUtxbUhVNmhHTzB6cVJTN2t1aHFUWnRXOG51bnRaY3ZxVDA4N0VZTDZzbElQcnp6RnlJc0FqX1EtWERDc3FSMG1HVktWTTVVY3RJX0RWeHVVSllwZ3J5dTlmSjJCdHd4NWtaeVlBVDhudF91ZmhrS1FfNWcwZF9aTkdWSHJEbktBek5wSTZVT19sWEo3UFVGc2xBc0xoRzNCLU8xWHJoeWV0OG5IRDZSOWVJT1VQODg5QXVJLWdCeXRKM1pxdVFkVFdvck5aN0lZZ2kzN3VDakl3ZmJhUm5OT0tiYWlPUm9rbnh2MWQ5YWw5ODJOZkZh0gGSAkFVX3lxTE5id01sWGxodndaNzZ2OE0yWE81a2E4QU01Vm9xMWtDbmc1UU4yaDhHRWhqcUxTZjN5cW02SmlnSU5kS0hFSlpTc2ROWFpWYUFtU0hod2tTZ3lQek0xSDdMWkc3WDllVE5qNWRmU1BQRGpYNTRpV3JrQklRaUhLNHExWW9UdXl6SEVuc1I3RFY1TlpqX2ZaRnA5RGdCbng2dUVMV3A5WWNzZklBdVlmOWtESWZOV29za1dOQ3JmZUI3dVJIektpVEo4ZW5sWXN0cFFRZlhpNFBFekFuelZIR1A0Szl2UFBleWhQY2xqR25WWU84QXdPUnQ4dExDa1ozTHMzMjRYXzN1b3g2ZnFhQTBXZ2c?oc=5",
+     "data": "2026-12-17T16:42:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il Tar “salva” Mimmo Lucano che torna (almeno per ora) sindaco. E Conte esulta: “Ha dato fastidio al potere”",
+     "link": "https://www.ilgiornale.it/news/interni/il-tar-salva-mimmo-lucano-che-torna-almeno-per-ora-sindaco-e-conte-esulta-ha-dato-fastidio-al-potere/",
+     "data": "2026-12-18T09:23:46Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "70c515ca28dc8372": {
+   "id": "70c515ca28dc8372",
+   "sezione": "territori",
+   "notizia": {
+    "id": "70c515ca28dc8372",
+    "fonte": "repubblicasud",
+    "titolo": "Autobus, a Bari 25 linee e due mezzi in centro dal porto e da Pane e pomodoro: cosa succede col Brt",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/autobus_a_bari_25_linee_e_due_mezzi_in_centro_dal_porto_e_da_pane_e_pomodoro_cosa_succede_col_brt-425797213/",
+    "pubblicato": "2026-12-15T14:07:45Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "58af0e68cccbbf81",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, ecco la rivoluzione dei trasporti targata Leccese: 25 linee ordinarie e 4 di Brt",
+     "estratto": "Il nuovo sistema integrato avrà 25 linee ordinarie, 4 di Brt e treni",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2251648/bari-ecco-la-rivoluzione-dei-trasporti-targata-leccese-25-linee-ordinarie-e-4-di-brt.html",
+     "pubblicato": "2026-12-16T05:12:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "70c515ca28dc8372",
+    "58af0e68cccbbf81"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Autobus Bari Pane Brt pomodoro | Autobus Bari Pane Brt",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-18T09:43:13Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "dbe73b1df5dc1dc9": {
+   "id": "dbe73b1df5dc1dc9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "dbe73b1df5dc1dc9",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Galatone, dosi di droga pagate con il Pos: arrestati un 33enne e un uomo di 30 anni",
+    "estratto": "In un garage è stato sequestrato oltre un chilogrammo di sostanza stupefacente",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2252531/galatone-dosi-di-droga-pagate-con-il-pos-arrestati-un-33enne-e-un-uomo-di-30-anni.html",
+    "pubblicato": "2026-12-16T13:17:14Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5f9071e80306a418",
+     "fonte": "giornaledisicilia",
+     "titolo": "Roma, arrestati 31 pusher: circa 1200 dosi sequestrate",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/18/roma-arrestati-31-pusher-circa-1200-dosi-sequestrate-80e1518e-b86b-4cbc-8b2a-566c11b6a5a1/",
+     "pubblicato": "2026-12-18T06:40:36Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "dbe73b1df5dc1dc9",
+    "5f9071e80306a418"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Galatone Pos arrestati pagate droga | Galatone Pos arrestati pagate",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Dosi di droga pagate con il Pos, due arresti in Salento",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v0gHfAUFVX3lxTE5SdFZiYW9QcnBSbjFHN1ExMGw2dkRjdmpDclc0Q2xqR1oxaWVtR3U3amhWMWdpUzlURzVGTkYtM2thNzRXWHdmemdPbk5GeldlT253cVRXellOM01IVS1rLWhkZW9Eek85VkM4WVh4cGxpdTFkSW90LVVKV1JkYllMNzVLb3RJMm1YZU1VS3RWenNEYUhMMm9xb1pFbHZYQXFOOE9zX2RaRzFFR3dLLWdodHlmQ3JQU0dkcXNlVUxrSWF3MWxUb3BTUTJRTW0tSVpyazdLc3VzMUNYUlpibW8?oc=5",
+      "data": "2026-12-16T10:31:30Z"
+     }
+    ],
+    "controllato": "2026-12-18T09:43:21Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Dosi di droga pagate con il Pos, due arresti in Salento",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v0gHfAUFVX3lxTE5SdFZiYW9QcnBSbjFHN1ExMGw2dkRjdmpDclc0Q2xqR1oxaWVtR3U3amhWMWdpUzlURzVGTkYtM2thNzRXWHdmemdPbk5GeldlT253cVRXellOM01IVS1rLWhkZW9Eek85VkM4WVh4cGxpdTFkSW90LVVKV1JkYllMNzVLb3RJMm1YZU1VS3RWenNEYUhMMm9xb1pFbHZYQXFOOE9zX2RaRzFFR3dLLWdodHlmQ3JQU0dkcXNlVUxrSWF3MWxUb3BTUTJRTW0tSVpyazdLc3VzMUNYUlpibW8?oc=5",
+     "data": "2026-12-16T10:31:30Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "f289fe8b44041fd5": {
+   "id": "f289fe8b44041fd5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f289fe8b44041fd5",
+    "fonte": "lacnews24",
+    "titolo": "Università di Catanzaro, le cattedre ai familiari dei vertici: Talerico attacca e annuncia esposti ad Anac e Corte dei conti",
+    "estratto": "Il consigliere comunale torna a denunciare promozioni lampo, bandi aperti per sette giorni e procedure con un solo candidato: ora però le nomine . Tra i nuovi ordinari la moglie del rettore Cuda…",
+    "link": "https://www.lacnews24.it/politica/universita-di-catanzaro-le-cattedre-ai-familiari-dei-vertici-talerico-attacca-e-annuncia-esposti-ad-anac-e-corte-dei-conti-qjttenb5",
+    "pubblicato": "2026-12-17T12:22:39Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b38d7ae67c734179",
+     "fonte": "quotidianodelsud",
+     "titolo": "Catanzaro, bufera all’Università: concorsi lampo con un candidato, promossi moglie del rettore e figli d’arte",
+     "estratto": "Il Quotidiano del Sud Catanzaro, bufera all’Università: concorsi lampo con un candidato, promossi moglie del rettore e figli d’arte Catanzaro, bufera all’ all’Università “Magna Græcia per venti…",
+     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/cronaca/2026/12/18/catanzaro-bufera-alluniversita-concorsi-lampo-con-un-candidato-promossi-moglie-del-rettore-e-figli-darte",
+     "pubblicato": "2026-12-18T07:59:42Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f289fe8b44041fd5",
+    "b38d7ae67c734179"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Talerico Anac Corte Università | Catanzaro Talerico Anac Corte",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-18T09:43:29Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "dee9185a06a4ea5a": {
+   "id": "dee9185a06a4ea5a",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "dee9185a06a4ea5a",
+    "fonte": "facta",
+    "titolo": "Dentro il mondo degli influencer IA del benessere che dispensano rimedi privi di valore scientifico",
+    "estratto": "Dietro consigli medici inefficaci e il rimpianto populista di un passato in cui la vita era più sana, c’è il tentativo di monetizzare vendendo ricettari e supplementi",
+    "link": "https://www.facta.news/articoli/influencer-ia-rimedi-benessere",
+    "pubblicato": "2026-12-18T08:12:36Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "dee9185a06a4ea5a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T09:42:36Z",
+   "in_pagina_dal": "2026-12-18T09:42:36Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "scientifico influencer dispensano benessere rimedi | scientifico influencer dispensano benessere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 0,
+    "grandi": [],
+    "controllato": "2026-12-18T09:43:37Z"
+   },
+   "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
