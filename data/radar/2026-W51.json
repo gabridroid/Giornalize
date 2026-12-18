@@ -2103,12 +2103,32 @@
      "link": "https://gds.it/articoli/politica/2026/12/16/sanita-rivoluzione-nelle-liste-dattesa-adesso-tocca-ai-medici-52b7109d-e7ba-4083-b3d6-3f795d9d4548/",
      "pubblicato": "2026-12-16T14:28:58Z",
      "canale": "rss"
+    },
+    {
+     "id": "02988156a98623c3",
+     "fonte": "repubblicasud",
+     "titolo": "Via al piano delle liste d’attesa: il medico di base prenoterà le visite specialistiche",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/sanita_piano_liste_attesa_visite_specialistiche_medico_di_base-425800914/",
+     "pubblicato": "2026-12-16T17:11:57Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "b739562dbb66d759",
+     "fonte": "quotidianodelsud",
+     "titolo": "Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef",
+     "estratto": "Il Quotidiano del Sud Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef Puglia, approvato di notte il bilancio della regione da 1,5 miliardi di Decaro…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/politica/regionale/2026/12/18/puglia-bilancio-della-regione-da-15-miliardi-varato-di-notte-confermato-laumento-irpef",
+     "pubblicato": "2026-12-18T10:25:48Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "56103f4bcfde4c7c",
     "7a9eebb7939210fa",
-    "38cc44ed9494533a"
+    "38cc44ed9494533a",
+    "02988156a98623c3",
+    "b739562dbb66d759"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T17:18:37Z",
@@ -2124,8 +2144,24 @@
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
+     "data": "2026-12-18T07:14:05Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
+     "data": "2026-12-18T07:14:05Z",
+     "da": "feed"
+    }
+   ]
   },
   "29c4e83ff5b96073": {
    "id": "29c4e83ff5b96073",
@@ -2753,7 +2789,15 @@
    "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Bagnoli, intesa tra Commissariato e Izsm per misurare l’inquinamento del mare",
+     "link": "https://www.ilsole24ore.com/art/bagnoli-intesa-commissariato-e-izsm-misurare-l-inquinamento-mare-AJaFnFoC",
+     "data": "2026-12-17T07:30:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "abd7ddfd54646b7c": {
    "id": "abd7ddfd54646b7c",
@@ -3186,6 +3230,13 @@
      "titolo": "Fontana non esclude l'election day in primavera, 'ma si dovrà valutare'",
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/fontana-attendere-consulta-sulla-legge-elettorale-election-day-e-da-valutare_8f0bd43a-b0c9-4349-aea5-8feb22d9a8f8.html",
      "data": "2026-12-17T19:22:49Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Fontana apre all’Election day: “Ma aspettiamo la Consulta”",
+     "link": "https://www.ilgiornale.it/news/parlamento/fontana-apre-allelection-day-ma-aspettiamo-la-consulta/",
+     "data": "2026-12-18T11:00:00Z",
      "da": "feed"
     }
    ],
@@ -3645,12 +3696,33 @@
      "link": "https://www.internazionale.it/magazine/2026/12/17/terremoto-nel-nordovest-della-cina",
      "pubblicato": "2026-12-17T11:00:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "60d87dcc43670da7",
+     "fonte": "lacnews24",
+     "titolo": "Nuova scossa di terremoto nel Cosentino, trema ancora l'area di Acri",
+     "estratto": "L'Ingv ha registrato il sisma alle 21:21, con epicentro a 5 chilometri a nord-est del centro abitato e profondità di 10,4 chilometri. Al momento non si registrano danni a persone o cose",
+     "link": "https://www.lacnews24.it/cronaca/nuova-scossa-di-terremoto-nel-cosentino-trema-ancora-larea-di-acri-rns7prd7",
+     "pubblicato": "2026-12-17T20:59:15Z",
+     "canale": "rss"
+    },
+    {
+     "id": "4dfbd8ebe6e18fbe",
+     "fonte": "giornaledisicilia",
+     "titolo": "Giappone, sisma magnitudo 7,2",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/18/giappone-sisma-magnitudo-72-38138bc1-e8e5-4c24-b934-1eba8f8a71e4/",
+     "pubblicato": "2026-12-18T13:53:25Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "1f7d5b966be2e7b8",
     "653e18530c1c1676",
-    "23d7f5cb65e65c91"
+    "23d7f5cb65e65c91",
+    "0dd40c934590787e",
+    "60d87dcc43670da7",
+    "4dfbd8ebe6e18fbe"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-18T00:39:56Z",
@@ -3666,8 +3738,24 @@
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto di magnitudo 7.2 tra Russia e Giappone, nessuna allerta tsunami",
+     "link": "https://tg24.sky.it/mondo/2026/12/18/giappone-terremoto-russia",
+     "data": "2026-12-18T16:20:02Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto di magnitudo 7.2 tra Russia e Giappone, nessuna allerta tsunami",
+     "link": "https://tg24.sky.it/mondo/2026/12/18/giappone-terremoto-russia",
+     "data": "2026-12-18T16:20:02Z",
+     "da": "feed"
+    }
+   ]
   },
   "b3a275c913cb00c9": {
    "id": "b3a275c913cb00c9",
@@ -3891,7 +3979,15 @@
    },
    "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Napoli, mitra, pistola e 1,7 milioni in assegni postdatati: 2 arresti",
+     "link": "https://tg24.sky.it/cronaca/2026/12/18/napoli-arresti",
+     "data": "2026-12-18T07:09:31Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -3958,6 +4054,20 @@
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTk1PRXlvRjVvc3FwNTZNbUZDYmV4NUtxbUhVNmhHTzB6cVJTN2t1aHFUWnRXOG51bnRaY3ZxVDA4N0VZTDZzbElQcnp6RnlJc0FqX1EtWERDc3FSMG1HVktWTTVVY3RJX0RWeHVVSllwZ3J5dTlmSjJCdHd4NWtaeVlBVDhudF91ZmhrS1FfNWcwZF9aTkdWSHJEbktBek5wSTZVT19sWEo3UFVGc2xBc0xoRzNCLU8xWHJoeWV0OG5IRDZSOWVJT1VQODg5QXVJLWdCeXRKM1pxdVFkVFdvck5aN0lZZ2kzN3VDakl3ZmJhUm5OT0tiYWlPUm9rbnh2MWQ5YWw5ODJOZkZh0gGSAkFVX3lxTE5id01sWGxodndaNzZ2OE0yWE81a2E4QU01Vm9xMWtDbmc1UU4yaDhHRWhqcUxTZjN5cW02SmlnSU5kS0hFSlpTc2ROWFpWYUFtU0hod2tTZ3lQek0xSDdMWkc3WDllVE5qNWRmU1BQRGpYNTRpV3JrQklRaUhLNHExWW9UdXl6SEVuc1I3RFY1TlpqX2ZaRnA5RGdCbng2dUVMV3A5WWNzZklBdVlmOWtESWZOV29za1dOQ3JmZUI3dVJIektpVEo4ZW5sWXN0cFFRZlhpNFBFekFuelZIR1A0Szl2UFBleWhQY2xqR25WWU84QXdPUnQ4dExDa1ozTHMzMjRYXzN1b3g2ZnFhQTBXZ2c?oc=5",
      "data": "2026-12-17T16:42:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Avvenire",
+     "titolo": "Mimmo Lucano torna sindaco: perché il Tar ha sospeso il commissariamento del Comune di Riace",
+     "link": "https://www.avvenire.it/attualita/il-tar-ha-sospeso-in-via-cautelare-il-commissariamento-del-comune-di-riace_117364",
+     "data": "2026-12-18T10:07:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il Tar “salva” Mimmo Lucano che torna (almeno per ora) sindaco. E Conte esulta: “Ha dato fastidio al potere”",
+     "link": "https://www.ilgiornale.it/news/interni/il-tar-salva-mimmo-lucano-che-torna-almeno-per-ora-sindaco-e-conte-esulta-ha-dato-fastidio-al-potere/",
+     "data": "2026-12-18T09:23:46Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -4148,6 +4258,496 @@
     "controllato": "2026-12-18T09:43:37Z"
    },
    "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bc43fc3cb45976a0": {
+   "id": "bc43fc3cb45976a0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bc43fc3cb45976a0",
+    "fonte": "repubblicasud",
+    "titolo": "Corleone, 500 euro di multa per un selfie davanti alla tomba di Riina. Ordinanza contro i mafia tour",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/corleone_500_euro_multa_selfie_tomba_riina_ordinanza_contro_mafia_tour-425797936/",
+    "pubblicato": "2026-12-15T23:01:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "6b4abae642c91b81",
+     "fonte": "giornaledisicilia",
+     "titolo": "Corleone non è Spoon river: «Stop ai mafia tour, multe sino a cinquecento euro»",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/16/corleone-non-e-spoon-river-stop-ai-mafia-tour-multe-sino-a-cinquecento-euro-4bd2f8f5-b9c1-498f-80ca-28279c917931/",
+     "pubblicato": "2026-12-16T16:51:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bc43fc3cb45976a0",
+    "6b4abae642c91b81"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Corleone Riina Ordinanza 500 davanti | Corleone Riina Ordinanza 500",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
+      "data": "2026-12-14T17:03:33Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:19Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
+     "data": "2026-12-14T17:03:33Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Stop a tour e foto sulle tombe dei boss mafiosi nel cimitero di Corleone",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/stop-a-tour-e-foto-sulle-tombe-dei-boss-mafiosi-nel-cimitero_dc161f7b-53cb-4b19-a21b-341b13fb2117.html",
+     "data": "2026-12-16T16:43:52Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "f677b7b5d6f102ae": {
+   "id": "f677b7b5d6f102ae",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f677b7b5d6f102ae",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "La truffa al superbonus di «mister 100 milioni». Caccia al tesoro del pilota Galli: «È a Singapore»",
+    "estratto": "Bari, dopo i sequestri della Finanza: la società del 42enne conversanese ha ceduto crediti per 85 milioni. Le notti sullo yacht e la festa nel centro di Roma",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2251657/la-truffa-al-superbonus-di-mister-100-milioni-caccia-al-tesoro-del-pilota-galli-e-a-singapore.html",
+    "pubblicato": "2026-12-16T05:34:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "507e4ace1da7cf1d",
+     "fonte": "repubblicasud",
+     "titolo": "Pilota da corsa grazie alla truffa sul Superbonus: la vita di lusso di Galli con la frode del 110%",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/pilota_da_corsa_grazie_alla_truffa_sul_superbonus_la_vita_di_lusso_di_galli_con_la_frode_del_110-425797838/",
+     "pubblicato": "2026-12-16T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "f677b7b5d6f102ae",
+    "507e4ace1da7cf1d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Caccia Galli Singapore 100 superbonus | Caccia Galli Singapore 100",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:27Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5ac6418609d26dc8": {
+   "id": "5ac6418609d26dc8",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "5ac6418609d26dc8",
+    "fonte": "valigiablu",
+    "titolo": "Rosario Aitala, Corte Penale Internazionale: il Male vince grazie al cinismo e all’indifferenza dei molti",
+    "estratto": "«Non scegliere significa già aver scelto»: il discorso integrale del giudice Aitala (CPI) per il Premio Sacharov 2026 al Parlamento Europeo.",
+    "link": "https://www.valigiablu.it/discorso-aitala-premio-sacharov-2026-cpi/",
+    "pubblicato": "2026-12-18T15:33:09Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "5ac6418609d26dc8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rosario Aitala Corte Penale Internazionale | Rosario Aitala Corte Penale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "La Corte penale e la prova-verità del sovranismo",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN2NSdlFXTzRQZWtwbVVFczJoaldOZWhHT0dtTTh4ZERCQVN0UVJUOGd5UUY3RlBOT0c1U2VqaHdZckhlMl9VQ0p3T2JxTUZGY0hLUkJ2UHlxOG5KTjU3ajg5aU1XVWZkczVSQTRwOTdJSm9wQjdGUXdOVG1yb0J4a2trallPTkJveGk4QmUxeU00bHF0N2p1N0NjQml2X3ZSWWh3N09aLWpnS0lQVU05UDlmQ2M5b1Q2b3Rpc19Mc0VVcFRhQnJxS0dJaDFRLUVXRmpxMEczUUd4dnBhRkFpTVdWLWtOOVdQdHpDRnNsVWZEaU3SAfgBQVVfeXFMTy1hTnhiWXU1b3hkdHJnbWdkM2xabkxoZ1VtQXFPRFhpdzk5RzMyZ0M0NnhSSHIwdUR6QmF4djUxLWtneVhERXpRRHFWVTVjYzB2Q19uSDBZekFLa0xQME8zbDROV01TSkNObzVkN2szMUdnN19ZcndadjFGNFJ4bm1tVkdTTEMwRWhQNzJKU0hpaHFGT2Z1aUwtVUEtMExPUmFTN2tXMU82RXN4OHgzOG1aMFVaLUUySnFLRDY4UlR4T3I1WHdYTU1lb0Z6WWprdlh4Rkl2aG9fOGdmdnZhTi1McjNvMUxSRHRuWUNjVG9peXhQa2lWT24?oc=5",
+      "data": "2026-12-16T11:08:19Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:35Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "La Corte penale e la prova-verità del sovranismo",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN2NSdlFXTzRQZWtwbVVFczJoaldOZWhHT0dtTTh4ZERCQVN0UVJUOGd5UUY3RlBOT0c1U2VqaHdZckhlMl9VQ0p3T2JxTUZGY0hLUkJ2UHlxOG5KTjU3ajg5aU1XVWZkczVSQTRwOTdJSm9wQjdGUXdOVG1yb0J4a2trallPTkJveGk4QmUxeU00bHF0N2p1N0NjQml2X3ZSWWh3N09aLWpnS0lQVU05UDlmQ2M5b1Q2b3Rpc19Mc0VVcFRhQnJxS0dJaDFRLUVXRmpxMEczUUd4dnBhRkFpTVdWLWtOOVdQdHpDRnNsVWZEaU3SAfgBQVVfeXFMTy1hTnhiWXU1b3hkdHJnbWdkM2xabkxoZ1VtQXFPRFhpdzk5RzMyZ0M0NnhSSHIwdUR6QmF4djUxLWtneVhERXpRRHFWVTVjYzB2Q19uSDBZekFLa0xQME8zbDROV01TSkNObzVkN2szMUdnN19ZcndadjFGNFJ4bm1tVkdTTEMwRWhQNzJKU0hpaHFGT2Z1aUwtVUEtMExPUmFTN2tXMU82RXN4OHgzOG1aMFVaLUUySnFLRDY4UlR4T3I1WHdYTU1lb0Z6WWprdlh4Rkl2aG9fOGdmdnZhTi1McjNvMUxSRHRuWUNjVG9peXhQa2lWT24?oc=5",
+     "data": "2026-12-16T11:08:19Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "La Corte penale e la prova-verità del sovranismo",
+     "link": "https://www.corriere.it/frammenti-ferruccio-de-bortoli/26_dicembre_16/la-corte-penale-e-la-prova-verita-del-sovranismo-5a0c7102-d36e-4896-aa5a-128600f63xlk.shtml",
+     "data": "2026-12-16T11:08:18Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "9c21089fea3afab1": {
+   "id": "9c21089fea3afab1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9c21089fea3afab1",
+    "fonte": "repubblicasud",
+    "titolo": "Hackerato il portale degli archivi storici del ministero: invaso da info su Viagra e disfunzioni",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/17/news/hackerato_portale_sast_archivi_storici_regione_puglia_viagra_disfunzioni-425803525/",
+    "pubblicato": "2026-12-17T13:40:41Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "72012fc5eb38486d",
+     "fonte": "quotidianodelsud",
+     "titolo": "Puglia, violato il sito degli archivi storici con pagine su disfunzione erettile e viagra",
+     "estratto": "Il Quotidiano del Sud Puglia, violato il sito degli archivi storici con pagine su disfunzione erettile e viagra Violato il sito degli archivi storici della Regione Puglia, compaiono pagine su…",
+     "link": "https://www.quotidianodelsud.it/puglia/cronache/regionale/2026/12/18/puglia-violato-il-sito-degli-archivi-storici-con-pagine-su-disfunzione-erettile-e-viagra",
+     "pubblicato": "2026-12-18T17:02:39Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9c21089fea3afab1",
+    "72012fc5eb38486d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Viagra disfunzioni Hackerato ministero portale | Viagra disfunzioni Hackerato ministero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:43Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "60e8a4668c91920d": {
+   "id": "60e8a4668c91920d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "60e8a4668c91920d",
+    "fonte": "repubblicasud",
+    "titolo": "Taranto, cure dentali sbagliate in clinica low cost: medico e struttura dovranno pagare 25mila euro",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/taranto_cure_dentali_sbagliate_clinica_low_cost_medico_e_struttura_condannati-425806630/",
+    "pubblicato": "2026-12-18T10:41:11Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "d403af29a6c0754b",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Taranto, il calvario di un operaio in una clinica low cost: risarcito per le cure dentali sbagliate",
+     "estratto": "Il Tribunale ha ritenuto responsabili il medico e la società titolare della clinica: l'uomo ha seguito un percorso doloroso, durato anni, segnato da procedure fallite e impianti penetrati nelle…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2255333/taranto-il-calvario-di-un-operaio-in-una-clinica-low-cost-risarcito-per-le-cure-dentali-sbagliate.html",
+     "pubblicato": "2026-12-18T14:43:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "60e8a4668c91920d",
+    "d403af29a6c0754b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto sbagliate struttura dovranno dentali | Taranto sbagliate struttura dovranno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:59Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5ed2a63cc6f50783": {
+   "id": "5ed2a63cc6f50783",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5ed2a63cc6f50783",
+    "fonte": "ilmattino",
+    "titolo": "Falso testamento per ottenere l?eredità, sequestro da 1,3 milioni nel Casertano",
+    "estratto": "Un presunto testamento olografo falso per far risultare la moglie del defunto unica erede, a danno del nipote, altro erede legittimo. È l?ipotesi alla base dell?indagine...",
+    "link": "https://www.ilmattino.it/caserta/falso_testamento_indagine_sessa_aurunca-9959465.html",
+    "pubblicato": "2026-12-18T11:23:49Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "8c578b6b48a340ea",
+     "fonte": "repubblicasud",
+     "titolo": "La Finanza di Caserta sequestra oltre 1,3 milioni di euro per un falso testamento olografo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/la_finanza_di_caserta_sequestra_oltre_13_milioni_di_euro_per_un_falso_testamento_olografo-425806898/",
+     "pubblicato": "2026-12-18T11:39:40Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "5ed2a63cc6f50783",
+    "8c578b6b48a340ea"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Casertano testamento sequestro ottenere eredità | Casertano testamento sequestro ottenere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:07Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e132a35d32547e9a": {
+   "id": "e132a35d32547e9a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e132a35d32547e9a",
+    "fonte": "repubblicasud",
+    "titolo": "Sanad nasce a Foggia dopo la fuga della famiglia da Gaza: “Ma il pensiero va alle mamme rimaste lì”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/sanad_nasce_a_foggia_dopo_la_fuga_della_famiglia_da_gaza_ma_il_pensiero_va_alle_mamme_rimaste_li-425807358/",
+    "pubblicato": "2026-12-18T13:21:52Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "30b68fa321237154",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "In fuga dalle bombe, una mamma palestinese dà alla luce il piccolo Sanad: la storia a Foggia",
+     "estratto": "Sanad è nato due giorni fa nel Policlinico Riuniti: «Quando ho preso mio figlio tra le braccia, ho pensato alle donne di Gaza, alle mamme che partoriscono sotto le bombe e a quelle che hanno perso i…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2255191/in-fuga-dalle-bombe-una-mamma-palestinese-da-alla-luce-il-piccolo-sanad-la-storia-a-foggia.html",
+     "pubblicato": "2026-12-18T13:21:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e132a35d32547e9a",
+    "30b68fa321237154"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Foggia Gaza famiglia pensiero rimaste | Foggia Gaza famiglia pensiero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:15Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c02f703ae8b45ac8": {
+   "id": "c02f703ae8b45ac8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c02f703ae8b45ac8",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Lecce, plico con un cuore di animale trafitto da un chiodo: nuova intimidazione alla giudice Mariano",
+    "estratto": "La magistrata, già sotto scorta, torna nel mirino dopo recenti provvedimenti giudiziari contro esponenti della criminalità organizzata e presunti illeciti.",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2255198/lecce-un-plico-con-un-cuore-di-animale-trafitto-da-un-chiodo-nuova-intimidazione-alla-giudice-mariano.html",
+    "pubblicato": "2026-12-18T13:55:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "45c841ffcdd4cd92",
+     "fonte": "repubblicasud",
+     "titolo": "Un cuore di animale trafitto da un chiodo: nuove minacce alla giudice sotto scorta Francesca Mariano",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/minacce_giudice_francesca_mariano_scorta_cuore_animale_chiodo_paghi_vecchie_e_nuove-425807611/",
+     "pubblicato": "2026-12-18T14:00:54Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c02f703ae8b45ac8",
+    "45c841ffcdd4cd92"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Mariano intimidazione trafitto animale | Lecce Mariano intimidazione trafitto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Cuore di animale trafitto, ennesima intimidazione alla giudice Mariano",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
+      "data": "2026-12-18T16:50:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:45:23Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Cuore di animale trafitto, ennesima intimidazione alla giudice Mariano",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
+     "data": "2026-12-18T16:50:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "c464076f87e7b0bb": {
+   "id": "c464076f87e7b0bb",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "c464076f87e7b0bb",
+    "fonte": "valigiablu",
+    "titolo": "Chi è David Lisnard, l’outsider ultraliberista di destra che insidia Le Pen e Mélenchon",
+    "estratto": "Chi è David Lisnard, il sindaco di Cannes soprannominato il Milei francese che sale nei sondaggi e punta al ballottaggio contro Le Pen nel 2027.",
+    "link": "https://www.valigiablu.it/chi-e-david-lisnard-le-pen-elezioni-francia-2027/",
+    "pubblicato": "2026-12-17T11:05:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "c464076f87e7b0bb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "David Lisnard Pen Mélenchon ultraliberista | David Lisnard Pen Mélenchon",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Lisnard rilancia la destra classica in Francia. Estremisti sulla difensiva",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1BHWHZtVzhfaEtmVThPX2hFQTJMckJ5ajc5LVNmZ3Zub3g1QXVwV1RPYUpONnRZMDA0RkR0RFpaTllTNGhuZW5uaUpOaXBhcklzNVFRNC1FSXhLUkYxbk1fUG1PS1VURTBYSkhSV2hmZ1p0c0U1TGZ5Z1hoMUItbUZjbGJSY3gxSnJ3YV9ab0J5NnZtNmFDRUNHdnFMREV0aWJ4LTU4ZllDckpwc2ZUUUdFS2FiaU1ab09nakhMa3lMQ2o2RUlJ?oc=5",
+      "data": "2026-12-16T05:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:45:31Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Foglio",
+     "titolo": "Lisnard rilancia la destra classica in Francia. Estremisti sulla difensiva",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1BHWHZtVzhfaEtmVThPX2hFQTJMckJ5ajc5LVNmZ3Zub3g1QXVwV1RPYUpONnRZMDA0RkR0RFpaTllTNGhuZW5uaUpOaXBhcklzNVFRNC1FSXhLUkYxbk1fUG1PS1VURTBYSkhSV2hmZ1p0c0U1TGZ5Z1hoMUItbUZjbGJSY3gxSnJ3YV9ab0J5NnZtNmFDRUNHdnFMREV0aWJ4LTU4ZllDckpwc2ZUUUdFS2FiaU1ab09nakhMa3lMQ2o2RUlJ?oc=5",
+     "data": "2026-12-16T05:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "1ca09f4d2a9166bd": {
+   "id": "1ca09f4d2a9166bd",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1ca09f4d2a9166bd",
+    "fonte": "pagellapolitica",
+    "titolo": "Le leggi di Bilancio nascono incendiarie e finiscono pompiere",
+    "estratto": "Dal 2016 a oggi, governi di diverso orientamento politico hanno proposto misure ambiziose o controverse, salvo poi ridimensionarle o cancellarle nel corso dell’esame parlamentare",
+    "link": "https://pagellapolitica.it/articoli/storia-leggi-bilancio-governi",
+    "pubblicato": "2026-12-18T08:37:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "1ca09f4d2a9166bd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:47Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

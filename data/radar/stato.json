@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-12-18T09:42:36Z",
+ "aggiornato": "2026-12-18T17:43:57Z",
  "termometro": {
-  "ultimo_successo": "2026-12-18T09:42:36Z",
+  "ultimo_successo": "2026-12-18T17:43:57Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
-  "primo_errore": "2026-12-17T13:14:28Z",
-  "ultimo_errore": "2026-12-17T13:14:28Z",
-  "errore": "google_news ha risposto 503"
+  "primo_errore": "2026-12-18T17:43:57Z",
+  "ultimo_errore": "2026-12-18T17:43:57Z",
+  "errore": "google_news ha risposto 429"
  },
  "voci": {
   "102cb17d1848e363": {
@@ -4811,12 +4811,32 @@
      "link": "https://gds.it/articoli/politica/2026/12/16/sanita-rivoluzione-nelle-liste-dattesa-adesso-tocca-ai-medici-52b7109d-e7ba-4083-b3d6-3f795d9d4548/",
      "pubblicato": "2026-12-16T14:28:58Z",
      "canale": "rss"
+    },
+    {
+     "id": "02988156a98623c3",
+     "fonte": "repubblicasud",
+     "titolo": "Via al piano delle liste d’attesa: il medico di base prenoterà le visite specialistiche",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/sanita_piano_liste_attesa_visite_specialistiche_medico_di_base-425800914/",
+     "pubblicato": "2026-12-16T17:11:57Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "b739562dbb66d759",
+     "fonte": "quotidianodelsud",
+     "titolo": "Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef",
+     "estratto": "Il Quotidiano del Sud Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef Puglia, approvato di notte il bilancio della regione da 1,5 miliardi di Decaro…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/politica/regionale/2026/12/18/puglia-bilancio-della-regione-da-15-miliardi-varato-di-notte-confermato-laumento-irpef",
+     "pubblicato": "2026-12-18T10:25:48Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "56103f4bcfde4c7c",
     "7a9eebb7939210fa",
-    "38cc44ed9494533a"
+    "38cc44ed9494533a",
+    "02988156a98623c3",
+    "b739562dbb66d759"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T17:18:37Z",
@@ -4832,8 +4852,24 @@
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
+     "data": "2026-12-18T07:14:05Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
+     "data": "2026-12-18T07:14:05Z",
+     "da": "feed"
+    }
+   ]
   },
   "29c4e83ff5b96073": {
    "id": "29c4e83ff5b96073",
@@ -5557,7 +5593,15 @@
    "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Bagnoli, intesa tra Commissariato e Izsm per misurare l’inquinamento del mare",
+     "link": "https://www.ilsole24ore.com/art/bagnoli-intesa-commissariato-e-izsm-misurare-l-inquinamento-mare-AJaFnFoC",
+     "data": "2026-12-17T07:30:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "abd7ddfd54646b7c": {
    "id": "abd7ddfd54646b7c",
@@ -6055,6 +6099,13 @@
      "link": "https://www.ansa.it/sito/notizie/politica/2026/12/17/fontana-attendere-consulta-sulla-legge-elettorale-election-day-e-da-valutare_8f0bd43a-b0c9-4349-aea5-8feb22d9a8f8.html",
      "data": "2026-12-17T19:22:49Z",
      "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Fontana apre all’Election day: “Ma aspettiamo la Consulta”",
+     "link": "https://www.ilgiornale.it/news/parlamento/fontana-apre-allelection-day-ma-aspettiamo-la-consulta/",
+     "data": "2026-12-18T11:00:00Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -6202,11 +6253,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/castellammare_clochard_picchiato_indagini-425804162/",
      "pubblicato": "2026-12-17T15:54:12Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "c19ab7059be1432d",
+     "fonte": "quotidianodelsud",
+     "titolo": "Spogliato, picchiato e umiliato in strada dal branco: le violenze riprese in un video choc a Castellammare",
+     "estratto": "Il Quotidiano del Sud Spogliato, picchiato e umiliato in strada dal branco: le violenze riprese in un video choc a Castellammare Castellammare, un uomo in evidente condizione di fragilità è stato…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/attualita/2026/12/18/spogliato-picchiato-e-umiliato-in-strada-dal-branco-le-violenze-riprese-in-un-video-choc-a-castellammare",
+     "pubblicato": "2026-12-18T12:34:20Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "eabba64aff3dcacb",
-    "d3a404deefd82d69"
+    "d3a404deefd82d69",
+    "c19ab7059be1432d"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-17T19:45:55Z",
@@ -6653,12 +6714,33 @@
      "link": "https://www.internazionale.it/magazine/2026/12/17/terremoto-nel-nordovest-della-cina",
      "pubblicato": "2026-12-17T11:00:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "60d87dcc43670da7",
+     "fonte": "lacnews24",
+     "titolo": "Nuova scossa di terremoto nel Cosentino, trema ancora l'area di Acri",
+     "estratto": "L'Ingv ha registrato il sisma alle 21:21, con epicentro a 5 chilometri a nord-est del centro abitato e profondità di 10,4 chilometri. Al momento non si registrano danni a persone o cose",
+     "link": "https://www.lacnews24.it/cronaca/nuova-scossa-di-terremoto-nel-cosentino-trema-ancora-larea-di-acri-rns7prd7",
+     "pubblicato": "2026-12-17T20:59:15Z",
+     "canale": "rss"
+    },
+    {
+     "id": "4dfbd8ebe6e18fbe",
+     "fonte": "giornaledisicilia",
+     "titolo": "Giappone, sisma magnitudo 7,2",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/18/giappone-sisma-magnitudo-72-38138bc1-e8e5-4c24-b934-1eba8f8a71e4/",
+     "pubblicato": "2026-12-18T13:53:25Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "1f7d5b966be2e7b8",
     "653e18530c1c1676",
-    "23d7f5cb65e65c91"
+    "23d7f5cb65e65c91",
+    "0dd40c934590787e",
+    "60d87dcc43670da7",
+    "4dfbd8ebe6e18fbe"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-18T00:39:56Z",
@@ -6674,8 +6756,24 @@
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto di magnitudo 7.2 tra Russia e Giappone, nessuna allerta tsunami",
+     "link": "https://tg24.sky.it/mondo/2026/12/18/giappone-terremoto-russia",
+     "data": "2026-12-18T16:20:02Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto di magnitudo 7.2 tra Russia e Giappone, nessuna allerta tsunami",
+     "link": "https://tg24.sky.it/mondo/2026/12/18/giappone-terremoto-russia",
+     "data": "2026-12-18T16:20:02Z",
+     "da": "feed"
+    }
+   ]
   },
   "b3a275c913cb00c9": {
    "id": "b3a275c913cb00c9",
@@ -6899,7 +6997,15 @@
    },
    "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Napoli, mitra, pistola e 1,7 milioni in assegni postdatati: 2 arresti",
+     "link": "https://tg24.sky.it/cronaca/2026/12/18/napoli-arresti",
+     "data": "2026-12-18T07:09:31Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -6966,6 +7072,20 @@
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTk1PRXlvRjVvc3FwNTZNbUZDYmV4NUtxbUhVNmhHTzB6cVJTN2t1aHFUWnRXOG51bnRaY3ZxVDA4N0VZTDZzbElQcnp6RnlJc0FqX1EtWERDc3FSMG1HVktWTTVVY3RJX0RWeHVVSllwZ3J5dTlmSjJCdHd4NWtaeVlBVDhudF91ZmhrS1FfNWcwZF9aTkdWSHJEbktBek5wSTZVT19sWEo3UFVGc2xBc0xoRzNCLU8xWHJoeWV0OG5IRDZSOWVJT1VQODg5QXVJLWdCeXRKM1pxdVFkVFdvck5aN0lZZ2kzN3VDakl3ZmJhUm5OT0tiYWlPUm9rbnh2MWQ5YWw5ODJOZkZh0gGSAkFVX3lxTE5id01sWGxodndaNzZ2OE0yWE81a2E4QU01Vm9xMWtDbmc1UU4yaDhHRWhqcUxTZjN5cW02SmlnSU5kS0hFSlpTc2ROWFpWYUFtU0hod2tTZ3lQek0xSDdMWkc3WDllVE5qNWRmU1BQRGpYNTRpV3JrQklRaUhLNHExWW9UdXl6SEVuc1I3RFY1TlpqX2ZaRnA5RGdCbng2dUVMV3A5WWNzZklBdVlmOWtESWZOV29za1dOQ3JmZUI3dVJIektpVEo4ZW5sWXN0cFFRZlhpNFBFekFuelZIR1A0Szl2UFBleWhQY2xqR25WWU84QXdPUnQ4dExDa1ozTHMzMjRYXzN1b3g2ZnFhQTBXZ2c?oc=5",
      "data": "2026-12-17T16:42:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Avvenire",
+     "titolo": "Mimmo Lucano torna sindaco: perché il Tar ha sospeso il commissariamento del Comune di Riace",
+     "link": "https://www.avvenire.it/attualita/il-tar-ha-sospeso-in-via-cautelare-il-commissariamento-del-comune-di-riace_117364",
+     "data": "2026-12-18T10:07:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il Tar “salva” Mimmo Lucano che torna (almeno per ora) sindaco. E Conte esulta: “Ha dato fastidio al potere”",
+     "link": "https://www.ilgiornale.it/news/interni/il-tar-salva-mimmo-lucano-che-torna-almeno-per-ora-sindaco-e-conte-esulta-ha-dato-fastidio-al-potere/",
+     "data": "2026-12-18T09:23:46Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -7158,6 +7278,898 @@
    "ultimo_controllo": "2026-12-18T09:42:36Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "972ce22749a8d234": {
+   "id": "972ce22749a8d234",
+   "sezione": "territori",
+   "notizia": {
+    "id": "972ce22749a8d234",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Taranto, nuovi dettagli sulla morte di Antonia Prete: «Uccisa dalle sofferenze ma non a causa dei colpi ricevuti»",
+    "estratto": "Ieri l’autopsia sul corpo della 79enne trovata morta nella botola in via Acclavio",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2252400/taranto-nuovi-dettagli-sulla-morte-di-antonia-prete-uccisa-dalle-sofferenze-ma-non-a-causa-dei-colpi-ricevuti.html",
+    "pubblicato": "2026-12-16T11:05:36Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e9550831bf76cc18",
+     "fonte": "repubblicasud",
+     "titolo": "Taranto, il cuore di Antonia Prete ha ceduto per la paura dopo il pestaggio. Prime risposte autopsia",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/taranto_antonia_prete_uccisa_stress_cardiaco_provocato_pestaggio_autopsia-425799903/",
+     "pubblicato": "2026-12-16T12:27:39Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "972ce22749a8d234",
+    "e9550831bf76cc18"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto Antonia Prete Uccisa sofferenze | Taranto Antonia Prete Uccisa",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWlJqYl9WX1MtSFhfRnhSYWZOQlhJRkJqSnpxeFVvaTI1ZkJHVWkwanVFYTV6UDFpV0VoOFNZOVRFVEVBV0g2YzhXX0I3TEtpYTA0MU5hLW4xWTl6ZElHZjl6Nkg4TXhCbjhtcUdEWlJRWWVUQ0JFWktteGlXUHVMUG1WLTRGMVFyQ191bFEwb3NULUpJZkV2czE4VHpiUktkcTVTMEdOR1pwY0o4bElTTkxtSE5nZHY0dUFocXpnbmlaa2s0NTZOeHFTWXQwRTdNLVhnTDVGSlZuVkNrcDNLX0prcFgxTzY1aVZHQ0NB0gHzAUFVX3lxTE5OVkx4bm54QmE0UnhyVHBXemZmSmhHRG1aaGc3aThmMkxOS01oN3F1aHBiNmZDUTRIeENmWmNDSVk5N3VZdVdoOFBjdlhReF84V1hzalpfV180XzdZcS1QdzJOSHFMRldSZmY4cmJaT1N5STUtcFh3NzI0YTlIQ0FaMTltbUFpN09vblVGRnlLLXRyaUNPaldxSU5LMG1yZzV2MGdxci1qQm9XS3ZlYnA2aUZGc1F2Yzh4aUU2Qlh4X0VneHdVSlhVTjd6ZElWOWlPVnlqR1l6M25uUDZoYzU5MkQtQ3p0WjhQNmpIMFJiQXVYNA?oc=5",
+      "data": "2026-12-15T08:48:00Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Anziana uccisa a Taranto: indagata anche la figlia della vittima, domani al via gli accertamenti sui cellulari",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzZqOUlwZjZfVDQwRHhNSTFIM3o3Qms5VExpbWQwRV9BZlBEVTYtdzRPX2FTZVJPbUttQk95NlN1Ym1IaWpMU2xqT0QtWmdMby1TTk9CazI2SGFtT2JQeU9rRFRiMlloQUJEWVhkVkRHcTAyMEFIOXhfaDE0N1pXU2p0bTNtU2RtZHZuMkx6Q0R0bzJWS2d0VHMxQURTUGY1UE9rVmk0TmpkYjRINHM0ZEdoWFNENmFpcFFDZlRZV0RrazlTTTBBVVljdXBrVjcxWUtRU1pRWmwzQQ?oc=5",
+      "data": "2026-12-15T10:27:01Z"
+     },
+     {
+      "testata": "Today",
+      "dominio": "today.it",
+      "titolo": "La donna trovata morta in una botola: il sospetto della vendetta architettata da figlia e nipotina",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVc3VTJhX2hBX244UjdaNjduNGVNNUhWZ2pUS18wWnRiVXdHZ1NUb1cybEF4ZmNGX1B6WGliT2dJVWtWZWRvQkx5NU9Xby1xWEhteGs0VHRQa3JzSWtZeWxWWnBYQWQzbTMxckZrWm1DaVhEWU5zS0tONWpKZ1p3by11WjN5QVNncFRScjJvTlpGWWNwek800gGXAUFVX3lxTE9uMDliY0h3aUJralh1R0NmbzlVM19DM2RuZ1RhUjVfR1A1WUt4QnBTRjliTW13aDBlRWIxbUdoTjlubGNjNmJoVFYxcG1qX0FoeVkzTDRjQVk3YXRtNm45VHZ1S0EtQ3cwM3pKa3J4akZiaTlueXVnS0RXb090UXRZRFhGOW9ralJZUlpTcVpPVVJ3ODFRVjA?oc=5",
+      "data": "2026-12-15T11:14:17Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Uccisa a botte dal fidanzato della nipote, indagata anche la figlia della vittima",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMG1McnVidFM0Z0t3RWFsYS1vTEFOYl9remd0M3V4REYxUV9JQ0RqMXpBai1ER3Nuc29ZbHJjRUV1dFdsTDNVVi0xcEtxLVJucHkxZVhQZTd1VW5HdFVhVzVianlZUk5icjVJdjIyNWtpTzYxZ1Fyb25LUHlQUjdYU281b1FXYXQ1UTFJblk1Q1NPQmNiSTFBNFVZUW91S2lwX191MnpYQW56bGhROGdlUVdzRzB0VkFEdnlxSUNacS1HOGNEaE14Sm9mdWVGbDlMa1pfUDVvZDJ2Wi1QbWxOOWxJN1VxUWhyM01BM2NMQXVYUmI30gH6AUFVX3lxTE00d2dpalE1NmVxbWtnaVZRd04yQTlKcXpYNjhDS3ctbXNiRThtOTBEbUtiY1Z1dmVoM3J2RVM3cEdSeEkwSkl6cHBxY0xhLTI1TW84NmhFRzlaYzB4TDRXNGdYSnowMEpsY2RSR0xsbnAwcFkyLWhxa0pNN3ZPbE9rcGM4VWlLV3pjemNIZEt0ek9xd1FXTkh4NEdYZ0RleXpqVlJyVzRiS0puS0xJSWZuWnpoLTUxbWVaUzRkTlRVLWRYdVgwUWFJeUJlT3lyMVhBc2RDVXllTURCeTB4eEp1X0tDb3ExU2ZXaURWQTItR0UzSWJWMDkwUWc?oc=5",
+      "data": "2026-12-15T11:19:00Z"
+     },
+     {
+      "testata": "TGCom24",
+      "dominio": "tgcom24.mediaset.it",
+      "titolo": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHZnTTFEcERENDhYUXlmODJfVDk1SF9sdm96dUlJUS1vMGg3bUdLdzRNbEd5SlBpZmV4Y29zVkV2Z3RORUZ2cm44aVpXY3ZiVVc3clRja0c5ZURKTjNnaEN6SXBtbjJjMTdKc0RFOTFmVFBuYXhzcVYwWGpNYy14bHQzNVlGWXRCdDU3bERMODIyWXJidVhQNi11ZExxOXZheE9tbHh6MzVDdTZyQkozLUlROWtfWG1oc0N3LWNIS0JZWFJYQkHSAWhBVV95cUxOMnV2SXBqZHp1bjhIeUFrN0owWHhuZmJ4dmFLaXdRUWh3djhyaE9XSW44dGF1d20xYVdOdnRRZ3lMR0tZWE9kVkY1Rmkwa3QyZHNxbmRmUGlLb1dVZ0dES2l0d1VHRnkwTg?oc=5",
+      "data": "2026-12-16T08:37:53Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:15Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWlJqYl9WX1MtSFhfRnhSYWZOQlhJRkJqSnpxeFVvaTI1ZkJHVWkwanVFYTV6UDFpV0VoOFNZOVRFVEVBV0g2YzhXX0I3TEtpYTA0MU5hLW4xWTl6ZElHZjl6Nkg4TXhCbjhtcUdEWlJRWWVUQ0JFWktteGlXUHVMUG1WLTRGMVFyQ191bFEwb3NULUpJZkV2czE4VHpiUktkcTVTMEdOR1pwY0o4bElTTkxtSE5nZHY0dUFocXpnbmlaa2s0NTZOeHFTWXQwRTdNLVhnTDVGSlZuVkNrcDNLX0prcFgxTzY1aVZHQ0NB0gHzAUFVX3lxTE5OVkx4bm54QmE0UnhyVHBXemZmSmhHRG1aaGc3aThmMkxOS01oN3F1aHBiNmZDUTRIeENmWmNDSVk5N3VZdVdoOFBjdlhReF84V1hzalpfV180XzdZcS1QdzJOSHFMRldSZmY4cmJaT1N5STUtcFh3NzI0YTlIQ0FaMTltbUFpN09vblVGRnlLLXRyaUNPaldxSU5LMG1yZzV2MGdxci1qQm9XS3ZlYnA2aUZGc1F2Yzh4aUU2Qlh4X0VneHdVSlhVTjd6ZElWOWlPVnlqR1l6M25uUDZoYzU5MkQtQ3p0WjhQNmpIMFJiQXVYNA?oc=5",
+     "data": "2026-12-15T08:48:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Anziana uccisa a Taranto: indagata anche la figlia della vittima, domani al via gli accertamenti sui cellulari",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzZqOUlwZjZfVDQwRHhNSTFIM3o3Qms5VExpbWQwRV9BZlBEVTYtdzRPX2FTZVJPbUttQk95NlN1Ym1IaWpMU2xqT0QtWmdMby1TTk9CazI2SGFtT2JQeU9rRFRiMlloQUJEWVhkVkRHcTAyMEFIOXhfaDE0N1pXU2p0bTNtU2RtZHZuMkx6Q0R0bzJWS2d0VHMxQURTUGY1UE9rVmk0TmpkYjRINHM0ZEdoWFNENmFpcFFDZlRZV0RrazlTTTBBVVljdXBrVjcxWUtRU1pRWmwzQQ?oc=5",
+     "data": "2026-12-15T10:27:01Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Today",
+     "titolo": "La donna trovata morta in una botola: il sospetto della vendetta architettata da figlia e nipotina",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVc3VTJhX2hBX244UjdaNjduNGVNNUhWZ2pUS18wWnRiVXdHZ1NUb1cybEF4ZmNGX1B6WGliT2dJVWtWZWRvQkx5NU9Xby1xWEhteGs0VHRQa3JzSWtZeWxWWnBYQWQzbTMxckZrWm1DaVhEWU5zS0tONWpKZ1p3by11WjN5QVNncFRScjJvTlpGWWNwek800gGXAUFVX3lxTE9uMDliY0h3aUJralh1R0NmbzlVM19DM2RuZ1RhUjVfR1A1WUt4QnBTRjliTW13aDBlRWIxbUdoTjlubGNjNmJoVFYxcG1qX0FoeVkzTDRjQVk3YXRtNm45VHZ1S0EtQ3cwM3pKa3J4akZiaTlueXVnS0RXb090UXRZRFhGOW9ralJZUlpTcVpPVVJ3ODFRVjA?oc=5",
+     "data": "2026-12-15T11:14:17Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Uccisa a botte dal fidanzato della nipote, indagata anche la figlia della vittima",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMG1McnVidFM0Z0t3RWFsYS1vTEFOYl9remd0M3V4REYxUV9JQ0RqMXpBai1ER3Nuc29ZbHJjRUV1dFdsTDNVVi0xcEtxLVJucHkxZVhQZTd1VW5HdFVhVzVianlZUk5icjVJdjIyNWtpTzYxZ1Fyb25LUHlQUjdYU281b1FXYXQ1UTFJblk1Q1NPQmNiSTFBNFVZUW91S2lwX191MnpYQW56bGhROGdlUVdzRzB0VkFEdnlxSUNacS1HOGNEaE14Sm9mdWVGbDlMa1pfUDVvZDJ2Wi1QbWxOOWxJN1VxUWhyM01BM2NMQXVYUmI30gH6AUFVX3lxTE00d2dpalE1NmVxbWtnaVZRd04yQTlKcXpYNjhDS3ctbXNiRThtOTBEbUtiY1Z1dmVoM3J2RVM3cEdSeEkwSkl6cHBxY0xhLTI1TW84NmhFRzlaYzB4TDRXNGdYSnowMEpsY2RSR0xsbnAwcFkyLWhxa0pNN3ZPbE9rcGM4VWlLV3pjemNIZEt0ek9xd1FXTkh4NEdYZ0RleXpqVlJyVzRiS0puS0xJSWZuWnpoLTUxbWVaUzRkTlRVLWRYdVgwUWFJeUJlT3lyMVhBc2RDVXllTURCeTB4eEp1X0tDb3ExU2ZXaURWQTItR0UzSWJWMDkwUWc?oc=5",
+     "data": "2026-12-15T11:19:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "TGCom24",
+     "titolo": "Anziana uccisa a Taranto, indagata anche la figlia della vittima",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOHZnTTFEcERENDhYUXlmODJfVDk1SF9sdm96dUlJUS1vMGg3bUdLdzRNbEd5SlBpZmV4Y29zVkV2Z3RORUZ2cm44aVpXY3ZiVVc3clRja0c5ZURKTjNnaEN6SXBtbjJjMTdKc0RFOTFmVFBuYXhzcVYwWGpNYy14bHQzNVlGWXRCdDU3bERMODIyWXJidVhQNi11ZExxOXZheE9tbHh6MzVDdTZyQkozLUlROWtfWG1oc0N3LWNIS0JZWFJYQkHSAWhBVV95cUxOMnV2SXBqZHp1bjhIeUFrN0owWHhuZmJ4dmFLaXdRUWh3djhyaE9XSW44dGF1d20xYVdOdnRRZ3lMR0tZWE9kVkY1Rmkwa3QyZHNxbmRmUGlLb1dVZ0dES2l0d1VHRnkwTg?oc=5",
+     "data": "2026-12-16T08:37:53Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "«Volevo farla a pezzi». La frase choc del 18enne che ha ucciso Antonia Prete, trovata morta in una botola",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/volevo-farla-a-pezzi-la-frase-choc-del-18enne-che-ha-ucciso-antonia-prete-la-79enne-trovata-morta-in-una-botola-sul-terrazzo-di-2bfc66fe-f672-47fc-87d2-2acd1e5f8xlk.shtml",
+     "data": "2026-12-17T12:37:44Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "bc43fc3cb45976a0": {
+   "id": "bc43fc3cb45976a0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bc43fc3cb45976a0",
+    "fonte": "repubblicasud",
+    "titolo": "Corleone, 500 euro di multa per un selfie davanti alla tomba di Riina. Ordinanza contro i mafia tour",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/corleone_500_euro_multa_selfie_tomba_riina_ordinanza_contro_mafia_tour-425797936/",
+    "pubblicato": "2026-12-15T23:01:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "6b4abae642c91b81",
+     "fonte": "giornaledisicilia",
+     "titolo": "Corleone non è Spoon river: «Stop ai mafia tour, multe sino a cinquecento euro»",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/16/corleone-non-e-spoon-river-stop-ai-mafia-tour-multe-sino-a-cinquecento-euro-4bd2f8f5-b9c1-498f-80ca-28279c917931/",
+     "pubblicato": "2026-12-16T16:51:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bc43fc3cb45976a0",
+    "6b4abae642c91b81"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Corleone Riina Ordinanza 500 davanti | Corleone Riina Ordinanza 500",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
+      "data": "2026-12-14T17:03:33Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:19Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
+     "data": "2026-12-14T17:03:33Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Stop a tour e foto sulle tombe dei boss mafiosi nel cimitero di Corleone",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/stop-a-tour-e-foto-sulle-tombe-dei-boss-mafiosi-nel-cimitero_dc161f7b-53cb-4b19-a21b-341b13fb2117.html",
+     "data": "2026-12-16T16:43:52Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "f677b7b5d6f102ae": {
+   "id": "f677b7b5d6f102ae",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f677b7b5d6f102ae",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "La truffa al superbonus di «mister 100 milioni». Caccia al tesoro del pilota Galli: «È a Singapore»",
+    "estratto": "Bari, dopo i sequestri della Finanza: la società del 42enne conversanese ha ceduto crediti per 85 milioni. Le notti sullo yacht e la festa nel centro di Roma",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2251657/la-truffa-al-superbonus-di-mister-100-milioni-caccia-al-tesoro-del-pilota-galli-e-a-singapore.html",
+    "pubblicato": "2026-12-16T05:34:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "507e4ace1da7cf1d",
+     "fonte": "repubblicasud",
+     "titolo": "Pilota da corsa grazie alla truffa sul Superbonus: la vita di lusso di Galli con la frode del 110%",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/pilota_da_corsa_grazie_alla_truffa_sul_superbonus_la_vita_di_lusso_di_galli_con_la_frode_del_110-425797838/",
+     "pubblicato": "2026-12-16T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "f677b7b5d6f102ae",
+    "507e4ace1da7cf1d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Caccia Galli Singapore 100 superbonus | Caccia Galli Singapore 100",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:27Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5ac6418609d26dc8": {
+   "id": "5ac6418609d26dc8",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "5ac6418609d26dc8",
+    "fonte": "valigiablu",
+    "titolo": "Rosario Aitala, Corte Penale Internazionale: il Male vince grazie al cinismo e all’indifferenza dei molti",
+    "estratto": "«Non scegliere significa già aver scelto»: il discorso integrale del giudice Aitala (CPI) per il Premio Sacharov 2026 al Parlamento Europeo.",
+    "link": "https://www.valigiablu.it/discorso-aitala-premio-sacharov-2026-cpi/",
+    "pubblicato": "2026-12-18T15:33:09Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "5ac6418609d26dc8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rosario Aitala Corte Penale Internazionale | Rosario Aitala Corte Penale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "La Corte penale e la prova-verità del sovranismo",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN2NSdlFXTzRQZWtwbVVFczJoaldOZWhHT0dtTTh4ZERCQVN0UVJUOGd5UUY3RlBOT0c1U2VqaHdZckhlMl9VQ0p3T2JxTUZGY0hLUkJ2UHlxOG5KTjU3ajg5aU1XVWZkczVSQTRwOTdJSm9wQjdGUXdOVG1yb0J4a2trallPTkJveGk4QmUxeU00bHF0N2p1N0NjQml2X3ZSWWh3N09aLWpnS0lQVU05UDlmQ2M5b1Q2b3Rpc19Mc0VVcFRhQnJxS0dJaDFRLUVXRmpxMEczUUd4dnBhRkFpTVdWLWtOOVdQdHpDRnNsVWZEaU3SAfgBQVVfeXFMTy1hTnhiWXU1b3hkdHJnbWdkM2xabkxoZ1VtQXFPRFhpdzk5RzMyZ0M0NnhSSHIwdUR6QmF4djUxLWtneVhERXpRRHFWVTVjYzB2Q19uSDBZekFLa0xQME8zbDROV01TSkNObzVkN2szMUdnN19ZcndadjFGNFJ4bm1tVkdTTEMwRWhQNzJKU0hpaHFGT2Z1aUwtVUEtMExPUmFTN2tXMU82RXN4OHgzOG1aMFVaLUUySnFLRDY4UlR4T3I1WHdYTU1lb0Z6WWprdlh4Rkl2aG9fOGdmdnZhTi1McjNvMUxSRHRuWUNjVG9peXhQa2lWT24?oc=5",
+      "data": "2026-12-16T11:08:19Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:35Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "La Corte penale e la prova-verità del sovranismo",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPN2NSdlFXTzRQZWtwbVVFczJoaldOZWhHT0dtTTh4ZERCQVN0UVJUOGd5UUY3RlBOT0c1U2VqaHdZckhlMl9VQ0p3T2JxTUZGY0hLUkJ2UHlxOG5KTjU3ajg5aU1XVWZkczVSQTRwOTdJSm9wQjdGUXdOVG1yb0J4a2trallPTkJveGk4QmUxeU00bHF0N2p1N0NjQml2X3ZSWWh3N09aLWpnS0lQVU05UDlmQ2M5b1Q2b3Rpc19Mc0VVcFRhQnJxS0dJaDFRLUVXRmpxMEczUUd4dnBhRkFpTVdWLWtOOVdQdHpDRnNsVWZEaU3SAfgBQVVfeXFMTy1hTnhiWXU1b3hkdHJnbWdkM2xabkxoZ1VtQXFPRFhpdzk5RzMyZ0M0NnhSSHIwdUR6QmF4djUxLWtneVhERXpRRHFWVTVjYzB2Q19uSDBZekFLa0xQME8zbDROV01TSkNObzVkN2szMUdnN19ZcndadjFGNFJ4bm1tVkdTTEMwRWhQNzJKU0hpaHFGT2Z1aUwtVUEtMExPUmFTN2tXMU82RXN4OHgzOG1aMFVaLUUySnFLRDY4UlR4T3I1WHdYTU1lb0Z6WWprdlh4Rkl2aG9fOGdmdnZhTi1McjNvMUxSRHRuWUNjVG9peXhQa2lWT24?oc=5",
+     "data": "2026-12-16T11:08:19Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "La Corte penale e la prova-verità del sovranismo",
+     "link": "https://www.corriere.it/frammenti-ferruccio-de-bortoli/26_dicembre_16/la-corte-penale-e-la-prova-verita-del-sovranismo-5a0c7102-d36e-4896-aa5a-128600f63xlk.shtml",
+     "data": "2026-12-16T11:08:18Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "9c21089fea3afab1": {
+   "id": "9c21089fea3afab1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9c21089fea3afab1",
+    "fonte": "repubblicasud",
+    "titolo": "Hackerato il portale degli archivi storici del ministero: invaso da info su Viagra e disfunzioni",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/17/news/hackerato_portale_sast_archivi_storici_regione_puglia_viagra_disfunzioni-425803525/",
+    "pubblicato": "2026-12-17T13:40:41Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "72012fc5eb38486d",
+     "fonte": "quotidianodelsud",
+     "titolo": "Puglia, violato il sito degli archivi storici con pagine su disfunzione erettile e viagra",
+     "estratto": "Il Quotidiano del Sud Puglia, violato il sito degli archivi storici con pagine su disfunzione erettile e viagra Violato il sito degli archivi storici della Regione Puglia, compaiono pagine su…",
+     "link": "https://www.quotidianodelsud.it/puglia/cronache/regionale/2026/12/18/puglia-violato-il-sito-degli-archivi-storici-con-pagine-su-disfunzione-erettile-e-viagra",
+     "pubblicato": "2026-12-18T17:02:39Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9c21089fea3afab1",
+    "72012fc5eb38486d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Viagra disfunzioni Hackerato ministero portale | Viagra disfunzioni Hackerato ministero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:43Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0b8eb69db539d59f": {
+   "id": "0b8eb69db539d59f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0b8eb69db539d59f",
+    "fonte": "ilmattino",
+    "titolo": "Scampia, via all?abbattimento delle baracche del campo rom di Cupa Perillo: diventerà un campo da rugby",
+    "estratto": "Da campo rom a campo da rugby. È questo il progetto partito questa mattina a Scampia con l?abbattimento delle baracche del campo rom di Cupa Perillo. Alla presenza...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/scampia_via_all_abbattimento_delle_baracche_del_campo_rom_di_cupa_perillo-9959369.html",
+    "pubblicato": "2026-12-18T09:51:56Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "6d86bcf736bc17d7",
+     "fonte": "repubblicasud",
+     "titolo": "Ruspe nell’area rom, saranno abbattute tutte le baraccche e nascerà un campo da rugby",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/ruspe_nell_area_rom_saranno_abbattute_tutte_le_baraccche_e_nascera_un_campo_da_rugby-425807190/",
+     "pubblicato": "2026-12-18T13:04:37Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "0b8eb69db539d59f",
+    "6d86bcf736bc17d7"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Scampia Cupa Perillo abbattimento diventerà | Scampia Cupa Perillo abbattimento",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Al via l'abbattimento delle baracche del campo nomadi a Scampia",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVUdLbTk3UzZUdnFxT3pic1hyZm4zXy03dGVvbGh5UC05ZDJPUnZkclFUNUhucEpoRkxjSzIxZHN4OFdJXzFqWDM3QTNpcDA2b0xrNXZhWV9EWW5GZGpaaldBQVJ1NExYVUUwUWtFX09jam9KYzFPV21VRGVKMUFUQ2VSeGVSSHA1ci0ybkVUUmM3VDlTd3FRYVNxaWR3YnN4cnI4UWlrNFFkN0dMaGU4ejd5U2JObUJETE5qV1N2Qkp5RTdBOWFqd1hyaXhxbGhtWk83aTZCaWs0N2Y0cHh0TVg5dU5mMzZrbFJfRVNB0gHzAUFVX3lxTE15MXFQbmNCcjVYcXoweUhucndYSUI1NTJMRXhTVkJZMTRLVERhQmhhcEVOWThxOEZrd0VBVUVnSVYwLUZ5WEhwc1UzYmRIVnVza2dRQjg2eWlLdVpKS0FBOFg0OXZFQUVDbXdWMk9obXE4eXZYUUcydnVpczRtcmh5Qi05dTNGc1pPaGtkbDRjN095RWhjSWF2VWVzVFV1c282U1Nka2N0OFJMV1p4UEhSU2V0MHdzSlV6OGdnUFloVlpTampGUm0yYzdLTE1rWm5OVjJVNjM2Y2hxQU9yUXl6bnVYdl93WFdIcGlfbk1VWEZ0NA?oc=5",
+      "data": "2026-12-18T12:11:47Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Il campo rom di Scampia abbattuto con le ruspe dopo 40 anni: diventerà il polo del rugby",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUszWDFYQlNjVzZLSmVCZ1NKOGRzMEY1aEs1V29OU01xZ0h3aGhXSFQtZkoxR01KelIwcUNMZ0xKY1Z2cXRNbk1CeXMtWURUMTF3X014ZXBPWU00OWhNZmd4YlZQeTZkWkFud25VUkY3MnJndmM2VmIxSDlYSVNtellQNXY3b1hQS2stbnJqeXNxU282dVJ4d0ZuYWd3S3poZFp0OTd5d3kzMkFnYkNvRFZhZ2lpdmVwNVE?oc=5",
+      "data": "2026-12-18T15:05:54Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:44:51Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Al via l'abbattimento delle baracche del campo nomadi a Scampia",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVUdLbTk3UzZUdnFxT3pic1hyZm4zXy03dGVvbGh5UC05ZDJPUnZkclFUNUhucEpoRkxjSzIxZHN4OFdJXzFqWDM3QTNpcDA2b0xrNXZhWV9EWW5GZGpaaldBQVJ1NExYVUUwUWtFX09jam9KYzFPV21VRGVKMUFUQ2VSeGVSSHA1ci0ybkVUUmM3VDlTd3FRYVNxaWR3YnN4cnI4UWlrNFFkN0dMaGU4ejd5U2JObUJETE5qV1N2Qkp5RTdBOWFqd1hyaXhxbGhtWk83aTZCaWs0N2Y0cHh0TVg5dU5mMzZrbFJfRVNB0gHzAUFVX3lxTE15MXFQbmNCcjVYcXoweUhucndYSUI1NTJMRXhTVkJZMTRLVERhQmhhcEVOWThxOEZrd0VBVUVnSVYwLUZ5WEhwc1UzYmRIVnVza2dRQjg2eWlLdVpKS0FBOFg0OXZFQUVDbXdWMk9obXE4eXZYUUcydnVpczRtcmh5Qi05dTNGc1pPaGtkbDRjN095RWhjSWF2VWVzVFV1c282U1Nka2N0OFJMV1p4UEhSU2V0MHdzSlV6OGdnUFloVlpTampGUm0yYzdLTE1rWm5OVjJVNjM2Y2hxQU9yUXl6bnVYdl93WFdIcGlfbk1VWEZ0NA?oc=5",
+     "data": "2026-12-18T12:11:47Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Il campo rom di Scampia abbattuto con le ruspe dopo 40 anni: diventerà il polo del rugby",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUszWDFYQlNjVzZLSmVCZ1NKOGRzMEY1aEs1V29OU01xZ0h3aGhXSFQtZkoxR01KelIwcUNMZ0xKY1Z2cXRNbk1CeXMtWURUMTF3X014ZXBPWU00OWhNZmd4YlZQeTZkWkFud25VUkY3MnJndmM2VmIxSDlYSVNtellQNXY3b1hQS2stbnJqeXNxU282dVJ4d0ZuYWd3S3poZFp0OTd5d3kzMkFnYkNvRFZhZ2lpdmVwNVE?oc=5",
+     "data": "2026-12-18T15:05:54Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "60e8a4668c91920d": {
+   "id": "60e8a4668c91920d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "60e8a4668c91920d",
+    "fonte": "repubblicasud",
+    "titolo": "Taranto, cure dentali sbagliate in clinica low cost: medico e struttura dovranno pagare 25mila euro",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/taranto_cure_dentali_sbagliate_clinica_low_cost_medico_e_struttura_condannati-425806630/",
+    "pubblicato": "2026-12-18T10:41:11Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "d403af29a6c0754b",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Taranto, il calvario di un operaio in una clinica low cost: risarcito per le cure dentali sbagliate",
+     "estratto": "Il Tribunale ha ritenuto responsabili il medico e la società titolare della clinica: l'uomo ha seguito un percorso doloroso, durato anni, segnato da procedure fallite e impianti penetrati nelle…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2255333/taranto-il-calvario-di-un-operaio-in-una-clinica-low-cost-risarcito-per-le-cure-dentali-sbagliate.html",
+     "pubblicato": "2026-12-18T14:43:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "60e8a4668c91920d",
+    "d403af29a6c0754b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto sbagliate struttura dovranno dentali | Taranto sbagliate struttura dovranno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-18T17:44:59Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5ed2a63cc6f50783": {
+   "id": "5ed2a63cc6f50783",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5ed2a63cc6f50783",
+    "fonte": "ilmattino",
+    "titolo": "Falso testamento per ottenere l?eredità, sequestro da 1,3 milioni nel Casertano",
+    "estratto": "Un presunto testamento olografo falso per far risultare la moglie del defunto unica erede, a danno del nipote, altro erede legittimo. È l?ipotesi alla base dell?indagine...",
+    "link": "https://www.ilmattino.it/caserta/falso_testamento_indagine_sessa_aurunca-9959465.html",
+    "pubblicato": "2026-12-18T11:23:49Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "8c578b6b48a340ea",
+     "fonte": "repubblicasud",
+     "titolo": "La Finanza di Caserta sequestra oltre 1,3 milioni di euro per un falso testamento olografo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/la_finanza_di_caserta_sequestra_oltre_13_milioni_di_euro_per_un_falso_testamento_olografo-425806898/",
+     "pubblicato": "2026-12-18T11:39:40Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "5ed2a63cc6f50783",
+    "8c578b6b48a340ea"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Casertano testamento sequestro ottenere eredità | Casertano testamento sequestro ottenere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:07Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e132a35d32547e9a": {
+   "id": "e132a35d32547e9a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e132a35d32547e9a",
+    "fonte": "repubblicasud",
+    "titolo": "Sanad nasce a Foggia dopo la fuga della famiglia da Gaza: “Ma il pensiero va alle mamme rimaste lì”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/sanad_nasce_a_foggia_dopo_la_fuga_della_famiglia_da_gaza_ma_il_pensiero_va_alle_mamme_rimaste_li-425807358/",
+    "pubblicato": "2026-12-18T13:21:52Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "30b68fa321237154",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "In fuga dalle bombe, una mamma palestinese dà alla luce il piccolo Sanad: la storia a Foggia",
+     "estratto": "Sanad è nato due giorni fa nel Policlinico Riuniti: «Quando ho preso mio figlio tra le braccia, ho pensato alle donne di Gaza, alle mamme che partoriscono sotto le bombe e a quelle che hanno perso i…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2255191/in-fuga-dalle-bombe-una-mamma-palestinese-da-alla-luce-il-piccolo-sanad-la-storia-a-foggia.html",
+     "pubblicato": "2026-12-18T13:21:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e132a35d32547e9a",
+    "30b68fa321237154"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Foggia Gaza famiglia pensiero rimaste | Foggia Gaza famiglia pensiero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:15Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c02f703ae8b45ac8": {
+   "id": "c02f703ae8b45ac8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c02f703ae8b45ac8",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Lecce, plico con un cuore di animale trafitto da un chiodo: nuova intimidazione alla giudice Mariano",
+    "estratto": "La magistrata, già sotto scorta, torna nel mirino dopo recenti provvedimenti giudiziari contro esponenti della criminalità organizzata e presunti illeciti.",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2255198/lecce-un-plico-con-un-cuore-di-animale-trafitto-da-un-chiodo-nuova-intimidazione-alla-giudice-mariano.html",
+    "pubblicato": "2026-12-18T13:55:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "45c841ffcdd4cd92",
+     "fonte": "repubblicasud",
+     "titolo": "Un cuore di animale trafitto da un chiodo: nuove minacce alla giudice sotto scorta Francesca Mariano",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/minacce_giudice_francesca_mariano_scorta_cuore_animale_chiodo_paghi_vecchie_e_nuove-425807611/",
+     "pubblicato": "2026-12-18T14:00:54Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c02f703ae8b45ac8",
+    "45c841ffcdd4cd92"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Mariano intimidazione trafitto animale | Lecce Mariano intimidazione trafitto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Cuore di animale trafitto, ennesima intimidazione alla giudice Mariano",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
+      "data": "2026-12-18T16:50:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:45:23Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Cuore di animale trafitto, ennesima intimidazione alla giudice Mariano",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
+     "data": "2026-12-18T16:50:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "c464076f87e7b0bb": {
+   "id": "c464076f87e7b0bb",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "c464076f87e7b0bb",
+    "fonte": "valigiablu",
+    "titolo": "Chi è David Lisnard, l’outsider ultraliberista di destra che insidia Le Pen e Mélenchon",
+    "estratto": "Chi è David Lisnard, il sindaco di Cannes soprannominato il Milei francese che sale nei sondaggi e punta al ballottaggio contro Le Pen nel 2027.",
+    "link": "https://www.valigiablu.it/chi-e-david-lisnard-le-pen-elezioni-francia-2027/",
+    "pubblicato": "2026-12-17T11:05:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "c464076f87e7b0bb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "David Lisnard Pen Mélenchon ultraliberista | David Lisnard Pen Mélenchon",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Lisnard rilancia la destra classica in Francia. Estremisti sulla difensiva",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1BHWHZtVzhfaEtmVThPX2hFQTJMckJ5ajc5LVNmZ3Zub3g1QXVwV1RPYUpONnRZMDA0RkR0RFpaTllTNGhuZW5uaUpOaXBhcklzNVFRNC1FSXhLUkYxbk1fUG1PS1VURTBYSkhSV2hmZ1p0c0U1TGZ5Z1hoMUItbUZjbGJSY3gxSnJ3YV9ab0J5NnZtNmFDRUNHdnFMREV0aWJ4LTU4ZllDckpwc2ZUUUdFS2FiaU1ab09nakhMa3lMQ2o2RUlJ?oc=5",
+      "data": "2026-12-16T05:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:45:31Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Foglio",
+     "titolo": "Lisnard rilancia la destra classica in Francia. Estremisti sulla difensiva",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1BHWHZtVzhfaEtmVThPX2hFQTJMckJ5ajc5LVNmZ3Zub3g1QXVwV1RPYUpONnRZMDA0RkR0RFpaTllTNGhuZW5uaUpOaXBhcklzNVFRNC1FSXhLUkYxbk1fUG1PS1VURTBYSkhSV2hmZ1p0c0U1TGZ5Z1hoMUItbUZjbGJSY3gxSnJ3YV9ab0J5NnZtNmFDRUNHdnFMREV0aWJ4LTU4ZllDckpwc2ZUUUdFS2FiaU1ab09nakhMa3lMQ2o2RUlJ?oc=5",
+     "data": "2026-12-16T05:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "c115add3a3723e28": {
+   "id": "c115add3a3723e28",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "c115add3a3723e28",
+    "fonte": "irpimedia",
+    "titolo": "La triplice frontiera: la produzione di anfetamine fra Paesi Bassi, Belgio e Germania",
+    "estratto": "La criminalità organizzata olandese gestisce la produzione di droghe sintetiche coi principi dell’industria: decentralizzazione, delocalizzazione, scambio di servizi. Sfruttando le infrastrutture…",
+    "link": "https://www.irpimedia.eu/la-triplice-frontiera-europea-produzione-anfetamine-fra-olanda-belgio-e-germania/",
+    "pubblicato": "2026-12-18T07:16:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "c115add3a3723e28"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Paesi Bassi Belgio Germania produzione | Paesi Bassi Belgio Germania",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 63,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Case green, l’Ue porta avanti la procedura d’infrazione contro l’Italia",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU8zOUw4QXlxVzBzRXRzYlRWNEJvUHRTbVFWUzF2YVpOQzQwQkhRNFdkLTA5MnVsQkpzVm8yY3ZKNmVaWVM4RXBseU5STndOUXV2YnhiTUk5Y1VMaENob0ZNYnpZZDhXbVpYVHRNaG9ISTAyUjlPTW5VdWZUelJfNm42TWZZRnlweExwNmVUQTM2dThPdXdsN1E3NV82VnR1WHc3RFFaMnhmOHpX?oc=5",
+      "data": "2026-12-16T23:28:36Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Il Natale scende sottoterra: in Olanda il mercatino più grande d’Europa si nasconde in una grotta millenaria",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTlqd3JNTS1CMDV5TGUtOUVRMVN2aHB5VEZGSmFxYVJpaDQ0REFUUmxza2dibU5kaDhPM0xCLXpTWDJheWRwSTM3U3NIdFlCNWxUdGswYTBId0tyenJMZkFKQUx1YnVJbDdFSktma0xCbWE2RkxlbTJzLXZ5MjdpRTZMWE11eTlaVnJMVGNJWFB2cUctQmg4NXZHTk5fdw?oc=5",
+      "data": "2026-12-17T06:00:00Z"
+     },
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Putin sull’operazione Legoland. “Calmatevi e non provocateci”",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRlWFdpZDlWeFRmVllaVzdaSXlXMkNvOUFiY0hUMkFEUEdRaUpHVFp3LVZvemZnYkhpdXNKRmt0UkJXb3c0Q2h0MUR3TFFqQWpmLUR4YjJZS3BVcEtBUWFFNWwyTUJMZzI3T2lLTEliWXBmVjVIQ1JRNUNYYzg1aDhZZnlKSW9XOG5ISEtUeVlUV0lfc1hRcDZiQUg?oc=5",
+      "data": "2026-12-18T11:05:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:45:39Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Case green, l’Ue porta avanti la procedura d’infrazione contro l’Italia",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONU8zOUw4QXlxVzBzRXRzYlRWNEJvUHRTbVFWUzF2YVpOQzQwQkhRNFdkLTA5MnVsQkpzVm8yY3ZKNmVaWVM4RXBseU5STndOUXV2YnhiTUk5Y1VMaENob0ZNYnpZZDhXbVpYVHRNaG9ISTAyUjlPTW5VdWZUelJfNm42TWZZRnlweExwNmVUQTM2dThPdXdsN1E3NV82VnR1WHc3RFFaMnhmOHpX?oc=5",
+     "data": "2026-12-16T23:28:36Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Il Natale scende sottoterra: in Olanda il mercatino più grande d’Europa si nasconde in una grotta millenaria",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTlqd3JNTS1CMDV5TGUtOUVRMVN2aHB5VEZGSmFxYVJpaDQ0REFUUmxza2dibU5kaDhPM0xCLXpTWDJheWRwSTM3U3NIdFlCNWxUdGswYTBId0tyenJMZkFKQUx1YnVJbDdFSktma0xCbWE2RkxlbTJzLXZ5MjdpRTZMWE11eTlaVnJMVGNJWFB2cUctQmg4NXZHTk5fdw?oc=5",
+     "data": "2026-12-17T06:00:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Putin sull’operazione Legoland. “Calmatevi e non provocateci”",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdlRlWFdpZDlWeFRmVllaVzdaSXlXMkNvOUFiY0hUMkFEUEdRaUpHVFp3LVZvemZnYkhpdXNKRmt0UkJXb3c0Q2h0MUR3TFFqQWpmLUR4YjJZS3BVcEtBUWFFNWwyTUJMZzI3T2lLTEliWXBmVjVIQ1JRNUNYYzg1aDhZZnlKSW9XOG5ISEtUeVlUV0lfc1hRcDZiQUg?oc=5",
+     "data": "2026-12-18T11:05:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "1ca09f4d2a9166bd": {
+   "id": "1ca09f4d2a9166bd",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "1ca09f4d2a9166bd",
+    "fonte": "pagellapolitica",
+    "titolo": "Le leggi di Bilancio nascono incendiarie e finiscono pompiere",
+    "estratto": "Dal 2016 a oggi, governi di diverso orientamento politico hanno proposto misure ambiziose o controverse, salvo poi ridimensionarle o cancellarle nel corso dell’esame parlamentare",
+    "link": "https://pagellapolitica.it/articoli/storia-leggi-bilancio-governi",
+    "pubblicato": "2026-12-18T08:37:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "1ca09f4d2a9166bd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "2026-12-18T17:43:57Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-18T17:45:47Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "cf4b4249d03dc402": {
+   "id": "cf4b4249d03dc402",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "cf4b4249d03dc402",
+    "fonte": "valigiablu",
+    "titolo": "Perché ora l’Europa e l’Italia vogliono riaprire le raffinerie di petrolio",
+    "estratto": "Se in Europa ci siamo scoperti frastornati dal fallimento della COP31 in Turchia, saltata anche per via della mancata citazione dei combustibili fossili nel documento finale, nel resto del mondo (e…",
+    "link": "https://www.valigiablu.it/ritorno-raffinerie-petrolio-europa-italia/",
+    "pubblicato": "2026-12-18T11:00:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "cf4b4249d03dc402"
+   ],
+   "stato": "in_attesa",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "",
+   "controllo": {},
+   "ultimo_controllo": "",
+   "tentativi_falliti": 1,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "cb3dc51d6d830f00": {
+   "id": "cb3dc51d6d830f00",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "cb3dc51d6d830f00",
+    "fonte": "pagellapolitica",
+    "titolo": "Che fine ha fatto Elly Schlein?",
+    "estratto": "Da un mese e mezzo la segretaria del PD non fa interviste in tv, mentre tutti gli altri leader del campo largo continuano a essere ospiti di programmi televisivi, giornali e videopodcast",
+    "link": "https://pagellapolitica.it/articoli/che-fine-ha-fatto-schlein",
+    "pubblicato": "2026-12-18T13:27:25Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "cb3dc51d6d830f00"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-18T17:43:57Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Elly Schlein fine",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 26,
+    "grandi": [
+     {
+      "testata": "Avvenire",
+      "dominio": "avvenire.it",
+      "titolo": "Armi o resa: perché sulla guerra in Ucraina non riusciamo a immaginare una terza via",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1xYWcyVUZpc0otaFV5M0U5WVJ3TDNHb1hNWXZZemR3VjdrUHRsT3ViNHM0SEpwTHJ4bWxZaE9aYVlwRWl5c09iWjUtcERtY3BKTEVqbkE1ZXZac3ZnaEVVOFJLVjdLY1duY2FKWHJDdWhJcnFQbDZvS2xhOFZvb25xOXhSckYtYk1OeXhRdnR3OS1JTVN6Y3J1WjJSbUM3bU8zWEJlajI2SkVQeEhLOC1JSXdMcERWMXRBXzJYWElpRVBxdmRJNWFB?oc=5",
+      "data": "2026-12-16T08:16:00Z"
+     },
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Ddl bilancio: Schlein, su sanita' fondi dimezzati da 5 a 2,4 miliardi",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wTFdsVENfdTBqd3lwSUhhQ05xUTQtLVJxa3hKalVwQlk5bTVfZWpieGk0VGUyQ2xzbEF0VEcwbkxqT19KTkxZSV9FYlJIN2xacW5td2lNTl9lSHhZaXhBY2hZMmd4dTV1eEpPMXFB?oc=5",
+      "data": "2026-12-16T10:52:47Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Conte-Schlein, intesa ancora lontana: il nodo Ucraina e le condizioni del leader del M5S",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckRLRDNRbDU2ZTFRYkJjOWFSTXZWZmNFSmF4aDB6b1l0ampsYVhxdVdSWkJmbUlvbHBYMjd0UllhOHBDZ0dNRnM1T1pnVmRsWFFTTHNUOFo4SW56aV9rYjdwMkZHNU9zWEF6ZWRQcGZRN19aZEFzM2lHOUFaenFBUDNPYUZtamZUU0RsemdPX2lSRXFoazJ3Tko3S1A2Wmg0TWNIc3F0Z1dhVUnSAbABQVVfeXFMTnc5Y0IwNGVqaXVnWnUzdEM2bkNiMGMwQlpPYlFjWVJUMmY4bHpleGdxTi01SmpZN0FGRnJMN0pHNVotcS04YkFuTVpMZHIxNnZha1RqTHItV2ZhaUhyY2Rid0cxeFdDQ2F2amFKZmpJNlN0STZjcFVMc3FXM19jMXlsdTUxZEFEdjZQaEdITmpocmRLTjN2TkM0cDZnY1pBaXFPWndSQlZYWVNjNUt4UmY?oc=5",
+      "data": "2026-12-16T17:30:50Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Sostegno sì, a patto che non sia militare: il campo largo vira sulla linea di Conte",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3E5RE1ReU9qN2ZVdGJtRE9TR095MllVYlRRQ3plYXlES2d2eXU0M21kSTB2UG1fSmUxcjRFZHFUcDZ5S2l5MThpQ1J2eUd6VldqSWpIcWgtR0I5WEdZZE9RUW9uazFrUXd5MWtYMGhwRUZ1eXk4TmlJVEdvY0tscVByVTJEUE96bXRsa3hEVXhvSDdUUHNKclZibEctNXBHQU5ONXJTR0tVNzFjOXdpS1B2RHM5VTk5ZDN0YUtnNWFGRV9wQzdwUVlBaE01cGR0N080N3pkZw?oc=5",
+      "data": "2026-12-17T04:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-18T17:46:12Z"
+   },
+   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Avvenire",
+     "titolo": "Armi o resa: perché sulla guerra in Ucraina non riusciamo a immaginare una terza via",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWm1xYWcyVUZpc0otaFV5M0U5WVJ3TDNHb1hNWXZZemR3VjdrUHRsT3ViNHM0SEpwTHJ4bWxZaE9aYVlwRWl5c09iWjUtcERtY3BKTEVqbkE1ZXZac3ZnaEVVOFJLVjdLY1duY2FKWHJDdWhJcnFQbDZvS2xhOFZvb25xOXhSckYtYk1OeXhRdnR3OS1JTVN6Y3J1WjJSbUM3bU8zWEJlajI2SkVQeEhLOC1JSXdMcERWMXRBXzJYWElpRVBxdmRJNWFB?oc=5",
+     "data": "2026-12-16T08:16:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Ddl bilancio: Schlein, su sanita' fondi dimezzati da 5 a 2,4 miliardi",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wTFdsVENfdTBqd3lwSUhhQ05xUTQtLVJxa3hKalVwQlk5bTVfZWpieGk0VGUyQ2xzbEF0VEcwbkxqT19KTkxZSV9FYlJIN2xacW5td2lNTl9lSHhZaXhBY2hZMmd4dTV1eEpPMXFB?oc=5",
+     "data": "2026-12-16T10:52:47Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Conte-Schlein, intesa ancora lontana: il nodo Ucraina e le condizioni del leader del M5S",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckRLRDNRbDU2ZTFRYkJjOWFSTXZWZmNFSmF4aDB6b1l0ampsYVhxdVdSWkJmbUlvbHBYMjd0UllhOHBDZ0dNRnM1T1pnVmRsWFFTTHNUOFo4SW56aV9rYjdwMkZHNU9zWEF6ZWRQcGZRN19aZEFzM2lHOUFaenFBUDNPYUZtamZUU0RsemdPX2lSRXFoazJ3Tko3S1A2Wmg0TWNIc3F0Z1dhVUnSAbABQVVfeXFMTnc5Y0IwNGVqaXVnWnUzdEM2bkNiMGMwQlpPYlFjWVJUMmY4bHpleGdxTi01SmpZN0FGRnJMN0pHNVotcS04YkFuTVpMZHIxNnZha1RqTHItV2ZhaUhyY2Rid0cxeFdDQ2F2amFKZmpJNlN0STZjcFVMc3FXM19jMXlsdTUxZEFEdjZQaEdITmpocmRLTjN2TkM0cDZnY1pBaXFPWndSQlZYWVNjNUt4UmY?oc=5",
+     "data": "2026-12-16T17:30:50Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Sostegno sì, a patto che non sia militare: il campo largo vira sulla linea di Conte",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3E5RE1ReU9qN2ZVdGJtRE9TR095MllVYlRRQ3plYXlES2d2eXU0M21kSTB2UG1fSmUxcjRFZHFUcDZ5S2l5MThpQ1J2eUd6VldqSWpIcWgtR0I5WEdZZE9RUW9uazFrUXd5MWtYMGhwRUZ1eXk4TmlJVEdvY0tscVByVTJEUE96bXRsa3hEVXhvSDdUUHNKclZibEctNXBHQU5ONXJTR0tVNzFjOXdpS1B2RHM5VTk5ZDN0YUtnNWFGRV9wQzdwUVlBaE01cGR0N080N3pkZw?oc=5",
+     "data": "2026-12-17T04:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
