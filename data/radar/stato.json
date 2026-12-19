@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-19T05:19:29Z",
+ "aggiornato": "2026-12-19T12:18:40Z",
  "termometro": {
-  "ultimo_successo": "2026-12-19T05:19:29Z",
+  "ultimo_successo": "2026-12-19T12:18:40Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-19T05:19:29Z",
@@ -665,9 +665,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T00:42:45Z"
+    "controllato": "2026-12-19T12:19:31Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3273,6 +3273,15 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/omicidio_ai_quartieri_a_napoli_i_funerali_di_santuzzo_giustizia_per_giovanni-425799980/",
      "pubblicato": "2026-12-16T12:52:14Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "6b226d97a8164597",
+     "fonte": "ilmattino",
+     "titolo": "Omicidio Zambrano, arrestato dalla DIA di Napoli 48enne che avrebbe preso parte all'omicidio di 17 anni fa",
+     "estratto": "Avrebbe preso parte all'esecuzione di un omicidio di camorra 17 anni fa, il 48enne arrestato questa mattina. La Dia di Napoli ha eseguito l'ordinanza di custodia cautelare in carcere...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/omicidio_zambrano_arrestato_colpevole_napoli-9957339.html",
+     "pubblicato": "2026-12-17T11:12:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
@@ -3282,7 +3291,8 @@
     "42081bbb866e810b",
     "3f286c10243740cb",
     "2c64ff5f04f584aa",
-    "32726a998fec5044"
+    "32726a998fec5044",
+    "6b226d97a8164597"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-16T05:58:37Z",
@@ -4246,11 +4256,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2252779/senza-acqua-luce-e-riscaldamento-muore-a-41-anni-nel-ghetto-dei-braccianti-di-borgo-mezzanone.html",
      "pubblicato": "2026-12-16T16:53:07Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "bbf1d7275abe6eaa",
+     "fonte": "repubblicasud",
+     "titolo": "“Nel ghetto si muore di freddo per la luce a singhiozzo”. La Prefettura: “Colpa del sovraccarico”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/nel_ghetto_si_muore_di_freddo_luce_a_singhiozzo_borgo_mezzanone_migranti-425805252/",
+     "pubblicato": "2026-12-18T06:00:00Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "29c4e83ff5b96073",
-    "1ae1894e29270763"
+    "1ae1894e29270763",
+    "bbf1d7275abe6eaa"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T17:18:37Z",
@@ -4866,19 +4886,11 @@
     "domanda": "Avengers Doomsday 400 incassato milioni | Avengers Doomsday 400 incassato",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "TGCom24",
-      "dominio": "tgcom24.mediaset.it",
-      "titolo": "Ecco il \"Dunesday\": previsto il box office più ricco della storia con 500 milioni",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkw5N0dqRFY4aFIwMlRMSnRLSnhxVGp4YjFWV2U3cTV2cjhJdjRad2ZiVVpDLVU3akdnSkpoSU5lS3NmV1hsTVU5ZEt4dGdxY25xTUNjU0ExU29sM0JsSkc4Ykp6ZTE5YmlJTlNCMVZVckprVURxTUc5b2NsU0NaVU1oV3ZHODhQUFBFaHRkeXc0QUl0M2fSAWhBVV95cUxOei0wTm9mN2JkNGxCSGNKQ2lBNS1zNDAwdXdJeTlBYXVrQXB3cGMzXzZVV2cwVng3dVRtTDZkY1pHMHNUb0FUQ1loa0oxSElVeHZNb0NkdnpmZk1DSTFBMTRiSEYyYXpKMQ?oc=5",
-      "data": "2026-12-16T12:15:34Z"
-     }
-    ],
-    "controllato": "2026-12-18T09:43:45Z"
+    "risultati": 22,
+    "grandi": [],
+    "controllato": "2026-12-19T12:19:39Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4949,11 +4961,11 @@
     "domanda": "Bagnoli contaminante dragate nessun acque | Bagnoli contaminante dragate nessun",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-18T09:43:53Z"
+    "controllato": "2026-12-19T12:19:47Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5001,11 +5013,11 @@
     "domanda": "Bari dissestato direttori processo asfalto | Bari dissestato direttori processo",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-18T09:44:01Z"
+    "controllato": "2026-12-19T12:19:55Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6380,9 +6392,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T09:43:01Z"
+    "controllato": "2026-12-19T12:20:03Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6438,7 +6450,7 @@
     "domanda": "Riace commissariamento consiglieri cautelare sospende | Riace commissariamento consiglieri cautelare",
     "riuscito": true,
     "errore": "",
-    "risultati": 32,
+    "risultati": 30,
     "grandi": [
      {
       "testata": "Rai News",
@@ -6446,11 +6458,18 @@
       "titolo": "Riace, il Tar sospende il commissariamento: accolto il ricorso dei consiglieri comunali",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPTk1PRXlvRjVvc3FwNTZNbUZDYmV4NUtxbUhVNmhHTzB6cVJTN2t1aHFUWnRXOG51bnRaY3ZxVDA4N0VZTDZzbElQcnp6RnlJc0FqX1EtWERDc3FSMG1HVktWTTVVY3RJX0RWeHVVSllwZ3J5dTlmSjJCdHd4NWtaeVlBVDhudF91ZmhrS1FfNWcwZF9aTkdWSHJEbktBek5wSTZVT19sWEo3UFVGc2xBc0xoRzNCLU8xWHJoeWV0OG5IRDZSOWVJT1VQODg5QXVJLWdCeXRKM1pxdVFkVFdvck5aN0lZZ2kzN3VDakl3ZmJhUm5OT0tiYWlPUm9rbnh2MWQ5YWw5ODJOZkZh0gGSAkFVX3lxTE5id01sWGxodndaNzZ2OE0yWE81a2E4QU01Vm9xMWtDbmc1UU4yaDhHRWhqcUxTZjN5cW02SmlnSU5kS0hFSlpTc2ROWFpWYUFtU0hod2tTZ3lQek0xSDdMWkc3WDllVE5qNWRmU1BQRGpYNTRpV3JrQklRaUhLNHExWW9UdXl6SEVuc1I3RFY1TlpqX2ZaRnA5RGdCbng2dUVMV3A5WWNzZklBdVlmOWtESWZOV29za1dOQ3JmZUI3dVJIektpVEo4ZW5sWXN0cFFRZlhpNFBFekFuelZIR1A0Szl2UFBleWhQY2xqR25WWU84QXdPUnQ4dExDa1ozTHMzMjRYXzN1b3g2ZnFhQTBXZ2c?oc=5",
       "data": "2026-12-17T16:42:00Z"
+     },
+     {
+      "testata": "Avvenire",
+      "dominio": "avvenire.it",
+      "titolo": "Mimmo Lucano torna sindaco: perché il Tar ha sospeso il commissariamento del Comune di Riace",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQek50aHZMejhUY196YlRaQV9QUDYwTnNhRlczY041X2k4YjhGME5ydUxrNkFaUE81UUpRS1VIcXVBNlhRQng0Ylp1WUhBTFppYW93WEphalM4SzVwYWZRZnA5WkZ5VlFQN2xsYVluNkZnTmhud0l1THRwUFpfd1lMVEl1aDYzRWZFRnNTMVM1YktGaDJKRUkyQmY4TTQtRk1paFI4SUlMekx1MTFGb2hlOWMyMnhYdw?oc=5",
+      "data": "2026-12-18T10:07:00Z"
      }
     ],
-    "controllato": "2026-12-18T09:43:05Z"
+    "controllato": "2026-12-19T12:20:11Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6534,11 +6553,11 @@
     "domanda": "Autobus Bari Pane Brt pomodoro | Autobus Bari Pane Brt",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-18T09:43:13Z"
+    "controllato": "2026-12-19T12:20:19Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6578,19 +6597,19 @@
     "domanda": "Galatone Pos arrestati pagate droga | Galatone Pos arrestati pagate",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 10,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Dosi di droga pagate con il Pos, due arresti in Salento",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v0gHfAUFVX3lxTE5SdFZiYW9QcnBSbjFHN1ExMGw2dkRjdmpDclc0Q2xqR1oxaWVtR3U3amhWMWdpUzlURzVGTkYtM2thNzRXWHdmemdPbk5GeldlT253cVRXellOM01IVS1rLWhkZW9Eek85VkM4WVh4cGxpdTFkSW90LVVKV1JkYllMNzVLb3RJMm1YZU1VS3RWenNEYUhMMm9xb1pFbHZYQXFOOE9zX2RaRzFFR3dLLWdodHlmQ3JQU0dkcXNlVUxrSWF3MWxUb3BTUTJRTW0tSVpyazdLc3VzMUNYUlpibW8?oc=5",
-      "data": "2026-12-16T10:31:30Z"
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYlVFbjFpY0FXYXFvejAtSTRaaG1Zem9YQmRxSnd1TEFTU1JJUmRCN214a0FpX25OYnJWa1pNMFZFRmxYel9QUzlqRWhyZ1k5MTkzVVJMcGVtVDZXQXdLbFFqZ2tkeGZ1Tll2UTZFRjJUbjNPVkx5NW1zMmItZ0VCY2FZN0RDb2dVZWVYaEx3Sk1mek9QNG1WM2UtbGZmT2hPUklhQUFXd2s2LWJZaWhBUFlJT2NLU1U2QlF4SzJrLWtfNkFDcEdkaFNwaUNRSm8wTEFyZXRONk9md9IB3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v?oc=5",
+      "data": "2026-12-16T10:26:00Z"
      }
     ],
-    "controllato": "2026-12-18T09:43:21Z"
+    "controllato": "2026-12-19T12:20:27Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6639,11 +6658,11 @@
     "domanda": "Catanzaro Talerico Anac Corte Università | Catanzaro Talerico Anac Corte",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-18T09:43:29Z"
+    "controllato": "2026-12-19T12:20:35Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6674,9 +6693,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-18T09:43:37Z"
+    "controllato": "2026-12-19T12:20:43Z"
    },
-   "ultimo_controllo": "2026-12-18T09:42:36Z",
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8158,6 +8177,264 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "e57303a1bc17cfae": {
+   "id": "e57303a1bc17cfae",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "e57303a1bc17cfae",
+    "fonte": "valigiablu",
+    "titolo": "“Legoland”: come sei paesi europei stanno sabotando la macchina da guerra russa",
+    "estratto": "Secondo De Volkskrant, la rete segreta europea Legoland condivide intelligence con l’Ucraina e conduce sabotaggi informatici contro la Russia.",
+    "link": "https://www.valigiablu.it/legoland-rete-segreta-intelligence-europea-russia/",
+    "pubblicato": "2026-12-19T10:27:25Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "501878e18d32921e",
+     "fonte": "linkiesta",
+     "titolo": "Sei Paesi europei stanno sabotando la macchina da guerra russa",
+     "estratto": "Un’inchiesta del Volkskrant rivela l’esistenza di una rete clandestina di intelligence nata da un’intesa militare guidata da Londra. Hacker e forze speciali lavorano a sostegno di Kyjiv, con…",
+     "link": "https://www.linkiesta.it/2026/12/sei-paesi-europei-stanno-sabotando-la-macchina-da-guerra-russa/",
+     "pubblicato": "2026-12-17T03:45:44Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e57303a1bc17cfae",
+    "501878e18d32921e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T12:18:40Z",
+   "in_pagina_dal": "2026-12-19T12:18:40Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "sabotando Legoland macchina europei stanno | sabotando Legoland macchina europei",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-19T12:18:59Z"
+   },
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Nome in codice “Legoland”: la rete segreta degli 007 europei che sabota la macchina da guerra di Putin",
+     "link": "https://www.ilgiornale.it/news/politica-estera/nome-in-codice-legoland-la-rete-segreta-degli-007-europei-che-sabota-la-macchina-da-guerra-di-putin/",
+     "data": "2026-12-16T12:27:10Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "24a5a91a54f36a2e": {
+   "id": "24a5a91a54f36a2e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "24a5a91a54f36a2e",
+    "fonte": "repubblicasud",
+    "titolo": "Nascondevano 130 chili di hashish e un chilo di cocaina, due arresti a Modica",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/17/news/130_chili_hashish_un_chilo_cocaina_due_arresti_modica-425802256/",
+    "pubblicato": "2026-12-17T08:21:45Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "ab9d68e74a4f5dc0",
+     "fonte": "lacnews24",
+     "titolo": "Droga e pistole nascoste nella cucina del ristorante, cuoco calabrese arrestato a Roma",
+     "estratto": "Sequestrati oltre tre chili di hashish, 457 grammi di cocaina, marijuana e due pistole, una con la matricola abrasa. In manette due dipendenti dello stesso locale: un 57enne del posto e 41 anni…",
+     "link": "https://www.lacnews24.it/cronaca/droga-e-pistole-nascoste-nella-cucina-del-ristorante-cuoco-calabrese-arrestato-a-roma-aimippbs",
+     "pubblicato": "2026-12-17T08:26:25Z",
+     "canale": "rss"
+    },
+    {
+     "id": "eefeac4751577e7f",
+     "fonte": "quotidianodelsud",
+     "titolo": "Arrestato con un chilo di cocaina l’ex autista del boss di Potenza",
+     "estratto": "Il Quotidiano del Sud Arrestato con un chilo di cocaina l’ex autista del boss di Potenza In manette il 58enne Salvatore Santoro, ex autista dell’ultimo boss del clan egemone a Potenza. Altre due…",
+     "link": "https://www.quotidianodelsud.it/basilicata/cronache/cronaca/2026/12/19/arrestato-con-un-chilo-di-cocaina-lex-autista-del-boss-di-potenza",
+     "pubblicato": "2026-12-19T10:50:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "24a5a91a54f36a2e",
+    "ab9d68e74a4f5dc0",
+    "eefeac4751577e7f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T12:18:40Z",
+   "in_pagina_dal": "2026-12-19T12:18:40Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Modica 130 Nascondevano hashish cocaina | Modica 130 Nascondevano hashish",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-19T12:19:03Z"
+   },
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5c3abb747368b2fd": {
+   "id": "5c3abb747368b2fd",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5c3abb747368b2fd",
+    "fonte": "repubblicasud",
+    "titolo": "Elfi e Babbo Natale al Comune per la consegna del “giocattolo sospeso” ai bimbi di Napoli",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/elfi_e_babbo_natale_al_comune_per_la_consegna_del_giocattolo_sospeso_ai_bimbi_di_napoli-425804389/",
+    "pubblicato": "2026-12-17T16:34:59Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "6f8a8e681b4219df",
+     "fonte": "ilmattino",
+     "titolo": "Napoli, a Palazzo San Giacomo torna il ?Giocattolo Sospeso?: ospite a sorpresa il cantante Andrea Sannino",
+     "estratto": "Elfi, trampolieri, giocolieri, zampognari, pupazzi animati e, naturalmente, Babbo Natale: un variegato mondo di personaggi ha animato l?androne di Palazzo San Giacomo sotto un cielo...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_a_palazzo_san_giacomo_torna_il_giocattolo_sospeso_ospite_a_sorpresa_il_cantante_andrea_sannino-9957757.html",
+     "pubblicato": "2026-12-17T16:44:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5c3abb747368b2fd",
+    "6f8a8e681b4219df"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-19T12:18:40Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Babbo Natale Comune Napoli giocattolo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Elfi e Babbo Natale al Comune per la consegna dei doni ai bimbi di Napoli",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUM1S2Z4RGJxcThOSjBoQmtfMnFfRXJTU05wdUI3Nzh2emd4S0J2MnRqUWxSMTZSZ00zWWtvbFVaeW1VMmRUd1U1WWw3YWtZSTdJNTBwS1liVnhnSEhCYklHbkZmUmNPRmVvZEZoSkF1TEhoek5xdVUyMXNUMFlKZGVlNWVPUTZINnBuRGtWM0pzUDdJNWc1SjRhYkEwX2RTUnBKeHlEY3llMC1lbG1KRkg3V0pfeU8tNUUyUTJYZk1UMU5lTHd5c2dYZTF5VHVrNFQzWm1TS3NZLV9RckdDa2tBd2tncXRYT05YWWI0bjJTREl6ZkHSAfsBQVVfeXFMTXpzcjVwODhYb1poT3FLOEJrTUhTZTAyd0EwWGhlTmpBNl9JTHVUYkE3aUpJdjd3UVdJUTVqV1dhcXFfMnlnOEVMOEpZeFNrcnZSUW5TdXJ4WE1BZlFRWm9WNElTZmtqRnZObVNSSEV6NnpOYzUyWUlETUJqQ3VGWTVGRlZpWm9nXzB3S3d4aVp0YnNScmJpQmhpNlpxLVJqbGVOZ3ZWclFZZE5XaG1qSmc5ZU1IUHUyODMyS1p4Z3V1RTQtUVVEYVhjaGdnV0huUjE1S1M4MFoybFdKUlVIUGExd3VoODVSZjRFOUlUTVBhcTNuVmRFWm9rZWM?oc=5",
+      "data": "2026-12-17T15:09:00Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Giocattolo sospeso per i bimbi bisognosi a Napoli: esibizione di Andrea Sannino in Comune",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWdJNkFsdS1CUloxcHdHT3dERkhpeVNiREl2UUNhYldSWFBqcW1RbUR6bUFmQktBSHJfdjlpenh2TmYzcHA2dEI4eHBwcEhURnB1b2RtZWlacGdLVFdfQmw2ZHVFN0NrV3lpRWFxQ3pVVFdfNDJLRHhZb1BQeDd6SXFySTNZS3hzd1VJZFJ5ZTBpdG55UHc0c25jeDcydUJTcUNLbU1kTnI4NGFzWXhLdVBfRTg4NHBnazVsemVsRmJKdDJ4VHFDNDVmRDQwU0gyLXfSAcwBQVVfeXFMTXFlNmI0V2ZkUFdOY1NvdkJEZUc2ZkJQZjBOd0FEd08zV0V6ZUZLbHlHNWhZMzFSMXpCQ2ZGV3JBeF85QVF2M1dMQU5TWk1zMmRaRlZFa2dsVkYxSHl3RDZOcmZ3d0Z4ZHllbV93N0lya0Y2NGVmY0tIZG9qamNkWG1Ra0xfa0Jtc1RyVzFlMkVUZDMwVlZOaGJ0clVDY0dmVmdzLWhaTXZtSEdnX1hsY09rYkJzZWxrUTNlTlZlR0JqTjRYVXRRLUN1bkZU?oc=5",
+      "data": "2026-12-17T18:39:03Z"
+     }
+    ],
+    "controllato": "2026-12-19T12:19:11Z"
+   },
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Elfi e Babbo Natale al Comune per la consegna dei doni ai bimbi di Napoli",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUM1S2Z4RGJxcThOSjBoQmtfMnFfRXJTU05wdUI3Nzh2emd4S0J2MnRqUWxSMTZSZ00zWWtvbFVaeW1VMmRUd1U1WWw3YWtZSTdJNTBwS1liVnhnSEhCYklHbkZmUmNPRmVvZEZoSkF1TEhoek5xdVUyMXNUMFlKZGVlNWVPUTZINnBuRGtWM0pzUDdJNWc1SjRhYkEwX2RTUnBKeHlEY3llMC1lbG1KRkg3V0pfeU8tNUUyUTJYZk1UMU5lTHd5c2dYZTF5VHVrNFQzWm1TS3NZLV9RckdDa2tBd2tncXRYT05YWWI0bjJTREl6ZkHSAfsBQVVfeXFMTXpzcjVwODhYb1poT3FLOEJrTUhTZTAyd0EwWGhlTmpBNl9JTHVUYkE3aUpJdjd3UVdJUTVqV1dhcXFfMnlnOEVMOEpZeFNrcnZSUW5TdXJ4WE1BZlFRWm9WNElTZmtqRnZObVNSSEV6NnpOYzUyWUlETUJqQ3VGWTVGRlZpWm9nXzB3S3d4aVp0YnNScmJpQmhpNlpxLVJqbGVOZ3ZWclFZZE5XaG1qSmc5ZU1IUHUyODMyS1p4Z3V1RTQtUVVEYVhjaGdnV0huUjE1S1M4MFoybFdKUlVIUGExd3VoODVSZjRFOUlUTVBhcTNuVmRFWm9rZWM?oc=5",
+     "data": "2026-12-17T15:09:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Giocattolo sospeso per i bimbi bisognosi a Napoli: esibizione di Andrea Sannino in Comune",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWdJNkFsdS1CUloxcHdHT3dERkhpeVNiREl2UUNhYldSWFBqcW1RbUR6bUFmQktBSHJfdjlpenh2TmYzcHA2dEI4eHBwcEhURnB1b2RtZWlacGdLVFdfQmw2ZHVFN0NrV3lpRWFxQ3pVVFdfNDJLRHhZb1BQeDd6SXFySTNZS3hzd1VJZFJ5ZTBpdG55UHc0c25jeDcydUJTcUNLbU1kTnI4NGFzWXhLdVBfRTg4NHBnazVsemVsRmJKdDJ4VHFDNDVmRDQwU0gyLXfSAcwBQVVfeXFMTXFlNmI0V2ZkUFdOY1NvdkJEZUc2ZkJQZjBOd0FEd08zV0V6ZUZLbHlHNWhZMzFSMXpCQ2ZGV3JBeF85QVF2M1dMQU5TWk1zMmRaRlZFa2dsVkYxSHl3RDZOcmZ3d0Z4ZHllbV93N0lya0Y2NGVmY0tIZG9qamNkWG1Ra0xfa0Jtc1RyVzFlMkVUZDMwVlZOaGJ0clVDY0dmVmdzLWhaTXZtSEdnX1hsY09rYkJzZWxrUTNlTlZlR0JqTjRYVXRRLUN1bkZU?oc=5",
+     "data": "2026-12-17T18:39:03Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "8f810bcf54c60b52": {
+   "id": "8f810bcf54c60b52",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8f810bcf54c60b52",
+    "fonte": "repubblicasud",
+    "titolo": "Piazza Plebiscito, aprile 2020, durante il covid: flash mob degli operatori del 118",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/piazza_plebiscito_aprile_2020_durante_il_covid_flash_mob_degli_operatori_del_118-425801829/",
+    "pubblicato": "2026-12-17T07:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "9200c27ee900b443",
+     "fonte": "ilmattino",
+     "titolo": "Napoli, Piazza del Plebiscito cambia volto: via libera al piano da 7,5 milioni per la nuova luce",
+     "estratto": "Nuova veste luminosa per il cuore monumentale di Napoli. Nella seduta del 16 dicembre la Giunta comunale, su proposta dell?assessore alle Infrastrutture, mobilità e protezione civile...",
+     "link": "https://www.ilmattino.it/napoli/citta/napoli_piazza_del_plebiscito_approvato_progetto_per_nuova_illuminazione-9961445.html",
+     "pubblicato": "2026-12-19T11:42:46Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "8f810bcf54c60b52",
+    "9200c27ee900b443"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T12:18:40Z",
+   "in_pagina_dal": "2026-12-19T12:18:40Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Piazza Plebiscito 2020 118 operatori | Piazza Plebiscito 2020 118",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-19T12:19:15Z"
+   },
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "543d096b3ba17792": {
+   "id": "543d096b3ba17792",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "543d096b3ba17792",
+    "fonte": "pagellapolitica",
+    "titolo": "Valditara festeggia lo stop dei tagli alla scuola che aveva deciso il suo stesso governo",
+    "estratto": "Il ministro dell’Istruzione ha celebrato la cancellazione del taglio di quasi 7 mila posti del personale scolastico, inizialmente previsti nella manovra",
+    "link": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
+    "pubblicato": "2026-12-17T13:21:47Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "543d096b3ba17792"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T12:18:40Z",
+   "in_pagina_dal": "2026-12-19T12:18:40Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Valditara festeggia governo scuola deciso | Valditara festeggia governo scuola",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-19T12:19:23Z"
+   },
+   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
