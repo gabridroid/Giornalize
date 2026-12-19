@@ -1,723 +1,14 @@
 {
- "aggiornato": "2026-12-18T22:03:41Z",
+ "aggiornato": "2026-12-19T05:19:29Z",
  "termometro": {
-  "ultimo_successo": "2026-12-18T22:03:41Z",
+  "ultimo_successo": "2026-12-19T05:19:29Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
-  "primo_errore": "2026-12-18T17:43:57Z",
-  "ultimo_errore": "2026-12-18T17:43:57Z",
+  "primo_errore": "2026-12-19T05:19:29Z",
+  "ultimo_errore": "2026-12-19T05:19:29Z",
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "102cb17d1848e363": {
-   "id": "102cb17d1848e363",
-   "sezione": "territori",
-   "notizia": {
-    "id": "102cb17d1848e363",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Trani, il commercialista e la truffa delle «Dta»: sequestrati 715 milioni di crediti di imposta inesistenti",
-    "estratto": "Nel mirino un sistema basato sul meccanismo delle imposte anticipate: «I soldi usati per fare la bella vita in ristoranti stellati e resort di lusso». Il decreto preventivo di urgenza è stato…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2245610/trani-scoperti-crediti-di-imposta-inesistenti-per-715-milioni-coinvolte-94-imprese-di-tutta-italia.html",
-    "pubblicato": "2026-12-11T09:20:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "0072b4283069edfd",
-     "fonte": "repubblicasud",
-     "titolo": "Crediti di imposta inesistenti per 715 milioni di euro, scoperta maxi frode: 94 imprese coinvolte",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/11/news/crediti_di_imposta_inesistenti_per_715_milioni_di_euro_scoperta_maxi_frode_94_imprese_coinvolte-425787567/",
-     "pubblicato": "2026-12-11T09:26:08Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "102cb17d1848e363",
-    "0072b4283069edfd"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Trani Dta 715 commercialista sequestrati | Trani Dta 715 commercialista",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-18T00:41:53Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Crediti di imposta inesistenti per oltre 700 milioni: scattano i sequestri preventivi",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_11/trani-crediti-di-imposta-inesistenti-per-oltre-700-milioni-scattano-i-sequestri-preventivi-7b294d4d-ec80-4dbd-a36a-d5452bcf6xlk.shtml",
-     "data": "2026-12-11T14:35:57Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Crediti di imposta inesistenti per oltre 700 milioni: scattano i sequestri preventivi",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_11/trani-crediti-di-imposta-inesistenti-per-oltre-700-milioni-scattano-i-sequestri-preventivi-7b294d4d-ec80-4dbd-a36a-d5452bcf6xlk.shtml",
-     "data": "2026-12-11T14:35:57Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "55d6b610375e0da0": {
-   "id": "55d6b610375e0da0",
-   "sezione": "territori",
-   "notizia": {
-    "id": "55d6b610375e0da0",
-    "fonte": "repubblicasud",
-    "titolo": "Domenico, chiusa l’indagine: Oppido, Bergonzoni, Farina e Pilcher rischiano il processo",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/10/news/domenico_chiusa_indagine_oppido_bergonzoni_farina_pilcher_rischiano_processo-425785026/",
-    "pubblicato": "2026-12-10T10:35:40Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "effa16bda876925c",
-     "fonte": "ilmattino",
-     "titolo": "Morte del piccolo Domenico Caliendo, famiglia chiede 300 mila euro di risarcimento per omicidio colposo",
-     "estratto": "È di circa 300 mila euro la richiesta fatta dalla famiglia di Domenico Caliendo, il bimbo deceduto lo scorso 23 dicembre 2025 a seguito di un trapianto di cuore fallito all'ospedale...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/morte_domenico_caliendo_famiglia_chiede_300_mila_euro_risarcimento_omicidio_colposo-9945343.html",
-     "pubblicato": "2026-12-11T14:53:51Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "55d6b610375e0da0",
-    "effa16bda876925c"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Domenico Oppido Bergonzoni Farina Pilcher | Domenico Oppido Bergonzoni Farina",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 21,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "La morte di Domenico, avviso per tre chirurghi e un'infermiera",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ29oWm1wanUxMjh4bHpTQUdReUYwQkNLWDdJTGl2dDBHckJHOVV3SUVyVktHb09PdUNvZ2hWWl92cHJHNmFiYXlpVVNZRlY0NGhNQ3dNaWxKektzVC1MeGF6cEZXVWRMTTg5RXNzN25YY1hvaDU4bGZVbGJ5bEctcEhCQ09fOGpGYkhlbzFqRWRyUlY1M2xreTlVVWh5VURQX0ZGMEczZjVBSFc3VUdzVDdfUG9yd1Z2VHBfaEoyeWU1WEZwRW9HRDdVclVPTkRRalpxYVUtUWJUb2VTc0E2b0x0Wm5NaHJNR1RyQ2I0UFg2XzZOR1hV0gH8AUFVX3lxTE5MNlpuSHhvenpRbGtYZDBoVWtEUlJKQ1NqTGZWRWRNRzRBR0VPTXBEYVp1bzdHQ3NjRldvbkdjcktZNTFtS2t2N2x5dXhKNE92MUFJUXRRVklQTnlLWDJSQnNLRHNjcDVhYWgyRm5LQTdvSDVVaWNjY0ZNRlcwU25SNTNaQnVPbWJQR2Q3NnBGdmxRSHlSeEJjOE1uU3UwVEZnSEg3OW1JQVRka1ByNG85NlR6MVBZVkFRaENxdXYtQktIbGs0eTh4YXMyM0t5OTRTa1JIS3hMU2FqR1pFOTBETE04engtZUd2ZnVPSGp5SDJHbllGTXdfRUF0Yg?oc=5",
-      "data": "2026-12-10T10:26:00Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Morte del piccolo Domenico al Monaldi, chiuse le indagini: quattro indagati",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDNUZTJaa2pNaVRxVVVrWlUzT1ZrN0hSRDFGdGZldDhxam40UVlUTWwyNk41ejJ0S2R0RjBSMEdzT0xiYmROUjVPajN1VmplaEM3eVV2U25HX3JfRk1ENm1BSWNzd3FDRTI0SWI5MHJyZG00bnpYVjh2Z0JITFVEeTZFaEJ2RlZ4T1o4?oc=5",
-      "data": "2026-12-10T10:50:23Z"
-     },
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Morte Domenico Caliendo, chiuse le indagini: 4 sanitari rischiano il processo. La famiglia: \"Lo sosteniamo da un anno\"",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnUzXzVRYmMzNE1Ba2E1YmU5VHI4QVFzYkRyb0hrUkpGTXkyWG8wcDBMR2dRYkxIUlRXRmp6Ui1CNFpyakpCTXFRZE55ZzZxYlVvNW9INDhadW9ibWpyTC1oME84TlRfSlRNUHdlVkY2bjRPNy1ZUVZodkdZZ1lBejRKV1hXWTkzcjBkb2k2M2VwSTlxT2cwVlE4VjctZVFIeExhSDJJbHJ2LXJKUkN4ekd3?oc=5",
-      "data": "2026-12-10T10:55:06Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Indagini chiuse per la morte del piccolo Domenico Caliendo. Quattro sanitari rischiano il processo",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHRpc2lNV3h3QjVVemhlak8tdkRBRlJsOW5mc1ZUUC01MmZWemFpNEg5d3VpZlFNVXVmNmpYVm5QNWxJWjViZnVfaGpheDF4Z2ZLc21CX2V0NzQzdVNLaU5BMTFZVmt6TUNfS2NlUHpXTTRUdkNzQkZwMHdhMHRNdjQtXzk3MkNRSlByNGxYV3dyTVZkWHNndVNyN19hX0VyUTZqNUpOSUhRakgwak5XaFlTcUxTRUwwZ3cyN0g5ek9kY2piRGpMNllMS3BoUlJrUWxkR0I5RTZXS3pURDFxQkpXQ0VfU3pWdjhWV010WFM2blhFVnVzV0NkMmxOU292N1h6MDgzYkFuY1HSAZACQVVfeXFMT0dTYVNxTmRXX3BBSXZ6LXhmNkx6TFFvbElJZUNLbXlJaEpWZWNSZjFWWUwyZlZsa0hxNzR0bWl5X2RvYnh6NklWNGRMVUJ2M3d2djl6MVBGQ0lGdTltaFdvZVdHTXg2RVVaeFRCWG8wdWNOZXpJdTdaWVlITFB2aWJHNHFGYk90WHJCU1JSZXdUS05rN3BidzNsbXN4RVFTT3Izdm1JU2NGcmMyQTBCNTlxSFZCeWZrODFqcjNEeUJrWjh6eVhvYjJxWWlxZk0zaV9IVmxBOTMybjlpTU9EM3E0WFlxNXN4TWwxX3dNYTFWU01QTTd6QkZFdXMwa0dSczVIYWtjdjZHN1c4ZTVQcTc?oc=5",
-      "data": "2026-12-10T12:55:00Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Domenico Caliendo morto col cuore bruciato, contestato l'omicidio colposo a Oppido, Farina e all'infermiera di Bolzano",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT0tuenpIYVp3TW5TdFFwYU43S2lYSU5heUdod3B4aDN3SVZmajg2WDZYZy1KUVhRdTJCajJvT0cxYUI3M0hzVzFzamtUY2ZHMzRHVkZ6Z3lkRXFyNUNmV2VlYXhzTFEwV201SkJ3Yl9VSy1HZk00TDAwMExvRF9fSzJfU1h2NkIxa1RydlZPV29fV28yM1pyZTVIc0JYSVN0VGVlQlhGLVcySDBrMDIxRE9nNXMtcWhsWERFN0pxSXYzaURRc3BBQy13dzdaRWh5Y2VQZ0xkRklpSlZFclE?oc=5",
-      "data": "2026-12-10T14:48:18Z"
-     },
-     {
-      "testata": "La Verità",
-      "dominio": "laverita.info",
-      "titolo": "Domenico, Oppido e altri tre sanitari rischiano il processo per il cuore bruciato dal ghiaccio",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2YmtiemZKYWtvX1lVSmwwaHlha2hKN01VdmVNQ1ZkOG1GQUFJS2VIMzdRN2JZLXM4c3czRjluRjRQaUJiRUNUd2dZbm93bXFNeGNDSm5EaFJ5dnBHY2NRM0x4MFFNUmR6RHZkanM5TTk2WFJMNmh2VE1n?oc=5",
-      "data": "2026-12-11T07:16:28Z"
-     }
-    ],
-    "controllato": "2026-12-11T23:38:30Z"
-   },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "La morte di Domenico, avviso per tre chirurghi e un'infermiera",
-     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ29oWm1wanUxMjh4bHpTQUdReUYwQkNLWDdJTGl2dDBHckJHOVV3SUVyVktHb09PdUNvZ2hWWl92cHJHNmFiYXlpVVNZRlY0NGhNQ3dNaWxKektzVC1MeGF6cEZXVWRMTTg5RXNzN25YY1hvaDU4bGZVbGJ5bEctcEhCQ09fOGpGYkhlbzFqRWRyUlY1M2xreTlVVWh5VURQX0ZGMEczZjVBSFc3VUdzVDdfUG9yd1Z2VHBfaEoyeWU1WEZwRW9HRDdVclVPTkRRalpxYVUtUWJUb2VTc0E2b0x0Wm5NaHJNR1RyQ2I0UFg2XzZOR1hV0gH8AUFVX3lxTE5MNlpuSHhvenpRbGtYZDBoVWtEUlJKQ1NqTGZWRWRNRzRBR0VPTXBEYVp1bzdHQ3NjRldvbkdjcktZNTFtS2t2N2x5dXhKNE92MUFJUXRRVklQTnlLWDJSQnNLRHNjcDVhYWgyRm5LQTdvSDVVaWNjY0ZNRlcwU25SNTNaQnVPbWJQR2Q3NnBGdmxRSHlSeEJjOE1uU3UwVEZnSEg3OW1JQVRka1ByNG85NlR6MVBZVkFRaENxdXYtQktIbGs0eTh4YXMyM0t5OTRTa1JIS3hMU2FqR1pFOTBETE04engtZUd2ZnVPSGp5SDJHbllGTXdfRUF0Yg?oc=5",
-     "data": "2026-12-10T10:26:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Morte del piccolo Domenico al Monaldi, chiuse le indagini: quattro indagati",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDNUZTJaa2pNaVRxVVVrWlUzT1ZrN0hSRDFGdGZldDhxam40UVlUTWwyNk41ejJ0S2R0RjBSMEdzT0xiYmROUjVPajN1VmplaEM3eVV2U25HX3JfRk1ENm1BSWNzd3FDRTI0SWI5MHJyZG00bnpYVjh2Z0JITFVEeTZFaEJ2RlZ4T1o4?oc=5",
-     "data": "2026-12-10T10:50:23Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Adnkronos",
-     "titolo": "Morte Domenico Caliendo, chiuse le indagini: 4 sanitari rischiano il processo. La famiglia: \"Lo sosteniamo da un anno\"",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMnUzXzVRYmMzNE1Ba2E1YmU5VHI4QVFzYkRyb0hrUkpGTXkyWG8wcDBMR2dRYkxIUlRXRmp6Ui1CNFpyakpCTXFRZE55ZzZxYlVvNW9INDhadW9ibWpyTC1oME84TlRfSlRNUHdlVkY2bjRPNy1ZUVZodkdZZ1lBejRKV1hXWTkzcjBkb2k2M2VwSTlxT2cwVlE4VjctZVFIeExhSDJJbHJ2LXJKUkN4ekd3?oc=5",
-     "data": "2026-12-10T10:55:06Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Indagini chiuse per la morte del piccolo Domenico Caliendo. Quattro sanitari rischiano il processo",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcHRpc2lNV3h3QjVVemhlak8tdkRBRlJsOW5mc1ZUUC01MmZWemFpNEg5d3VpZlFNVXVmNmpYVm5QNWxJWjViZnVfaGpheDF4Z2ZLc21CX2V0NzQzdVNLaU5BMTFZVmt6TUNfS2NlUHpXTTRUdkNzQkZwMHdhMHRNdjQtXzk3MkNRSlByNGxYV3dyTVZkWHNndVNyN19hX0VyUTZqNUpOSUhRakgwak5XaFlTcUxTRUwwZ3cyN0g5ek9kY2piRGpMNllMS3BoUlJrUWxkR0I5RTZXS3pURDFxQkpXQ0VfU3pWdjhWV010WFM2blhFVnVzV0NkMmxOU292N1h6MDgzYkFuY1HSAZACQVVfeXFMT0dTYVNxTmRXX3BBSXZ6LXhmNkx6TFFvbElJZUNLbXlJaEpWZWNSZjFWWUwyZlZsa0hxNzR0bWl5X2RvYnh6NklWNGRMVUJ2M3d2djl6MVBGQ0lGdTltaFdvZVdHTXg2RVVaeFRCWG8wdWNOZXpJdTdaWVlITFB2aWJHNHFGYk90WHJCU1JSZXdUS05rN3BidzNsbXN4RVFTT3Izdm1JU2NGcmMyQTBCNTlxSFZCeWZrODFqcjNEeUJrWjh6eVhvYjJxWWlxZk0zaV9IVmxBOTMybjlpTU9EM3E0WFlxNXN4TWwxX3dNYTFWU01QTTd6QkZFdXMwa0dSczVIYWtjdjZHN1c4ZTVQcTc?oc=5",
-     "data": "2026-12-10T12:55:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Domenico Caliendo morto col cuore bruciato, contestato l'omicidio colposo a Oppido, Farina e all'infermiera di Bolzano",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT0tuenpIYVp3TW5TdFFwYU43S2lYSU5heUdod3B4aDN3SVZmajg2WDZYZy1KUVhRdTJCajJvT0cxYUI3M0hzVzFzamtUY2ZHMzRHVkZ6Z3lkRXFyNUNmV2VlYXhzTFEwV201SkJ3Yl9VSy1HZk00TDAwMExvRF9fSzJfU1h2NkIxa1RydlZPV29fV28yM1pyZTVIc0JYSVN0VGVlQlhGLVcySDBrMDIxRE9nNXMtcWhsWERFN0pxSXYzaURRc3BBQy13dzdaRWh5Y2VQZ0xkRklpSlZFclE?oc=5",
-     "data": "2026-12-10T14:48:18Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "La Verità",
-     "titolo": "Domenico, Oppido e altri tre sanitari rischiano il processo per il cuore bruciato dal ghiaccio",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2YmtiemZKYWtvX1lVSmwwaHlha2hKN01VdmVNQ1ZkOG1GQUFJS2VIMzdRN2JZLXM4c3czRjluRjRQaUJiRUNUd2dZbm93bXFNeGNDSm5EaFJ5dnBHY2NRM0x4MFFNUmR6RHZkanM5TTk2WFJMNmh2VE1n?oc=5",
-     "data": "2026-12-11T07:16:28Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Chiuse indagini sulla morte di Domenico, Azienda Colli 'saremo parte civile'",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/chiuse-indagini-sulla-morte-di-domenico-azienda-colli-saremo-parte-civile_9093003f-cf0a-4756-8fd1-f3689f234736.html",
-     "data": "2026-12-11T08:44:19Z",
-     "da": "feed"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "La morte di Domenico, avviso per tre chirurghi e un'infermiera",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/chiuse-le-indagini-sulla-morte-del-piccolo-domenico-avviso-per-quattro_5409c505-e529-4c20-ad23-a7e1d29118d6.html",
-     "data": "2026-12-10T17:06:05Z",
-     "da": "feed"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "La morte di Domenico, chiuse le indagini e avviso per quattro sanitari",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/10/la-morte-di-domenico-chiuse-le-indagini-e-avviso-per-quattro-sanitari_454e9930-3538-4d24-95a4-5c117d66bf7c.html",
-     "data": "2026-12-10T10:27:43Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "8fa6893ba3e057df": {
-   "id": "8fa6893ba3e057df",
-   "sezione": "territori",
-   "notizia": {
-    "id": "8fa6893ba3e057df",
-    "fonte": "ilmattino",
-    "titolo": "Napoli, Port?Alba torna a svelarsi: iniziato lo smontaggio dei ponteggi dopo il restauro",
-    "estratto": "Port?Alba torna finalmente a mostrarsi alla città. Dopo circa un anno e 10 mesi di lavori di restauro e messa in sicurezza, sono iniziate le operazioni di smontaggio dei ponteggi che...",
-    "link": "https://www.ilmattino.it/napoli/citta/napoli_port_alba_torna_a_svelarsi_dopo_mesi_di_lavori_l_annuncio_social_del_sindaco_manfredi-9940696.html",
-    "pubblicato": "2026-12-09T11:36:01Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "170aca8b380db33c",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli, via i ponteggi da Port’Alba: area liberata dopo quasi due anni di restauri",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/10/news/napoli_via_i_ponteggi_da_port_alba_area_liberata_dopo_quasi_due_anni_di_restauri-425786089/",
-     "pubblicato": "2026-12-10T16:08:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "8fa6893ba3e057df",
-    "170aca8b380db33c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Port Alba smontaggio svelarsi | Napoli Port Alba smontaggio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [],
-    "controllato": "2026-12-18T00:42:01Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "5e09b913194dcb47": {
-   "id": "5e09b913194dcb47",
-   "sezione": "territori",
-   "notizia": {
-    "id": "5e09b913194dcb47",
-    "fonte": "ilmattino",
-    "titolo": "Linea 2, lavori per la stazione ?Porta del Parco? a Bagnoli: modifiche alla circolazione dei treni",
-    "estratto": "«Dal 13 dicembre al 10 aprile 2027 Rete Ferroviaria Italiana eseguirà importanti lavori di potenziamento infrastrutturale per la realizzazione della prima fase della nuova fermata di...",
-    "link": "https://www.ilmattino.it/napoli/citta/lavori_potenziamento_linea_2_metropolitana_napoli_nuova_fermata_pora_del_parco-9941002.html",
-    "pubblicato": "2026-12-09T15:49:27Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "49ccb0e51323c2b5",
-     "fonte": "quotidianodelsud",
-     "titolo": "Salerno, conclusi i lavori di potenziamento alla stazione Buccino",
-     "estratto": "Il Quotidiano del Sud Salerno, conclusi i lavori di potenziamento alla stazione Buccino Conclusi a Buccino, nel salernitano, i lavori di potenziamento infrastrutturale nella stazione ferroviaria…",
-     "link": "https://www.quotidianodelsud.it/campania/salerno/economia/infrastrutture/2026/12/11/salerno-conclusi-i-lavori-di-potenziamento-alla-stazione-buccino",
-     "pubblicato": "2026-12-11T17:41:11Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "5e09b913194dcb47",
-    "49ccb0e51323c2b5"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Porta Parco Bagnoli circolazione modifiche | Porta Parco Bagnoli circolazione",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Dal 13 dicembre al 10 aprile treni fermi tra Campi Flegrei e Villa Literno",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRFMydU1IeEs0Tm05YWp2X3JjUURMcy1ZLWZMYlR3aXBHclRMR3FTQ0xQWG9YQ1lEQnA1ZV9HWEg1UndpaWkxUkRFdjV2TGVkcEJEZFIxV1JNaUtmUnNJTHJMYnF0V1NtTGRTVjZPcXFsd3FyeW5ORC1oRnI0OXQ5X19ocnFaV20zZENwVlhRX2lVa19yNUUxSEZZeU1XS2NRc0JXd1Z6eHN4LW5nNFppdklmb0JkY2g0Nmp4Yk9BRTRnZGhWeW9HUHhwbXJZZ2pZRldqWjZFR1JfYUlFSEx4Qi1mUTdpVUFkdm5maGJhZGlYcWFkOXZ5SVFjZ2NaUdIBgwJBVV95cUxPTUFYVklPZnZEdld5XzMzQXVzWVhaZG5Nejh2Q0JxYlowUW1GTWlRQTI4YkY3b2pCZGh0Z1NVVDNySTZ0R1VXTGtPZFA0ckxwYS1QM2JxdG5zT0JVdmxWeGplc3ZCYTBtOEYySUpOSHVJaFdfNFlUTkxBN2tmakx4SzlWV0FCcllFZFZwbUJKWTNJVmlFb3FYZWVJenM3eVVScUswQVJScGh0cTdvSjF5WTU5RVNyWFRpV0tTdG5zVUpXNzdMejFoQnZETkptS0JYR2UwMWhnRDhEVXFZbHVDQkczeHVyVzB2M3NaTVMzYmRxc0FYMFVsZEEtd19kV212ejlV?oc=5",
-      "data": "2026-12-09T15:37:00Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Metro Linea 2 Napoli, chiusa fino ad aprile tra Campi Flegrei e Pozzuoli: da domenica stop fino a Villa Literno",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTjlISmROZkxXTXRzaElxT1pJMmJQLTNrbzFfZ2ZJdHRDUmtwcUlmVUU2VE1ianZzdGZDTk5DdGRFZVZSWENkSTRrMHhGSXB3UHRwbVlTbExCOWdhLWdqU202VVJFSnhWMWQ5aVpaRTJPZTFKQy1fTjlSaVI2bGhvSXpzbjNoTWd2Slk2QlV4dmRxRDlVWDJxOFM3ZmVnYnJPaFhONGQ2QnRkOGQxX0JkMXJvNmU3OEVrZGg4STM5S2dtWlc2NE5wb0ZoeDhTeVlJbHc4cUJLVQ?oc=5",
-      "data": "2026-12-09T15:46:09Z"
-     }
-    ],
-    "controllato": "2026-12-11T23:38:46Z"
-   },
-   "ultimo_controllo": "2026-12-11T23:38:04Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Dal 13 dicembre al 10 aprile treni fermi tra Campi Flegrei e Villa Literno",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRFMydU1IeEs0Tm05YWp2X3JjUURMcy1ZLWZMYlR3aXBHclRMR3FTQ0xQWG9YQ1lEQnA1ZV9HWEg1UndpaWkxUkRFdjV2TGVkcEJEZFIxV1JNaUtmUnNJTHJMYnF0V1NtTGRTVjZPcXFsd3FyeW5ORC1oRnI0OXQ5X19ocnFaV20zZENwVlhRX2lVa19yNUUxSEZZeU1XS2NRc0JXd1Z6eHN4LW5nNFppdklmb0JkY2g0Nmp4Yk9BRTRnZGhWeW9HUHhwbXJZZ2pZRldqWjZFR1JfYUlFSEx4Qi1mUTdpVUFkdm5maGJhZGlYcWFkOXZ5SVFjZ2NaUdIBgwJBVV95cUxPTUFYVklPZnZEdld5XzMzQXVzWVhaZG5Nejh2Q0JxYlowUW1GTWlRQTI4YkY3b2pCZGh0Z1NVVDNySTZ0R1VXTGtPZFA0ckxwYS1QM2JxdG5zT0JVdmxWeGplc3ZCYTBtOEYySUpOSHVJaFdfNFlUTkxBN2tmakx4SzlWV0FCcllFZFZwbUJKWTNJVmlFb3FYZWVJenM3eVVScUswQVJScGh0cTdvSjF5WTU5RVNyWFRpV0tTdG5zVUpXNzdMejFoQnZETkptS0JYR2UwMWhnRDhEVXFZbHVDQkczeHVyVzB2M3NaTVMzYmRxc0FYMFVsZEEtd19kV212ejlV?oc=5",
-     "data": "2026-12-09T15:37:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Metro Linea 2 Napoli, chiusa fino ad aprile tra Campi Flegrei e Pozzuoli: da domenica stop fino a Villa Literno",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTjlISmROZkxXTXRzaElxT1pJMmJQLTNrbzFfZ2ZJdHRDUmtwcUlmVUU2VE1ianZzdGZDTk5DdGRFZVZSWENkSTRrMHhGSXB3UHRwbVlTbExCOWdhLWdqU202VVJFSnhWMWQ5aVpaRTJPZTFKQy1fTjlSaVI2bGhvSXpzbjNoTWd2Slk2QlV4dmRxRDlVWDJxOFM3ZmVnYnJPaFhONGQ2QnRkOGQxX0JkMXJvNmU3OEVrZGg4STM5S2dtWlc2NE5wb0ZoeDhTeVlJbHc4cUJLVQ?oc=5",
-     "data": "2026-12-09T15:46:09Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "4feedcc55e294bc0": {
-   "id": "4feedcc55e294bc0",
-   "sezione": "territori",
-   "notizia": {
-    "id": "4feedcc55e294bc0",
-    "fonte": "repubblicasud",
-    "titolo": "De Gennaro, incontri riservati e pedinamenti: le foto. La Capitale “mondo di mezzo” del depistaggio",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/de_gennaro_foto_pedinamenti_incontri_riservati-425784848/",
-    "pubblicato": "2026-12-10T10:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "5f7bf9edc88435c9",
-     "fonte": "giornaledisicilia",
-     "titolo": "De Gennaro, atti depositati: intrecci con mafia e appalti",
-     "estratto": "",
-     "link": "https://gds.it/articoli/cronaca/2026/12/11/de-gennaro-atti-depositati-intrecci-con-mafia-e-appalti-08d58be3-42b5-4f11-a35a-e3c2879ddb04/",
-     "pubblicato": "2026-12-11T05:55:41Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "4feedcc55e294bc0",
-    "5f7bf9edc88435c9"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gennaro Capitale pedinamenti depistaggio riservati | Gennaro Capitale pedinamenti depistaggio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [],
-    "controllato": "2026-12-18T00:42:09Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Da De Gennaro al pentito Contorno: le immagini inedite degli incontri di Pacetto, l’ex poliziotto indagato per depistaggio",
-     "link": "https://www.ilgiornale.it/news/nazionale/da-de-gennaro-al-pentito-contorno-le-immagini-inedite-degli-incontri-di-pacetto-lex-poliziotto-indagato-per-depistaggio/",
-     "data": "2026-12-11T10:51:47Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Da De Gennaro al pentito Contorno: le immagini inedite degli incontri di Pacetto, l’ex poliziotto indagato per depistaggio",
-     "link": "https://www.ilgiornale.it/news/nazionale/da-de-gennaro-al-pentito-contorno-le-immagini-inedite-degli-incontri-di-pacetto-lex-poliziotto-indagato-per-depistaggio/",
-     "data": "2026-12-11T10:51:47Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "cfb03b06b3d065d9": {
-   "id": "cfb03b06b3d065d9",
-   "sezione": "territori",
-   "notizia": {
-    "id": "cfb03b06b3d065d9",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Fermano un'auto sulla statale 16 ma alla donna le si sono rotte le acque: i carabinieri scortano una coppia fino a Bisceglie",
-    "estratto": "Un posto di blocco si è trasformato in un ricordo indelebile. I genitori della piccola Vittoria hanno scritto una lettera ai militari dell'Arma: «Il vostro intervento ha rappresentato per noi un…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2245715/fermano-un-auto-sulla-statale-16-ma-la-donna-ha-rotto-le-acque-i-carabinieri-scortano-una-coppia-fino-a-bisceglie.html",
-    "pubblicato": "2026-12-11T10:25:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "9fb9ee59a70e5587",
-     "fonte": "repubblicasud",
-     "titolo": "Fermano auto che sfreccia: c’è una donna incinta, i carabinieri la scortano. “Così è nata Vittoria”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/11/news/bisceglie_carabinieri_fermano_auto_donna_incinta_la_scortano_in_ospedale-425788594/",
-     "pubblicato": "2026-12-11T15:42:59Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "cfb03b06b3d065d9",
-    "9fb9ee59a70e5587"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bisceglie carabinieri scortano Fermano statale | Bisceglie carabinieri scortano Fermano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-18T00:42:17Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "a8b398e71403442e": {
-   "id": "a8b398e71403442e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "a8b398e71403442e",
-    "fonte": "repubblicasud",
-    "titolo": "È morta Angela Consalvo, storica ultras del Bari: aveva 46 anni. “Buon viaggio sorella”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/11/news/morta_angela_consalvo_storica_ultras_bari_calcio-425789209/",
-    "pubblicato": "2026-12-11T18:50:42Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "e806dd23609daf95",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Bari calcio, lutto nel mondo ultras: è morta Angela, storica tifosa del gruppo Rione Libertà '93",
-     "estratto": "La notizia della scomparsa è stata diffusa sui social. Numerosi i messaggi di cordoglio e vicinanza alla famiglia e alla Curva Nord, anche da tifoserie di altre città",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2246241/bari-calcio-lutto-nel-mondo-ultras-e-morta-angela-storica-tifosa-del-gruppo-rione-liberta-93.html",
-     "pubblicato": "2026-12-11T19:01:07Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "a8b398e71403442e",
-    "e806dd23609daf95"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Angela Consalvo Bari Buon storica | Angela Consalvo Bari Buon",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-18T22:05:19Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "66cda6862f6c9c1d": {
-   "id": "66cda6862f6c9c1d",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "66cda6862f6c9c1d",
-    "fonte": "pagellapolitica",
-    "titolo": "Perché l’Italia discute da quarant’anni di condoni edilizi",
-    "estratto": "Il governo Meloni sta cercando una soluzione alle milioni di domande arretrate dalle vecchie sanatorie, decise per far fronte a piani urbanistici scadenti, mancati controlli e regole inapplicate",
-    "link": "https://pagellapolitica.it/articoli/italia-discute-40-anni-condoni-edilizi",
-    "pubblicato": "2026-12-09T14:44:55Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "66cda6862f6c9c1d"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Italia quarant'anni discute condoni edilizi | Italia quarant'anni discute condoni",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-18T22:05:27Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "90bdbe60b2fca241": {
-   "id": "90bdbe60b2fca241",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "90bdbe60b2fca241",
-    "fonte": "pagellapolitica",
-    "titolo": "Tutte le volte che il centrosinistra ha proposto di introdurre il congedo paritario",
-    "estratto": "Dall’insediamento del governo Meloni all’ultima legge di Bilancio, i partiti di opposizione hanno presentato almeno sette proposte quasi identiche e con coperture non sempre sufficienti",
-    "link": "https://pagellapolitica.it/articoli/proposte-centrosinistra-congedo-paritario",
-    "pubblicato": "2026-12-10T09:30:23Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "90bdbe60b2fca241"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "centrosinistra introdurre paritario proposto congedo | centrosinistra introdurre paritario proposto",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-18T00:47:09Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 2,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "9a1c0fdbb6b77a5f": {
-   "id": "9a1c0fdbb6b77a5f",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "9a1c0fdbb6b77a5f",
-    "fonte": "pagellapolitica",
-    "titolo": "Conte sbaglia: non tutti i Paesi europei hanno abolito la patrimoniale",
-    "estratto": "Diversi Stati l’hanno cancellata negli ultimi decenni, ma altri continuano ad applicarla. E l’Ungheria ha appena approvato una legge per introdurla",
-    "link": "https://pagellapolitica.it/articoli/conte-patrimoniale-paesi-ue",
-    "pubblicato": "2026-12-10T10:05:49Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "9a1c0fdbb6b77a5f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Paesi patrimoniale sbaglia europei abolito | Paesi patrimoniale sbaglia europei",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2026-12-18T22:05:35Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "85d70bf0edae77b8": {
-   "id": "85d70bf0edae77b8",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "85d70bf0edae77b8",
-    "fonte": "valigiablu",
-    "titolo": "Processo all’Aia contro l’ex presidente filippino Duterte, la Nobel Maria Ressa: Cambridge Analytica un banco di prova per la manipolazione di massa",
-    "estratto": "Per tre giorni, dal primo al 3 dicembre, la giornalista e premio Nobel per la pace Maria Ressa è intervenuta in aula alla Corte Penale Internazionale dell'Aia, chiamata come prima testimone…",
-    "link": "https://www.valigiablu.it/processo-duterte-maria-ressa-cambridge-analytica/",
-    "pubblicato": "2026-12-10T18:12:00Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "85d70bf0edae77b8"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Aia Duterte Nobel Maria Ressa | Aia Duterte Nobel Maria",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-18T22:05:43Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "babe8ca5665aeb97": {
-   "id": "babe8ca5665aeb97",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "babe8ca5665aeb97",
-    "fonte": "valigiablu",
-    "titolo": "Noi giornalisti davanti alla Storia",
-    "estratto": "Novant’anni fa intellettuali e fotoreporter raccontarono la guerra di Spagna senza rifugiarsi in una finta neutralità. Da Orwell e Simone Weil fino ai conflitti in Ucraina e a Gaza, perché…",
-    "link": "https://www.valigiablu.it/giornalisti-storia-ucraina-gaza/",
-    "pubblicato": "2026-12-11T08:52:44Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "babe8ca5665aeb97"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Storia giornalisti davanti",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-18T00:42:25Z"
-   },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 1,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "24942e939fc1b842": {
-   "id": "24942e939fc1b842",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "24942e939fc1b842",
-    "fonte": "facta",
-    "titolo": "La destra spagnola ha puntato sulla disinformazione antifemminista",
-    "estratto": "Negli anni Vox e il Partito Popolare, con modalità diverse, hanno adottato strategie di manipolazione delle informazioni per indebolire le politiche sulla parità di genere",
-    "link": "https://www.facta.news/articoli/spagna-elezioni-destra-disinformazione-femminismo",
-    "pubblicato": "2026-12-11T15:11:45Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "24942e939fc1b842"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "disinformazione antifemminista spagnola puntato destra | disinformazione antifemminista spagnola puntato",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-18T22:05:51Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "2ccdda0b56fe92fb": {
-   "id": "2ccdda0b56fe92fb",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "2ccdda0b56fe92fb",
-    "fonte": "facta",
-    "titolo": "Queste clip di giovani manifestanti francesi in lacrime davanti al giudice sono false",
-    "estratto": "Sono scene realizzate con l’intelligenza artificiale",
-    "link": "https://www.facta.news/antibufale/manifestanti-francesi-lacrime-giudice-condanna",
-    "pubblicato": "2026-12-11T15:22:56Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "2ccdda0b56fe92fb"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-11T23:38:04Z",
-   "in_pagina_dal": "2026-12-11T23:38:04Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "manifestanti francesi giovani lacrime davanti | manifestanti francesi giovani lacrime",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 0,
-    "grandi": [],
-    "controllato": "2026-12-18T22:06:07Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "5aa12cbe0d244c85": {
    "id": "5aa12cbe0d244c85",
    "sezione": "territori",
@@ -1277,9 +568,9 @@
       "data": "2026-12-10T11:54:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:42:29Z"
+    "controllato": "2026-12-19T05:20:36Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1330,9 +621,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T00:42:37Z"
+    "controllato": "2026-12-19T05:20:43Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1377,7 +668,7 @@
     "controllato": "2026-12-18T00:42:45Z"
    },
    "ultimo_controllo": "2026-12-18T00:39:56Z",
-   "tentativi_falliti": 0,
+   "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
   },
@@ -1416,7 +707,7 @@
     "domanda": "Capurso arrestato bisogni vicino sparò | Capurso arrestato bisogni vicino",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "Today",
@@ -1426,9 +717,9 @@
       "data": "2026-12-12T18:50:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:42:53Z"
+    "controllato": "2026-12-19T05:21:08Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1609,19 +900,11 @@
     "domanda": "Bacoli Nabilah Turistico stabilimenti gestione | Bacoli Nabilah Turistico stabilimenti",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "QuiFinanza",
-      "dominio": "quifinanza.it",
-      "titolo": "Stabilimenti balneari a Bacoli, ricorso al Tar contro il piano delle spiagge: niente indennizzi ai gestori",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSThTSUhpUm1BdmRHM29DYldsRDhIck8tX3JnbXA1LUxaV1lLUklGRTRMWDRwWlpWeEw4Ui1NRGlIdzFpN0g5ZEYwZ3Z5ZXVsVkZwU2FLNW5hRnExVFlvMU1KZzNaZ3JobkNaZnhKNElFRzhiSzJuRngwUXE2YWlBQlVYcDZyTGNwWnZOcVlGRVBXOGZGYVJr0gGcAUFVX3lxTE5BM0lmcXNCeGlaaUlRc1RpaWtHOTNBNnRRM1hUd1dsWi1TdzRNQlNRLUczaU1pbEVfOXRwVHNTZXpRVkZOaE40eFJCQ0hDUlhrQ2pCdWE3dWNaSHZ6VkZVT3BZVzgwd1piUzZiRHY2WjUtSjM2UXpKOWJDOGkwdjh0djdIbU1DbFlRU085cHpTZW0zZ0Y0RXJRRkVVTQ?oc=5",
-      "data": "2026-12-17T13:25:08Z"
-     }
-    ],
-    "controllato": "2026-12-18T00:43:01Z"
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-19T05:21:16Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1671,9 +954,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T00:43:09Z"
+    "controllato": "2026-12-19T05:21:24Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1702,7 +985,7 @@
     "domanda": "Zelensky Ucraina 2026 trascorso grafico | Zelensky Ucraina 2026 trascorso",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "Open",
@@ -1717,11 +1000,18 @@
       "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
       "data": "2026-12-16T11:25:00Z"
+     },
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "I tempi dell’offensiva diplomatica di Zelensky senza Trump",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjNIZDA1STBSZlVoZmY5Y0djOTVFQ1M2aVF1Wmc4aTJiR3VSZ0tCNUQzZ0dmaVhSN2c5R0lMOWZLcWVRZ3lRYnZQOXJ0VldBdUhEemFIc1cwT1BEZU5EOEd3aXhxaEtPcmNiWWpyLUxWYTFvRkVwNkRLdlZpbWZ5d3JzMXNDWmM0TWQ4SVRJQUhURE85a1p0S0VTeHRrOVZVMk5fVUgzLVUxLWpsZ0FvbTZR?oc=5",
+      "data": "2026-12-19T05:00:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:43:17Z"
+    "controllato": "2026-12-19T05:21:32Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1736,6 +1026,13 @@
      "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
      "data": "2026-12-16T11:25:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Foglio",
+     "titolo": "I tempi dell’offensiva diplomatica di Zelensky senza Trump",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONjNIZDA1STBSZlVoZmY5Y0djOTVFQ1M2aVF1Wmc4aTJiR3VSZ0tCNUQzZ0dmaVhSN2c5R0lMOWZLcWVRZ3lRYnZQOXJ0VldBdUhEemFIc1cwT1BEZU5EOEd3aXhxaEtPcmNiWWpyLUxWYTFvRkVwNkRLdlZpbWZ5d3JzMXNDWmM0TWQ4SVRJQUhURE85a1p0S0VTeHRrOVZVMk5fVUgzLVUxLWpsZ0FvbTZR?oc=5",
+     "data": "2026-12-19T05:00:00Z",
      "da": "termometro"
     }
    ],
@@ -2669,11 +1966,11 @@
     "domanda": "Marigliano Nola soccorso ospedale Scontro | Marigliano Nola soccorso ospedale",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-18T00:43:25Z"
+    "controllato": "2026-12-19T05:21:40Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2715,9 +2012,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T00:43:33Z"
+    "controllato": "2026-12-19T05:21:48Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2757,7 +2054,7 @@
     "domanda": "Benevento giudiziaria presidente consiglio inchiesta | Benevento giudiziaria presidente consiglio",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 24,
     "grandi": [
      {
       "testata": "Rai News",
@@ -2767,9 +2064,9 @@
       "data": "2026-12-14T11:54:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:43:41Z"
+    "controllato": "2026-12-19T05:21:55Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2817,7 +2114,7 @@
     "domanda": "Caserta Michele Zagaria arrestato azienda | Caserta Michele Zagaria arrestato",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -2827,9 +2124,9 @@
       "data": "2026-12-14T15:52:45Z"
      }
     ],
-    "controllato": "2026-12-18T00:43:49Z"
+    "controllato": "2026-12-19T05:22:04Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2868,9 +2165,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-18T00:43:57Z"
+    "controllato": "2026-12-19T05:22:12Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2899,13 +2196,29 @@
     "domanda": "Gennaro Viaggio politica italiana misteri | Gennaro Viaggio politica italiana",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2026-12-18T00:44:01Z"
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Domani",
+      "dominio": "editorialedomani.it",
+      "titolo": "Caos nel governo per la Guardia di finanza: il piano per favorire l’outsider Arbore",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVTdncVh6d3lsOTBwZm85Ry0tTnRlbzFRWlJFd3BMWjZicEVkbW9GZWhMWkFJUWJ6SWI5b2VrTUNQazkyYXNNSkdrYkRWTXFwb2MzblZOc3BrY3lVVk82WlV1Q3hteUdaQkNZZzRfNnlNdWdtRmFEb0JVdEwtSTFESVI3bEpSWDJKam9TNVRnVmEyaDJwUXdXS19SNDFacnZRWXI3MGdRMUFIcjBZd2YxcFllQXo0dktkQ1IwbEln?oc=5",
+      "data": "2026-12-17T19:29:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T05:22:15Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Domani",
+     "titolo": "Caos nel governo per la Guardia di finanza: il piano per favorire l’outsider Arbore",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVTdncVh6d3lsOTBwZm85Ry0tTnRlbzFRWlJFd3BMWjZicEVkbW9GZWhMWkFJUWJ6SWI5b2VrTUNQazkyYXNNSkdrYkRWTXFwb2MzblZOc3BrY3lVVk82WlV1Q3hteUdaQkNZZzRfNnlNdWdtRmFEb0JVdEwtSTFESVI3bEpSWDJKam9TNVRnVmEyaDJwUXdXS19SNDFacnZRWXI3MGdRMUFIcjBZd2YxcFllQXo0dktkQ1IwbEln?oc=5",
+     "data": "2026-12-17T19:29:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "87b2a4ab4d01582f": {
@@ -2932,7 +2245,7 @@
     "domanda": "geopolitica questione digitale euro",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -2942,9 +2255,9 @@
       "data": "2026-12-14T12:47:26Z"
      }
     ],
-    "controllato": "2026-12-18T00:44:09Z"
+    "controllato": "2026-12-19T05:22:24Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3002,11 +2315,11 @@
     "domanda": "Bari Vito Leccese elettronica presenta | Bari Vito Leccese elettronica",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-18T00:44:13Z"
+    "controllato": "2026-12-19T05:22:28Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3064,9 +2377,9 @@
     "errore": "",
     "risultati": 47,
     "grandi": [],
-    "controllato": "2026-12-18T00:44:21Z"
+    "controllato": "2026-12-19T05:22:36Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3149,11 +2462,11 @@
     "domanda": "denunciati artificio nascosti coperta coniugi | denunciati artificio nascosti coperta",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-18T00:44:29Z"
+    "controllato": "2026-12-19T05:22:44Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3226,11 +2539,11 @@
     "domanda": "Napoletano gioielleria chiusura colpire banda | Napoletano gioielleria chiusura colpire",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-18T00:44:37Z"
+    "controllato": "2026-12-19T05:22:52Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3270,11 +2583,11 @@
     "domanda": "Lecce intervento provocato chirurgo accusato | Lecce intervento provocato chirurgo",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T00:44:45Z"
+    "controllato": "2026-12-19T05:23:00Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3317,6 +2630,13 @@
     "risultati": 22,
     "grandi": [
      {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Terminato il restauro di Port'Alba, luogo simbolo e accesso al centro storico",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeU9wZ1FjYUUyeEo2TnRlUXptWW16SHJIanlGaFNiRzNtVHpJbzMyaFBfU25Td1pIdUp0QmxtNUU2VktydTZzdlZ3a05oYXpDMjQwWkFtLUNCUVBzdzVpbGNxRER0dnpjUGRyMXg4OU5pYnNxcFEtV2Z3alRpS1puM1dUZG4zZjNZRzBweGM5X3hDdlg5NDBIQW1lTmFTTHUway1fU3ozWHA5TVc5U0FjdHctM0VSdl9ZVF9VRjdIczE2dGxBNG5XcTdKa2lMT3JLM1M0TkZiSEVJZXFkMjRZUGhuSXNvWTdjbHNXdG0zc25YN09SNlhaV9IB_gFBVV95cUxPRGNNLURIVGJhdS1BZGF1N0VCWGU4YTdvWjd5clZsQ05wMDd5dmFOZHFuTHIxNGxIWGM2dUY5bmdVTG1rc2UycTN3SWVaejM0eXpZbTFheEwyQVEwQ1dzVDVFdkVSaTlRcEQtYzk1Tll1cm9kclc2X0V3RWdYNTBQZ0JOcWJwZnZHeEh4elR3U1hVd1p1LWhSV0ZUUm9MNVBVNW03S2hhWDhSMHlMWTJzaGhBR1NpVnozdkRaRnZJcDlLYjl5WVpoWkNaSWNZcXB6dDBBdnZ6WjZhQUl0WTZIYlktUF80RFJnUVV2WnFSenVJU1hMZEk3dGdpNmRnZw?oc=5",
+      "data": "2026-12-13T12:14:00Z"
+     },
+     {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
@@ -3324,9 +2644,9 @@
       "data": "2026-12-13T12:45:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:44:53Z"
+    "controllato": "2026-12-19T05:23:07Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3334,6 +2654,13 @@
      "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnEzUmxZZWhud1pHZTk0Mmw1b2lLWUx0M1RTOHUzOEM0RTcwTFhfNzdPSTFjQk45OFZFZ3ljTlpJeXJYMnZIVTZSS1JXVE9DOVowQkRIMmhPWVNhcDJoaERoUEhRR3ViUGR4WGhySTI1dmJCTWVCbnlXNktiR2dVWVFEa2J5dGtDOFkzNU5WaGJVOVNXSXA3cGVueVlILU1vMzY0VFVTWUdNaW9wbUxtUi1COHNiUFFNSGNseVZVa254OWc5b3V4SEIzS2NSQko2X2lrejZDMzdZQ056NmfSAeMBQVVfeXFMTU84clJQYWYxRm9JVlBUQ05zWU1DWUJPaVpBTTU0d24wb1lGV2QweWZZbUlpejlHbHl4azNNWExSUzIyZTRzeW45WjBjd0Z4eTRHUUVzUDk5Sk5QSVFwMWUyMVFBWFY3VU9ERDJ2T3FxS25hX2JrT3EwVGtmWnItRmU1eGlqRkZiMkwwUFBkNG1QSTBzelFQRExGRmFmQkVsdTl3RUNNU1IzQ1otWXkzTEtQSVpUWjNMM1plaDh2NEtGNkMyLW9rSXQxb19JSmdxdk8ybWNySHhwcTZLRmNYWjdxQ1U?oc=5",
      "data": "2026-12-13T12:45:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Terminato il restauro di Port'Alba, luogo simbolo e accesso al centro storico",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeU9wZ1FjYUUyeEo2TnRlUXptWW16SHJIanlGaFNiRzNtVHpJbzMyaFBfU25Td1pIdUp0QmxtNUU2VktydTZzdlZ3a05oYXpDMjQwWkFtLUNCUVBzdzVpbGNxRER0dnpjUGRyMXg4OU5pYnNxcFEtV2Z3alRpS1puM1dUZG4zZjNZRzBweGM5X3hDdlg5NDBIQW1lTmFTTHUway1fU3ozWHA5TVc5U0FjdHctM0VSdl9ZVF9VRjdIczE2dGxBNG5XcTdKa2lMT3JLM1M0TkZiSEVJZXFkMjRZUGhuSXNvWTdjbHNXdG0zc25YN09SNlhaV9IB_gFBVV95cUxPRGNNLURIVGJhdS1BZGF1N0VCWGU4YTdvWjd5clZsQ05wMDd5dmFOZHFuTHIxNGxIWGM2dUY5bmdVTG1rc2UycTN3SWVaejM0eXpZbTFheEwyQVEwQ1dzVDVFdkVSaTlRcEQtYzk1Tll1cm9kclc2X0V3RWdYNTBQZ0JOcWJwZnZHeEh4elR3U1hVd1p1LWhSV0ZUUm9MNVBVNW03S2hhWDhSMHlMWTJzaGhBR1NpVnozdkRaRnZJcDlLYjl5WVpoWkNaSWNZcXB6dDBBdnZ6WjZhQUl0WTZIYlktUF80RFJnUVV2WnFSenVJU1hMZEk3dGdpNmRnZw?oc=5",
+     "data": "2026-12-13T12:14:00Z",
      "da": "termometro"
     }
    ],
@@ -3374,11 +2701,11 @@
     "domanda": "Rombiolo Danni Intimidazione imprenditore incendiato | Rombiolo Danni Intimidazione imprenditore",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:01Z"
+    "controllato": "2026-12-19T05:23:16Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3420,9 +2747,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:09Z"
+    "controllato": "2026-12-19T05:23:24Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3462,19 +2789,19 @@
     "domanda": "Uniba 2027 universitaria dipartimento Taranto | Uniba 2027 universitaria dipartimento",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Uniba raddoppia a Taranto, nel 2027 nuovo dipartimento di Scienze Biomediche",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwY9IB-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwYw?oc=5",
-      "data": "2026-12-14T16:59:51Z"
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMm5aVVdRUUZ5X1hUSlJ4NTFUQnRPNENNT0xXRWd0T2F4OVUtOXhzUmlPUXhha0c2dzdzRWhSVG5CcVAwa2ZJN2RNQWxlam53OS1VRWdoSDNja2UzYWs5UEd4X3ljcXZKQzJoYmk5Qll5RDZkX3NVaHA1dVRrRl9TbHNkbXJvWkRPcTFxQlN1Y19NYTlPZ0tlMG9KZkFPVndCQ1RKaDRReDMyOGprWE1lWmUyU2VDcGMxOXhxWVR5eXFUNHU5akJOZnh4aHpzRThwWXlhVHBRQk5LNWhTZG1iSnZLcllrRFJveFhFZUFnUWtTb2ZjS1HSAfsBQVVfeXFMT3VRdkpzUjJJNkR2cUFFY1lKSHNnVUxFTGcybVRCdElMUm51QmpIZW5zVUlZc2g2dkZjX1JLRWxwTm16ekVJTW5mSllETEpqVVdURTZoZ0JJX2pBbXhIUDNEWk5PMXZqVnhkS3dTRGlFcWFxQkI0SFZKMWtUTG54ejJCS2p4bF9nVDdiVWtNTWhaZjBBLU56bXlOQ0pDQWF0WE40dldtb1JUdWhTWTJzMVVDT3dISlUzVTFDRUtCZkcxd19wSDVUSWI3dE96ZjFvcDNvYVRzZGNSZzFXVTE5S2QyU3VpX1RJOVd6eV9TdTdYck9ObnVxejM1MGM?oc=5",
+      "data": "2026-12-14T16:54:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:45:13Z"
+    "controllato": "2026-12-19T05:23:28Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3511,11 +2838,11 @@
     "domanda": "Campo Atreju Viaggio antiwoke politica | Campo Atreju Viaggio antiwoke",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:21Z"
+    "controllato": "2026-12-19T05:23:35Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3544,7 +2871,7 @@
     "domanda": "Ucraina Italia centrosinistra dividono armi | Ucraina Italia centrosinistra dividono",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -3554,9 +2881,9 @@
       "data": "2026-12-12T20:28:56Z"
      }
     ],
-    "controllato": "2026-12-18T00:45:29Z"
+    "controllato": "2026-12-19T05:23:44Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3594,7 +2921,7 @@
     "domanda": "NATO Macron Ucraina segretario generale",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3618,9 +2945,9 @@
       "data": "2026-12-17T09:30:48Z"
      }
     ],
-    "controllato": "2026-12-18T00:45:37Z"
+    "controllato": "2026-12-19T05:23:52Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3671,11 +2998,11 @@
     "domanda": "Jinping NATO Russia minacciato attaccare | Jinping NATO Russia minacciato",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:41Z"
+    "controllato": "2026-12-19T05:23:56Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3706,9 +3033,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:49Z"
+    "controllato": "2026-12-19T05:24:04Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3737,11 +3064,11 @@
     "domanda": "Piantedosi sicurezza esagera governo meriti | Piantedosi sicurezza esagera governo",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-18T00:45:57Z"
+    "controllato": "2026-12-19T05:24:12Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4596,7 +3923,7 @@
     "domanda": "Carmen Fiorella Messa Adp Società | Carmen Fiorella Messa Adp",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "Il Fatto Quotidiano",
@@ -4606,9 +3933,9 @@
       "data": "2026-12-16T18:38:26Z"
      }
     ],
-    "controllato": "2026-12-18T00:46:05Z"
+    "controllato": "2026-12-19T05:24:19Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4681,9 +4008,9 @@
       "data": "2026-12-15T09:51:04Z"
      }
     ],
-    "controllato": "2026-12-18T00:46:13Z"
+    "controllato": "2026-12-19T05:24:28Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4731,11 +4058,11 @@
     "domanda": "Napoli Abc Spa Nessuna privatizzazione | Napoli Abc Spa Nessuna",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-18T00:46:21Z"
+    "controllato": "2026-12-19T05:24:35Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4777,9 +4104,9 @@
     "errore": "",
     "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-18T00:46:29Z"
+    "controllato": "2026-12-19T05:24:44Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4875,9 +4202,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T00:46:37Z"
+    "controllato": "2026-12-19T05:24:52Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4933,7 +4260,7 @@
     "domanda": "Borgo Mezzanone Prefettura migrante baracca | Borgo Mezzanone Prefettura migrante",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4943,9 +4270,9 @@
       "data": "2026-12-16T14:39:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:46:45Z"
+    "controllato": "2026-12-19T05:24:59Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4993,11 +4320,11 @@
     "domanda": "Sanità rivoluzione prenotare attesa medici | Sanità rivoluzione prenotare attesa",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-18T00:46:53Z"
+    "controllato": "2026-12-19T05:25:08Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5037,7 +4364,7 @@
     "domanda": "Bari Wiki Loves Puglia Offre | Bari Wiki Loves Puglia",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5047,9 +4374,9 @@
       "data": "2026-12-16T12:33:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:47:01Z"
+    "controllato": "2026-12-19T05:25:16Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5098,11 +4425,11 @@
     "domanda": "Lucera Arrestati sparatoria familiare finisce | Lucera Arrestati sparatoria familiare",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T00:47:17Z"
+    "controllato": "2026-12-19T05:25:24Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5264,7 +4591,7 @@
     "domanda": "Carmiano Carabinieri estorsione antimafia aggravata | Carmiano Carabinieri estorsione antimafia",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5274,9 +4601,9 @@
       "data": "2026-12-15T12:44:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:47:25Z"
+    "controllato": "2026-12-19T05:25:31Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5334,11 +4661,19 @@
     "domanda": "Ospedale Santobono Napoli Babbo Natale | Ospedale Santobono Napoli Babbo",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
-    "grandi": [],
-    "controllato": "2026-12-18T00:47:33Z"
+    "risultati": 21,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Corde e imbragature, Babbo Natale giù dal tetto per i bimbi del Santobono",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9OVC01NFdCbzFPVC1YTkVmOXRLOWtRM1NVQnNHMmVJdnlmelg5cVBwVllnVi1keldVeVBaN3IxazNwVEJ0UlozSE1GLWQ3dUZueHFvTXIxamJfWE1wcjlqVkFnVFp3YTkzamoyUGxPekcwUFoxR28ycU5vOWZESFhnY3pjNHFOZ2Y5UHZoUmhtaU1kZGFCckxnUFBFaDh0VExzeGRzMkc4bnFrX1lCa0s5ZzREdUJpTUZod1N2MFctczMxX2UyVVpodWNidkxUdGNhTjZBOGF2X2JNMWpKMVhkM2dTSmvSAewBQVVfeXFMTnpFaU1ta01TYmR5UFNfQ1BxQ1B3akpCNFFxdEZ1TEFsZFkyZDNXM2NMalU0STBRclcyX09TdWZmcElQODB2a2ExcnlwTWxpWDJwejREQlBQaUk0N184eHNPT1dpU2hjVHZvWmcySzZ0dWdiTkNjY180dUhpZW1NY3AxempyS2VxSFpvYVFJSTZwQ05VRjlsTzhESmVrdzhmYXVqLVBmby1WaXhFQXRtZmMxNG1BczV4cmdYUC13UWhCb1FsWWZxcFVyeVdKMzF0VWR3djRjWGhFVU5BeFlqY0o4dWZ6TldxbEhPMk4?oc=5",
+      "data": "2026-12-15T16:09:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T05:25:40Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5347,6 +4682,14 @@
      "link": "https://www.ilgiornale.it/news/nazionale/vogliamo-tornare-a-casa-per-sempre-la-commovente-letterina-a-babbo-natale-dei-bambini-della-famiglia-nel-bosco/",
      "data": "2026-12-15T08:37:58Z",
      "da": "feed",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Corde e imbragature, Babbo Natale giù dal tetto per i bimbi del Santobono",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9OVC01NFdCbzFPVC1YTkVmOXRLOWtRM1NVQnNHMmVJdnlmelg5cVBwVllnVi1keldVeVBaN3IxazNwVEJ0UlozSE1GLWQ3dUZueHFvTXIxamJfWE1wcjlqVkFnVFp3YTkzamoyUGxPekcwUFoxR28ycU5vOWZESFhnY3pjNHFOZ2Y5UHZoUmhtaU1kZGFCckxnUFBFaDh0VExzeGRzMkc4bnFrX1lCa0s5ZzREdUJpTUZod1N2MFctczMxX2UyVVpodWNidkxUdGNhTjZBOGF2X2JNMWpKMVhkM2dTSmvSAewBQVVfeXFMTnpFaU1ta01TYmR5UFNfQ1BxQ1B3akpCNFFxdEZ1TEFsZFkyZDNXM2NMalU0STBRclcyX09TdWZmcElQODB2a2ExcnlwTWxpWDJwejREQlBQaUk0N184eHNPT1dpU2hjVHZvWmcySzZ0dWdiTkNjY180dUhpZW1NY3AxempyS2VxSFpvYVFJSTZwQ05VRjlsTzhESmVrdzhmYXVqLVBmby1WaXhFQXRtZmMxNG1BczV4cmdYUC13UWhCb1FsWWZxcFVyeVdKMzF0VWR3djRjWGhFVU5BeFlqY0o4dWZ6TldxbEhPMk4?oc=5",
+     "data": "2026-12-15T16:09:00Z",
+     "da": "termometro",
      "prima": true
     }
    ],
@@ -5395,11 +4738,11 @@
     "domanda": "Gela Regione finanziamenti ambientali rischio | Gela Regione finanziamenti ambientali",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T00:47:41Z"
+    "controllato": "2026-12-19T05:25:48Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5455,15 +4798,8 @@
     "domanda": "Polizia Calabria Cosenza Crotone rivoluzione | Polizia Calabria Cosenza Crotone",
     "riuscito": true,
     "errore": "",
-    "risultati": 40,
+    "risultati": 38,
     "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Polizia, cambio in Questura a Crotone, arriva Francesco Marino, Panvino a Rimini",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS3U4SFV2b1h2c3hRZmNSTG11aThfZ3pLU1dMUUtBQXBMTDdWWjJYRjJrR012MHl2dV9KUFNTaWR0ZXpUcDVMeUc4cEJkQjV3REMxaHpUSnZlQzJ4eFJ5RnE5YlZYb0lKYkdENzhLT29fYmd2bkFtdGhub2NpZVZmQm5IeUlEUTRub3hPYmpsaUZWejhoWjRWNmNjNklZdDdEanBpTFRlR3pCR3RIZFpwcWpuMjNLWnUycUZ0N0xmVmtRdmRRbnVvamw5Vi1tREVCOEo2aFpRQ1FkWjlQNDBudThaZlZTVnlfRVQ5bVY3Q051ckN3QXFPVWhOTdIBgAJBVV95cUxOb3cxOGFDTFRjN3JoQ283SEIxbDh3S1ZfS0FoaGlOQm1US0otNDlja01aTllQaVRMMTA3Rk84SkNvOHNqbTBfa0ctVmJaMk9teF8yampoU0NfVDBhY2pSLUpVbUQ3QjRmbUZkOTRZVlprUW0wdy1oNEJYWXlQbEREOTd0LTk4S0ZGZ3FaM3MtTHlfM3E5ank5Zkw0NW56OUNfMnYwZWkzVTNwZTRrLTV5ZTVTc0s5VXFTNVVteG1wUnczMDZpNUtrWGdhcVRINWZFNnhnQjhJcjlwZ2Y0YjhwenNVekVJNGgzcnB4WUpORHBscjRoSHlaT2h0Vl9UaWlO?oc=5",
-      "data": "2026-12-16T17:51:00Z"
-     },
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
@@ -5472,9 +4808,9 @@
       "data": "2026-12-16T20:02:00Z"
      }
     ],
-    "controllato": "2026-12-18T00:47:49Z"
+    "controllato": "2026-12-19T05:25:56Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6702,11 +6038,11 @@
     "domanda": "Salvatore Calignano Caivano committenti arrestati | Salvatore Calignano Caivano committenti",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-18T00:40:16Z"
+    "controllato": "2026-12-19T05:26:04Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6793,11 +6129,11 @@
     "domanda": "Acri Valle Crati territorio Terremoto | Acri Valle Crati territorio",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-18T00:40:20Z"
+    "controllato": "2026-12-19T05:26:12Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6853,11 +6189,11 @@
     "domanda": "Napoli Pansini Vomero studenti ritorno | Napoli Pansini Vomero studenti",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-18T00:40:29Z"
+    "controllato": "2026-12-19T05:26:20Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6897,7 +6233,7 @@
     "domanda": "Napoli App selvaggio cellulare tavolino | Napoli App selvaggio cellulare",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 10,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -6907,9 +6243,9 @@
       "data": "2026-12-17T10:53:11Z"
      }
     ],
-    "controllato": "2026-12-18T00:40:37Z"
+    "controllato": "2026-12-19T05:26:28Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6947,11 +6283,11 @@
     "domanda": "opposizione altezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-18T00:40:45Z"
+    "controllato": "2026-12-19T05:26:36Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6982,9 +6318,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T00:40:49Z"
+    "controllato": "2026-12-19T05:26:40Z"
    },
-   "ultimo_controllo": "2026-12-18T00:39:56Z",
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -8303,7 +7639,15 @@
    },
    "ultimo_controllo": "2026-12-18T22:03:41Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Difende la madre dall'ex che tenta di darle fuoco, ferito 24enne",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/difende-la-madre-dallex-che-tenta-di-darle-fuoco-ferito-24enne_9d2d139a-4a1c-4093-9665-994160b19a3f.html",
+     "data": "2026-12-16T09:44:43Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -8754,6 +8098,66 @@
    "ultimo_controllo": "2026-12-18T22:03:41Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8de035d8642e0bbf": {
+   "id": "8de035d8642e0bbf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8de035d8642e0bbf",
+    "fonte": "repubblicasud",
+    "titolo": "Accoltellato tredicenne, si indaga su un gruppo di ragazzini",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/accoltellato_tredicenne_si_indaga_su_un_gruppo_di_ragazzini-425807300/",
+    "pubblicato": "2026-12-18T13:17:13Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "2e1e09d717c4bc9e",
+     "fonte": "ilmattino",
+     "titolo": "Napoli, lite tra bande di ragazzini: accoltellato un tredicenne durante una rissa scoppiata per futili motivi",
+     "estratto": "Uno sguardo di troppo o, forse, una vecchia ruggine rimasta in sospeso. Questione, in ogni caso, di futili motivi. Eppure tanto è bastato a un ragazzino di appena tredici anni per...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_accoltellato_13_anni_secondigliano_cosa_e_successo-9960009.html",
+     "pubblicato": "2026-12-18T22:59:59Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "8de035d8642e0bbf",
+    "2e1e09d717c4bc9e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T05:19:29Z",
+   "in_pagina_dal": "2026-12-19T05:19:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Accoltellato tredicenne ragazzini indaga gruppo | Accoltellato tredicenne ragazzini indaga",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Tredicenne accoltellato da coetanei, indaga la polizia",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbndlQWdUcWduZ1puNXpQRnhxcUZIN2o5Nmllb3hLMTZuWWJXLVVJSWZGWWpKYktXU3pTbHh5UEdENW0zYUNYZDBjbjBJcjU0YnpZR1lIRm5oYXhfMjdYME5PbF9Ha3ZLbGxPUmtEV3pLOHZUaXJCVUtTTW1VdjFnTHVseFBQY0l3b1g4TXdMMktaYWJjc1dZZVJPUVZ5VTJ4clVIR1FNeHgwMFozb2hzSGFaNGtPcTB4anVGcVhrTmVmYlpUdFZVVmtkeDE3b2l6aWNVZGZVakw5WlJPaVHSAeMBQVVfeXFMTXRLYW92ZEFvWFJ4eEhKMWY4SlUwM0RtVF9hZzhqYVJLQ3Jfb0FLUjVqOE9YQzhSdElicDJhZUZGRWhtT0pMVE43cFFsRUU3Qlg5WDVWakRFeHNJNGVrREdsUFdUNUloNjk1N1dDUDltRnhYZzJyc01MV3A2X29kQ2o5WmpZSTZHRjBUclBKdHNGTFY0c01tRjZpWnVrSXNOeVAyOWlfOFJUN05BTC1Pb1JGV0t0VUs1SmlQUjhqMkF2YXJCeTJhbmJydGhXMDEyTkRmcll6Y0xkODQtMVR4V1lUUGs?oc=5",
+      "data": "2026-12-18T16:58:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T05:19:47Z"
+   },
+   "ultimo_controllo": "2026-12-19T05:19:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Tredicenne accoltellato da coetanei, indaga la polizia",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbndlQWdUcWduZ1puNXpQRnhxcUZIN2o5Nmllb3hLMTZuWWJXLVVJSWZGWWpKYktXU3pTbHh5UEdENW0zYUNYZDBjbjBJcjU0YnpZR1lIRm5oYXhfMjdYME5PbF9Ha3ZLbGxPUmtEV3pLOHZUaXJCVUtTTW1VdjFnTHVseFBQY0l3b1g4TXdMMktaYWJjc1dZZVJPUVZ5VTJ4clVIR1FNeHgwMFozb2hzSGFaNGtPcTB4anVGcVhrTmVmYlpUdFZVVmtkeDE3b2l6aWNVZGZVakw5WlJPaVHSAeMBQVVfeXFMTXRLYW92ZEFvWFJ4eEhKMWY4SlUwM0RtVF9hZzhqYVJLQ3Jfb0FLUjVqOE9YQzhSdElicDJhZUZGRWhtT0pMVE43cFFsRUU3Qlg5WDVWakRFeHNJNGVrREdsUFdUNUloNjk1N1dDUDltRnhYZzJyc01MV3A2X29kQ2o5WmpZSTZHRjBUclBKdHNGTFY0c01tRjZpWnVrSXNOeVAyOWlfOFJUN05BTC1Pb1JGV0t0VUs1SmlQUjhqMkF2YXJCeTJhbmJydGhXMDEyTkRmcll6Y0xkODQtMVR4V1lUUGs?oc=5",
+     "data": "2026-12-18T16:58:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
