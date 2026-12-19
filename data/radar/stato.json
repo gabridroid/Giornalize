@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-19T12:18:40Z",
+ "aggiornato": "2026-12-19T19:08:07Z",
  "termometro": {
-  "ultimo_successo": "2026-12-19T12:18:40Z",
+  "ultimo_successo": "2026-12-19T19:08:07Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-19T05:19:29Z",
@@ -9,669 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "5aa12cbe0d244c85": {
-   "id": "5aa12cbe0d244c85",
-   "sezione": "territori",
-   "notizia": {
-    "id": "5aa12cbe0d244c85",
-    "fonte": "repubblicasud",
-    "titolo": "Trecento chili di botti illegali da Napoli, maxi sequestro al porto di Palermo: due denunciati",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/cronaca/2026/12/10/news/trecento_chili_di_botti_illegali_da_napoli_maxi_sequestro_al_porto_di_palermo_due_denunciati-425785185/",
-    "pubblicato": "2026-12-10T11:43:48Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "acea8f034db564a2",
-     "fonte": "lacnews24",
-     "titolo": "Isola Capo Rizzuto, scoperta una sala per il gioco d’azzardo illegale: denunciati i responsabili",
-     "estratto": "Blitz interforze nell’ambito del piano Focus ’Ndrangheta: cinque computer collegati a piattaforme di poker e un sistema a radiofrequenza per spegnerli a distanza in caso di controlli. Sequestrate le…",
-     "link": "https://www.lacnews24.it/cronaca/isola-capo-rizzuto-scoperta-una-sala-per-il-gioco-dazzardo-illegale-denunciati-i-responsabili-v071cv5q",
-     "pubblicato": "2026-12-11T08:11:14Z",
-     "canale": "rss"
-    },
-    {
-     "id": "e0e5d971edff3e8a",
-     "fonte": "ilmattino",
-     "titolo": "Benevento, scoperta in provincia una fabbrica clandestina di sigarette con dormitorio: denunciati 13 operai",
-     "estratto": "Operava a ciclo continuo, ed era dotata di zona letto e cucina, a disposizione dei «dipendenti», tutti dell'Est Europa: è ritenuta dagli inquirenti una delle manifatturiere...",
-     "link": "https://www.ilmattino.it/benevento/benevento_fabbrica_clandestina_sigarette_dormitorio_sequestro-9946530.html",
-     "pubblicato": "2026-12-12T07:02:54Z",
-     "canale": "rss"
-    },
-    {
-     "id": "fdabde98a1f10f78",
-     "fonte": "quotidianodelsud",
-     "titolo": "Napoli, scoperta una fabbrica di sigarette illegali tra le più grandi mai viste",
-     "estratto": "Il Quotidiano del Sud Napoli, scoperta una fabbrica di sigarette illegali tra le più grandi mai viste I carabinieri di Napoli Stella seguono un furgone da Forcella fino a Benevento e scoprono una…",
-     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/criminalita/2026/12/12/napoli-scoperta-una-fabbrica-di-sigarette-illegali-tra-le-piu-grandi-mai-viste",
-     "pubblicato": "2026-12-12T08:19:25Z",
-     "canale": "rss"
-    },
-    {
-     "id": "7efecd4a2e9a3a3f",
-     "fonte": "repubblicasud",
-     "titolo": "Scoperta maxi fabbrica illegale sigarette nel Sannio: c’erano anche dormitori e cucine",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/12/news/fabbrica_sigarette_benevento_napoli-425790079/",
-     "pubblicato": "2026-12-12T08:46:43Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "5aa12cbe0d244c85",
-    "acea8f034db564a2",
-    "e0e5d971edff3e8a",
-    "fdabde98a1f10f78",
-    "7efecd4a2e9a3a3f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Palermo denunciati sequestro Trecento | Napoli Palermo denunciati sequestro",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 21,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "300 chilogrammi di fuochi d'artificio pericolosi sequestrati a Palermo",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb2JuemRvV1JlNXAxWm03dWV1QUdodkllQWl0YWg4WVh2aUcwSld2NjdvaDlvczVjcmhnbVAxdDZzM1JtTkVjT3RPU09oZG9wamFfcXBuaFE2RVp1Uktoa1VkRXp2OURXN1VQZlg2RzNDXzVLVk9vRTJmY0doZ0wyYjlPeFZGNndiV3c2eGExUVBYd2pna1V4SFo5Q2QxOFpaOHNoaUNGUU9WbGk4VG9QWS1FcUFTY0M2VXBkbm9WdVJKMnJmaUgyZjVvcXlPNlE3SW45QWNDblRKeUhQNmcyN1pKWllpcm9xTFRWUW1jdTRMR0hITHlhaDdn0gH_AUFVX3lxTE0zNi0wRWdwYzM4V2hpbEJnV1BRd1Fud2lVUllpZWkyV1FFU1JPNEJCX0QzR3JpWnhtbmpqMW1fdFlMcnhmRFhsTnB4XzFvX0pqdWl5V3d1NHJTbEM1bXM1VWp0OFJ0RV9qUllDczlxRFVWdWFkR2RRcVlBN1VfbF9lbDBOdlFpS3UzLXNMZmdFQ3dfMV84ck82RFZxdndFc2VSc3RvT3ZCcm1ENmRvYWM3Q1NnUTJaSTAxczJSYUE1N0VORHZtYUY3THh2WlpsT292eEpSS0YzOFpra1pobWtKelZHbGtHT0dmaWxTcWhvNTZicHlrcVNROWVOVVZfaw?oc=5",
-      "data": "2026-12-10T15:30:00Z"
-     },
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Commercio abusivo di fuochi di artificio, sequestro e denuncia a Napoli",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVEI1eThpWDlwT1Q3Wk1MZ2Q2SmQ0RzJldHRHaFZvOF9OU1lKbE1ZOE16Qm03ZVFHOGlPeTJmcDZ3aHJOSzlTNmNyUWQzVkM3Y09CMHZqaGZQWlhuTk0zWWpQdFpQZ2ZFdzZFbnpVMFdfNzdhZU9uSlA1M0pqMVZCUFJqTGdRazVpT3dlcVduRHVDZzdtT1ZJVFFPdnduRUU0MzZmb3ZPX2hseExGTk94a2xfeGVrc25uMFJlcDgyWnpkdndoNU4zNElWRVFXRkpsWU9UbFhuNlhKajFNaTVNRmVIUlU3eF82aENYWUFSc2hhZ9IB9wFBVV95cUxOV1JFbUJDU01NNnEwUW1QQjZVZVR3blJjUms3Qng0Yjg1Qm8yMnN1RFlrV1BENHZEMGx5dzl6LVdFMkF3d184RE9QTzhxZjlxbHZNQk5RcmZYbGdJWTZ1R0Rzcmw0cGNuLTZlQ052cnZnQU0tYWJLWllXeVd5WVVBSHp5eUhYc0hyc0VTU3VZaTkyOFUzZjFIY1ptN1BfYTgyQTFfa2hWUmVhdUJ1TXhma01UbTNPTUQ3ZWtmSUFxRFRGbW9EMkxpeXJDR21rcDROaTh4LTI2UGNURGIwUG5ueEhnTDJ4SklCMWZ4Q1BBZEluS1VxaDhB?oc=5",
-      "data": "2026-12-17T07:06:00Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:06:15Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "300 chilogrammi di fuochi d'artificio pericolosi sequestrati a Palermo",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPb2JuemRvV1JlNXAxWm03dWV1QUdodkllQWl0YWg4WVh2aUcwSld2NjdvaDlvczVjcmhnbVAxdDZzM1JtTkVjT3RPU09oZG9wamFfcXBuaFE2RVp1Uktoa1VkRXp2OURXN1VQZlg2RzNDXzVLVk9vRTJmY0doZ0wyYjlPeFZGNndiV3c2eGExUVBYd2pna1V4SFo5Q2QxOFpaOHNoaUNGUU9WbGk4VG9QWS1FcUFTY0M2VXBkbm9WdVJKMnJmaUgyZjVvcXlPNlE3SW45QWNDblRKeUhQNmcyN1pKWllpcm9xTFRWUW1jdTRMR0hITHlhaDdn0gH_AUFVX3lxTE0zNi0wRWdwYzM4V2hpbEJnV1BRd1Fud2lVUllpZWkyV1FFU1JPNEJCX0QzR3JpWnhtbmpqMW1fdFlMcnhmRFhsTnB4XzFvX0pqdWl5V3d1NHJTbEM1bXM1VWp0OFJ0RV9qUllDczlxRFVWdWFkR2RRcVlBN1VfbF9lbDBOdlFpS3UzLXNMZmdFQ3dfMV84ck82RFZxdndFc2VSc3RvT3ZCcm1ENmRvYWM3Q1NnUTJaSTAxczJSYUE1N0VORHZtYUY3THh2WlpsT292eEpSS0YzOFpra1pobWtKelZHbGtHT0dmaWxTcWhvNTZicHlrcVNROWVOVVZfaw?oc=5",
-     "data": "2026-12-10T15:30:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Maxi fabbrica illegale di sigarette nel Sannio, sequestrati 4500 kg di \"bionde\"",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/maxi-fabbrica-illegale-di-sigarette-nel-sannio-sequestrati-4500-kg-di-bionde_b74a8f37-9a5a-4638-b3b6-8663b9f0e5cd.html",
-     "data": "2026-12-12T05:07:39Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Maxi fabbrica illegale di sigarette nel Sannio, sequestrati 4500 kg di \"bionde\"",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/maxi-fabbrica-illegale-di-sigarette-nel-sannio-sequestrati-4500-kg-di-bionde_b74a8f37-9a5a-4638-b3b6-8663b9f0e5cd.html",
-     "data": "2026-12-12T05:07:39Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "d68ee41dfa10684e": {
-   "id": "d68ee41dfa10684e",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "d68ee41dfa10684e",
-    "fonte": "pagellapolitica",
-    "titolo": "A che punto siamo con il divieto dei social per i minori",
-    "estratto": "Nel nuovo decreto “Sicurezza” ci sono norme sull’uso dei social per i giovani e anche l’UE sta discutendo nuove regole. Nel frattempo una causa contro Meta e TikTok è stata rinviata",
-    "link": "https://pagellapolitica.it/articoli/italia-divieto-social-minori",
-    "pubblicato": "2026-12-11T08:36:04Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "2d9d376d54875a6e",
-     "fonte": "internazionale",
-     "titolo": "Un anno senza social",
-     "estratto": "È passato un anno da quando il governo australiano ha vietato ai minori di sedici anni l’accesso ai social media. Cosa è successo nel frattempo? La Meta ha annunciato… Leggi",
-     "link": "https://www.internazionale.it/magazine/gaia-berruto/2026/12/10/un-anno-senza-social",
-     "pubblicato": "2026-12-10T11:00:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "d68ee41dfa10684e",
-    "2d9d376d54875a6e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "divieto social minori punto",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 41,
-    "grandi": [
-     {
-      "testata": "Corriere della Sera",
-      "dominio": "corriere.it",
-      "titolo": "Divieto di usare i social network fino ai 16 anni: in Gran Bretagna la stretta più dura",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObzRXeVFOQTJaZm0tZ0l0SHd0bzdkR0lCdkI3aW90WWdfaldDeWVkSnE5N01CVVhQSlloeGFtODlpRm9wTU5OV3FLM2NoOXZucTRrSngxWXIteGNhWTJRSzdSYzNzSTFidWR3ckN2SmlyZzJzMzRxRFhTWU9KRVBrMEc4ZHBnTUNXeU5KSjBtck5pTnVUd1FxWUJXYlJqY1dYa2NqQTZrdnFFSEQ2cXVhNERKMldncXIzN3V2bE90R0R1aFR1ZEpoTzhOa0drMW5qdkRBaGpPXy01ZjB5VHhLVW11eEw5bVRyT3hJeE5fRmhjcFpPZVNabkgyeHFBSG4zVG9kbV92by03dG_SAZACQVVfeXFMUERneDBxbmFYVnlxN0JQaE9MUGQ1bE9zcEFrT0VVNVJCNWRWaDVRckNhS1VOd19XMm9rSlBZWlFaYmR2MFBsdTItN3JsS3JVS0xxcGJYQlhfUG1EcW5YN0FJMm1hN25IakhRYnNiamFNeDJ0UGpRb2syamRhMlpHOFhfQzZDdW85WG1TV25oSGhZaERlNk5ZMEEyVDI3bXczTGZkMFdSeExnd0Z3RzJ6YmhHQWxrRnUtV1VVNjBwQmk5aVBwZXNVcVU4d1RkU3l6eXBWTXdxRnpOMENkR1g5ZXNlVXl1eU5TLU55M1RUWE9UQ01tMUV4ZThrRVVwM0hqSDh5c3hNODRwTzFHdXFnMUk?oc=5",
-      "data": "2026-12-09T08:00:00Z"
-     },
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "Blog | Divieto social under 13: perché la legge è un'operazione di facciata",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTlMYzJlWHpKdW9iMldLYUxWTjQ0QWd6N0drYXNZbUJpWEMzUUloTlVpUFVYbnM3M3RGUW1JLUh5UnBiOGViTmt0YlVHNjF1b0NUMDItUUZsSTZaXzhwQWdmWEFueUIwUmQxVG8tSDBxYWl1Tkw3TG1jek9zb011QkFjTFc1M3Z6QUVJQnlSeDVwOFM2XzRQdFk3SDVpSThxd1JWVHpDS0VGMWZXRi0wN19pdmREX0Ex?oc=5",
-      "data": "2026-12-11T15:01:17Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:06:23Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Divieto di usare i social network fino ai 16 anni: in Gran Bretagna la stretta più dura",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObzRXeVFOQTJaZm0tZ0l0SHd0bzdkR0lCdkI3aW90WWdfaldDeWVkSnE5N01CVVhQSlloeGFtODlpRm9wTU5OV3FLM2NoOXZucTRrSngxWXIteGNhWTJRSzdSYzNzSTFidWR3ckN2SmlyZzJzMzRxRFhTWU9KRVBrMEc4ZHBnTUNXeU5KSjBtck5pTnVUd1FxWUJXYlJqY1dYa2NqQTZrdnFFSEQ2cXVhNERKMldncXIzN3V2bE90R0R1aFR1ZEpoTzhOa0drMW5qdkRBaGpPXy01ZjB5VHhLVW11eEw5bVRyT3hJeE5fRmhjcFpPZVNabkgyeHFBSG4zVG9kbV92by03dG_SAZACQVVfeXFMUERneDBxbmFYVnlxN0JQaE9MUGQ1bE9zcEFrT0VVNVJCNWRWaDVRckNhS1VOd19XMm9rSlBZWlFaYmR2MFBsdTItN3JsS3JVS0xxcGJYQlhfUG1EcW5YN0FJMm1hN25IakhRYnNiamFNeDJ0UGpRb2syamRhMlpHOFhfQzZDdW85WG1TV25oSGhZaERlNk5ZMEEyVDI3bXczTGZkMFdSeExnd0Z3RzJ6YmhHQWxrRnUtV1VVNjBwQmk5aVBwZXNVcVU4d1RkU3l6eXBWTXdxRnpOMENkR1g5ZXNlVXl1eU5TLU55M1RUWE9UQ01tMUV4ZThrRVVwM0hqSDh5c3hNODRwTzFHdXFnMUk?oc=5",
-     "data": "2026-12-09T08:32:17Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Il Post",
-     "titolo": "Ci vorrà più tempo del previsto per il divieto dei social ai minori di 13 anni",
-     "link": "https://www.ilpost.it/2026/12/10/divieto-social-minorenni-minori-13-anni-entrata-in-vigore-quando/",
-     "data": "2026-12-10T15:16:55Z",
-     "da": "feed",
-     "prima": true
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Blog | Divieto social under 13: perché la legge è un'operazione di facciata",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOTlMYzJlWHpKdW9iMldLYUxWTjQ0QWd6N0drYXNZbUJpWEMzUUloTlVpUFVYbnM3M3RGUW1JLUh5UnBiOGViTmt0YlVHNjF1b0NUMDItUUZsSTZaXzhwQWdmWEFueUIwUmQxVG8tSDBxYWl1Tkw3TG1jek9zb011QkFjTFc1M3Z6QUVJQnlSeDVwOFM2XzRQdFk3SDVpSThxd1JWVHpDS0VGMWZXRi0wN19pdmREX0Ex?oc=5",
-     "data": "2026-12-11T15:01:17Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Post",
-     "titolo": "Un anno senza social, più o meno",
-     "link": "https://www.ilpost.it/2026/12/10/social-media-australia-adolescenti-anniversario-un-anno/",
-     "data": "2026-12-10T18:08:24Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Post",
-     "titolo": "Ci vorrà più tempo del previsto per il divieto dei social ai minori di 13 anni",
-     "link": "https://www.ilpost.it/2026/12/10/divieto-social-minorenni-minori-13-anni-entrata-in-vigore-quando/",
-     "data": "2026-12-10T15:16:55Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Post",
-     "titolo": "TikTok è la prima piattaforma multata dall’Australia in base alla legge che vieta i social ai minori di 16 anni",
-     "link": "https://www.ilpost.it/2026/12/09/tiktok-multato-australia-legge-divieto-minori-16-anni/",
-     "data": "2026-12-09T17:54:43Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "c9354b61fb14a628": {
-   "id": "c9354b61fb14a628",
-   "sezione": "territori",
-   "notizia": {
-    "id": "c9354b61fb14a628",
-    "fonte": "lacnews24",
-    "titolo": "Nicotera, auto finisce in una scarpata profonda 20 metri: conducente salvato dai Vigili del Fuoco",
-    "estratto": "Incidente autonomo sulla Strada Provinciale 35, in località Due Ponti. Il veicolo è rimasto trattenuto da un canneto, evitando di precipitare ulteriormente. L’uomo è stato estratto dall’abitacolo e…",
-    "link": "https://www.lacnews24.it/cronaca/nicotera-auto-finisce-in-una-scarpata-profonda-20-metri-conducente-salvato-dai-vigili-del-fuoco-ugolop0k",
-    "pubblicato": "2026-12-10T17:50:23Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "5f9be323f9223c98",
-     "fonte": "quotidianodelsud",
-     "titolo": "Tragedia sfiorata a Nicotera: auto in bilico sul burrone, salvato dai vigili del fuoco",
-     "estratto": "Il Quotidiano del Sud Tragedia sfiorata a Nicotera: auto in bilico sul burrone, salvato dai vigili del fuoco Tragedia sfiorata sulla Strada provinciale 35 a Nicotera. Auto esce fuori strada e si…",
-     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/cronaca/2026/12/10/tragedia-sfiorata-a-nicotera-auto-in-bilico-sul-burrone-salvato-dai-vigili-del-fuoco",
-     "pubblicato": "2026-12-10T21:00:26Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "c9354b61fb14a628",
-    "5f9be323f9223c98"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Nicotera Vigili Fuoco conducente scarpata | Nicotera Vigili Fuoco conducente",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 11,
-    "grandi": [
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Auto in bilico su scarpata, Vdf salvano conducente nel Vibonese",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SlJYci1BeDRSMGhYVkp0cEdxZUZNRkJkVmhyQkR6aVVCTUlXaDhReHJMSFJuaVlqMENaWmEySVNKd1NtT3hRY0ozU0RCUWQyX3o0ZEZyZEZ3ZXFndEs3Q3NwdWNTVllxT2xPUE5KVVRuUQ?oc=5",
-      "data": "2026-12-10T21:45:22Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:06:27Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Auto in bilico su scarpata, Vdf salvano conducente nel Vibonese",
-     "link": "https://tg24.sky.it/cronaca/2026/12/10/nicotera-auto-bilico-foto",
-     "data": "2026-12-10T22:40:48Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Auto in bilico su scarpata, Vdf salvano conducente nel Vibonese",
-     "link": "https://tg24.sky.it/cronaca/2026/12/10/nicotera-auto-bilico-foto",
-     "data": "2026-12-10T22:40:48Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "fce67c131cf9abb0": {
-   "id": "fce67c131cf9abb0",
-   "sezione": "territori",
-   "notizia": {
-    "id": "fce67c131cf9abb0",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Prima neve sul Gargano: la Foresta Umbra si risveglia imbiancata FOTO",
-    "estratto": "",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2247088/prima-neve-sul-gargano-la-foresta-umbra-si-risveglia-imbiancata-foto.html",
-    "pubblicato": "2026-12-12T10:55:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "2e810bcc30d6eb6e",
-     "fonte": "repubblicasud",
-     "titolo": "La prima neve sul Gargano: i fiocchi imbiancano la Foresta Umbra",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/la_prima_neve_sul_gargano_i_fiocchi_imbiancano_la_foresta_umbra-425790658/",
-     "pubblicato": "2026-12-12T14:43:10Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "fce67c131cf9abb0",
-    "2e810bcc30d6eb6e"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gargano Foresta Umbra imbiancata risveglia | Gargano Foresta Umbra imbiancata",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Prima neve sul Gargano, imbiancata la Foresta Umbra",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNWtIYW5ORC1IdHhBVFVkMHVnUzJEVTFRTGZ6a09mQWxENWZCUHpieFpSRXM3NjZxZDlKTTV1SWpCQk1wRUNDWHg0Z1RwcmhmMUtRcmJsdjZuWTNuUmFROHN5VlJaYWNacjBJakpoYnIzSWk5cFVrLVhFWFJSajZCM093VDBTZGFNcmRzZVFDaE9uTzhaa21nQ0paWUVDWmtCbFZtNy1sTE93U1QzSTI4T1djWjhZTWlqSWVsWVhKaHNaZ2lJQV8yQ1FDYXZGR3lsclBmRl96N1F1ZnZj0gHiAUFVX3lxTE1wSHFiLU9VNVNiVThaZEZfODNlb3M2SWZFdFJnS3lmNVFXUG5aNG1VX1VHYUZZZkdHbzdQQ1JRMkNuM29DbUVVbmJsXzREODR2TURYTTcwMUdCcHNNM0JLcFVidklkWk5QX2M3Z2kxVFJjYV9FQlpoYjItVXVQOC15OHVXZE5YYjZLUXdaREpfLVdxendrdmxkN0VXem9wNWpHUi15RHB0VzdmT1QwbU12Z2Jrci1hMzBZMkN5eUhueVhvVkdNSms4dER4c3Y1YjNlejlzVFpqbHNLUVVpMEswZWc?oc=5",
-      "data": "2026-12-12T10:44:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Prima neve sul Gargano, imbiancata la Foresta Umbra",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmxOVWxSaGJpV2o3azlNVTVBOVB2XzEySUFrX2tnVjVrZHAwQ184UUxqV3hEZ1FwVDg3b3owV1owZ2k5RnRTU3cwRVdyemprSUI1ZWlVTTAwX195Z2FqR3ZsQjlWQ0NTa3NIZTlwMG5vZ3Vsa2dzWnhpNFhsNXhyZVRZVW5xbjR3V3BlU250N0hJWnItS21CYUptd0RfRnJDY3E3Z3hlNmE1UGRLWWV6U1huM1EwaFFmNHlIUTFtRVRnZ1VKbFgxSDNmc0hxRzhKb0lvTElocWl4R2fSAeABQVVfeXFMT0xCWWY1YWRvTE1HRHhDTy1iWVREOERNMUE1NzZNSHdkVXhEdGVScXlZU3J3QTJpQ2ZEaHBBQTR2OU5lYVp6bjBKMGhQRDZPN3BiVk0tSFZvQkI1WjM1ZmVFemVMQk51SVJnekp0TjlvRDg4ZGt2cXVCeWJnSWxQcm00em9QVGRfV2hfOWlLc05tTndpY3RlSUFvMUVxUzgzQ2dJVm91ZUNKcHN2SFNFUXZXUlRNbUhmMldRYmppZ0tuT21WOWY5Z0hYckt1TWZFclgzbnIzQ0NjempvLWREeWI?oc=5",
-      "data": "2026-12-12T12:47:19Z"
-     }
-    ],
-    "controllato": "2026-12-12T14:52:36Z"
-   },
-   "ultimo_controllo": "2026-12-12T14:51:46Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Prima neve sul Gargano, imbiancata la Foresta Umbra",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNWtIYW5ORC1IdHhBVFVkMHVnUzJEVTFRTGZ6a09mQWxENWZCUHpieFpSRXM3NjZxZDlKTTV1SWpCQk1wRUNDWHg0Z1RwcmhmMUtRcmJsdjZuWTNuUmFROHN5VlJaYWNacjBJakpoYnIzSWk5cFVrLVhFWFJSajZCM093VDBTZGFNcmRzZVFDaE9uTzhaa21nQ0paWUVDWmtCbFZtNy1sTE93U1QzSTI4T1djWjhZTWlqSWVsWVhKaHNaZ2lJQV8yQ1FDYXZGR3lsclBmRl96N1F1ZnZj0gHiAUFVX3lxTE1wSHFiLU9VNVNiVThaZEZfODNlb3M2SWZFdFJnS3lmNVFXUG5aNG1VX1VHYUZZZkdHbzdQQ1JRMkNuM29DbUVVbmJsXzREODR2TURYTTcwMUdCcHNNM0JLcFVidklkWk5QX2M3Z2kxVFJjYV9FQlpoYjItVXVQOC15OHVXZE5YYjZLUXdaREpfLVdxendrdmxkN0VXem9wNWpHUi15RHB0VzdmT1QwbU12Z2Jrci1hMzBZMkN5eUhueVhvVkdNSms4dER4c3Y1YjNlejlzVFpqbHNLUVVpMEswZWc?oc=5",
-     "data": "2026-12-12T10:44:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Prima neve sul Gargano, imbiancata la Foresta Umbra",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmxOVWxSaGJpV2o3azlNVTVBOVB2XzEySUFrX2tnVjVrZHAwQ184UUxqV3hEZ1FwVDg3b3owV1owZ2k5RnRTU3cwRVdyemprSUI1ZWlVTTAwX195Z2FqR3ZsQjlWQ0NTa3NIZTlwMG5vZ3Vsa2dzWnhpNFhsNXhyZVRZVW5xbjR3V3BlU250N0hJWnItS21CYUptd0RfRnJDY3E3Z3hlNmE1UGRLWWV6U1huM1EwaFFmNHlIUTFtRVRnZ1VKbFgxSDNmc0hxRzhKb0lvTElocWl4R2fSAeABQVVfeXFMT0xCWWY1YWRvTE1HRHhDTy1iWVREOERNMUE1NzZNSHdkVXhEdGVScXlZU3J3QTJpQ2ZEaHBBQTR2OU5lYVp6bjBKMGhQRDZPN3BiVk0tSFZvQkI1WjM1ZmVFemVMQk51SVJnekp0TjlvRDg4ZGt2cXVCeWJnSWxQcm00em9QVGRfV2hfOWlLc05tTndpY3RlSUFvMUVxUzgzQ2dJVm91ZUNKcHN2SFNFUXZXUlRNbUhmMldRYmppZ0tuT21WOWY5Z0hYckt1TWZFclgzbnIzQ0NjempvLWREeWI?oc=5",
-     "data": "2026-12-12T12:47:19Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Prima neve sul Gargano, imbiancata la Foresta Umbra",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/prima-neve-sul-gargano-imbiancata-la-foresta-umbra_fb89ee05-1946-4622-9658-32d5de8dc58e.html",
-     "data": "2026-12-12T10:45:14Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "77bc2486591a02fb": {
-   "id": "77bc2486591a02fb",
-   "sezione": "territori",
-   "notizia": {
-    "id": "77bc2486591a02fb",
-    "fonte": "lacnews24",
-    "titolo": "Rosarno, uomo muore dopo undici giorni di coma: arrestata una donna accusata di averlo spinto dal balcone di un appartamento",
-    "estratto": "La Procura di Palmi ha coordinato le indagini della Polizia di Stato. Decisivi gli accertamenti investigativi avviati dopo il ritrovamento della vittima in strada",
-    "link": "https://www.lacnews24.it/cronaca/rosarno-uomo-muore-dopo-undici-giorni-di-coma-arrestata-una-donna-accusata-di-averlo-spinto-dal-balcone-di-un-appartamento-jc2nsi9n",
-    "pubblicato": "2026-12-12T09:07:37Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "9abba47240a8eb97",
-     "fonte": "quotidianodelsud",
-     "titolo": "Rosarno, precipita dal balcone e muore, arrestata una donna",
-     "estratto": "Il Quotidiano del Sud Rosarno, precipita dal balcone e muore, arrestata una donna Un uomo originario del Mali è morto dopo una caduta dal balcone a Rosarno. La vittima trovata in strada il 23…",
-     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/12/rosarno-precipita-dal-balcone-e-muore-arrestata-una-donna",
-     "pubblicato": "2026-12-12T10:34:05Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "77bc2486591a02fb",
-    "9abba47240a8eb97"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Rosarno appartamento arrestata accusata balcone | Rosarno appartamento arrestata accusata",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [],
-    "controllato": "2026-12-18T22:06:35Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "San Severo, donna precipita dal balcone e muore. Svolta nell'inchiesta: il compagno indagato per femminicidio",
-     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_13/san-severo-donna-precipita-dal-balcone-e-muore-svolta-nell-inchiesta-il-compagno-indagato-per-omicidio-volontario-ce65ad4a-f94b-4239-a72c-6ddb40d4bxlk.shtml",
-     "data": "2026-12-13T16:29:19Z",
-     "da": "feed"
-    },
-    {
-     "testata": "la Repubblica",
-     "titolo": "Foggia, donna precipita dal balcone e muore: il compagno indagato per omicidio volontario",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/13/news/mamma_di_tre_figli_precipita_dal_balcone_e_muore_il_compagno_indagato_per_omicidio_volontario-425791969/",
-     "data": "2026-12-13T12:16:52Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Libero",
-     "titolo": "San Severo, donna precipita dal balcone e muore. Svolta clamorosa: chi è indagato per averla spinta",
-     "link": "https://www.liberoquotidiano.it/news/italia/san-severo-donna-precipita-dal-balcone-e-muore-svolta-clamorosa-chi-e-indagato-per-averla-spinta/",
-     "data": "2026-12-13T10:52:47Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Foggia, donna precipita dal balcone e muore: si indaga per femminicidio",
-     "link": "https://tg24.sky.it/cronaca/2026/12/13/donna-precipita-dal-balcone-ipotesi-femminicidio",
-     "data": "2026-12-13T10:00:05Z",
-     "da": "feed"
-    },
-    {
-     "testata": "La Stampa",
-     "titolo": "San Severo, donna precipita dal balcone e muore. Svolta nell’inchiesta: indagato il compagno",
-     "link": "https://www.lastampa.it/cronaca/2026/12/13/news/san_severo_donna_precipita_balcone_ipotesi_femminicidio-15826548/",
-     "data": "2026-12-13T08:04:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "1fe9084abb1ce347": {
-   "id": "1fe9084abb1ce347",
-   "sezione": "territori",
-   "notizia": {
-    "id": "1fe9084abb1ce347",
-    "fonte": "quotidianodelsud",
-    "titolo": "Tentata truffa del “finto carabiniere” ai danni di una 70enne: due persone ai domiciliari",
-    "estratto": "Il Quotidiano del Sud Tentata truffa del “finto carabiniere” ai danni di una 70enne: due persone ai domiciliari Sventata dai militari dell’Arma una truffa con la tecnica del “finto carabiniere” ai…",
-    "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/cronaca/2026/12/09/tentata-truffa-del-finto-carabiniere-ai-danni-di-una-70enne-due-persone-ai-domiciliari",
-    "pubblicato": "2026-12-09T18:13:56Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "0242ec2b97f79d84",
-     "fonte": "lacnews24",
-     "titolo": "Castrovillari, tentata truffa alla 70enne: domiciliari per i due giovani arrestati dai carabinieri nascosti in casa",
-     "estratto": "Il gip ha convalidato gli arresti. Secondo la ricostruzione dell’Arma, la donna ha trattenuto al telefono il finto maresciallo e avvisato i figli con alcuni messaggi. Uno degli indagati è stato…",
-     "link": "https://www.lacnews24.it/cronaca/castrovillari-truffa-finto-maresciallo-domiciliari-hum49tjl",
-     "pubblicato": "2026-12-09T18:46:46Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "1fe9084abb1ce347",
-    "0242ec2b97f79d84"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "carabiniere domiciliari Tentata persone truffa | carabiniere domiciliari Tentata persone",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 30,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Tentato furto in un capannone a Pasian di Prato, due arresti",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFdxODctdjdRd1NfbnhNb281Ynoxd3NnUTJleG5PdGREOVlxRGhpTmxWYjJaVmhJalN6LWswVFhoQXJjd1ItYmIwZ3B1ajNicXFURVIyTWRsSWpXZ0RuOWlncXRESHc5TWxEUmxHM29YOTlQc2t4S1dCaS1RTjd6QUxnclRXRDZ5MDV6aGhEQ3czTDRLRWFmOTdIaXVfcXEtWGdPSWRYajlSZzRBeGl5UjhjU1hCTVl0akVnaVZuN2twWDdLdFZIbm0xbGlNSVNtRFFNWGdwTXRySmNNcVlGa1hOa9IB6AFBVV95cUxOcUNPUkVyc3F6UV9Mcko5dC1XOWxPY25xRWtiai1wcy1PUGpFZUVMS0U5NmFFUVQ2MS02OU9PSl82XzRDNzVheFhYT0tEVnZrSXJaWnFVX1J0cUFuRnJnbEhtNzJpMU45QzBOUWlOYm5JYmFPUG94bzdUNzRPYVAwdG9kUURILUgzYU9acUFQeEM4Q3p5TnRqNHEzQ0RnZ3VFYno4blpJTHBLNGg4dFYzbEowUHJhakV0OGUyUWI4cmtVcnlRZXl1bzNzc2diUnlJbDFUOF93andMTnIwbjRscDFobWVHQ2Nw?oc=5",
-      "data": "2026-12-14T12:03:00Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:06:43Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Viola più volte i domiciliari in Sabina, arrestato",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVFpaUTFsUjRycVlOeGpnMVdydlRwOVJ5ajhBYjBaYlNWOVZ5WXFnMjdPMDJXZ1hDMHRMYmtPRWZLMHYwV3B1Sk9JSldHWl9aNmc2UWlVWnQzejJSelo1U2hvY1NoWmZ2TGsyMlluclVwSm91Rk9tM3RrNjZOLVoxYVNENkRqalJCdTlYRVllREhncnlpU1p3elh0eElRQ0MyUEYxX9IBqgFBVV95cUxPYzNmS2JfbmtUWW9EYjU4a3p0S0s0QTBoT19xRUdoQk5JaWFUNzVDdmstZHpBR2lzWHh6Nzl4RFZYREdLTUUxRkFmZk1xWUpnaDJwZ3Q1TTNCalNOWmlWLWpVZ3d0ZE5NNkRNQUJ1amxiaTNDdHBlNFgzd21fLUFqNW5DdkI2WUdRQ29aMWZNazZpOFoxa0FXQ09GSXc2aVBrZzVkQUhwV2xaQQ?oc=5",
-     "data": "2026-12-13T10:56:02Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Tentato furto in un capannone a Pasian di Prato, due arresti",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFdxODctdjdRd1NfbnhNb281Ynoxd3NnUTJleG5PdGREOVlxRGhpTmxWYjJaVmhJalN6LWswVFhoQXJjd1ItYmIwZ3B1ajNicXFURVIyTWRsSWpXZ0RuOWlncXRESHc5TWxEUmxHM29YOTlQc2t4S1dCaS1RTjd6QUxnclRXRDZ5MDV6aGhEQ3czTDRLRWFmOTdIaXVfcXEtWGdPSWRYajlSZzRBeGl5UjhjU1hCTVl0akVnaVZuN2twWDdLdFZIbm0xbGlNSVNtRFFNWGdwTXRySmNNcVlGa1hOa9IB6AFBVV95cUxOcUNPUkVyc3F6UV9Mcko5dC1XOWxPY25xRWtiai1wcy1PUGpFZUVMS0U5NmFFUVQ2MS02OU9PSl82XzRDNzVheFhYT0tEVnZrSXJaWnFVX1J0cUFuRnJnbEhtNzJpMU45QzBOUWlOYm5JYmFPUG94bzdUNzRPYVAwdG9kUURILUgzYU9acUFQeEM4Q3p5TnRqNHEzQ0RnZ3VFYno4blpJTHBLNGg4dFYzbEowUHJhakV0OGUyUWI4cmtVcnlRZXl1bzNzc2diUnlJbDFUOF93andMTnIwbjRscDFobWVHQ2Nw?oc=5",
-     "data": "2026-12-14T12:03:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "f62f7ff22f3f7bc4": {
-   "id": "f62f7ff22f3f7bc4",
-   "sezione": "territori",
-   "notizia": {
-    "id": "f62f7ff22f3f7bc4",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "«Da Lecce all'aeroporto di Bari in treno», ok della Regione all'accordo per i binari della stazione centrale",
-    "estratto": "Il nuovo accordo tra Regione Puglia, Rete Ferroviaria Italiana e Ferrotramviaria che consentirà ai convogli di passare da una rete all’altra attraverso la stazione di Bari Centrale",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2245842/da-lecce-all-aeroporto-di-bari-in-treno-ok-della-regione-all-accordo-per-i-binari-della-stazione-centrale.html",
-    "pubblicato": "2026-12-11T13:13:24Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ec0f0f9960553f73",
-     "fonte": "repubblicasud",
-     "titolo": "Bari, fermata aeroporto per i treni Fs: la bretella che eliminerà i cambi da Lecce e Monopoli",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/bari_fermata_aeroporto_treni_ferrovie_dello_stato_bretella_eliminera_cambi-425789484/",
-     "pubblicato": "2026-12-12T06:00:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "f62f7ff22f3f7bc4",
-    "ec0f0f9960553f73"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Lecce Bari Regione aeroporto stazione | Lecce Bari Regione aeroporto",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Aeroporti di Puglia \"festeggia\" i 12 milioni di passeggeri",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeEpLdFNDbTRweTRpb2pNRjkxWjRZSHF4N0lQeUwyd183WVpkSW5aa05EN04yVDlmWVo0UW9GOU14UHd5RUE3UTdobFlrYUxyTmZBQ2hJaklBZC1NTXNRWTFMVVBSbGJrMVlvOVBtLUVXT0pSLUFsVHZhdGNoUUh1ZjFYdVFFc29tZEgzNnRIblVNWDlWQzMzU1VxYVozMWY2akVYRGFDUV9VT3hwMmpLNXZ5UU9WV1UyRndBanpMNm9uazFjdDlrTjF3LU0zR3V1am9BZXVBdDJrQ2ptOHdYanhub9IB6AFBVV95cUxQa3ozR29DSU5ic3BFdmJIbXZoRVA1ZDNfSnZmX3RaMkN4MC0wTXlXQWtUVHpnd3V1c3Y1MjBwOHdvS1Q4NWZTaFJiS0lTQjduemZSZENBZkl3RW5jcVpldnBwS3UtX2NaQlFCaVB2TGxlZXFQaHUtVnMybElSYmJsSnJ2aE9wbjc4ZTdSVzZxYnY3Uzk5RjNkUnRKQkM4N25rcWlDeDdVMVVvaVNKVXA4UG85ZTJDMkhvS0xzX1czbWJpTVdKVXZ1cS1wUDI5RmkydWpNVGdNRjYzV2Rmc3NNaUVNdmtZTi03?oc=5",
-      "data": "2026-12-10T11:54:00Z"
-     }
-    ],
-    "controllato": "2026-12-19T05:20:36Z"
-   },
-   "ultimo_controllo": "2026-12-19T05:19:29Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Aeroporti di Puglia \"festeggia\" i 12 milioni di passeggeri",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOeEpLdFNDbTRweTRpb2pNRjkxWjRZSHF4N0lQeUwyd183WVpkSW5aa05EN04yVDlmWVo0UW9GOU14UHd5RUE3UTdobFlrYUxyTmZBQ2hJaklBZC1NTXNRWTFMVVBSbGJrMVlvOVBtLUVXT0pSLUFsVHZhdGNoUUh1ZjFYdVFFc29tZEgzNnRIblVNWDlWQzMzU1VxYVozMWY2akVYRGFDUV9VT3hwMmpLNXZ5UU9WV1UyRndBanpMNm9uazFjdDlrTjF3LU0zR3V1am9BZXVBdDJrQ2ptOHdYanhub9IB6AFBVV95cUxQa3ozR29DSU5ic3BFdmJIbXZoRVA1ZDNfSnZmX3RaMkN4MC0wTXlXQWtUVHpnd3V1c3Y1MjBwOHdvS1Q4NWZTaFJiS0lTQjduemZSZENBZkl3RW5jcVpldnBwS3UtX2NaQlFCaVB2TGxlZXFQaHUtVnMybElSYmJsSnJ2aE9wbjc4ZTdSVzZxYnY3Uzk5RjNkUnRKQkM4N25rcWlDeDdVMVVvaVNKVXA4UG85ZTJDMkhvS0xzX1czbWJpTVdKVXZ1cS1wUDI5RmkydWpNVGdNRjYzV2Rmc3NNaUVNdmtZTi03?oc=5",
-     "data": "2026-12-10T11:54:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "62812d4f8002b1a3": {
-   "id": "62812d4f8002b1a3",
-   "sezione": "territori",
-   "notizia": {
-    "id": "62812d4f8002b1a3",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Bari, il Salvemini senza acqua e senza luce. La preside Gesmundo: «Un guasto nel cantiere. Indossate abiti più pesanti»",
-    "estratto": "La Città Metropolitana già avrebbe avviato i primi interventi risolutivi. Via Spalato avrebbe infatti chiesto alla ditta alle prese con i lavori PNRR di sospendere il cantiere principale sino alle…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2246973/bari-il-salvemini-senza-acqua-e-senza-luce-la-preside-gesmundo-un-guasto-nel-cantiere-indossate-abiti-piu-pesanti.html",
-    "pubblicato": "2026-12-12T10:09:06Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "51ef11295ad2ba5b",
-     "fonte": "repubblicasud",
-     "titolo": "Bari, liceo Salvemini senza acqua e luce. La preside Gesmundo: “Col cantiere ogni giorno emergenza”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/bari_liceo_salvemini_senza_acqua_luce_preside_gesmundo_cantiere_pnrr-425790373/",
-     "pubblicato": "2026-12-12T11:20:39Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "62812d4f8002b1a3",
-    "51ef11295ad2ba5b"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Salvemini Gesmundo Indossate cantiere | Bari Salvemini Gesmundo Indossate",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-19T05:20:43Z"
-   },
-   "ultimo_controllo": "2026-12-19T05:19:29Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "0274f0af8d4325f4": {
-   "id": "0274f0af8d4325f4",
-   "sezione": "territori",
-   "notizia": {
-    "id": "0274f0af8d4325f4",
-    "fonte": "repubblicasud",
-    "titolo": "A Taranto 150mila alberi con il progetto Boschi di Puglia: “Così garantiamo un futuro più verde”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/12/news/taranto_150mila_alberi_progetto_boschi_di_puglia_decaro_foresta_mercadante_clima-425790531/",
-    "pubblicato": "2026-12-12T12:48:33Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "ce4dd01a7ddb13ec",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Boschi di Puglia, a Taranto arriveranno 150mila alberi dell'Arif: «Così contrastiamo la crisi climatica»",
-     "estratto": "",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2247319/boschi-di-puglia-a-taranto-arriveranno-150mila-alberi-dell-arif-cosi-contrastiamo-la-crisi-climatica.html",
-     "pubblicato": "2026-12-12T14:29:43Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "0274f0af8d4325f4",
-    "ce4dd01a7ddb13ec"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-12T14:51:46Z",
-   "in_pagina_dal": "2026-12-12T14:51:46Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Taranto Boschi Puglia 150 garantiamo | Taranto Boschi Puglia 150",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-19T12:19:31Z"
-   },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
-   "tentativi_falliti": 1,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "cb57760e71278178": {
    "id": "cb57760e71278178",
    "sezione": "territori",
@@ -4947,11 +4284,21 @@
      "link": "https://www.ilmattino.it/napoli/cronaca/bagnoli_cozze_commestibili_le_analisi_dell_istituto_zooprofilattico_il_dragaggio_non_inquina-9955726.html",
      "pubblicato": "2026-12-16T22:55:01Z",
      "canale": "rss"
+    },
+    {
+     "id": "3d35f4f8bd94ac41",
+     "fonte": "repubblicasud",
+     "titolo": "Nelle acque di Bagnoli nessuna contaminazione, lo dice l’analisi delle cozze",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/nelle_acque_di_bagnoli_nessuna_contaminazione_lo_dice_l_analisi_delle_cozze-425801804/",
+     "pubblicato": "2026-12-17T05:00:00Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "5cda8f6135b65c62",
-    "52bffca1c5e79645"
+    "52bffca1c5e79645",
+    "3d35f4f8bd94ac41"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-17T05:57:57Z",
@@ -6861,10 +6208,10 @@
    "in_pagina_dal": "2026-12-18T17:43:57Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Corleone Riina Ordinanza 500 davanti | Corleone Riina Ordinanza 500",
+    "domanda": "Corleone Riina Ordinanza 500 davanti",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Open",
@@ -6872,11 +6219,18 @@
       "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
       "data": "2026-12-14T17:03:33Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Corleone si ribella ai “mafia tour”. Il sindaco: “Multe ai turisti che vanno sulle tombe dei boss”",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXI4T3JiRC1oaThRWEo3em8xdlE1T0xsdnNIM0FxaFNkM3QxWXcyN3RDN3I5ZThNaWc1dTZiT2hIZlgtaE1ubVBheUFEVVRZcmFvQ0ZlekhxQmNNN3djbTd5RDJHNHdQbjYzaEYtRnhZSEgzUWZnRlc0ekNKNTI3OVIwNnZqNkcxS3F2ZTBpTTF1OEpqcmtQTU54ZEg0cUZtQmVRUElOZGV5ZDkxT3hUSG5zdUtZYXgxY09paVE4S0ZoNk5maHExZVZ3SVJOS1ZaRGtPTzJMdWx2ZDJj?oc=5",
+      "data": "2026-12-15T04:00:00Z"
      }
     ],
-    "controllato": "2026-12-18T17:44:19Z"
+    "controllato": "2026-12-19T19:09:10Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6893,6 +6247,14 @@
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/stop-a-tour-e-foto-sulle-tombe-dei-boss-mafiosi-nel-cimitero_dc161f7b-53cb-4b19-a21b-341b13fb2117.html",
      "data": "2026-12-16T16:43:52Z",
      "da": "feed"
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Corleone si ribella ai “mafia tour”. Il sindaco: “Multe ai turisti che vanno sulle tombe dei boss”",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQXI4T3JiRC1oaThRWEo3em8xdlE1T0xsdnNIM0FxaFNkM3QxWXcyN3RDN3I5ZThNaWc1dTZiT2hIZlgtaE1ubVBheUFEVVRZcmFvQ0ZlekhxQmNNN3djbTd5RDJHNHdQbjYzaEYtRnhZSEgzUWZnRlc0ekNKNTI3OVIwNnZqNkcxS3F2ZTBpTTF1OEpqcmtQTU54ZEg0cUZtQmVRUElOZGV5ZDkxT3hUSG5zdUtZYXgxY09paVE4S0ZoNk5maHExZVZ3SVJOS1ZaRGtPTzJMdWx2ZDJj?oc=5",
+     "data": "2026-12-15T04:00:00Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -6940,11 +6302,11 @@
     "domanda": "Caccia Galli Singapore 100 superbonus | Caccia Galli Singapore 100",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-18T17:44:27Z"
+    "controllato": "2026-12-19T19:09:14Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6983,9 +6345,9 @@
       "data": "2026-12-16T11:08:19Z"
      }
     ],
-    "controllato": "2026-12-18T17:44:35Z"
+    "controllato": "2026-12-19T19:09:22Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7044,9 +6406,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T17:44:43Z"
+    "controllato": "2026-12-19T19:09:30Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7162,9 +6524,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T17:44:59Z"
+    "controllato": "2026-12-19T19:09:38Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7204,11 +6566,11 @@
     "domanda": "Casertano testamento sequestro ottenere eredità | Casertano testamento sequestro ottenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 23,
     "grandi": [],
-    "controllato": "2026-12-18T17:45:07Z"
+    "controllato": "2026-12-19T19:09:46Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7250,9 +6612,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-18T17:45:15Z"
+    "controllato": "2026-12-19T19:09:54Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7299,10 +6661,10 @@
    "in_pagina_dal": "2026-12-18T17:43:57Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Lecce Mariano intimidazione trafitto animale | Lecce Mariano intimidazione trafitto",
+    "domanda": "Lecce Mariano intimidazione trafitto animale",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7310,11 +6672,18 @@
       "titolo": "Cuore di animale trafitto, ennesima intimidazione alla giudice Mariano",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
       "data": "2026-12-18T16:50:00Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Un cuore di animale trafitto da un chiodo sulla tomba di un parente: nuova intimidazione alla giudice Mariano",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTFZblFmckp4dFVWdk5ETGlOc3AyY0M4aV8yNVVHU3gtcmF2RU95b1lWb0ZaenhmVUhWSklFa0JwM1ZGNXpvUEF4WUhJaldGMDlMRHFWZkluajN5WUViRGM3OWdVbFRBc3lCbmxEUnlXOU5tY1luWEJ6M2tCZ1BOTHBBYVhycFdacTJDcm1aX0ZfenVvSFMyNmVGM3NqS3RkekhMTkFVNWYycml6U0NmUzlwMXhJd2M?oc=5",
+      "data": "2026-12-19T16:07:55Z"
      }
     ],
-    "controllato": "2026-12-18T17:45:23Z"
+    "controllato": "2026-12-19T19:10:02Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7323,9 +6692,24 @@
      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOREpBcTF3V3JmZmdMdG1zb0lLY0p4ZEdRYkNhSWZrVDdUS1BkYXJ1T3V1a2diSzNuWVR6b2x3TDlZYnRBbmlVNjFGVHI5TDg5ejlFNm9NUVZzLWphRUNlSS1oZXRyVzhpZlQ3ZTBvNW5kTjBkN09VUElTYjJrT2ZhVGFoeTdaTUJfSlgzQjgzN3N6b001SDBxQzNPRVJHTnR6QWwwMnE2U01lQjhaX2g1bThodzFnUVFiZ29NU1dnMllJWDl2VGhQV2Roa3ZBSkQ2N3JRWjRXWDJqU0JBTGVGWHY5bVA1aXRUTlhQaktXY0NENUZY0gH6AUFVX3lxTE9Db09hT2NhYUtGTjJDRm80akdNRHd0TDNCWVpBZjBYTkFKb0hlbEhHNzBScjdIMkhsS0FuZjlsUHJ5clBOR2JrS2c1X29qcXNCc1pkbUVHMXlnRE1HOHI4OHJLX1BPcGdnR2NVQTJHTmQzVFdvRWItLW90Xy1ILTdWVGJ1aUpRZmlyLVNla2dQdUVDZ2tld2VJUHlHS0VvX2k2TUdqNHFPbEQ1eDByZlFNNlg0QjVETFkxZDd0V1hkOXN3OVBhZG02RlhBelpqVEJDYm8wdWxuNnQtSTN2VmM2NjMwem1sTmZoeHBBMXgtN0liU2lTUVkxOGc?oc=5",
      "data": "2026-12-18T16:50:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Un cuore di animale trafitto da un chiodo sulla tomba di un parente: nuova intimidazione alla giudice Mariano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/intimidazione-giudice-mariano-lecce-cuore-animale-tomba-notizie/8608064/",
+     "data": "2026-12-19T16:07:55Z",
+     "da": "feed"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Un cuore di animale trafitto da un chiodo sulla tomba di un parente: nuova intimidazione alla giudice Mariano",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/intimidazione-giudice-mariano-lecce-cuore-animale-tomba-notizie/8608064/",
+     "data": "2026-12-19T16:07:55Z",
+     "da": "feed"
+    }
+   ]
   },
   "c464076f87e7b0bb": {
    "id": "c464076f87e7b0bb",
@@ -7351,19 +6735,11 @@
     "domanda": "David Lisnard Pen Mélenchon ultraliberista | David Lisnard Pen Mélenchon",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "Il Foglio",
-      "dominio": "ilfoglio.it",
-      "titolo": "Lisnard rilancia la destra classica in Francia. Estremisti sulla difensiva",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR1BHWHZtVzhfaEtmVThPX2hFQTJMckJ5ajc5LVNmZ3Zub3g1QXVwV1RPYUpONnRZMDA0RkR0RFpaTllTNGhuZW5uaUpOaXBhcklzNVFRNC1FSXhLUkYxbk1fUG1PS1VURTBYSkhSV2hmZ1p0c0U1TGZ5Z1hoMUItbUZjbGJSY3gxSnJ3YV9ab0J5NnZtNmFDRUNHdnFMREV0aWJ4LTU4ZllDckpwc2ZUUUdFS2FiaU1ab09nakhMa3lMQ2o2RUlJ?oc=5",
-      "data": "2026-12-16T05:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-18T17:45:31Z"
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-19T19:10:06Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7373,6 +6749,13 @@
      "data": "2026-12-16T05:00:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Mélenchon difende la rivale Le Pen dai giudici",
+     "link": "https://www.ilgiornale.it/news/politica-estera/melenchon-difende-la-rivale-le-pen-dai-giudici/",
+     "data": "2026-12-18T11:15:00Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": []
@@ -7480,11 +6863,11 @@
     "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-18T17:45:47Z"
+    "controllato": "2026-12-19T19:10:14Z"
    },
-   "ultimo_controllo": "2026-12-18T17:43:57Z",
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8220,13 +7603,29 @@
    },
    "ultimo_controllo": "2026-12-19T12:18:40Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Operazione Legoland, così i Paesi nordici vogliono rispondere ai cyberattacchi e sabotaggi russi",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/operazione_legoland_paesi_nordici_vogliono_rispondere_a_cyberattacchi_e_sabotaggi_russi-425803766/",
+     "data": "2026-12-17T14:35:39Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
      "titolo": "Nome in codice “Legoland”: la rete segreta degli 007 europei che sabota la macchina da guerra di Putin",
      "link": "https://www.ilgiornale.it/news/politica-estera/nome-in-codice-legoland-la-rete-segreta-degli-007-europei-che-sabota-la-macchina-da-guerra-di-putin/",
      "data": "2026-12-16T12:27:10Z",
+     "da": "feed"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Operazione Legoland, così i Paesi nordici vogliono rispondere ai cyberattacchi e sabotaggi russi",
+     "link": "https://www.repubblica.it/esteri/2026/12/17/news/operazione_legoland_paesi_nordici_vogliono_rispondere_a_cyberattacchi_e_sabotaggi_russi-425803766/",
+     "data": "2026-12-17T14:35:39Z",
      "da": "feed"
     }
    ]
@@ -8261,12 +7660,22 @@
      "link": "https://www.quotidianodelsud.it/basilicata/cronache/cronaca/2026/12/19/arrestato-con-un-chilo-di-cocaina-lex-autista-del-boss-di-potenza",
      "pubblicato": "2026-12-19T10:50:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "804f6d7575911caf",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Palagianello, operazione antidroga: arrestato un 33enne in possesso di cocaina",
+     "estratto": "Sequestrati circa trenta grammi di sostanze stupefacenti e materiali per il confezionamento delle dosi",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2255334/palagianello-operazione-antidroga-arrestato-un-33enne-in-possesso-di-cocaina.html",
+     "pubblicato": "2026-12-18T14:49:13Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "24a5a91a54f36a2e",
     "ab9d68e74a4f5dc0",
-    "eefeac4751577e7f"
+    "eefeac4751577e7f",
+    "804f6d7575911caf"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-19T12:18:40Z",
@@ -8433,6 +7842,314 @@
     "controllato": "2026-12-19T12:19:23Z"
    },
    "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ef020041b32bf56d": {
+   "id": "ef020041b32bf56d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ef020041b32bf56d",
+    "fonte": "ilmattino",
+    "titolo": "Giugliano, sorpreso ad incendiare materiali plastici. Aggredisce i carabinieri che lo fermano con spray urticante: arrestato 36enne",
+    "estratto": "Ieri pomeriggio a Giugliano in Campania i carabinieri della locale Compagnia insieme ai militari del 10º reggimento Campania, impegnati nei controlli volti al contrasto degli illeciti...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_sorpreso_ad_incendiare_materiali_plastici_aggredisce_gli_agenti_che_lo_fermano_con_spray_urticante_arrestato_36enne-9961275.html",
+    "pubblicato": "2026-12-19T08:08:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "96f1133aabc60a2a",
+     "fonte": "quotidianodelsud",
+     "titolo": "Giugliano, incendia rifiuti plastici e aggredisce i carabinieri",
+     "estratto": "Il Quotidiano del Sud Giugliano, incendia rifiuti plastici e aggredisce i carabinieri Arrestato un uomo accusato di incendiare rifiuti plastici a Giugliano e all’arrivo dei carabinieri ha aggredito…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/criminalita/2026/12/19/giugliano-incendia-rifiuti-plastici-e-aggredisce-i-carabinieri",
+     "pubblicato": "2026-12-19T12:43:42Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ef020041b32bf56d",
+    "96f1133aabc60a2a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Giugliano Aggredisce carabinieri incendiare materiali | Giugliano Aggredisce carabinieri incendiare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Incendia rifiuti e aggredisce i carabinieri, arrestato un 36enne a Giugliano",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcjQ1cFdMSGR2eTJMaG9ZV0J3TGhZQmVERy1Wb3VIdkd2YkticWU1cFRJbnlKNWZONFV1YWZtbmNHcmtzcmFMZ2JyOE5FcHBsUGl0YnVEWjhkUnhhMGJDU285Y2ZhYW50aUdOWk1fenRtNVVqNVFVTko3cF94dVpBajRBYWx4RmhDTkRWMDBHWmtvVzVYTWtvNHhPUDhpYVVRWk9JbTRHYUR2cUl6SlNpNWwtYU1WanhKcjhobFIzTm42aERmeE03MnBtb3daa1ZxWWFSYUJYbjRJZjZTWEJzM003LXRHdk9XLXIzNHU0d3M0eVZESEp2YUtjVWphcmfSAYQCQVVfeXFMT1ZYZldRekFTY1h6MG16TkpKRGl1OUJfWG5HQmt1TEFSMDEyV1Nwam1XdFBNUVRKTlhJVGdQYXJtQ3RHVm13ZEt2YUViMFQyeWxqaVVreGw3Q1RXYkY3N044c0J1dGxHTXdpM2pFV09EV3g2WFE5S0Q0Zmh6RllpV2JjcGNkZ19QTE9CMVVGLW1TemRubDkwbEVGQ0tGdzVRSUpWWGRWOEQ1UmxhUW9FX2FzWHQ5VTBFZzlkN05vb3BnQjFGSEV1Z0FKWkl4dlN1MjRIblBiY1dqMmVsa25kMU9BcERrSGpxYng2d1dzYjhhcE45TDd4UGJzOGxKYVJaQ0ZTblA?oc=5",
+      "data": "2026-12-19T08:08:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T19:08:30Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Incendia rifiuti e aggredisce i carabinieri, arrestato un 36enne a Giugliano",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcjQ1cFdMSGR2eTJMaG9ZV0J3TGhZQmVERy1Wb3VIdkd2YkticWU1cFRJbnlKNWZONFV1YWZtbmNHcmtzcmFMZ2JyOE5FcHBsUGl0YnVEWjhkUnhhMGJDU285Y2ZhYW50aUdOWk1fenRtNVVqNVFVTko3cF94dVpBajRBYWx4RmhDTkRWMDBHWmtvVzVYTWtvNHhPUDhpYVVRWk9JbTRHYUR2cUl6SlNpNWwtYU1WanhKcjhobFIzTm42aERmeE03MnBtb3daa1ZxWWFSYUJYbjRJZjZTWEJzM003LXRHdk9XLXIzNHU0d3M0eVZESEp2YUtjVWphcmfSAYQCQVVfeXFMT1ZYZldRekFTY1h6MG16TkpKRGl1OUJfWG5HQmt1TEFSMDEyV1Nwam1XdFBNUVRKTlhJVGdQYXJtQ3RHVm13ZEt2YUViMFQyeWxqaVVreGw3Q1RXYkY3N044c0J1dGxHTXdpM2pFV09EV3g2WFE5S0Q0Zmh6RllpV2JjcGNkZ19QTE9CMVVGLW1TemRubDkwbEVGQ0tGdzVRSUpWWGRWOEQ1UmxhUW9FX2FzWHQ5VTBFZzlkN05vb3BnQjFGSEV1Z0FKWkl4dlN1MjRIblBiY1dqMmVsa25kMU9BcERrSGpxYng2d1dzYjhhcE45TDd4UGJzOGxKYVJaQ0ZTblA?oc=5",
+     "data": "2026-12-19T08:08:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Sorpreso a incendiare rifiuti, manda sette carabinieri in ospedale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/sorpreso-a-incendiare-rifiuti-manda-sette-carabinieri-in-ospedale_31bd67ff-7f19-4ed7-acbb-9a9657044b70.html",
+     "data": "2026-12-19T09:13:48Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "7c4b8d05a0dab8fe": {
+   "id": "7c4b8d05a0dab8fe",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7c4b8d05a0dab8fe",
+    "fonte": "giornaledisicilia",
+    "titolo": "Il giorno delle norme spot, così la Finanziaria galoppa",
+    "estratto": "Sì a misure dell’opposizione che hanno budget minimi. Il Reddito di restanza a soli 166 giovani. Il governo ne prepara uno per mille neolaureati. Aumenti ai restauratori",
+    "link": "https://gds.it/articoli/politica/2026/12/17/il-giorno-delle-norme-spot-cosi-la-finanziaria-galoppa-9f133441-6eaf-4a7c-a3b5-821a5a7128ab/",
+    "pubblicato": "2026-12-17T07:20:51Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "490fdac81c2495ba",
+     "fonte": "repubblicasud",
+     "titolo": "Ars, la gara sulle norme spot rivendicate via social nella Finanziaria dell’inciucio",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/politica/2026/12/18/news/ars_la_gara_sulle_norme_spot_rivendicate_via_social_nella_finanziaria_dell_inciucio-425805860/",
+     "pubblicato": "2026-12-18T07:51:01Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "7c4b8d05a0dab8fe",
+    "490fdac81c2495ba"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Finanziaria galoppa norme spot",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-19T19:08:34Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ac8033341e8db79d": {
+   "id": "ac8033341e8db79d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ac8033341e8db79d",
+    "fonte": "ilmattino",
+    "titolo": "?Casal di Principe, scoppia una lite in strada per una precedenza, poi spari in piazza: quattro persone in carcere",
+    "estratto": "Un litigio stradale ad Aversa, un appuntamento notturno in piazza per \"chiarire\", poi pugni, una chiave per smontare le ruote delle auto usata come arma, una pistola e l'esplosione...",
+    "link": "https://www.ilmattino.it/caserta/aversa_sparatoria_casal_di_principe_arresti-9961302.html",
+    "pubblicato": "2026-12-19T08:53:12Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4aa6e816048d3723",
+     "fonte": "repubblicasud",
+     "titolo": "Spari in piazza Mercato a Casal di Principe dopo una lite stradale: quattro arresti",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/spari_in_piazza_mercato_a_casal_di_principe_dopo_una_lite_stradale_quattro_arresti-425809953/",
+     "pubblicato": "2026-12-19T11:43:41Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ac8033341e8db79d",
+    "4aa6e816048d3723"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Casal Principe precedenza scoppia quattro | Casal Principe precedenza scoppia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-19T19:08:38Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Dramma nel Forlivese, lite tra vicini finisce a fucilate",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_affbfb65-cec6-42aa-b754-76a36ac6c5ee.html",
+     "data": "2026-12-19T18:04:50Z",
+     "da": "feed"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Spara al vicino durante una lite, ferito grave in ospedale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/spara-al-vicino-durante-una-lite-ferito-grave-in-ospedale_be66bd8f-3686-4741-8ad1-509b24b454f5.html",
+     "data": "2026-12-19T13:26:41Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "7934b202bb75d6b1": {
+   "id": "7934b202bb75d6b1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7934b202bb75d6b1",
+    "fonte": "ilmattino",
+    "titolo": "Incendio a Napoli, fiamme in un parcheggio privato a Bagnoli: coinvolti 12 veicoli, tre auto e uno scooter carbonizzati",
+    "estratto": "I carabinieri della Compagnia di Bagnoli sono intervenuti in via Corrado Alvaro 29 per un incendio divampato all?interno di un parcheggio privato, sul posto anche i vigili del...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/incendio_a_napoli_fiamme_in_un_parcheggio_privato_a_bagnoli_coinvolti_12_veicoli_tre_auto_e_uno_scooter_carbonizzati-9961230.html",
+    "pubblicato": "2026-12-19T07:14:22Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "689db9ce3733f571",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli: maxi-incendio in parcheggio privato, coinvolti 12 veicoli",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/napoli_maxi-incendio_in_parcheggio_privato_coinvolti_12_veicoli-425809403/",
+     "pubblicato": "2026-12-19T08:00:03Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "7934b202bb75d6b1",
+    "689db9ce3733f571"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Bagnoli carbonizzati parcheggio coinvolti | Napoli Bagnoli carbonizzati parcheggio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Incendio in parcheggio privato a Napoli, 12 veicoli coinvolti",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdmxtMW5BaUE0SHdmTTJMaHlGQ0w1WTRhTnVJV3V1TWZKQlNwU2dnRUVtMnRHcnEzRFNCNjlBS3N0di1VTGRFeTNwb1lXTm8yLW1YdDVkYUx3Q1UyeTRZclBJcW1rWFVzeC13TzhmOFVXTHlIeDdKcHc4SVdyT3NWZ0RFYjh0MGNYa2tEOUhNV2xFeVdMb1AzUlJSN09BNUR3S0ZTb0RCREg5QkhQdm5sazNPYkN6UWxsbnlzUEZvUXp6OE9ieFJKZzgxNVVwbG1ZWFV5aC05aVdaUzE0aHJuVG1iSVjSAeoBQVVfeXFMTmh0cFZvR2w4ZEdPNXRGUmM3d3ZzajRpSXA0Vk5sMkxxb0U4aGh1V2FlYllUNmpmQ0RHY1JaRVdJWFZHNk1VMkU3cU5HbC1IZS11QXk1QV9jUHBGcGFBbWFyc3hTR1dUYWt4ZFNDNjRpUVVvdjVJa3FEa1dVTUpjazF2QmVCa0ZNeEdrcl9paDN2bndIRDktUFMzLTlDOEpScUV3a1cxQklLYmFyZWEwUGVLU3gtWGhPYzhVRTJuN0FuWFBQZmdEM2k5RmptLU8yNWRycWJ0bmczVGlZNXFxTnA0RU9JWDl4bE5R?oc=5",
+      "data": "2026-12-19T09:10:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T19:08:46Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Incendio in parcheggio privato a Napoli, 12 veicoli coinvolti",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdmxtMW5BaUE0SHdmTTJMaHlGQ0w1WTRhTnVJV3V1TWZKQlNwU2dnRUVtMnRHcnEzRFNCNjlBS3N0di1VTGRFeTNwb1lXTm8yLW1YdDVkYUx3Q1UyeTRZclBJcW1rWFVzeC13TzhmOFVXTHlIeDdKcHc4SVdyT3NWZ0RFYjh0MGNYa2tEOUhNV2xFeVdMb1AzUlJSN09BNUR3S0ZTb0RCREg5QkhQdm5sazNPYkN6UWxsbnlzUEZvUXp6OE9ieFJKZzgxNVVwbG1ZWFV5aC05aVdaUzE0aHJuVG1iSVjSAeoBQVVfeXFMTmh0cFZvR2w4ZEdPNXRGUmM3d3ZzajRpSXA0Vk5sMkxxb0U4aGh1V2FlYllUNmpmQ0RHY1JaRVdJWFZHNk1VMkU3cU5HbC1IZS11QXk1QV9jUHBGcGFBbWFyc3hTR1dUYWt4ZFNDNjRpUVVvdjVJa3FEa1dVTUpjazF2QmVCa0ZNeEdrcl9paDN2bndIRDktUFMzLTlDOEpScUV3a1cxQklLYmFyZWEwUGVLU3gtWGhPYzhVRTJuN0FuWFBQZmdEM2k5RmptLU8yNWRycWJ0bmczVGlZNXFxTnA0RU9JWDl4bE5R?oc=5",
+     "data": "2026-12-19T09:10:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "82e03e408ccec689": {
+   "id": "82e03e408ccec689",
+   "sezione": "territori",
+   "notizia": {
+    "id": "82e03e408ccec689",
+    "fonte": "repubblicasud",
+    "titolo": "“De Nittis impressionista barese per eccellenza”: Barletta insorge per la frase dell’assessora",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/de_nittis_impressionista_barese_per_eccellenza_barletta_insorge_per_la_frase_dell_assessora-425810162/",
+    "pubblicato": "2026-12-19T13:07:52Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "5aa85b42516ca5c5",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, gaffe dell'assessora alla Cultura Paola Romano: «De Nittis è l'impressionista barese per eccellenza»",
+     "estratto": "La replica assessore alla Cultura di Barletta, Oronzo Cilli: «È barlettano, non è un dettaglio ma identità»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2256404/bari-gaffe-dell-assessora-alla-cultura-paola-romano-de-nittis-e-l-impressionista-barese-per-eccellenza.html",
+     "pubblicato": "2026-12-19T13:19:15Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "82e03e408ccec689",
+    "5aa85b42516ca5c5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Nittis Barletta impressionista eccellenza assessora | Nittis Barletta impressionista eccellenza",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2026-12-19T19:08:54Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "87e3e8b787d19938": {
+   "id": "87e3e8b787d19938",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "87e3e8b787d19938",
+    "fonte": "valigiablu",
+    "titolo": "Travaglio: disinformazione, propaganda, falsità. Mai una scusa",
+    "estratto": "Dal caso di Abdul El-Sayed alle ricostruzioni su Bucha, Maidan, Libia, von der Leyen e la grazia a Nicole Minetti: una rassegna di affermazioni smentite, omissioni e rettifiche mancate firmate da…",
+    "link": "https://www.valigiablu.it/travaglio-disinformazione-propaganda-zero-scuse/",
+    "pubblicato": "2026-12-18T07:52:52Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "87e3e8b787d19938"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T19:08:07Z",
+   "in_pagina_dal": "2026-12-19T19:08:07Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Travaglio disinformazione propaganda falsità scusa | Travaglio disinformazione propaganda falsità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-19T19:09:02Z"
+   },
+   "ultimo_controllo": "2026-12-19T19:08:07Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
