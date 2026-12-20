@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-20T12:26:22Z",
+ "aggiornato": "2026-12-20T19:21:37Z",
  "termometro": {
-  "ultimo_successo": "2026-12-20T12:26:22Z",
+  "ultimo_successo": "2026-12-20T19:21:37Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-19T05:19:29Z",
@@ -3103,6 +3103,15 @@
      "link": "https://www.quotidianodelsud.it/puglia/bari/politica/regionale/2026/12/18/puglia-bilancio-della-regione-da-15-miliardi-varato-di-notte-confermato-laumento-irpef",
      "pubblicato": "2026-12-18T10:25:48Z",
      "canale": "rss"
+    },
+    {
+     "id": "d980c05c60bd20a6",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Regione Puglia: approvato il bilancio da 1,5 miliardi con 30 voti favorevoli e 17 no. Confermato l'aumento Irpef",
+     "estratto": "Maratona nella notte: duri scontri sulle tasse. Il Governatore Decaro: «E' una manovra di resistenza, l'alternativa era il commissariamento»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2255015/regione-puglia-una-maratona-nella-notte-approvato-il-bilancio-da-1-5-miliardi-con-30-voti-favorevoli-e-17-no.html",
+     "pubblicato": "2026-12-18T09:15:32Z",
+     "canale": "rss"
     }
    ],
    "membri": [
@@ -3110,7 +3119,9 @@
     "7a9eebb7939210fa",
     "38cc44ed9494533a",
     "02988156a98623c3",
-    "b739562dbb66d759"
+    "b739562dbb66d759",
+    "b79ceeac6333d21c",
+    "d980c05c60bd20a6"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-16T17:18:37Z",
@@ -3925,11 +3936,11 @@
     "domanda": "Bari dissestato direttori processo asfalto | Bari dissestato direttori processo",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-19T12:19:55Z"
+    "controllato": "2026-12-20T19:23:04Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5363,9 +5374,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-19T12:20:03Z"
+    "controllato": "2026-12-20T19:23:12Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5421,7 +5432,7 @@
     "domanda": "Riace commissariamento consiglieri cautelare sospende | Riace commissariamento consiglieri cautelare",
     "riuscito": true,
     "errore": "",
-    "risultati": 30,
+    "risultati": 28,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5438,9 +5449,9 @@
       "data": "2026-12-18T10:07:00Z"
      }
     ],
-    "controllato": "2026-12-19T12:20:11Z"
+    "controllato": "2026-12-20T19:23:20Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5524,11 +5535,11 @@
     "domanda": "Autobus Bari Pane Brt pomodoro | Autobus Bari Pane Brt",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-19T12:20:19Z"
+    "controllato": "2026-12-20T19:23:28Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5578,9 +5589,9 @@
       "data": "2026-12-16T10:26:00Z"
      }
     ],
-    "controllato": "2026-12-19T12:20:27Z"
+    "controllato": "2026-12-20T19:23:36Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5631,9 +5642,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-19T12:20:35Z"
+    "controllato": "2026-12-20T19:23:44Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5664,9 +5675,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-19T12:20:43Z"
+    "controllato": "2026-12-20T19:23:52Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5852,9 +5863,9 @@
       "data": "2026-12-15T04:00:00Z"
      }
     ],
-    "controllato": "2026-12-19T19:09:10Z"
+    "controllato": "2026-12-20T19:24:32Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5928,9 +5939,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:14Z"
+    "controllato": "2026-12-20T19:24:36Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5959,7 +5970,7 @@
     "domanda": "Rosario Aitala Corte Penale Internazionale | Rosario Aitala Corte Penale",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -5969,9 +5980,9 @@
       "data": "2026-12-16T11:08:19Z"
      }
     ],
-    "controllato": "2026-12-19T19:09:22Z"
+    "controllato": "2026-12-20T19:24:44Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6030,9 +6041,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:30Z"
+    "controllato": "2026-12-20T19:24:52Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6148,9 +6159,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:38Z"
+    "controllato": "2026-12-20T19:25:00Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6190,11 +6201,11 @@
     "domanda": "Casertano testamento sequestro ottenere eredità | Casertano testamento sequestro ottenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:46Z"
+    "controllato": "2026-12-20T19:25:08Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6236,9 +6247,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:54Z"
+    "controllato": "2026-12-20T19:25:16Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6288,7 +6299,7 @@
     "domanda": "Lecce Mariano intimidazione trafitto animale",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -6305,9 +6316,9 @@
       "data": "2026-12-19T16:07:55Z"
      }
     ],
-    "controllato": "2026-12-19T19:10:02Z"
+    "controllato": "2026-12-20T19:25:24Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6366,11 +6377,19 @@
     "domanda": "David Lisnard Pen Mélenchon ultraliberista | David Lisnard Pen Mélenchon",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-19T19:10:06Z"
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Lisnard prova a scardinare il duello Le Pen-Mélenchon",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOWZmajVpZDU4MENaQWVySHBvc09ib1VoTERoQms3S1ZPYjcxYjB1RWs2dU9MS0VrdU9BMkpQWmItV1BjOGMwVEpRR1JTWDAxTmlOMVAyY0JUb1hOOGpxdWpHdUxCOW1hLU5KYjlNVnM5YUQ1a2VzcjJuMUhtdGxqbXFKWXhYX2MtM01QcVI2VkN0QXV2eTJqeXNJelkzUkV3VTRIZnZ2QWNiV0NjV3lDV2tmWEdiRThUTy1yX0R3ZmhqczhMTDd3dmx1VHhITEZGTFp3?oc=5",
+      "data": "2026-12-15T23:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-20T19:25:28Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6387,6 +6406,14 @@
      "link": "https://www.ilgiornale.it/news/politica-estera/melenchon-difende-la-rivale-le-pen-dai-giudici/",
      "data": "2026-12-18T11:15:00Z",
      "da": "feed"
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Lisnard prova a scardinare il duello Le Pen-Mélenchon",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOWZmajVpZDU4MENaQWVySHBvc09ib1VoTERoQms3S1ZPYjcxYjB1RWs2dU9MS0VrdU9BMkpQWmItV1BjOGMwVEpRR1JTWDAxTmlOMVAyY0JUb1hOOGpxdWpHdUxCOW1hLU5KYjlNVnM5YUQ1a2VzcjJuMUhtdGxqbXFKWXhYX2MtM01QcVI2VkN0QXV2eTJqeXNJelkzUkV3VTRIZnZ2QWNiV0NjV3lDV2tmWEdiRThUTy1yX0R3ZmhqczhMTDd3dmx1VHhITEZGTFp3?oc=5",
+     "data": "2026-12-15T23:00:00Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -6502,11 +6529,11 @@
     "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-19T19:10:14Z"
+    "controllato": "2026-12-20T19:25:36Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7220,11 +7247,11 @@
     "domanda": "sabotando Legoland macchina europei stanno | sabotando Legoland macchina europei",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-19T12:18:59Z"
+    "controllato": "2026-12-20T19:24:00Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7311,9 +7338,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-19T12:19:03Z"
+    "controllato": "2026-12-20T19:24:08Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7440,9 +7467,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-19T12:19:15Z"
+    "controllato": "2026-12-20T19:24:16Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7471,11 +7498,11 @@
     "domanda": "Valditara festeggia governo scuola deciso | Valditara festeggia governo scuola",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-19T12:19:23Z"
+    "controllato": "2026-12-20T19:24:24Z"
    },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7535,9 +7562,9 @@
       "data": "2026-12-19T08:08:00Z"
      }
     ],
-    "controllato": "2026-12-19T19:08:30Z"
+    "controllato": "2026-12-20T19:25:44Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7602,9 +7629,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-19T19:08:34Z"
+    "controllato": "2026-12-20T19:25:52Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7654,11 +7681,11 @@
     "domanda": "Casal Principe precedenza scoppia quattro | Casal Principe precedenza scoppia",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-19T19:08:38Z"
+    "controllato": "2026-12-20T19:25:56Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -7713,7 +7740,7 @@
     "domanda": "Napoli Bagnoli carbonizzati parcheggio coinvolti | Napoli Bagnoli carbonizzati parcheggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "ANSA",
@@ -7723,9 +7750,9 @@
       "data": "2026-12-19T09:10:00Z"
      }
     ],
-    "controllato": "2026-12-19T19:08:46Z"
+    "controllato": "2026-12-20T19:26:12Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7773,11 +7800,11 @@
     "domanda": "Nittis Barletta impressionista eccellenza assessora | Nittis Barletta impressionista eccellenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-19T19:08:54Z"
+    "controllato": "2026-12-20T19:26:20Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7819,9 +7846,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-19T19:09:02Z"
+    "controllato": "2026-12-20T19:26:28Z"
    },
-   "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -8342,7 +8369,16 @@
    },
    "ultimo_controllo": "2026-12-20T12:26:22Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Confiscati beni e società per 200mila euro a un trafficante di droga già condannato a 4 anni",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_19/bari-confiscati-beni-e-societa-per-200mila-euro-a-un-trafficante-di-droga-gia-condannato-a-quattro-anni-5d29ca54-6278-4dc6-b65a-a9d8df6d6xlk.shtml",
+     "data": "2026-12-19T10:18:54Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -8426,11 +8462,21 @@
      "link": "https://www.ilmattino.it/napoli/citta/sanita_riaperto_parco_san_gennaro_verde_napoli_manfredi-9957863.html",
      "pubblicato": "2026-12-17T23:40:03Z",
      "canale": "rss"
+    },
+    {
+     "id": "1479e9a20e1db7d1",
+     "fonte": "repubblicasud",
+     "titolo": "Torna il verde al Rione Sanità, riaperto il Parco San Gennaro",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/torna_il_verde_al_rione_sanita_riaperto_il_parco_san_gennaro-425805478/",
+     "pubblicato": "2026-12-18T05:00:00Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "ae6dd4cbb0011c3d",
-    "c6c45437170dd7c3"
+    "c6c45437170dd7c3",
+    "1479e9a20e1db7d1"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-20T12:26:22Z",
@@ -8785,8 +8831,24 @@
    },
    "ultimo_controllo": "2026-12-20T12:26:22Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Cerignola, aula separata a scuola per alunno disabile: polemiche",
+     "link": "https://tg24.sky.it/cronaca/2026/12/20/cerignola-aula-separata-scuola-alunno-disabile-polemiche",
+     "data": "2026-12-20T14:21:31Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Cerignola, aula separata a scuola per alunno disabile: polemiche",
+     "link": "https://tg24.sky.it/cronaca/2026/12/20/cerignola-aula-separata-scuola-alunno-disabile-polemiche",
+     "data": "2026-12-20T14:21:31Z",
+     "da": "feed"
+    }
+   ]
   },
   "ebea5b31bf0f0130": {
    "id": "ebea5b31bf0f0130",
@@ -8988,6 +9050,480 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "6af5d6fdc1d71d52": {
+   "id": "6af5d6fdc1d71d52",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6af5d6fdc1d71d52",
+    "fonte": "lacnews24",
+    "titolo": "Gioia Tauro, sequestrate oltre 25 tonnellate di fuochi d’artificio illegali: sigilli a 120mila pezzi",
+    "estratto": "L’operazione congiunta di Guardia di finanza e Agenzia delle Dogane ha permesso di individuare un container sospetto proveniente da Singapore. All’interno, articoli pirotecnici senza autorizzazioni…",
+    "link": "https://www.lacnews24.it/cronaca/gioia-tauro-sequestrate-oltre-25-tonnellate-di-fuochi-dartificio-illegali-sigilli-a-120mila-pezzi-uquvv4fo",
+    "pubblicato": "2026-12-19T06:11:33Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "e089e982eb2b73c2",
+     "fonte": "quotidianodelsud",
+     "titolo": "Fuochi d’artificio illegali, sequestrate 25 tonnellate a Reggio Calabria",
+     "estratto": "Il Quotidiano del Sud Fuochi d’artificio illegali, sequestrate 25 tonnellate a Reggio Calabria Il carico avrebbe dovuto contenere bicchieri di vetro. Invece nascondeva 25 tonnellate di fuochi…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/cronaca/2026/12/19/fuochi-dartificio-illegali-sequestrate-25-tonnellate-a-reggio-calabria",
+     "pubblicato": "2026-12-19T10:00:44Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6af5d6fdc1d71d52",
+    "e089e982eb2b73c2"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gioia Tauro 120 sequestrate tonnellate | Gioia Tauro 120 sequestrate",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 35,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Maxi sequestro di fuochi d'artificio illegali al porto di Gioia Tauro",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQXhocHlBT2l2LUxEd3FNOVBPQ2VEQnVBQlo3WkJmNmlnZHF4NDN5bEROVmVmWEIwbDJpODRXQzNnS1Rkd016cGs2LU8wRlQwSUF4Ml9DLTZOandaNFJ5R0luMHhkQ0JKUEZ3SU1wTmVkdWlmRm5mUl9ydWlHZ3NId2dycDZmMV9iRzV2NUhDSFAxb2x2RkVtMVJnSXhLNGhOcEZwN2ZiNS1ucXpTRUV5RXVXODB2R3JjWWZ1WU0tTDNTZm5VelRmRXJhU2k5LVZ5ZWtPWU1qaGYzc3pucG1UOVl4VTRkMnl1cW1rZ3RuQXZqd9IB9wFBVV95cUxQVmZmalBQaUFuN0pZNlgwUlBuV21FUnYwR083M054RE4xNVFabTItd0VQU00zUmJ3MDAwLXFHdzNfWTRDSVE1dXZ2MDNDRUFrMHFJM05EZ09GTTNSVWhSR3ZBc3RfZnZXdEk4azJKeUdJOUZobHdpN0JEM09tOURYbFgteHEwNDROT1Jtb0JicDRhNGRkTGt1TkNYRmtMREk3aWRKTFd6WEFGZ19nUWdsZDFsbmFLdktmMmNudVU4QS03VmM3UlE1cG9OYXBRa21Fa2FRTzJfQTVyWWprQnpLSGpzRE9MQVd2a0pWaF8zaExkNTZJMnJn?oc=5",
+      "data": "2026-12-19T12:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-20T19:21:56Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Maxi sequestro di fuochi d'artificio illegali al porto di Gioia Tauro",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQXhocHlBT2l2LUxEd3FNOVBPQ2VEQnVBQlo3WkJmNmlnZHF4NDN5bEROVmVmWEIwbDJpODRXQzNnS1Rkd016cGs2LU8wRlQwSUF4Ml9DLTZOandaNFJ5R0luMHhkQ0JKUEZ3SU1wTmVkdWlmRm5mUl9ydWlHZ3NId2dycDZmMV9iRzV2NUhDSFAxb2x2RkVtMVJnSXhLNGhOcEZwN2ZiNS1ucXpTRUV5RXVXODB2R3JjWWZ1WU0tTDNTZm5VelRmRXJhU2k5LVZ5ZWtPWU1qaGYzc3pucG1UOVl4VTRkMnl1cW1rZ3RuQXZqd9IB9wFBVV95cUxQVmZmalBQaUFuN0pZNlgwUlBuV21FUnYwR083M054RE4xNVFabTItd0VQU00zUmJ3MDAwLXFHdzNfWTRDSVE1dXZ2MDNDRUFrMHFJM05EZ09GTTNSVWhSR3ZBc3RfZnZXdEk4azJKeUdJOUZobHdpN0JEM09tOURYbFgteHEwNDROT1Jtb0JicDRhNGRkTGt1TkNYRmtMREk3aWRKTFd6WEFGZ19nUWdsZDFsbmFLdktmMmNudVU4QS03VmM3UlE1cG9OYXBRa21Fa2FRTzJfQTVyWWprQnpLSGpzRE9MQVd2a0pWaF8zaExkNTZJMnJn?oc=5",
+     "data": "2026-12-19T12:44:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "I fuochi d'artificio di Capodanno inquinano. Oltre 4.000 i feriti",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/i-fuochi-dartificio-di-capodanno-inquinano.-oltre-4.000-i-feriti-_8fdc738f-cdc0-4582-a4c4-b45a07eaecda.html",
+     "data": "2026-12-19T16:13:19Z",
+     "da": "feed"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Oltre 25 tonnellate di fuochi d'artificio illegali sequestrate a Gioia Tauro",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/oltre-25-tonnellate-di-fuochi-dartificio-illegali-sequestrate-a-gioia-tauro_7f70c6fe-f0a0-4513-b5ab-e7c7f0cd7fc5.html",
+     "data": "2026-12-19T06:48:56Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6eb650512df5853f": {
+   "id": "6eb650512df5853f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6eb650512df5853f",
+    "fonte": "quotidianodelsud",
+    "titolo": "Tito Scalo, omicidio nella casa di riposo: 15 le coltellate per uno sguardo di troppo",
+    "estratto": "Il Quotidiano del Sud Tito Scalo, omicidio nella casa di riposo: 15 le coltellate per uno sguardo di troppo Tito Scalo, omicidio nella casa di riposo: ha inferno 15 le coltellate all’87 enne Amedeo…",
+    "link": "https://www.quotidianodelsud.it/basilicata/potenza/cronache/nera/2026/12/18/tito-scalo-omicidio-nella-casa-di-riposo-15-le-coltellate-per-uno-sguardo-di-troppo",
+    "pubblicato": "2026-12-18T09:15:55Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "19faee311b258c47",
+     "fonte": "repubblicasud",
+     "titolo": "Ucciso in casa con diverse coltellate nel Casertano, 29enne incastrato da video",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/ucciso_in_casa_con_diverse_coltellate_nel_casertano_29enne_incastrato_da_video-425812622/",
+     "pubblicato": "2026-12-20T11:47:16Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6eb650512df5853f",
+    "19faee311b258c47"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Tito Scalo coltellate omicidio sguardo | Tito Scalo coltellate omicidio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Tito scalo, omicidio in una casa di riposo: ucciso a coltellate l'87enne Amedeo Marsico",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTBtYnIzYjNMeUloa3hvc1VjdlJrZktFemt4UTVkcTk2TUpfalFrZzZUaElrV3d3R0pqeFQxc0E0RGhWRjgwM0lkV2E2S3dub2lxTjczQ2tZSzk1d1RlOEpPV1FwYnRsanF4Q1JPX2NUUjVTOUQ0SWVvaGZfelI3TlJReTlNcXpoQlAyYll4c0Y4aEEzcHFuVUFqS01YTUc4cTIyZ0NWSUZZWWNNa3k2Ul9US1pqQ3F5OWhKWnM1LTZYY1pZdnI4RE9qZ3E5b01XWlM2V1BQSFlwR1Jr0gHiAUFVX3lxTE5PaGUzb0ktb2trMVEwRmFrOE9mVXlHbmt2UWJiRTlOUV80SnZhSy1NbG5RcTJDd0lXeXRWS2hwai1lOVNxc2FQT0ZoazVvVVNzalFOaDlmOWpsNjlJYWpCbHhDU3l6Y1JMZVhoZDlsY2ZyX2xvaHhJam1UaG5aSkJTTW1GOEZyNnFmRWJ2TFRoeGhMLWItVjVONHlQOTJSUjVBUHBrZ2w2cWZpSWlNNHNjWXhHR2NTNjQybVJoRWRrV0JnaGEyZzlQVGxPajIzWFhRdFhSSll0aHMzVm11bllYY2c?oc=5",
+      "data": "2026-12-16T16:12:00Z"
+     },
+     {
+      "testata": "AGI",
+      "dominio": "agi.it",
+      "titolo": "Omicidio a Potenza, ucciso un 87enne nella casa di riposo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Gb2lybDhQUDFUVUhZRm9kdFkyeWZwSU9JTGdvX3pEY2VodjZPZXR5bjFGX1V0RUc2ZGhKdzVXdW93NXRDT2ljRHpGWDhFOVA0RjNEeUlJRWx2YmlTV241M2xmYXk5UUNiZGpOS1dTcWdPc01VS0dRUXBrUzlaUQ?oc=5",
+      "data": "2026-12-16T17:18:21Z"
+     }
+    ],
+    "controllato": "2026-12-20T19:22:00Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Tito scalo, omicidio in una casa di riposo: ucciso a coltellate l'87enne Amedeo Marsico",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSTBtYnIzYjNMeUloa3hvc1VjdlJrZktFemt4UTVkcTk2TUpfalFrZzZUaElrV3d3R0pqeFQxc0E0RGhWRjgwM0lkV2E2S3dub2lxTjczQ2tZSzk1d1RlOEpPV1FwYnRsanF4Q1JPX2NUUjVTOUQ0SWVvaGZfelI3TlJReTlNcXpoQlAyYll4c0Y4aEEzcHFuVUFqS01YTUc4cTIyZ0NWSUZZWWNNa3k2Ul9US1pqQ3F5OWhKWnM1LTZYY1pZdnI4RE9qZ3E5b01XWlM2V1BQSFlwR1Jr0gHiAUFVX3lxTE5PaGUzb0ktb2trMVEwRmFrOE9mVXlHbmt2UWJiRTlOUV80SnZhSy1NbG5RcTJDd0lXeXRWS2hwai1lOVNxc2FQT0ZoazVvVVNzalFOaDlmOWpsNjlJYWpCbHhDU3l6Y1JMZVhoZDlsY2ZyX2xvaHhJam1UaG5aSkJTTW1GOEZyNnFmRWJ2TFRoeGhMLWItVjVONHlQOTJSUjVBUHBrZ2w2cWZpSWlNNHNjWXhHR2NTNjQybVJoRWRrV0JnaGEyZzlQVGxPajIzWFhRdFhSSll0aHMzVm11bllYY2c?oc=5",
+     "data": "2026-12-16T16:12:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "AGI",
+     "titolo": "Omicidio a Potenza, ucciso un 87enne nella casa di riposo",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Gb2lybDhQUDFUVUhZRm9kdFkyeWZwSU9JTGdvX3pEY2VodjZPZXR5bjFGX1V0RUc2ZGhKdzVXdW93NXRDT2ljRHpGWDhFOVA0RjNEeUlJRWx2YmlTV241M2xmYXk5UUNiZGpOS1dTcWdPc01VS0dRUXBrUzlaUQ?oc=5",
+     "data": "2026-12-16T17:18:21Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Ucciso in casa con diverse coltellate, 29enne incastrato da video",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/ucciso-in-casa-con-diverse-coltellate-29enne-incastrato-da-video_04e64f7b-c6c2-483a-8a05-c138cab0a4e5.html",
+     "data": "2026-12-20T10:56:40Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "a6ed3fdde5f80c9b": {
+   "id": "a6ed3fdde5f80c9b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a6ed3fdde5f80c9b",
+    "fonte": "repubblicasud",
+    "titolo": "“Nostro figlio di 9 anni preso a schiaffi dalla maestra di sostegno”: genitori denunciano supplente",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/nostro_figlio_di_9_anni_preso_a_schiaffi_dalla_maestra_di_sostegno_genitori_denunciano_supplente-425810069/",
+    "pubblicato": "2026-12-19T12:20:08Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "26b868f6d15ac4e0",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Nostro figlio autistico preso a schiaffi dalla maestra di sostegno»: genitori denunciano ai carabinieri nel Foggiano",
+     "estratto": "L'avvocato della famiglia: «Il bambino è spaventato ed è seguito da uno psicologo, anche perché non dorme bene la notte, è impaurito e non vuole più andare a scuola volentieri»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2256482/mio-figlio-autistico-preso-a-schiaffi-dalla-maestra-di-sostegno-una-mamma-denuncia-ai-carabinieri-nel-foggiano.html",
+     "pubblicato": "2026-12-19T14:21:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a6ed3fdde5f80c9b",
+    "26b868f6d15ac4e0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "denunciano supplente schiaffi sostegno genitori | denunciano supplente schiaffi sostegno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:08Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Foggia, bambino autistico di 9 anni preso a schiaffi dalla maestra di sostegno (supplente): la denuncia dei genitori",
+     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_19/foggia-bambino-autistico-di-9-anni-preso-a-schiaffi-dalla-maestra-di-sostegno-supplente-la-denuncia-dei-genitori-5e121f4f-bbb3-484e-89c3-11c45318axlk.shtml",
+     "data": "2026-12-19T11:00:46Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "39389ec251879f34": {
+   "id": "39389ec251879f34",
+   "sezione": "territori",
+   "notizia": {
+    "id": "39389ec251879f34",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, tentata rapina d'oro in via Marina: spari contro un'auto in fuga, non ci sono feriti",
+    "estratto": "Momenti di terrore a Napoli, dove un tentativo di rapina si è concluso con alcuni colpi di pistola esplosi contro un'auto in fuga. Il personale della Polizia di Stato è...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_tentata_rapina_in_via_marina_il_caso-9959755.html",
+    "pubblicato": "2026-12-18T16:00:14Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "40e51ac468fc1b37",
+     "fonte": "lacnews24",
+     "titolo": "Bonifati, rapina all’ufficio postale di via Roma. Dipendenti minacciati con un’arma",
+     "estratto": "Secondo una prima ricostruzione, i rapinatori sarebbero fuggiti in motorino. Non risultano feriti. Ancora da quantificare il bottino",
+     "link": "https://www.lacnews24.it/cronaca/bonifati-rapina-allufficio-postale-di-via-roma-dipendenti-minacciati-con-unarma-x7uae863",
+     "pubblicato": "2026-12-19T08:57:46Z",
+     "canale": "rss"
+    },
+    {
+     "id": "1b96fc317b1c32a9",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, tentata rapina alle poste di Scampia: tre dipendenti in ospedale per lo shock",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/napoli_tentata_rapina_alle_poste_di_scampia_3_dipendenti_in_ospedale_per_lo_shock-425809528/",
+     "pubblicato": "2026-12-19T08:59:59Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "39389ec251879f34",
+    "40e51ac468fc1b37",
+    "1b96fc317b1c32a9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Marina tentata rapina feriti | Napoli Marina tentata rapina",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:16Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c9ed2cd55f7c9092": {
+   "id": "c9ed2cd55f7c9092",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c9ed2cd55f7c9092",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Nuova stazione ferroviaria di Lecce senza fondi, Poli Bortone attacca la Regione: «Amarezza e sconcerto»",
+    "estratto": "La sindaca critica la manovra regionale: «Risorse per feste ed eventi, ma non per rendere operativa un’infrastruttura strategica per tutto il Salento»",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2256680/nuova-stazione-ferroviaria-di-lecce-senza-fondi-poli-bortone-attacca-la-regione-amarezza-e-sconcerto.html",
+    "pubblicato": "2026-12-19T19:05:35Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4127c8db5e4e0104",
+     "fonte": "repubblicasud",
+     "titolo": "Decaro tranquillizza la sindaca di Lecce: i fondi per la nuova stazione dei treni saranno trovati",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/decaro_tranquillizza_la_sindaca_di_lecce_i_fondi_per_la_nuova_stazione_dei_treni_saranno_trovati-425812916/",
+     "pubblicato": "2026-12-20T15:23:38Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c9ed2cd55f7c9092",
+    "4127c8db5e4e0104"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Poli Bortone Regione Amarezza | Lecce Poli Bortone Regione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:24Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "98fd731dfca11f66": {
+   "id": "98fd731dfca11f66",
+   "sezione": "territori",
+   "notizia": {
+    "id": "98fd731dfca11f66",
+    "fonte": "ilmattino",
+    "titolo": "Incidente nel Salernitano, rischia di soffocare mentre mangia un panino: grave bimbo",
+    "estratto": "È in gravi condizioni un bambino di circa 8 anni del Vallo di Diano, trasferito d'urgenza alla tin, terapia intensiva neonatale di Battipaglia in seguito a una grave insufficienza...",
+    "link": "https://www.ilmattino.it/salerno/battipaglia_rischia_di_soffocare_mentre_mangia_un_panino_grave_bimbo-9961849.html",
+    "pubblicato": "2026-12-19T20:18:40Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "0484d950a8f35a30",
+     "fonte": "repubblicasud",
+     "titolo": "Bimbo di 8 anni ha malore mentre mangia un panino: paura ma è fuori pericolo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/bimbo_di_8_anni_ha_malore_mentre_mangia_un_panino_paura_ma_e_fuori_pericolo-425812789/",
+     "pubblicato": "2026-12-20T13:50:57Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "98fd731dfca11f66",
+    "0484d950a8f35a30"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Salernitano Incidente soffocare rischia mangia | Salernitano Incidente soffocare rischia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:32Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "40ec8c43259ba87e": {
+   "id": "40ec8c43259ba87e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "40ec8c43259ba87e",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Addio a Guido Maria Ferilli, il compositore salentino che conquistò il mondo con «Un amore così grande»",
+    "estratto": "Originario di Presicce, aveva collaborato con Mogol, Pavarotti, Bocelli e Raffaella Carrà. Si è spento a 77 anni nell’ospedale di Scorrano",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2257383/addio-a-guido-maria-ferilli-il-compositore-salentino-che-conquisto-il-mondo-con-un-amore-cosi-grande.html",
+    "pubblicato": "2026-12-20T10:09:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3e0259e41aa210e1",
+     "fonte": "repubblicasud",
+     "titolo": "Musica, è morto Guido Ferilli: compose “Un amore così grande” e “Rumore” per Raffaella Carrà",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/musica_e_morto_guido_ferilli_compose_un_amore_cosi_grande_e_rumore_per_raffaella_carra-425812760/",
+     "pubblicato": "2026-12-20T13:38:35Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "40ec8c43259ba87e",
+    "3e0259e41aa210e1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Guido Maria Ferilli compositore salentino | Guido Maria Ferilli compositore",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:40Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d883082dea8c6ed1": {
+   "id": "d883082dea8c6ed1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "d883082dea8c6ed1",
+    "fonte": "quotidianodelsud",
+    "titolo": "Taurianova, esplosione per una fuga di gas in casa, tre feriti",
+    "estratto": "Il Quotidiano del Sud Taurianova, esplosione per una fuga di gas in casa, tre feriti Una fuga di gas provoca un’esplosione in un’abitazione di Taurianova durante una cena tra amici. Tre persone…",
+    "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/20/taurianova-esplosione-per-una-fuga-di-gas-in-casa-tre-feriti",
+    "pubblicato": "2026-12-20T15:30:24Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "22711965d0b50dbe",
+     "fonte": "lacnews24",
+     "titolo": "Taurianova, esplosione per una fuga di gas durante una cena tra amici: tre persone ustionate, due in elisoccorso",
+     "estratto": "La deflagrazione in un'abitazione privata sarebbe stata provocata da una perdita nel tubo collegato alla bombola. L'olio bollente è finito addosso ai presenti: due feriti trasferiti d'urgenza a…",
+     "link": "https://www.lacnews24.it/cronaca/taurianova-esplosione-per-una-fuga-di-gas-durante-una-cena-tra-amici-tre-persone-ustionate-due-in-elisoccorso-y7vljch1",
+     "pubblicato": "2026-12-20T15:37:38Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "d883082dea8c6ed1",
+    "22711965d0b50dbe"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taurianova esplosione feriti fuga casa | Taurianova esplosione feriti fuga",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:48Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5baecf435ea2e1d2": {
+   "id": "5baecf435ea2e1d2",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "5baecf435ea2e1d2",
+    "fonte": "valigiablu",
+    "titolo": "Da Lecce a Mykolaiv: la solidarietà concreta della sinistra che sta con l’Ucraina",
+    "estratto": "Da Lecce a Mykolaiv con la carovana di 50 organizzazioni: la sinistra europea porta aiuti a civili, ospedali e militari in Ucraina. Il reportage.",
+    "link": "https://www.valigiablu.it/lecce-mykolaiv-solidarieta-sinistra-ucraina-aiuti/",
+    "pubblicato": "2026-12-20T08:58:41Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "5baecf435ea2e1d2"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T19:21:37Z",
+   "in_pagina_dal": "2026-12-20T19:21:37Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Mykolaiv Ucraina solidarietà concreta | Lecce Mykolaiv Ucraina solidarietà",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-20T19:22:56Z"
+   },
+   "ultimo_controllo": "2026-12-20T19:21:37Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
