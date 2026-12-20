@@ -1209,7 +1209,7 @@
     "domanda": "Grecia Bari tonnellate sigarette nascoste | Grecia Bari tonnellate sigarette",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "La Verità",
@@ -1219,9 +1219,9 @@
       "data": "2026-12-15T10:30:00Z"
      }
     ],
-    "controllato": "2026-12-18T22:07:59Z"
+    "controllato": "2026-12-19T23:56:04Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1284,7 +1284,7 @@
     "domanda": "Centrosinistra Gratteri Napoli procuratore politica | Centrosinistra Gratteri Napoli procuratore",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 21,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -1294,9 +1294,9 @@
       "data": "2026-12-12T12:10:00Z"
      }
     ],
-    "controllato": "2026-12-18T22:08:07Z"
+    "controllato": "2026-12-19T23:56:12Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1360,11 +1360,11 @@
     "domanda": "Capodichino viaggiatore aeroporto tassista ospedale | Capodichino viaggiatore aeroporto tassista",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-18T22:08:15Z"
+    "controllato": "2026-12-19T23:56:20Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1416,9 +1416,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-18T22:08:23Z"
+    "controllato": "2026-12-19T23:56:28Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1463,11 +1463,11 @@
     "domanda": "AfD parlamentare sinistra infilza bambola | AfD parlamentare sinistra infilza",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-18T22:08:31Z"
+    "controllato": "2026-12-19T23:56:36Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1545,8 +1545,15 @@
     "domanda": "Giugliano Pozzuoli Longobardi Beneduce anticamorra | Giugliano Pozzuoli Longobardi Beneduce",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 19,
     "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Droga tra Giugliano e Pozzuoli, 11 misure cautelari: 8 in carcere, 3 ai domiciliari",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRmpscDdrZ3ZWWUlodlhISlAwYzR2QzFQbmE3OHAwd1p6alJPaEEtLUdtVG9zYXNDVzZGTmtiUWJmZU1OV3Uxemh6TnlObUZjcVNOYWhIWDBySTlNX3o0T1dfOWJad0hsVVJvSkhIWU5uNzc2WVVLc2hCa2NUNnotSzNJR1pHZXJPZkRnUzJLMDJPV2dhZHhQTEZKc2JLRGduLXZLVmlJZ04yemkzei1vNGd0WGFwRm5CdG9icFJ5SzlYU2NucVJJMUhvbnJYN09qWHZXZUlNLWt3Um5BUXNFUTA5V25IRThCVHVKQjQ4TW1uRTlZcTFGeHg1Z0YtZnBkanlJV0FB0gGLAkFVX3lxTE52ZkllVXlPblF4QS00Q1U5YjJfOHJnLWhyVHpFNUtJdjhJYXZQT184UkJCeU9aVmwxQ1pCdlVoNEVZTndrajNjYjFQZGQ4SnNqbERkd3ptR3ZqbTRGaGQ2NmxOaGFzZzFsVDd4Zy1YWVV3ekFtVnhfeUx5VW9TR2NhZ3A1SVRvOWxHMEJweWxMek5meEJ4Zm1aSkJHdGhSWVZmQ1V3RDNZeUZ2RHk2SUR4Qm5uZ3dkM2VPay1FVjc0NS1uUnpxRUFmY3VsWDdmak1zLVVBT3h3SS0zQnVlbGtXTUk3UzI0NFpJdk5ZY3ZYM3hxOEJUY2o2ZWpKSE0xeVlMdjJHS2FOOEkxYw?oc=5",
+      "data": "2026-12-15T08:21:00Z"
+     },
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
@@ -1555,9 +1562,9 @@
       "data": "2026-12-15T09:05:29Z"
      }
     ],
-    "controllato": "2026-12-18T22:08:39Z"
+    "controllato": "2026-12-19T23:56:44Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1573,6 +1580,13 @@
      "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/bisceglie-scontro-tra-gruppi-legati-ai-clan-baresi-18enne-ferito-in-storico-5-arresti-fu-una-spedizione-punitiva-3ac6ceb1-2d35-406a-b6ce-dcc1d6d97xlk.shtml",
      "data": "2026-12-17T13:44:23Z",
      "da": "feed"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Droga tra Giugliano e Pozzuoli, 11 misure cautelari: 8 in carcere, 3 ai domiciliari",
+     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRmpscDdrZ3ZWWUlodlhISlAwYzR2QzFQbmE3OHAwd1p6alJPaEEtLUdtVG9zYXNDVzZGTmtiUWJmZU1OV3Uxemh6TnlObUZjcVNOYWhIWDBySTlNX3o0T1dfOWJad0hsVVJvSkhIWU5uNzc2WVVLc2hCa2NUNnotSzNJR1pHZXJPZkRnUzJLMDJPV2dhZHhQTEZKc2JLRGduLXZLVmlJZ04yemkzei1vNGd0WGFwRm5CdG9icFJ5SzlYU2NucVJJMUhvbnJYN09qWHZXZUlNLWt3Um5BUXNFUTA5V25IRThCVHVKQjQ4TW1uRTlZcTFGeHg1Z0YtZnBkanlJV0FB0gGLAkFVX3lxTE52ZkllVXlPblF4QS00Q1U5YjJfOHJnLWhyVHpFNUtJdjhJYXZQT184UkJCeU9aVmwxQ1pCdlVoNEVZTndrajNjYjFQZGQ4SnNqbERkd3ptR3ZqbTRGaGQ2NmxOaGFzZzFsVDd4Zy1YWVV3ekFtVnhfeUx5VW9TR2NhZ3A1SVRvOWxHMEJweWxMek5meEJ4Zm1aSkJHdGhSWVZmQ1V3RDNZeUZ2RHk2SUR4Qm5uZ3dkM2VPay1FVjc0NS1uUnpxRUFmY3VsWDdmak1zLVVBT3h3SS0zQnVlbGtXTUk3UzI0NFpJdk5ZY3ZYM3hxOEJUY2o2ZWpKSE0xeVlMdjJHS2FOOEkxYw?oc=5",
+     "data": "2026-12-15T08:21:00Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -1620,11 +1634,11 @@
     "domanda": "Reggio Cappuccinelli Comune operazioni assistenza | Reggio Cappuccinelli Comune operazioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 25,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-18T22:08:47Z"
+    "controllato": "2026-12-19T23:56:52Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1664,11 +1678,11 @@
     "domanda": "Bari Palaflorio 344 avvocatura candidati | Bari Palaflorio 344 avvocatura",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-18T22:08:55Z"
+    "controllato": "2026-12-19T23:57:00Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1730,9 +1744,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:03Z"
+    "controllato": "2026-12-19T23:57:08Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1780,11 +1794,11 @@
     "domanda": "Cipriano Bitonto NOMI appartengo estorsione | Cipriano Bitonto NOMI appartengo",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:11Z"
+    "controllato": "2026-12-19T23:57:16Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1826,9 +1840,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:19Z"
+    "controllato": "2026-12-19T23:57:24Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1859,9 +1873,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:27Z"
+    "controllato": "2026-12-19T23:57:32Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2949,9 +2963,9 @@
       "data": "2026-12-16T12:14:00Z"
      }
     ],
-    "controllato": "2026-12-18T22:09:35Z"
+    "controllato": "2026-12-19T23:57:40Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -2999,11 +3013,11 @@
     "domanda": "Rinascita Scott Bonavota definitivo ergastolo | Rinascita Scott Bonavota definitivo",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:43Z"
+    "controllato": "2026-12-19T23:57:48Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3043,7 +3057,7 @@
     "domanda": "Brindisi Taranto sospesi Furto treni | Brindisi Taranto sospesi Furto",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3053,9 +3067,9 @@
       "data": "2026-12-17T09:50:00Z"
      }
     ],
-    "controllato": "2026-12-18T22:09:51Z"
+    "controllato": "2026-12-19T23:57:56Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3095,9 +3109,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T22:09:59Z"
+    "controllato": "2026-12-19T23:58:04Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3126,11 +3140,11 @@
     "domanda": "Alleati partigiani ricevuto armi",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T22:10:07Z"
+    "controllato": "2026-12-19T23:58:12Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3161,9 +3175,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T22:10:11Z"
+    "controllato": "2026-12-19T23:58:16Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3205,9 +3219,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-18T22:10:19Z"
+    "controllato": "2026-12-19T23:58:24Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3263,7 +3277,7 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 25,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3271,11 +3285,18 @@
       "titolo": "Commemorazione di Pinelli, polemiche sulle frasi di De Corato",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjFYbHVRcjcybU1iOENMWTB0cDNaWmZQVDNwQmxmWFNJREc5VEh6U0RzWUZlSGpFOUhhTjR4bUFFWWdPRS1HRUNyS1Bnd3BDUHE5SDlHWmFWZXVSaTR1eDhhWkROSnhVRWV5TWtSdVZQdEp3OTlvbTlRMFJwZUo0bEVIR0Vnd2xVMzdwWkFNQ052cFY4Tml3YlJTWE83VzVFSnBrTXJVTWtsckRIcmVfdUR1X25KeGlaYTY5dE9UeW9Hdm5OZW5jQVdac0tEMXFoN1HSAdcBQVVfeXFMTjFPSi1GN2c5R0d1QU8xQTRJbFVWaXZrdlNJS2MyUVFYV2lTR0M1bmUySVFFUUlfTnlBeU9la29wTUdCcmNRSUt5Qmhqek1YeTB5elNFbUtoLVA4RkNvdnp1dmFmT3VhR21iQmthSkd5M0FHRFc1TDNERG10OWlhUEZoMXpUX2FqYzVmTmJubV9wOFdpQkkza2NPdjNRUEwtbUJ5Y21ya0NVLTRkbDFSTmthMXdBelNjNkF4bUdKNmpoYUVQT2VKaHZLOXVMcnViNHU4WWFqUkk?oc=5",
       "data": "2026-12-15T20:11:00Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Condono, ok al silenzio-assenso. Salta il blitz sulla sanatoria 2003. Idroelettrico, contro tutti gli Enti",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTZzSENhOFZsdnF1dTFDUHRrWWYyaDNPYlBiaXZnUEhQNlMzRzYzaFl0dndUaGkzekRuV2NNTkxDaUFpYUNzRjBmQTFPQ21BMGdKM0tuMlE2aWFseU82NU9jY0hJN01JUlRpeWZmc21RQVpaT01adl9WeUV5V1M0Z1VIRWhzd2FnWVJlSnZQRUdfZFJJdTNhX0ZNeG9QRkx00gGfAUFVX3lxTE1nYWpmS3RYVWZoVzhEV2l4b0V2SXNTcmJ1Mk1HQnhQb0F0aThib1hlT2xTUEZBdVBTbFhPRVJVQ3hsT1JObVVEbVVnUHIwZkRYTnh0cDBTYUtxZ01RMDl6TEJndkQxTXYxMmNoRFd1MmptTE15Qk5OdkxHM0ZLOGVtVXBueEh6SzdDbDJrZVVsVjNZd0x6eDI0bmE5bzZ2WQ?oc=5",
+      "data": "2026-12-18T23:05:28Z"
      }
     ],
-    "controllato": "2026-12-18T22:10:27Z"
+    "controllato": "2026-12-19T23:58:32Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3299,6 +3320,13 @@
      "link": "https://www.ilgiornale.it/news/parlamento/fontana-apre-allelection-day-ma-aspettiamo-la-consulta/",
      "data": "2026-12-18T11:00:00Z",
      "da": "feed"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Condono, ok al silenzio-assenso. Salta il blitz sulla sanatoria 2003. Idroelettrico, contro tutti gli Enti",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTZzSENhOFZsdnF1dTFDUHRrWWYyaDNPYlBiaXZnUEhQNlMzRzYzaFl0dndUaGkzekRuV2NNTkxDaUFpYUNzRjBmQTFPQ21BMGdKM0tuMlE2aWFseU82NU9jY0hJN01JUlRpeWZmc21RQVpaT01adl9WeUV5V1M0Z1VIRWhzd2FnWVJlSnZQRUdfZFJJdTNhX0ZNeG9QRkx00gGfAUFVX3lxTE1nYWpmS3RYVWZoVzhEV2l4b0V2SXNTcmJ1Mk1HQnhQb0F0aThib1hlT2xTUEZBdVBTbFhPRVJVQ3hsT1JObVVEbVVnUHIwZkRYTnh0cDBTYUtxZ01RMDl6TEJndkQxTXYxMmNoRFd1MmptTE15Qk5OdkxHM0ZLOGVtVXBueEh6SzdDbDJrZVVsVjNZd0x6eDI0bmE5bzZ2WQ?oc=5",
+     "data": "2026-12-18T23:05:28Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -3356,11 +3384,11 @@
     "domanda": "Bari Brt segnaletica lungomare riservata | Bari Brt segnaletica lungomare",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-18T22:10:35Z"
+    "controllato": "2026-12-19T23:58:40Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3400,11 +3428,19 @@
     "domanda": "Catanzaro Carabinieri 295 ndrangheta bilancio | Catanzaro Carabinieri 295 ndrangheta",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
-    "grandi": [],
-    "controllato": "2026-12-18T22:10:43Z"
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Carabinieri Catanzaro, 9 omicidi di 'ndrangheta scoperti e 295 arresti nel 2026",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYzh3OHhRdFdpQkZNTnhjVG9URUduaHl6emlkQ2ozbkJRQ25fTXBuNW5QcUc5T2JSRG9sc2hJcUlPV3I0cmc2dnNwaFpQVUdOclplQmRnWTh3TW5XVHJOODdsbEh1eFA3VEhLci1qREhLaEV2MEJJQm1tS2IzdUYxQlFoR1FEcVRlUDVkd25LRUREUm5Ib1EwU1A0OFdWMjdWN3Jzbzd3VzNhTkF3c1paSWRTanljRkdDU1NubjRPTFlHZWt1NnRHT0JEYXlVU1ZiMUoxd3dLck4waTRMSWpUTDlMd1ZfRG5samZBU0hneTNUSVdhMnFRdll1Z9IBgAJBVV95cUxQTXlsLTdjNFJVM0JSR1FTLXc2NGpqMmFLLU9laHJ2MzJHVjZGWXF1VzFqejZtV21IU3J1TkJpSFczcU0xZl9lUU53SzQxaVQ1ZkJOdjB6Y1dBWGhJdmFqWHMzaTAtMzlmTGlDbmlhV3NfTXdyRlhBdGlBbjRFMk81R29IQm5LMmNTcUpfckdvNTRKdjE4S05vQlZqLXZUTEpUenA1TlRwc21mUkRnWW9uOVNUQUNMajhOWkg1NVdLUUY4VUMyS3BIcVI4RzV3aG1abUFnWDQ4Qjh2RDhBbTlUVUNTM2dDeGU0STlJTjUya3FOYjR6SV9IWEJVNlNvV0pk?oc=5",
+      "data": "2026-12-17T11:22:00Z"
+     }
+    ],
+    "controllato": "2026-12-19T23:58:48Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3452,7 +3488,7 @@
     "domanda": "Petilia Nicolazzi concussione sessuale sindaco | Petilia Nicolazzi concussione sessuale",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 24,
     "grandi": [
      {
       "testata": "Il Fatto Quotidiano",
@@ -3462,9 +3498,9 @@
       "data": "2026-12-18T09:16:58Z"
      }
     ],
-    "controllato": "2026-12-18T22:10:51Z"
+    "controllato": "2026-12-19T23:58:56Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3509,7 +3545,7 @@
     "domanda": "riscrivere continua governo manovra niente | riscrivere continua governo manovra",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 27,
     "grandi": [
      {
       "testata": "Avvenire",
@@ -3519,9 +3555,9 @@
       "data": "2026-12-17T21:38:41Z"
      }
     ],
-    "controllato": "2026-12-18T22:10:59Z"
+    "controllato": "2026-12-19T23:59:04Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3560,9 +3596,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-18T22:11:07Z"
+    "controllato": "2026-12-19T23:59:12Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3579,9 +3615,20 @@
     "pubblicato": "2026-12-17T14:05:12Z",
     "canale": "rss"
    },
-   "altre": [],
+   "altre": [
+    {
+     "id": "d0921c5c050c1fc8",
+     "fonte": "repubblicasud",
+     "titolo": "Coppa Italia: tre giornate di squalifica a McTominay e Viery",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/mctominay_viery_squalifica_napoli_rissa-425804507/",
+     "pubblicato": "2026-12-17T16:56:41Z",
+     "canale": "sitemap"
+    }
+   ],
    "membri": [
-    "ffe99c1a5d28b4db"
+    "ffe99c1a5d28b4db",
+    "d0921c5c050c1fc8"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-17T19:45:55Z",
@@ -3591,19 +3638,19 @@
     "domanda": "McTominay Pulisic Napoli Milan abbraccia | McTominay Pulisic Napoli Milan",
     "riuscito": true,
     "errore": "",
-    "risultati": 58,
+    "risultati": 55,
     "grandi": [
      {
       "testata": "Corriere della Sera",
       "dominio": "corriere.it",
       "titolo": "Napoli - Milan: 1-1 | Serie A - Risultati | Corriere della Sera",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWpYRWE4ZjVJclZRelBrd2RIUkhXeEp4N0FXZHpGWDlIazBhcC0tXzV6RFlZTWF5TnpHTDk4NVBBeXVTUzFPOUF4VEVNSjZYQmZKQmRkUW5xUDc4MlZxQ29Cd3c4YlJRLTF3YVNOb1NvVk91TURFR1hBOTJWbE5mU2V5anpreFY4SFE?oc=5",
-      "data": "2026-12-18T03:03:15Z"
+      "data": "2026-12-19T11:51:27Z"
      }
     ],
-    "controllato": "2026-12-18T22:11:15Z"
+    "controllato": "2026-12-19T23:59:20Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3613,9 +3660,25 @@
      "data": "2026-12-17T01:26:45Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "La rissa tra Scott McTominay e Viery durante Napoli-Fiorentina",
+     "link": "https://www.ilpost.it/flashes/rissa-mc-tominay-viery-napoli-fiorentina/",
+     "data": "2026-12-17T06:30:52Z",
+     "da": "feed",
+     "prima": true
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "La rissa tra Scott McTominay e Viery durante Napoli-Fiorentina",
+     "link": "https://www.ilpost.it/flashes/rissa-mc-tominay-viery-napoli-fiorentina/",
+     "data": "2026-12-17T06:30:52Z",
+     "da": "feed"
+    }
+   ]
   },
   "ed9aea390c536049": {
    "id": "ed9aea390c536049",
@@ -3643,9 +3706,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-18T22:11:23Z"
+    "controllato": "2026-12-19T23:59:28Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3676,9 +3739,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-18T22:11:27Z"
+    "controllato": "2026-12-19T23:59:32Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4817,6 +4880,13 @@
      "link": "https://www.ilfattoquotidiano.it/2026/12/19/intimidazione-giudice-mariano-lecce-cuore-animale-tomba-notizie/8608064/",
      "data": "2026-12-19T16:07:55Z",
      "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Nel pacco il cuore di un animale trafitto da un chiodo: a Lecce nuova minaccia alla giudice sotto scorta Francesca Mariano",
+     "link": "https://lecce.corriere.it/notizie/cronaca/26_dicembre_18/nel-pacco-il-cuore-di-un-animale-trafitto-da-un-chiodo-a-lecce-nuova-macabra-minaccia-alla-giudice-sotto-scorta-mariano-4baf3a43-dcfd-4ec3-8b3c-48cc4c3caxlk.shtml",
+     "data": "2026-12-18T16:17:16Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -4935,11 +5005,11 @@
     "domanda": "Europa Italia raffinerie vogliono riaprire | Europa Italia raffinerie vogliono",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-18T22:04:06Z"
+    "controllato": "2026-12-19T23:59:40Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4981,9 +5051,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-18T22:04:11Z"
+    "controllato": "2026-12-19T23:59:48Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5039,11 +5109,11 @@
     "domanda": "Puteolana Portici Domitiana scattano arresti | Puteolana Portici Domitiana scattano",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-18T22:04:31Z"
+    "controllato": "2026-12-19T23:59:56Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5083,11 +5153,11 @@
     "domanda": "Puglia straordinari festività arrivano Natale | Puglia straordinari festività arrivano",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-18T22:04:39Z"
+    "controllato": "2026-12-20T00:00:04Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5127,19 +5197,11 @@
     "domanda": "Salerno Placido Domingo Teatro Verdi | Salerno Placido Domingo Teatro",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "De Luca, 'Plácido Domingo alla direzione artistica del teatro Verdi di Salerno'",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQV2Jza1FKWmV2d0lEbEtXbllnZ0pyX2s2QXRTcG9kcEdFRXBnYzQxcUgzZEkxRWRDMUswLUU5RnU2QmhVNF9aUWh0a3JuT29vZ1Z5NEZmV1FhQ2lUUXVQcnVUUWlQcVgwOWVKZGZ6MXYyNnRlMHl3UEFTZzc2WTFtZ1NnaHpQeW9lb0UzR0VHRkRxSTRYTjZxWFRNSUZZUGVYc3Mwc2F1Vks5UFZZZ1F3U1VnMjgwTFItWXV6WXJuOFhYdGZuMzdCeE9FQWMzaEN6QzlDR25sY2NsQmw1OS1Yal9US29qUEZvbjBCV2I5MU5MOVBmUEl6cy130gH_AUFVX3lxTE5HZ0NNVTRDWUNFTXFZX3ZRTkV4Q3hFR3lMMUQyckdkTXRoczV4THRtdjNlVHd5THRRS3lBNFo0Sjdnc0wxWHNUNWZZVlFjRUlaZTFIZl8zaEZYRnA4cFpyNE1RbXhNcjhtd1NiaF9WRV90VEJQOHhaQ1EtZXlyS2d1cmM0ZHRWSWlmNC1rQU9rWmw0d0dIQTlGR0U5X1RUdUVZd2Z2bzF3bjhzYmMxQXA5WEZzVmJ2LTZodjE3bEVremQ2OUJSUnRkQlY2ZGd1RnN0OTRWOTBkMW5WYWI1M2xyazFnRThuTXp6ZFA1Q0JIU3h2a2VhUy0wMlR1NERNQQ?oc=5",
-      "data": "2026-12-18T14:35:00Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:04:47Z"
+    "risultati": 51,
+    "grandi": [],
+    "controllato": "2026-12-20T00:00:12Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5187,11 +5249,11 @@
     "domanda": "Bari indifferenti restiamo tragedie vescovo | Bari indifferenti restiamo tragedie",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-18T22:04:55Z"
+    "controllato": "2026-12-20T00:00:20Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5231,19 +5293,11 @@
     "domanda": "Gallipoli Fasano centrodestra consiglieri Terremoto | Gallipoli Fasano centrodestra consiglieri",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Si dimettono 9 consiglieri, cade la giunta del sindaco di Gallipoli",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0MtN25vSXhUYnVHREpocXQtaVRVVGVsTHVXNlpkdGdRMXdyQ1VFWVZwTTFuYk5vSzVIZFhPTW4tNHZFbGtpZVczcV92WlZvSWxNUHN5SzRoazNkdEpmaHFkV1F2YlA3eWJyQ3BiVUYxbHl2d2hjanphTjZrVXN1ZmlHV04zTTA4N3FKcDRrSEpZcllmSTJPaU9SdXFXeWQweXRaaHZ0aGs5c2w2VWRnQTBiMlZXSmRmSlktRGtXTmFyS1pwUFpaSjRmTUwwVVZyc2tlcGZrV1Y0ejNBQTJkbnhLcDFja3F5NVHSAe8BQVVfeXFMUG45c0VXU2FmUWVJSWxHWGFyVV9IQ1BJTTItX1pyaGdfX2xiQ0J3SHMtSFBhaW5icmEyQTFqcnhic1lwZ3pLWjl0ajcwa3lYdlF0cDkyT2s1SU45SUluNGhlazVlUjROVVBsY1lzN21RQzA1ZTJNNVlUZVVnUTNHWDdvcUhoQUxtb2dLSXllWVBCM0xacTdub0RBRGk0ZWRSNkstZ1JTTGl2MUE5WmpHQ3pobEhiQ0x2WF9oRlJfS25hTG5aREFwcmZwUDlIWF9rNEdXMGpEZkJLUjhzcmtJT2hmckVoTHdpbXNHOUhOeG8?oc=5",
-      "data": "2026-12-18T21:05:00Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:05:03Z"
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-20T00:00:28Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5280,11 +5334,11 @@
     "domanda": "Ucraina Putin territori arriverà cedendo | Ucraina Putin territori arriverà",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-18T22:05:11Z"
+    "controllato": "2026-12-20T00:00:36Z"
    },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5579,11 +5633,21 @@
      "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/criminalita/2026/12/19/giugliano-incendia-rifiuti-plastici-e-aggredisce-i-carabinieri",
      "pubblicato": "2026-12-19T12:43:42Z",
      "canale": "rss"
+    },
+    {
+     "id": "bc2ffcba57c5d94f",
+     "fonte": "repubblicasud",
+     "titolo": "Sorpreso a incendiare rifiuti, manda sette carabinieri in ospedale a Giugliano",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/sorpreso_a_incendiare_rifiuti_manda_sette_carabinieri_in_ospedale-425809727/",
+     "pubblicato": "2026-12-19T10:17:56Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "ef020041b32bf56d",
-    "96f1133aabc60a2a"
+    "96f1133aabc60a2a",
+    "bc2ffcba57c5d94f"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-19T19:08:07Z",
@@ -5614,6 +5678,13 @@
      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcjQ1cFdMSGR2eTJMaG9ZV0J3TGhZQmVERy1Wb3VIdkd2YkticWU1cFRJbnlKNWZONFV1YWZtbmNHcmtzcmFMZ2JyOE5FcHBsUGl0YnVEWjhkUnhhMGJDU285Y2ZhYW50aUdOWk1fenRtNVVqNVFVTko3cF94dVpBajRBYWx4RmhDTkRWMDBHWmtvVzVYTWtvNHhPUDhpYVVRWk9JbTRHYUR2cUl6SlNpNWwtYU1WanhKcjhobFIzTm42aERmeE03MnBtb3daa1ZxWWFSYUJYbjRJZjZTWEJzM003LXRHdk9XLXIzNHU0d3M0eVZESEp2YUtjVWphcmfSAYQCQVVfeXFMT1ZYZldRekFTY1h6MG16TkpKRGl1OUJfWG5HQmt1TEFSMDEyV1Nwam1XdFBNUVRKTlhJVGdQYXJtQ3RHVm13ZEt2YUViMFQyeWxqaVVreGw3Q1RXYkY3N044c0J1dGxHTXdpM2pFV09EV3g2WFE5S0Q0Zmh6RllpV2JjcGNkZ19QTE9CMVVGLW1TemRubDkwbEVGQ0tGdzVRSUpWWGRWOEQ1UmxhUW9FX2FzWHQ5VTBFZzlkN05vb3BnQjFGSEV1Z0FKWkl4dlN1MjRIblBiY1dqMmVsa25kMU9BcERrSGpxYng2d1dzYjhhcE45TDd4UGJzOGxKYVJaQ0ZTblA?oc=5",
      "data": "2026-12-19T08:08:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Sorpreso a incendiare rifiuti, manda sette carabinieri in ospedale",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/sorpreso-a-incendiare-rifiuti-manda-sette-carabinieri-in-ospedale_31bd67ff-7f19-4ed7-acbb-9a9657044b70.html",
+     "data": "2026-12-19T09:13:48Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -5862,6 +5933,240 @@
     "controllato": "2026-12-19T19:09:02Z"
    },
    "ultimo_controllo": "2026-12-19T19:08:07Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "51bd69e95f1200a0": {
+   "id": "51bd69e95f1200a0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "51bd69e95f1200a0",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, al via la riapertura parziale della preferenziale: si torna a viaggiare tra San Pasquale e Piazza Vittoria",
+    "estratto": "Piccola boccata d?ossigeno per la viabilità a Napoli, nell'area della Riviera di Chiaia, anche se il ritorno alla normalità resta ancora parziale. È in fase di...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_al_via_la_riapertura_parziale_preferenziale_si_torna_viaggiare_san_pasquale_piazza_vittoria-9959590.html",
+    "pubblicato": "2026-12-18T14:01:42Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "2dfaf915682efa58",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, riaperta la preferenziale alla Riviera di Chiaia",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/napoli_riaperta_la_preferenziale_alla_riviera_di_chiaia-425809661/",
+     "pubblicato": "2026-12-19T09:36:59Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "51bd69e95f1200a0",
+    "2dfaf915682efa58"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T23:54:01Z",
+   "in_pagina_dal": "2026-12-19T23:54:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli San Pasquale Piazza Vittoria | Napoli San Pasquale Piazza",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 54,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Lavori abusivi nel ristorante di prossima apertura alla Riviera di Chiaia: scatta il sequestro",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekRtVkNwazVBclkxOFpZTmdQeFZGWGpSNldtRWlJZ3BPZVg3d09SOGtSTEM5bTZNX0hYQnR5czBjeW9PcVRIVzhBY2ZOSXc4MHYza0s2bmhOdzFfNl9yLXc3aXF0NWc0Yjk5eWo1cFIzdTZOQU1sYk9HS0JWcDJEU09sOGdpMEhRMm1jMTRBcmhmLXVmaHdVaUdoaFYzZk92UUJuLU9YaDlUdDl5VmFJYk1ucnprVW90MjRzNkR5NF81dw?oc=5",
+      "data": "2026-12-17T11:22:54Z"
+     }
+    ],
+    "controllato": "2026-12-19T23:54:20Z"
+   },
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Lavori abusivi nel ristorante di prossima apertura alla Riviera di Chiaia: scatta il sequestro",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekRtVkNwazVBclkxOFpZTmdQeFZGWGpSNldtRWlJZ3BPZVg3d09SOGtSTEM5bTZNX0hYQnR5czBjeW9PcVRIVzhBY2ZOSXc4MHYza0s2bmhOdzFfNl9yLXc3aXF0NWc0Yjk5eWo1cFIzdTZOQU1sYk9HS0JWcDJEU09sOGdpMEhRMm1jMTRBcmhmLXVmaHdVaUdoaFYzZk92UUJuLU9YaDlUdDl5VmFJYk1ucnprVW90MjRzNkR5NF81dw?oc=5",
+     "data": "2026-12-17T11:22:54Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "b5f47c4f37a81fcf": {
+   "id": "b5f47c4f37a81fcf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b5f47c4f37a81fcf",
+    "fonte": "repubblicasud",
+    "titolo": "Campi Flegrei, sei mesi senza treni, l’ira dei sindaci: “Salvini venga qui...”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/campi_flegrei_sei_mesi_senza_treni_l_ira_dei_sindaci_salvini_venga_qui-425801799/",
+    "pubblicato": "2026-12-17T05:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "54a4d0bb00555b9f",
+     "fonte": "ilmattino",
+     "titolo": "Campi flegrei, il sindaco Manzoni: «Bocciatura emendamenti vuol dire non ascoltare cittadini»",
+     "estratto": "«La bocciatura degli emendamenti al Decreto Campi Flegrei da parte della Camera significa una cosa sola, scegliere di non ascoltare le necessità dei cittadini. Quelle proposte...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_sindaco_manzoni_bocciatura_emendamenti_vuol_dire_non_ascoltare_cittadini-9957132.html",
+     "pubblicato": "2026-12-17T07:24:14Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b5f47c4f37a81fcf",
+    "54a4d0bb00555b9f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T23:54:01Z",
+   "in_pagina_dal": "2026-12-19T23:54:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campi Flegrei Salvini sindaci treni | Campi Flegrei Salvini sindaci",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-19T23:54:24Z"
+   },
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "Come sta cambiando il piano straordinario per i Campi Flegrei",
+     "link": "https://www.ilpost.it/2026/12/17/decreto-legge-campi-flegrei-piano-aiuti-voto-camera/",
+     "data": "2026-12-17T09:10:59Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "093aae19f9cbdbec": {
+   "id": "093aae19f9cbdbec",
+   "sezione": "territori",
+   "notizia": {
+    "id": "093aae19f9cbdbec",
+    "fonte": "repubblicasud",
+    "titolo": "Incidente mortale nell’Agrigentino, perde la vita un uomo di 64 anni",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/incidente_mortale_nell_agrigentino_perde_la_vita_un_uomo_di_64_anni-425806758/",
+    "pubblicato": "2026-12-18T11:15:16Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "0b3e5b0f09715f16",
+     "fonte": "lacnews24",
+     "titolo": "Acri, incidente durante il lavoro: perde la vita un uomo",
+     "estratto": "La tragedia nel primo pomeriggio mentre era impegnato nella potatura di alcuni alberi. Accertamenti in corso da parte delle forze dell'ordine",
+     "link": "https://www.lacnews24.it/cronaca/acri-incidente-durante-il-lavoro-perde-la-vita-un-uomo-qv5wj8jw",
+     "pubblicato": "2026-12-19T15:16:58Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "093aae19f9cbdbec",
+    "0b3e5b0f09715f16"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T23:54:01Z",
+   "in_pagina_dal": "2026-12-19T23:54:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Agrigentino Incidente mortale perde vita | Agrigentino Incidente mortale perde",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-19T23:54:32Z"
+   },
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ea033e33b0482134": {
+   "id": "ea033e33b0482134",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ea033e33b0482134",
+    "fonte": "repubblicasud",
+    "titolo": "Incendiata auto dell’assessore all’Ambiente a San Giorgio Ionico: “Non ci faremo condizionare”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/incendiata_auto_assessore_ambiente_san_giorgio_ionico-425811656/",
+    "pubblicato": "2026-12-19T19:46:55Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4f7ccf12a4fc0f5d",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "San Giorgio Ionico, data alle fiamme l'auto dell’assessore Grimaldi: si indaga",
+     "estratto": "Non si esclude l’ipotesi intimidatoria, solidarietà dalla giunta",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2256755/san-giorgio-ionico-data-alle-fiamme-l-auto-dellassessore-grimaldi-si-indaga.html",
+     "pubblicato": "2026-12-19T20:37:25Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ea033e33b0482134",
+    "4f7ccf12a4fc0f5d"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T23:54:01Z",
+   "in_pagina_dal": "2026-12-19T23:54:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ambiente San Giorgio Ionico condizionare | Ambiente San Giorgio Ionico",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-19T23:54:40Z"
+   },
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "49ba53783b85cbb7": {
+   "id": "49ba53783b85cbb7",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "49ba53783b85cbb7",
+    "fonte": "facta",
+    "titolo": "Non è vero che il segretario generale della NATO ha detto a Zelensky di dimettersi",
+    "estratto": "Il video usato come prova è un deepfake",
+    "link": "https://www.facta.news/antibufale/segretario-nato-chiede-dimissioni-zelensky",
+    "pubblicato": "2026-12-18T08:30:37Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "49ba53783b85cbb7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-19T23:54:01Z",
+   "in_pagina_dal": "2026-12-19T23:54:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "NATO Zelensky segretario dimettersi generale | NATO Zelensky segretario dimettersi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-19T23:54:48Z"
+   },
+   "ultimo_controllo": "2026-12-19T23:54:01Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
