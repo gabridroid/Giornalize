@@ -1,6 +1,686 @@
 {
- "aggiornato": "2026-12-19T23:54:01Z",
+ "aggiornato": "2026-12-20T05:09:06Z",
  "notizie": [
+  {
+   "id": "b0d5c0f4a4860d91",
+   "fonte": "repubblicasud",
+   "titolo": "Clementino e Rocco Hunt: “Noi, fratelli di palco, il nostro freestyle al Lego Lab”",
+   "estratto": "",
+   "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/clementino_e_rocco_hunt_noi_fratelli_di_palco_il_nostro_freestyle_al_lego_lab-425811710/",
+   "pubblicato": "2026-12-20T05:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "7e2d2ca33578406c",
+   "fonte": "corriere",
+   "titolo": "Guerra Iran-Usa e Israele, le notizie in diretta |",
+   "estratto": "Le notizie sul conflitto tra Israele, Usa e Iran di domenica 20 dicembre, in diretta.",
+   "link": "https://www.corriere.it/esteri/diretta-live/26_dicembre_20/iran-usa-news-diretta.shtml",
+   "pubblicato": "2026-12-20T04:51:21Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "509078f2a5eb8c0d",
+   "fonte": "rainews",
+   "titolo": "Nyt, l'ombra dell'intelligence russa sull'esplosione della fabbrica di armi serba",
+   "estratto": "Il disastro di Baric, Nyt: \"Per i servizi USA è opera del Gru, spionaggio militare di Mosca\". La deflagrazione ha causato la morte di almeno 14 persone e il ferimento di oltre 1.700 individui",
+   "link": "https://www.rainews.it/articoli/2026/12/nyt-lombra-dellintelligence-russa-su-esplosione-della-fabbrica-di-armi-serba-la-guerra-in-ucraina-c6c99eaa-47a9-445b-9547-5a18e8718079.html",
+   "pubblicato": "2026-12-20T04:48:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "c4d80a2f5918d963",
+   "fonte": "internazionale",
+   "titolo": "George Michael e le parole per raccontarsi",
+   "estratto": "A dieci anni dalla morte della pop star britannica un suo vecchio album di cover ci racconta molto di lui Leggi",
+   "link": "https://www.internazionale.it/opinione/daniele-cassandro/2026/12/20/george-michael-songs-from-the-last-century",
+   "pubblicato": "2026-12-20T04:44:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "8121262a242ebd1e",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "«Classi separate per disabili»: scoppia la bufera a Cerignola",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2256685/classi-separate-per-disabili-scoppia-la-bufera-a-cerignola.html",
+   "pubblicato": "2026-12-20T04:44:01Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "8705c9c2311582ee",
+   "fonte": "rainews",
+   "titolo": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
+   "estratto": "Anche il Covid-19 tra le malattie prevedibili. Il Disease Forecasting Hub svela il sistema con sei modelli per anticipare i picchi: deep e machine learning per le previsioni",
+   "link": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
+   "pubblicato": "2026-12-20T04:36:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3892854dd696f420",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Natale, orecchiette e pandoro: ecco i rincari della Vigilia sulle tavole dei baresi",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2256676/natale-orecchiette-e-pandoro-ecco-i-rincari-della-vigilia-sulle-tavole-dei-baresi.html",
+   "pubblicato": "2026-12-20T04:35:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "efe49ebf1061be13",
+   "fonte": "internazionale",
+   "titolo": "Una valle esplosiva",
+   "estratto": "Dopo un secolo di produzione di munizioni, ma anche di incidenti e inquinamento, tra Colleferro e Anagni arrivano nuovi impianti. Ma c’è chi propone un’altra idea di sviluppo Leggi",
+   "link": "https://www.internazionale.it/reportage/marina-forti/2026/12/20/valle-sacco-fabbriche-esplosivi",
+   "pubblicato": "2026-12-20T04:31:01Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "1dd36fea4dee4c0a",
+   "fonte": "corriere",
+   "titolo": "Elezioni comunali a Torino, Saracco apre la campagna elettorale: «No alla bocciofila occupata da Askatasuna, sì ai giovani e alle start up»",
+   "estratto": "L’ex rettore del Politecnico inaugura Casa Innova, il quartier generale della lista di centro. Nessuna indiscrezione sulla possibie squadra di governo",
+   "link": "https://torino.corriere.it/notizie/politica/elezioni/26_dicembre_20/elezioni-comunali-torino-saracco-campagna-elettorale-askatasuna-giovani-startup-e595651b-8766-43e6-8a58-fa79e270dxlk.shtml",
+   "pubblicato": "2026-12-20T04:30:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "9d93406641babc3e",
+   "fonte": "ilgiornale",
+   "titolo": "La stretta Bce ai tassi pesa sulle pmi",
+   "estratto": "",
+   "link": "https://www.ilgiornale.it/news/politica-economica/la-stretta-bce-ai-tassi-pesa-sulle-pmi/",
+   "pubblicato": "2026-12-20T04:27:10Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "4d128f7084574f9d",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "La banda della marmotta del Foggiano: un imputato assolto, in 6 vanno a processo",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2256686/la-banda-della-marmotta-del-foggiano-un-imputato-assolto-in-6-vanno-a-processo.html",
+   "pubblicato": "2026-12-20T04:25:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "0d4349c232860e6e",
+   "fonte": "ilgiornale",
+   "titolo": "Parte la sfida Arvedi-Danieli per il podio dell’acciaio italiano",
+   "estratto": "",
+   "link": "https://www.ilgiornale.it/news/aziende/parte-la-sfida-arvedi-danieli-per-il-podio-dellacciaio-italiano/",
+   "pubblicato": "2026-12-20T04:21:28Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "3b9822a2141ab779",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Pizzo ai lidi e ai pescatori, l’ombra dei clan sulla costa jonica: a processo anche il sindaco di Scanzano Jonico",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/matera/2256688/pizzo-ai-lidi-e-ai-pescatori-lombra-dei-clan-sulla-costa-jonica-a-processo-anche-il-sindaco-di-scanzano-jonico.html",
+   "pubblicato": "2026-12-20T04:02:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "8f47de5be2f27fab",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Giordania, nove persone giustiziate per 'terrorismo'",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2257150/giordania-nove-persone-giustiziate-per-terrorismo.html",
+   "pubblicato": "2026-12-20T03:55:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "5df1eef9aac3b4e4",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2257149/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti.html",
+   "pubblicato": "2026-12-20T03:25:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "14f9da0ee6015d43",
+   "fonte": "quotidianodelsud",
+   "titolo": "Noemi Bocchi ha vinto Ballando, Aurora Ramazzotti seconda e Monica Guerritore fuori dal podio: il racconto della finale",
+   "estratto": "Il Quotidiano del Sud Noemi Bocchi ha vinto Ballando, Aurora Ramazzotti seconda e Monica Guerritore fuori dal podio: il racconto della finale (Adnkronos) – Noemi Bocchi e Giovanni Pernice hanno…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/noemi-bocchi-ha-vinto-ballando-aurora-ramazzotti-seconda-e-monica-guerritore-fuori-dal-podio-il-racconto-della-finale",
+   "pubblicato": "2026-12-20T03:03:39Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "03ca80abe5162846",
+   "fonte": "laverita",
+   "titolo": "Oggi in edicola del 20 dicembre 2026",
+   "estratto": "I pm intercettano Ilda Boccassini con i giornalisti di «Repubblica»: un trojan nell'inchiesta sui depistaggi legati alle stragi del '92.",
+   "link": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-20",
+   "pubblicato": "2026-12-20T03:00:30Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "51a886f9c560827f",
+   "fonte": "lastampa",
+   "titolo": "Irene, Pietro, Davide e lo strazio dei genitori: “Abbiamo perso le nostre luci”",
+   "estratto": "Il dolore delle famiglie dei ragazzi morti nell’incidente di Carignano: «Sarà dura vivere senza di loro»",
+   "link": "https://www.lastampa.it/torino/2026/12/20/news/pietro-fenoglio-davide-sola-strazio-genitori-ultimi-messaggi-15832839/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "5a21e4a2756779b3",
+   "fonte": "lastampa",
+   "titolo": "Carignano, il dolore di perdere un figlio: tocca a noi aiutare chi soffre",
+   "estratto": "Non esiste nemmeno la parola per dirlo. Così ricca e piena di sfumature com’è, la lingua italiana ammutolisce di fronte alla condizione del genitore che perde un figlio. Un’orfanità al ...",
+   "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/20/news/carignano_il_dolore_di_perdere_un_figlio_tocca_a_noi_aiutare_chi_soffre-15832775/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "9a8a1f1a75e2187b",
+   "fonte": "lastampa",
+   "titolo": "I sogni spezzati di tre amici inseparabili",
+   "estratto": "L’atletica, il cinema e l’amore per la terra. Le passioni e i progetti dei tre ragazzi nei ricordi commossi dei genitori",
+   "link": "https://www.lastampa.it/torino/2026/12/20/news/irene_pietro_e_davide_i_sogni_spezzati_di_tre_amici_inseparabili-15832819/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "0ffc70a2e434e081",
+   "fonte": "lastampa",
+   "titolo": "Imposte, previdenza e sgravi: le novità della legge di Bilancio",
+   "estratto": "Le ultime iniziative del governo prevedono benefici per più fasce di contribuenti e cittadini",
+   "link": "https://www.lastampa.it/economia/2026/12/20/news/manovra_legge_bilancio_governo_imposte_previdenza_sgravi_le_novita-15832848/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3bf2a46b71b56782",
+   "fonte": "lastampa",
+   "titolo": "Barachini: “Dalla web tax altri fondi all’editoria per redistribuire gli utili dei big digitali”",
+   "estratto": "Il sottosegretario: “Meloni intervenuta in prima persona, errato eliminare il contributo pubblico”",
+   "link": "https://www.lastampa.it/economia/2026/12/20/news/barachini_web_tax_fondi_editoria_digitali-15832808/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "db48a109fa726aa9",
+   "fonte": "lastampa",
+   "titolo": "Gros-Pietro: “Sull’Ai vedo il rischio bolla”",
+   "estratto": "Il presidente di Intesa Sanpaolo: con Mps nasce la seconda banca europea",
+   "link": "https://www.lastampa.it/economia/2026/12/20/news/gros-pietro_sull_ai_vedo_il_rischio_bolla-15832823/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "1ff9077071897655",
+   "fonte": "lastampa",
+   "titolo": "Un centro-sinistra che non difende l’aggredito si condanna alla sconfitta",
+   "estratto": "Non vale solo per l’Ucraina: è un principio generale",
+   "link": "https://www.lastampa.it/politica/2026/12/20/news/un_centro-sinistra_che_non_difende_l_aggredito_si_condanna_alla_sconfitta-15832802/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "edf4fa2fa1d42305",
+   "fonte": "lastampa",
+   "titolo": "Il report segreto Usa: “L’esplosione in Serbia, opera di 007 di Mosca”",
+   "estratto": "L’indiscrezione del New York Times da fonti d’intelligence. L’attentato sarebbe un atto di guerra contro un Paese amico",
+   "link": "https://www.lastampa.it/esteri/2026/12/20/news/usa_esplosione_serbia_russia-15832846/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "8fde584c893fd8ca",
+   "fonte": "lastampa",
+   "titolo": "La seconda vita di Alice Huang. A Shanghai abiti e scarpe griffati ma non può lasciare la Cina",
+   "estratto": "In passato frequentò un corso di “seduzione” da 9000 dollari",
+   "link": "https://www.lastampa.it/esteri/2026/12/20/news/la_seconda_vita_di_alice_huang_a_shanghai_abiti_e_scarpe_griffati_ma_non_puo_lasciare_la_cina-15832816/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "6f8851352fc12e59",
+   "fonte": "lastampa",
+   "titolo": "Monsignor Savino: “Di fronte a questo cimitero del mare l’Europa pensa solo al suo tornaconto”",
+   "estratto": "Il vescovo vice presidente della Cei: “Chi ha chiuso le porte ha le sue impronte sulle vittime. Restiamo umani anche nell’urna”",
+   "link": "https://www.lastampa.it/cronaca/2026/12/20/news/monsignor_savino_di_fronte_all_olocausto_del_mare_l_europa_pensa_al_suo_tornaconto-15832811/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "f3b6ac8aed5a0ad0",
+   "fonte": "lastampa",
+   "titolo": "Il cambiamento climatico è il tallone d’Achille delle centrali nucleari: il caso francese",
+   "estratto": "La siccità compromette la produzione degli impianti",
+   "link": "https://www.lastampa.it/cronaca/2026/12/20/news/cambiamento-climatico-centrali-nucleari-francia-caldo-siccita-15832796/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "0d9b3517873ddf85",
+   "fonte": "lastampa",
+   "titolo": "Corsa all’ultimo regalo. Ma la spesa maggiore è per il “Natalino” con gli amici",
+   "estratto": "Strade e città affollate nell’ultimo week end prima delle Feste. Sempre più diffusa l’usanza di festeggiare prima “con chi vuoi”",
+   "link": "https://www.lastampa.it/cronaca/2026/12/20/news/corsa_all_ultimo_regalo_ma_la_spesa_maggiore_e_per_il_natalino_con_gli_amici-15832769/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "5b600b47fd6a93ee",
+   "fonte": "lastampa",
+   "titolo": "Massimo Bottura: “Questo Natale mi sono fatto un regalo: una scuola in campagna per i giovani”",
+   "estratto": "Il super-chef: «A Modena abbiamo appena creato uno spazio per una ventina di ragazzi»",
+   "link": "https://www.lastampa.it/sapore/2026/12/20/news/massimo_bottura_natale_scuola_campagna_modena_giovani-15829852/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3d00fecb0aafe349",
+   "fonte": "lastampa",
+   "titolo": "Il vino? Si impara a conoscerlo anche su Internet",
+   "estratto": "Nulla può sostituire la degustazione col calice, ma si moltiplicano i siti che diffondono la cultura enologica attraverso giochi online. Il fenomeno è battezzato “wine gamification”",
+   "link": "https://www.lastampa.it/sapore/2026/12/17/news/vino_giochi_online_wine_gamification-15829497/",
+   "pubblicato": "2026-12-20T03:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "c7bfaa5fcfe9968c",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Icaro e la tavola di Natale con i «parenti serpenti»",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/icaro/2256756/icaro-e-la-tavola-di-natale-con-i-parenti-serpenti.html",
+   "pubblicato": "2026-12-20T02:57:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "f1d1a479162cc29c",
+   "fonte": "rainews",
+   "titolo": "Israele, proteste e scontri contro il governo: almeno 45 arresti e 43 agenti feriti",
+   "estratto": "Bloccati autostrada Ayalon e binari, proiettile vicino a casa di Golan. Nella Striscia 2 neonati uccisi dal gelo, 9 nei raid Idf. Yemen: 10 vittime in attacchi attribuiti a Riad. Eisenkot: \"4 mesi…",
+   "link": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
+   "pubblicato": "2026-12-20T02:39:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "18db9c6ec354ba79",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Allerta tempesta negli Usa a Natale, 'traffico più intenso degli ultimi 20 anni'",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2257048/allerta-tempesta-negli-usa-a-natale-traffico-piu-intenso-degli-ultimi-20-anni.html",
+   "pubblicato": "2026-12-20T01:55:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "f4b9c2de6de93e3f",
+   "fonte": "repubblica",
+   "titolo": "Lampedusa, John non trova moglie e figlio: “Li tenevo, sono scivolati via”",
+   "estratto": "Il racconto di uno dei superstiti del naufragio di venerdì mattina",
+   "link": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_migranti_morti_storia_john-425811637/",
+   "pubblicato": "2026-12-20T01:50:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "31516fbbd3ff63b9",
+   "fonte": "rainews",
+   "titolo": "Libero dopo 30 anni nel braccio della morte: l'appello di Richard Glossip contro la pena capitale",
+   "estratto": "Sfuggito 9 volte al boia, Glossip è libero dopo l'annullamento della condanna. Sostenuto da Kim Kardashian, chiede di abolire la pena di morte",
+   "link": "https://www.rainews.it/articoli/2026/12/libero-dopo-30-anni-nel-braccio-della-morte-lappello-di-richard-glossip-contro-la-pena-capitale-4ad7bb4d-1f20-4eca-ac83-2ff1eec169ed.html",
+   "pubblicato": "2026-12-20T01:36:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "9b5f01fe2b7c6218",
+   "fonte": "libero",
+   "titolo": "Schlein umiliata in tv da questo signore: “Non me lo spiego”, chi è",
+   "estratto": "",
+   "link": "https://www.liberoquotidiano.it/news/politica/schlein-umiliata-in-tv-da-questo-signore-non-me-lo-spiego-chi-e/",
+   "pubblicato": "2026-12-20T01:19:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "3e6c4ec1c089c868",
+   "fonte": "quotidianodelsud",
+   "titolo": "Ballando, televoto choc: Guerritore eliminata da Ravagnani e il pubblico fischia",
+   "estratto": "Il Quotidiano del Sud Ballando, televoto choc: Guerritore eliminata da Ravagnani e il pubblico fischia (Adnkronos) – Televoto choc a Ballando con le stelle. Monica Guerritore e Luca Urso sono stati…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/ballando-televoto-choc-guerritore-eliminata-da-ravagnani-e-il-pubblico-fischia",
+   "pubblicato": "2026-12-20T01:05:05Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "7705bf42267dbdbc",
+   "fonte": "quotidianodelsud",
+   "titolo": "Ucraina, un avversario per Zelensky: Zaluzhny si dimette da ambasciatore a Londra, sfida il presidente?",
+   "estratto": "Il Quotidiano del Sud Ucraina, un avversario per Zelensky: Zaluzhny si dimette da ambasciatore a Londra, sfida il presidente? (Adnkronos) – Un avversario per Volodymyr Zelensky. L’ex comandante in…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/ucraina-un-avversario-per-zelensky-zaluzhny-si-dimette-da-ambasciatore-a-londra-sfida-il-presidente",
+   "pubblicato": "2026-12-20T01:05:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "407b7e5d04b7a538",
+   "fonte": "quotidianodelsud",
+   "titolo": "Maltempo, allerta arancione oggi in Friuli Venezia Giulia, Liguria, Emilia-Romagna e Toscana: il bollettino della Protezione civile",
+   "estratto": "Il Quotidiano del Sud Maltempo, allerta arancione oggi in Friuli Venezia Giulia, Liguria, Emilia-Romagna e Toscana: il bollettino della Protezione civile (Adnkronos) – Una vasta area di bassa…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/maltempo-allerta-arancione-oggi-in-friuli-venezia-giulia-liguria-emilia-romagna-e-toscana-il-bollettino-della-protezione-civile",
+   "pubblicato": "2026-12-20T01:04:55Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "cb03f842ecef7366",
+   "fonte": "quotidianodelsud",
+   "titolo": "Manovra, dalle pensioni con Quota 64 al condono fino alle rottamazioni: come cambia il disegno di legge",
+   "estratto": "Il Quotidiano del Sud Manovra, dalle pensioni con Quota 64 al condono fino alle rottamazioni: come cambia il disegno di legge (Adnkronos) – L’anticipo pensione, il condono, le rottamazioni, ma anche…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/manovra-dalle-pensioni-con-quota-64-al-condono-fino-alle-rottamazioni-come-cambia-il-disegno-di-legge",
+   "pubblicato": "2026-12-20T01:04:50Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "bd2725870ea1cdf7",
+   "fonte": "quotidianodelsud",
+   "titolo": "Ballando, cadono le maschere: per la giuria Bocchi deve vincere e Mariotto dà il suo primo 10",
+   "estratto": "Il Quotidiano del Sud Ballando, cadono le maschere: per la giuria Bocchi deve vincere e Mariotto dà il suo primo 10 (Adnkronos) – Alla finale di Ballando con le stelle tutto è possibile, persino che…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/ballando-cadono-le-maschere-per-la-giuria-bocchi-deve-vincere-e-mariotto-da-il-suo-primo-10",
+   "pubblicato": "2026-12-20T01:04:41Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "2bab82643732f191",
+   "fonte": "quotidianodelsud",
+   "titolo": "Ballando, Ravagnani ‘rimprovera’ d’Urso e la giurata ricorda Lucarelli: “Come lo scorso anno”",
+   "estratto": "Il Quotidiano del Sud Ballando, Ravagnani ‘rimprovera’ d’Urso e la giurata ricorda Lucarelli: “Come lo scorso anno” (Adnkronos) – Scintille durante la finale di Ballando con le stelle. Dopo il…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/ballando-ravagnani-rimprovera-durso-e-la-giurata-ricorda-lucarelli-come-lo-scorso-anno",
+   "pubblicato": "2026-12-20T01:04:31Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "499170f435d37ebb",
+   "fonte": "quotidianodelsud",
+   "titolo": "Infortunio a Ballando per Noemi Bocchi, salta l’esibizione finale? Pernice rassegnato: “Speriamo”",
+   "estratto": "Il Quotidiano del Sud Infortunio a Ballando per Noemi Bocchi, salta l’esibizione finale? Pernice rassegnato: “Speriamo” (Adnkronos) – Problemi per Noemi Bocchi durante la finale di Ballando con le…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/infortunio-a-ballando-per-noemi-bocchi-salta-lesibizione-finale-pernice-rassegnato-speriamo",
+   "pubblicato": "2026-12-20T01:04:21Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "a17956e5cd32a175",
+   "fonte": "quotidianodelsud",
+   "titolo": "Roma-Juve 0-3, contestazione per i giallorossi all’Olimpico: tutti i giocatori sotto la Curva",
+   "estratto": "Il Quotidiano del Sud Roma-Juve 0-3, contestazione per i giallorossi all’Olimpico: tutti i giocatori sotto la Curva (Adnkronos) – Scene surreali allo stadio Olimpico nel finale di Roma-Juventus…",
+   "link": "https://www.quotidianodelsud.it/2026/12/20/roma-juve-0-3-contestazione-per-i-giallorossi-allolimpico-tutti-i-giocatori-sotto-la-curva",
+   "pubblicato": "2026-12-20T01:04:16Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3ba353bab950e82c",
+   "fonte": "repubblica",
+   "titolo": "Covid, timori per i nuovi contagi. Casi raddoppiati in sette giorni",
+   "estratto": "Oltre quattromila positivi tra il 10 e il 16 dicembre. Dalla Lombardia alla Liguria, scattano le prime precauzioni negli ospedali",
+   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/covid_contagi_mascherine_liguria_lombardia-425811580/",
+   "pubblicato": "2026-12-20T01:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "095fb427a85a789f",
+   "fonte": "gazzettamezzogiorno",
+   "titolo": "Polizia israeliana: 'Oltre 20 arresti nei disordini a Tel Aviv, 29 agenti feriti'",
+   "estratto": "",
+   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2256964/polizia-israeliana-oltre-20-arresti-nei-disordini-a-tel-aviv-29-agenti-feriti.html",
+   "pubblicato": "2026-12-20T00:55:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "0efad7c9aae3abda",
+   "fonte": "rainews",
+   "titolo": "Fotorassegna stampa, le prime pagine dei quotidiani di domenica 20 dicembre",
+   "estratto": "I giornali in edicola",
+   "link": "https://www.rainews.it/photogallery/2026/12/fotorassegna-stampa-le-prime-pagine-dei-quotidiani-di-domenica-20-dicembre-1f90dbc2-b394-422e-8647-b47be6155beb.html",
+   "pubblicato": "2026-12-20T00:43:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "c56c9f0fd0844d87",
+   "fonte": "ilmattino",
+   "titolo": "L?addio a Ersilia Salvato, morta a 85 anni. Una vita tutta a sinistra: «Femminista e pacifista»",
+   "estratto": "Simbolo di serietà e rigore, ex vice presidente del Senato, prima e unica donna sindaco di Castellammare. È morta all?età di 85 anni la senatrice Ersilia Salvato, figura...",
+   "link": "https://www.ilmattino.it/napoli/area_metropolitana/castellammare_morta_ersilia_salvato_politica_chi_era-9961747.html",
+   "pubblicato": "2026-12-20T00:15:03Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "64494598207f52f0",
+   "fonte": "ilmattino",
+   "titolo": "Piscina della Canottieri c?è la petizione: «Riapritela». Il presidente Bracale: «In 400 non posso fare sport»",
+   "estratto": "Il web insorge: non toccate la piscina della Canottieri Napoli. È diventato virale il caso della tensostruttura, esploso questa settimana quando, su mandato della Soprintendenza, la polizia...",
+   "link": "https://www.ilmattino.it/napoli/citta/napoli_piscina_chiusa_circolo_canottieri_appello_riapertura-9961732.html",
+   "pubblicato": "2026-12-20T00:05:02Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "0c403a138a7f08f9",
+   "fonte": "repubblicasud",
+   "titolo": "Folla per gli acquisti delle feste, caos traffico in centro e al Vomero",
+   "estratto": "",
+   "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/folla_per_gli_acquisti_delle_feste_caos_traffico_in_centro_e_al_vomero-425811784/",
+   "pubblicato": "2026-12-20T00:01:34Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "3cfc158a00250eae",
+   "fonte": "repubblicasud",
+   "titolo": "Napoli, pronto il piano dei trasporti per metro, bus e funicolari: 220 vigili la notte del 31",
+   "estratto": "",
+   "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/napoli_pronto_il_piano_dei_trasporti_per_metro_bus_e_funicolari_220_vigili_la_notte_del_31-425811800/",
+   "pubblicato": "2026-12-20T00:01:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "6f0a7aa5cf714ab6",
+   "fonte": "ilmattino",
+   "titolo": "Afragola, faida tra clan: «stesa» contro le case. Terrore nella notte, vetri in frantumi e proiettili all?interno delle abitazioni",
+   "estratto": "Due «stese» con l?esplosione di una cinquantina di colpi di kalashnikov contro tre abitazioni del Rione Salicelle di Afragola. Una notte di terrore nel difficile quartiere al...",
+   "link": "https://www.ilmattino.it/napoli/area_metropolitana/afragola_faida_clan_stesa_contro_le_case_paura_proiettili_violenza-9961726.html",
+   "pubblicato": "2026-12-20T00:00:04Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "1ac3e75b7c343fb2",
+   "fonte": "repubblica",
+   "titolo": "Cpr in Ruanda, mossa di Roma: “Pronta missione sul campo”",
+   "estratto": "“L’obiettivo è aprire i complessi entro il 2027 a Kigali e nel sud del Paese usando strutture già destinate ai rifugiati in arrivo dalla Libia”",
+   "link": "https://www.repubblica.it/politica/2026/12/20/news/cpr_ruanda_roma_pronta_missione-425811608/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "88c1def8aa936b19",
+   "fonte": "repubblica",
+   "titolo": "Lampedusa, strage infinita: i morti senza nome sono 19. “Sulle loro bare solo lettere”",
+   "estratto": "Altre quattro vittime. Piantedosi: nessuna sottovalutazione. Ira del centrosinistra. Si indaga sui soccorsi, caccia agli scafisti. Ipotesi che l’allarme sia scattato tardi",
+   "link": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_bare_lettere-425811735/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "9a49d3d96c17ba89",
+   "fonte": "repubblica",
+   "titolo": "L’unica ragazza sopravvissuta: “Io sola, mi fa male il cuore”",
+   "estratto": "Parla la donna del Sudan a cui il mare ha strappato la bambina dalle braccia",
+   "link": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_donna_sopravvissuta-425811754/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "7c47d71daaa78de0",
+   "fonte": "repubblica",
+   "titolo": "Il Mediterraneo ferito, dal colore del vino a quello del sangue",
+   "estratto": "Cantato da Omero oggi è un cimitero di popoli. Perché manca una strategia politica e l’ombra del postcolonialismo non aiuta",
+   "link": "https://www.repubblica.it/cronaca/2026/12/20/news/mediterraneo_ferito_colore_sangue_lampedusa-425811090/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3a0bd18bf2d0fd9b",
+   "fonte": "repubblica",
+   "titolo": "Dal maxicondono alla tregua fiscale. Cosa cambia nella manovra 2027",
+   "estratto": "La versione varata dalla commissione Bilancio della Camera prevede modifiche anche per la stretta alla rivalutazione delle pensioni. Fondo nuovi nati esteso ai bambini adottati e in affido",
+   "link": "https://www.repubblica.it/economia/2026/12/20/news/maxicondono_tregua_fiscale_quota_64_fondo_nuovi_nati_manovra_2027-425811766/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "3da160945bb35bc9",
+   "fonte": "repubblica",
+   "titolo": "Idroelettrico, Attilio Fontana: “Ha fatto male l’aria malsana di Roma. Tradito il Dna leghista”",
+   "estratto": "Il governatore lombardo del Carroccio promette battaglia contro la norma: “Andremo avanti con i ricorsi assieme agli altri enti locali del Nord”",
+   "link": "https://milano.repubblica.it/cronaca/2026/12/20/news/idroelettrico_attilio_fontana_presidente_lombardia_intervista_tradito_dna_lega-425811832/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "11905db817dcf2fa",
+   "fonte": "repubblica",
+   "titolo": "Braga “Misure inique. Così si premiano gli evasori, e a pagare sono i deboli”",
+   "estratto": "Il silenzio-assenso è tana libera tutti che indebolisce i controlli antimafia e ricompensa chi non ha rispettato le regole",
+   "link": "https://www.repubblica.it/economia/2026/12/20/news/intervista_chiara_braga_capogruppo_pd_manovra_premio_evasori_deboli-425811817/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "d908e0d263ceb586",
+   "fonte": "repubblica",
+   "titolo": "Cremonesi: “Tamponi, mascherine ai pranzi di famiglia e piccole unità di crisi negli ospedali”",
+   "estratto": "Per 22 anni primario del Pronto soccorso del Galliera di Genova, è consulente scientifico della Commissione bicamerale Covid: “Abbiamo un intero arsenale per prevenire e curare le forme gravi, ma…",
+   "link": "https://genova.repubblica.it/cronaca/2026/12/20/news/covid_cremonesi_paolo_sanita_genova_repubblica_natale_feste_natalizie_mascherine_tamponi_ospedali_unita_di_crisi-425810526/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "5081d151c485ac65",
+   "fonte": "repubblica",
+   "titolo": "I libri più belli del 2026 da recuperare (o regalare) durante le feste",
+   "estratto": "Il memoir di Siri Hustvedt. Il ritorno della “Pastorale” di Philip Roth. Julian Barnes, Colson Whitehead e tanti altri. I titoli imperdibili secondo Gabriele Romagnoli. Su Robinson in edicola",
+   "link": "https://www.repubblica.it/cultura/2026/12/20/news/libri_2026_regali_natale_roth_barnes_hustvedt_whitehead_gabriele_romagnoli-425810946/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "96964d39fc9738af",
+   "fonte": "repubblica",
+   "titolo": "Pressing di Schlein su Conte, si tratta sulla formula pro-Kiev",
+   "estratto": "Il leader del M5S accetta solo un generico “sostegno”. Per la segretaria dem serve la “protezione dei civili”. Nel Pd timore per i sondaggi",
+   "link": "https://www.repubblica.it/politica/2026/12/20/news/pressing_schlein_conte_formula_kiev-425811796/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "4652628df0743342",
+   "fonte": "repubblica",
+   "titolo": "Mastella: “Trattative infinite pure nella prima Repubblica. Ma noi eravamo più bravi”",
+   "estratto": "L’ex ministro centrista ricorda le dispute politiche tra Dc e Psi. “Volevamo sciogliere i nodi. Oggi non vedo la stessa volontà”",
+   "link": "https://www.repubblica.it/politica/2026/12/20/news/mastela_trattative_schlein_conte_intervista-425811503/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "bb9d892915e93af3",
+   "fonte": "repubblica",
+   "titolo": "Sconto sui libri digitali, l’intesa FdI-Berlusconi varrà solo alle superiori",
+   "estratto": "La norma sarà inserita nel Milleproroghe o in cdm o in aula. Elementari escluse, per le medie valuterà una commissione tecnica",
+   "link": "https://www.repubblica.it/politica/2026/12/20/news/libri_digitali_intesa_fdi_berlusconi_superiori-425811342/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "beffbe28fd71c591",
+   "fonte": "repubblica",
+   "titolo": "Concorsi unici e graduatorie lunghe, l’Aran apre",
+   "estratto": "Depositata in Cassazione la proposta del gruppo idonei-non vincitori Naddeo: “Non sprechiamo candidati già selezionati”",
+   "link": "https://www.repubblica.it/economia/2026/12/20/news/concorsi_pubblici_idonei_aran_graduatorie_inpa-425811428/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "845b54555eeefb6c",
+   "fonte": "repubblica",
+   "titolo": "“Io, finanziere, sono diventato Babbo Natale al Bambino Gesù. E mi sono commosso”",
+   "estratto": "Mirko Marelli: “Spero che i miei occhi lucidi non si siano notati troppo. E’ un’esperienza che non lascia indifferenti. La sera l’ho raccontata anche ai miei figli”",
+   "link": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/20/news/bambino_gesu_intervista_babbo_natale_guardia_finanza_bambini-425810715/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "e1a592fa6761420f",
+   "fonte": "repubblicasud",
+   "titolo": "Agropoli, il vigilante ucciso per gli affari su false fatture: in cella il giornalista Piccolo",
+   "estratto": "",
+   "link": "https://napoli.repubblica.it/cronaca/2026/12/20/news/agropoli_vigilante_avallone_ucciso_false_fatture_arrestato_giornalista_piccolo-425811791/",
+   "pubblicato": "2026-12-20T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "sitemap"
+  },
   {
    "id": "e11d4ec2f8fe28a7",
    "fonte": "ilmattino",
@@ -382,6 +1062,16 @@
    "canale": "rss"
   },
   {
+   "id": "7923680f8947f21f",
+   "fonte": "repubblica",
+   "titolo": "I due populismi contro Kiev",
+   "estratto": "",
+   "link": "https://www.repubblica.it/commenti/2026/12/20/news/kiev_cinque_stelle_salvini_guerra_eziomauro-425811621/",
+   "pubblicato": "2026-12-19T23:01:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
    "id": "0bd364b70d8b115b",
    "fonte": "manifesto",
    "titolo": "Perché è falso che «tax the rich» non può funzionare",
@@ -459,6 +1149,46 @@
    "link": "https://ilmanifesto.it/piantedosi-non-fa-una-piega-siamo-sulla-strada-giusta",
    "pubblicato": "2026-12-19T23:00:05Z",
    "raccolto": "2026-12-19T23:54:01Z",
+   "canale": "rss"
+  },
+  {
+   "id": "8cecff47e24ba242",
+   "fonte": "lastampa",
+   "titolo": "Ho deciso: questo Natale non andrò in vacanza nel solito Mar Rosso",
+   "estratto": "Avere cinquantacinque anni a Milano è un’esperienza variegata. Stavamo giocando a briscola e allora chiedo: “Voi come lo passate?”",
+   "link": "https://www.lastampa.it/specchio/temi/2026/12/20/news/ho_deciso_questo_natale_non_andro_in_vacanza_nel_solito_mar_rosso-15831067/",
+   "pubblicato": "2026-12-19T23:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "0a7d392b401acfc2",
+   "fonte": "lastampa",
+   "titolo": "Mattanza in trattoria, otto morti per la guerra a Francis Turatello",
+   "estratto": "Nel 1979 la strage alla periferia di Milano per una faida tra clan",
+   "link": "https://www.lastampa.it/specchio/rubriche/i-grandi-gialli/2026/12/20/news/mattanza_in_trattoria_otto_morti_per_la_guerra_a_francis_turatello-15831045/",
+   "pubblicato": "2026-12-19T23:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "099f8d99f3a8ca3c",
+   "fonte": "lastampa",
+   "titolo": "“Sono cresciuto con i film politici di mio padre e la cultura pop di Mtv”",
+   "estratto": "Nel cinema, c’è un vecchio e sempre valido principio: vali quanto il tuo ultimo film. E Athena, in concorso alla Mostra del Cinema nel 2022, ancorché accolto in modo non unanime dalla ...",
+   "link": "https://www.lastampa.it/specchio/rubriche/a-tu-per-tu/2026/12/20/news/sono_cresciuto_con_i_film_politici_di_mio_padre_e_la_cultura_pop_di_mtv-15831041/",
+   "pubblicato": "2026-12-19T23:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
+  },
+  {
+   "id": "552b225807df1c81",
+   "fonte": "lastampa",
+   "titolo": "Cantiere Arabia Saudita: interi quartieri demoliti e 15 città create da zero",
+   "estratto": "Il progetto “Vision 2030” per una nuova società ospitata in nuove metropoli",
+   "link": "https://www.lastampa.it/specchio/rubriche/il-reportage/2026/12/20/news/cantiere_arabia_saudita_interi_quartieri_demoliti_e_15_citta_create_da_zero-15831051/",
+   "pubblicato": "2026-12-19T23:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
    "canale": "rss"
   },
   {
@@ -3509,6 +4239,16 @@
    "link": "https://www.liberoquotidiano.it/news/politica/fratelli-ditalia-copre-le-foto-di-berlinguer-e-la-sinistra-si-indigna/",
    "pubblicato": "2026-12-19T15:54:43Z",
    "raccolto": "2026-12-19T19:08:07Z",
+   "canale": "sitemap"
+  },
+  {
+   "id": "85cbc874490b991d",
+   "fonte": "repubblicasud",
+   "titolo": "Prorogata di 24 ore in Campania l'allerta meteo gialla",
+   "estratto": "",
+   "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/prorogata_di_24_ore_in_campania_l_allerta_meteo_gialla-425810473/",
+   "pubblicato": "2026-12-19T15:54:17Z",
+   "raccolto": "2026-12-20T05:09:06Z",
    "canale": "sitemap"
   },
   {
@@ -11330,6 +12070,16 @@
    "pubblicato": "2026-12-19T00:00:00Z",
    "raccolto": "2026-12-19T05:19:29Z",
    "canale": "sitemap"
+  },
+  {
+   "id": "ff126719722e94c8",
+   "fonte": "repubblica",
+   "titolo": "Welby, Augias e quella pulsione a dare senso al fine vita",
+   "estratto": "",
+   "link": "https://www.repubblica.it/commenti/2026/12/19/news/welby_augias_e_quella_pulsione_a_dare_senso_al_fine_vita-425811921/",
+   "pubblicato": "2026-12-19T00:00:00Z",
+   "raccolto": "2026-12-20T05:09:06Z",
+   "canale": "rss"
   },
   {
    "id": "149d10a1988e0fb6",
@@ -42778,1276 +43528,6 @@
    "estratto": "L’ingegner Camillo Cernaz, ex militante della sinistra extraparlamentare ed ex sottosegretario aggiunto al Coordinamento europeo per la prevenzione dei conflitti già in corso, ha dedicato gran parte…",
    "link": "https://www.ilfattoquotidiano.it/2026/12/17/guerra-ucraina-ispettore-ue-racconto-satira-luttazzi/8605093/",
    "pubblicato": "2026-12-17T05:09:24Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "bb209d3b12b236a8",
-   "fonte": "rainews",
-   "titolo": "Rapina nella villa di Milano, spunta un nuovo video: uno dei banditi ha una pistola in mano",
-   "estratto": "Prosegue la caccia ai cinque rapinatori. Maria Sole Barbieri racconta i 25 minuti di terrore: \"Mi minacciavano di morte e chiedevano dove fossero i miei figli\". Il sospetto di un basista",
-   "link": "https://www.rainews.it/articoli/2026/12/rapina-nella-villa-di-milano-spunta-un-nuovo-video-uno-dei-banditi-ha-una-pistola-in-mano-3ae28137-b1d3-4b48-828d-283f3cdb382e.html",
-   "pubblicato": "2026-12-17T05:04:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "4b67fad1de038394",
-   "fonte": "sole24ore",
-   "titolo": "Cantiere del ponte Lueg, Maeg consegna i primi tronconi",
-   "estratto": "All’impresa trevigiana commessa da 40 milioni di euro lungo una direttrice strategica per i collegamenti tra l’Italia e l’Europa",
-   "link": "https://www.ilsole24ore.com/art/cantiere-ponte-lueg-maeg-consegna-primi-tronconi-AJkDzHoC",
-   "pubblicato": "2026-12-17T05:03:02Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "9570f65ba822f849",
-   "fonte": "ilfoglio",
-   "titolo": "La neve negli occhi di Witkoff e Kushner con i prigionieri ucraini",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/la-neve-negli-occhi-di-witkoff-e-kushner-con-i-prigionieri-ucraini--416917",
-   "pubblicato": "2026-12-17T05:03:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "a80c780564bd651e",
-   "fonte": "quotidianodelsud",
-   "titolo": "Petilia, finti carabinieri in videochiamata smascherati da una donna che non apre e minaccia di gettare secchi d’acqua",
-   "estratto": "Il Quotidiano del Sud Petilia, finti carabinieri in videochiamata smascherati da una donna che non apre e minaccia di gettare secchi d’acqua A Petilia Policastro in azione finti carabinieri che…",
-   "link": "https://www.quotidianodelsud.it/calabria/crotone/cronache/giudiziaria/2026/12/17/petilia-finti-carabinieri-in-videochiamata-smascherati-da-una-donna-che-non-apre-e-minaccia-di-gettare-secchi-dacqua",
-   "pubblicato": "2026-12-17T05:00:41Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "c32d13ff5f1359ec",
-   "fonte": "ilfatto",
-   "titolo": "La Costituzione ‘afascista’ di La Russa e Vannacci? Una teoria bocciata settantanove anni fa",
-   "estratto": "di Francesco Miragliuolo* Sabato, dal palco di Atreju, Ignazio La Russa ha detto che la Costituzione non è antifascista perché “le costituzioni non sono mai anti, ma pro“. A novembre Roberto…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/17/costituzione-afascista-la-russa-vannacci-atreju-teoria-sbagliata-analisi/8604236/",
-   "pubblicato": "2026-12-17T05:00:20Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "553bc89677ec86ac",
-   "fonte": "ilgiornale",
-   "titolo": "Una cellula segreta contro Cina e Russia: cosa sappiamo del team misterioso degli Usa in Asia",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/politica-estera/una-cellula-segreta-contro-cina-e-russia-cosa-sappiamo-del-team-misterioso-degli-usa-in-asia/",
-   "pubblicato": "2026-12-17T05:00:01Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "8e95573b213f1dfe",
-   "fonte": "avvenire",
-   "titolo": "Se il cibo spegne un po' alla volta la voglia di vivere",
-   "estratto": "",
-   "link": "https://www.avvenire.it/agora/cultura/se-il-cibo-spegne-un-po-alla-volta-la-voglia-di-vivere_117307",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "4854bd7b1af7f2c8",
-   "fonte": "avvenire",
-   "titolo": "Gli impiegati dei musei di Venezia non vogliono più lavorare a Natale: cosa sta succedendo",
-   "estratto": "",
-   "link": "https://www.avvenire.it/economia/i-lavoratori-dei-musei-di-venezia-non-vogliono-piu-lavorare-a-natale-cosa-sta-succedendo_117282",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "45e8253e1b891a6d",
-   "fonte": "avvenire",
-   "titolo": "Povertà in Italia, oltre 5,4 milioni di persone: «Ma non è un destino»",
-   "estratto": "",
-   "link": "https://www.avvenire.it/attualita/poverta-in-italia-oltre-54-milioni-di-persone-non-e-un-destino_117290",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "b0be0bd533125a0b",
-   "fonte": "avvenire",
-   "titolo": "Povero non è qualcun altro",
-   "estratto": "",
-   "link": "https://www.avvenire.it/podcast/dentro-lavvenire/povero-non-e-qualcun-altro_117288",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "2f9d049f902c501d",
-   "fonte": "avvenire",
-   "titolo": "Il cambiamento climatico mette a rischio il tradizionale menù di Natale",
-   "estratto": "",
-   "link": "https://www.avvenire.it/rubriche/effetto-terra/il-cambiamento-climatico-mette-a-rischio-il-tradizionale-menu-di-natale_117224",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "b6cb7b82f7c8b587",
-   "fonte": "ilfoglio",
-   "titolo": "La manovra accontenta le banche trasformando una tassa in prestito forzoso",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/economia/2026/12/17/news/la-manovra-accontenta-le-banche-trasformando-una-tassa-in-prestito-forzoso--416954",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "e31468ff20edb9eb",
-   "fonte": "ilfoglio",
-   "titolo": "Lo strappo di Giuli sul condono in Campania",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/lo-strappo-di-giuli-sul-condono-in-campania--416962",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "36379a4e701e110b",
-   "fonte": "ilfoglio",
-   "titolo": "Il Manifesto di Parisi, padre delle primarie: \"La coalizione non esiste. Passo indietro di Schlein? Conte lo ha già detto\"",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/il-manifesto-di-parisi-padre-delle-primarie-la-coalizione-non-esiste-passo-indietro-di-schlein-conte-lo-ha-gia-detto--416957",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "f7d41eac626f802f",
-   "fonte": "ilfoglio",
-   "titolo": "Le incredibili somiglianze tra la Ferrari e il campo largo",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/rubriche/contro-mastro-ciliegia/2026/12/17/news/le-incredibili-somiglianze-tra-ferrari-e-e-il-campo-largo--416951",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "699f12d7a2a0bde8",
-   "fonte": "ilfoglio",
-   "titolo": "Danni ridotti, ma le banche finanziano pure questa manovra. La partita tra Abi e governo",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/economia/2026/12/17/news/le-banche-limitano-i-danni-della-manovra-ma-il-conto-presentato-da-meloni-resta-molto-salato--416952",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "3bf726cfd095c774",
-   "fonte": "ilfoglio",
-   "titolo": "Fontana (Lega): “Sull’idroelettrico dal governo posizione assurda. Non molliamo!”",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/fontana-sullidroelettrico-dal-governo-posizione-assurda-non-molliamo--416934",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "4b5c388b4db4d7f1",
-   "fonte": "ilfoglio",
-   "titolo": "Armare i partigiani d’Europa. Chiacchiere mattarelliane con Pierluigi Castagnetti",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/armare-i-partigiani-deuropa-chiacchiere-mattarelliane-con-pierluigi-castagnetti--416949",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "214435c4eadedd8d",
-   "fonte": "ilfoglio",
-   "titolo": "Contro “lo spettacolo rivoltante” di Trump al G20 e una rete d’intelligence europea aiuta la difesa ucraina",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/contro-lo-spettacolo-rivoltante-di-trump-al-g20-e-una-rete-dintelligence-europea-aiuta-la-difesa-ucraina--416923",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "5ac8ac1686e8079b",
-   "fonte": "ilfoglio",
-   "titolo": "Redistribuire la ricchezza? Prima sarebbe meglio tornare a crescere e a produrla",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/economia/2026/12/17/news/redistribuire-la-ricchezza-prima-sarebbe-meglio-tornare-a-crescere-e-a-produrla--416918",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "34eb43cc2128359b",
-   "fonte": "ilfoglio",
-   "titolo": "Gli Stati Uniti vogliono vendere aerei militari a Haftar, alleato di Mosca",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/gli-stati-uniti-vogliono-vendere-aerei-militari-a-haftar-alleato-di-mosca--416932",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "4b2030d1b6aac429",
-   "fonte": "ilfoglio",
-   "titolo": "Parla Alemanno: “Carminati? Una montatura, ma Carelli è stato ingenuo”",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/roma-capoccia/2026/12/17/news/parla-alemanno-carminati-una-montatura-ma-carelli-e-stato-ingenuo--416940",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "19fb339daf0ecab8",
-   "fonte": "ilfoglio",
-   "titolo": "Scomodarsi e competere su Kyiv: le mediazioni non si fanno a tavolino ma con tostissime battaglie politiche",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/scomodarsi-e-competere-su-kyiv-le-mediazioni-non-si-fanno-a-tavolino-ma-con-tostissime-battaglie-politiche--416929",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "d245fbb1a418b82a",
-   "fonte": "ilfoglio",
-   "titolo": "Subito miliardari. Exit da sogno, ma anche no. Cosa comporta la Sindrome da ricchezza improvvisa",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/economia/2026/12/17/news/subito-miliardari-exit-da-sogno-ma-anche-no-cosa-comporta-la-sindrome-da-ricchezza-improvvisa--416926",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "35e022480805c1d7",
-   "fonte": "ilfoglio",
-   "titolo": "Inaugurata la nuova ciclabile che collega Tevere ed Ex Mattatoio. Il mecenatismo funziona ancora",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/roma-capoccia/2026/12/17/news/inaugurata-la-nuova-ciclabile-che-collega-tevere-ed-ex-mattatoio-il-mecenatismo-funziona-ancora--416938",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "12de3cede5f24ff8",
-   "fonte": "ilfoglio",
-   "titolo": "Salvini ripete “no armi”, il capo della Lega Durigon: “Si trova intesa, ma quale Papeete”. L’ultima di Giorgetti",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/salvini-ripete-no-armi-il-capo-della-lega-durigon-si-trova-intesa-ma-quale-papeete-lultima-di-giorgetti--416936",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "25c590c00cb2b7c0",
-   "fonte": "ilfoglio",
-   "titolo": "La vera notizia è che le forze di opposizione, a pochi mesi dal voto, non siano date per vincenti a valanga",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/lettere-al-direttore/2026/12/17/news/la-vera-notizia-e-che-le-forze-di-opposizione-a-pochi-mesi-dal-voto-non-siano-date-per-vincenti-a-valanga--416928",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "467d44b654286e5a",
-   "fonte": "ilfoglio",
-   "titolo": "“Una Roma che funzioni anche di notte”. Le proposte dei Giovani democratici",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/politica/2026/12/17/news/una-roma-che-funzioni-anche-di-notte-le-proposte-dei-giovani-democratici--416854",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "d992118622240cb0",
-   "fonte": "ilfoglio",
-   "titolo": "La “stangata” del caro biglietti dei musei che a ben vedere non c’è",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/cultura/2026/12/17/news/la-stangata-del-caro-biglietti-dei-musei-che-a-ben-vedere-non-ce--416919",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "02479d35920bcdfd",
-   "fonte": "ilfoglio",
-   "titolo": "La tempesta in Borsa, gli hacker, il caso Armani. Cosa c’è dietro il nuovo caos",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/economia/2026/12/17/news/la-tempesta-in-borsa-gli-hacker-il-caso-armani-cosa-ce-dietro-il-nuovo-caos--416922",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "bd34b8110b295b55",
-   "fonte": "ilfoglio",
-   "titolo": "Global in Italy. Il mondo della produzione in fermento: è in ritardo nel digitale e nell’AI, ma la rincorsa è partita",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/tecnologia/2026/12/17/news/global-in-italy-il-mondo-della-produzione-in-fermento-e-in-ritardo-nel-digitale-e-nellai-ma-la-rincorsa-e-partita--416910",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "51f0d7452518f326",
-   "fonte": "ilfoglio",
-   "titolo": "Il peso di Trump in Polonia",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/editoriali/2026/12/17/news/il-peso-di-trump-in-polonia--416908",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "7af217d634a49254",
-   "fonte": "ilfoglio",
-   "titolo": "L'ultimo bilancio. Emmanuel Conte spiega il gran lavoro fatto e indica la via alla giunta che verrà",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/gran-milano/2026/12/17/news/lultimo-bilancio-emmanuel-conte-spiega-il-gran-lavoro-fatto-e-indica-la-via-alla-giunta-che-verra--416905",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "e86448a707ed183e",
-   "fonte": "ilfoglio",
-   "titolo": "Ecologisti per Hamas. Malm, espulso dai governi europei e star della cultura accademica (Italia compresa)",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/ecologisti-per-hamas-malm-espulso-dai-governi-europei-e-star-della-cultura-accademica-italia-compresa--416900",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "76789dc931c2d73d",
-   "fonte": "ilfoglio",
-   "titolo": "Riunione di condominio con l'Avvocato del popolo",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/rubriche/andreas-version/2026/12/17/news/riunione-di-condominio-con-lavvocato-del-popolo--416862",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "46829c8af42db8b0",
-   "fonte": "ilfoglio",
-   "titolo": "Conte, Bersani e il politichese che ritorna",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/rubriche/il-bi-e-il-ba/2026/12/17/news/conte-bersani-e-il-politichese-che-ritorna--416877",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "a5bee0bc50260ad8",
-   "fonte": "ilfoglio",
-   "titolo": "Bel libro, copertina sbagliata",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/rubriche/preghiera/2026/12/17/news/bel-libro-copertina-sbagliata--416886",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "bb1c84b84b287741",
-   "fonte": "ilfoglio",
-   "titolo": "Eredità olimpica e turismo ma non solo, quanto vale Valtellina",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/gran-milano/2026/12/17/news/eredita-olimpica-e-turismo-ma-non-solo-quanto-vale-valtellina--416898",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "976ca80444efa1e1",
-   "fonte": "ilfoglio",
-   "titolo": "I repubblicani ribelli",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/editoriali/2026/12/17/news/i-repubblicani-ribelli--416896",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "36988276214f3085",
-   "fonte": "ilfoglio",
-   "titolo": "I vescovi del Mozambico: \"Basta con la persecuzione\"",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/chiesa/2026/12/17/news/i-vescovi-del-mozambico-basta-con-la-persecuzione--416892",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "a7372835ce6bdb94",
-   "fonte": "ilfoglio",
-   "titolo": "Chi compra chi. L'Ucraina, affezionata all'Europa, le vende il tempo. Il viso segnato di Zelensky",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/rubriche/piccola-posta/2026/12/17/news/lucraina-affezionata-alleuropa-le-vende-il-tempo-il-viso-segnato-di-zelensky--416866",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "d7ad6fb9b71f9b81",
-   "fonte": "ilfoglio",
-   "titolo": "Le scontate e discutibili conclusioni dell’Antimafia maggioritaria",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/giustizia/2026/12/17/news/le-scontate-e-discutibili-conclusioni-dellantimafia-maggioritaria--416888",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "868dff6bc1cd1210",
-   "fonte": "ilfoglio",
-   "titolo": "Il campo largo sullo scaffale del supermercato. Conte, Schlein e il nodo Ucraina",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/gli-speciali-del-foglio/2026/12/17/news/il-campo-largo-sullo-scaffale-del-supermercato-conte-schlein-e-il-nodo-ucraina--416884",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "211e831296b290ef",
-   "fonte": "ilfoglio",
-   "titolo": "Sostenere l’Ucraina è conveniente per l’Europa, ci dice Carlo Masala",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/sostenere-lucraina-e-conveniente-per-leuropa-ci-dice-carlo-masala--416878",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "4b4d94046c33e405",
-   "fonte": "ilfoglio",
-   "titolo": "Il mistero degli S-400. Tra noccioline e missili, al G20 di Miami Ankara vede il ritorno nel programma F-35",
-   "estratto": "",
-   "link": "https://www.ilfoglio.it/esteri/2026/12/17/news/tra-noccioline-e-missili-al-g20-di-miami-ankara-vede-il-ritorno-nel-programma-f-35-le-trattative-con-mosca--416875",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "85941ddda5f7239e",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "«Il tesoro da 15 milioni confiscato senza condanna al re dei rottami», un caso salentino approda alla Corte europea",
-   "estratto": "La Grande camera di Strasburgo ha discusso il ricorso di un imprenditore e della moglie contro le misure di prevenzione. Libera: ma la legge Rognoni è un baluardo",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2252951/il-tesoro-da-15-milioni-confiscato-senza-condanna-al-re-dei-rottami-un-caso-salentino-approda-alla-corte-europea.html",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "3d35f4f8bd94ac41",
-   "fonte": "repubblicasud",
-   "titolo": "Nelle acque di Bagnoli nessuna contaminazione, lo dice l’analisi delle cozze",
-   "estratto": "",
-   "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/nelle_acque_di_bagnoli_nessuna_contaminazione_lo_dice_l_analisi_delle_cozze-425801804/",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "b5f47c4f37a81fcf",
-   "fonte": "repubblicasud",
-   "titolo": "Campi Flegrei, sei mesi senza treni, l’ira dei sindaci: “Salvini venga qui...”",
-   "estratto": "",
-   "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/campi_flegrei_sei_mesi_senza_treni_l_ira_dei_sindaci_salvini_venga_qui-425801799/",
-   "pubblicato": "2026-12-17T05:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "502c5003cec1c4f5",
-   "fonte": "nicolaporro",
-   "titolo": "Il Natale non ha bisogno di cambiare nome",
-   "estratto": "C’è qualcosa di profondamente contraddittorio nel trasformare il Natale, una ricorrenza che porta con sé un messaggio di pace e fratellanza, in un’occasione di divisione. Le polemiche di questi…",
-   "link": "https://www.nicolaporro.it/atlanticoquotidiano/quotidiano/cultura/il-natale-non-ha-bisogno-di-cambiare-nome/",
-   "pubblicato": "2026-12-17T04:59:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "62622287020879fa",
-   "fonte": "ilgiornale",
-   "titolo": "La magia onirica di Larraz e del suo “Ghiaccio d’estate”",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/arte-e-storia/la-magia-onirica-di-larraz-e-del-suo-ghiaccio-destate/",
-   "pubblicato": "2026-12-17T04:55:57Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "5f1fe614031efd23",
-   "fonte": "internazionale",
-   "titolo": "È giusto che la madre di un medico riceva un’assistenza più rapida al pronto soccorso?",
-   "estratto": "Questo è il classico esempio di come le responsabilità che abbiamo nei confronti dei nostri cari possono entrare in conflitto con i doveri che abbiamo verso gli altri Leggi",
-   "link": "https://www.internazionale.it/notizie/kwame-anthony-appiah/2026/12/17/giusto-che-la-madre-di-un-medico-riceva-un-assistenza-piu-rapida-al-pronto-soccorso",
-   "pubblicato": "2026-12-17T04:55:02Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "b1f7f1059b534f0b",
-   "fonte": "internazionale",
-   "titolo": "Di quanti data center abbiamo bisogno",
-   "estratto": "A Magenta, vicino a Milano , un fondo immobiliare vuole costruire uno dei centri dati più grandi d’Europa. Il comune incasserà poco e non sa chi userà i server. E nessuno ha stabilito se è un…",
-   "link": "https://www.internazionale.it/notizie/alberto-puliafito/2026/12/17/data-center-magenta",
-   "pubblicato": "2026-12-17T04:44:01Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "c1eb13bb41752984",
-   "fonte": "ilgiornale",
-   "titolo": "Inps, chi rischia grosso dopo il caso Deliveroo",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/inps-chi-rischia-grosso-dopo-il-caso-deliveroo/",
-   "pubblicato": "2026-12-17T04:32:42Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "b57a426b57695d85",
-   "fonte": "internazionale",
-   "titolo": "I ricercatori italiani provano a rompere il silenzio",
-   "estratto": "Da settimane sono accampati al Consiglio nazionale delle ricerche contro tagli e precarietà. E ora portano la loro protesta davanti a Montecitorio Leggi",
-   "link": "https://www.internazionale.it/reportage/marina-forti/2026/12/17/ricercatori-italiani-protesta-tagli",
-   "pubblicato": "2026-12-17T04:31:01Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "1795efa1b418a378",
-   "fonte": "ilgiornale",
-   "titolo": "Armani blinda il futuro, Cucinelli finisce sotto attacco",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/armani-blinda-il-futuro-cucinelli-finisce-sotto-attacco/",
-   "pubblicato": "2026-12-17T04:29:48Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "0683266b09bcf1bc",
-   "fonte": "internazionale",
-   "titolo": "Come stanno le persone deportate in Liberia dagli Stati Uniti",
-   "estratto": "Decine di migranti denunciano condizioni di vita precarie e in via di peggioramento. E la legalità dell’accordo tra Washington e Monrovia è contestata in vari tribunali Leggi",
-   "link": "https://www.internazionale.it/notizie/graziana-solano/2026/12/17/persone-deportate-liberia-stati-uniti",
-   "pubblicato": "2026-12-17T04:29:02Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "eef145f737e79f63",
-   "fonte": "ilgiornale",
-   "titolo": "Copyright, Anthropic paga",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/copyright-anthropic-paga/",
-   "pubblicato": "2026-12-17T04:26:22Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "df9bc4525540ea2e",
-   "fonte": "internazionale",
-   "titolo": "I migliori album italiani del 2026",
-   "estratto": "Da Cosmo a Lamante, da Mace a Madame: i dischi più belli usciti quest’anno in Italia Leggi",
-   "link": "https://www.internazionale.it/notizie/giovanni-ansaldo/2026/12/17/migliori-album-italiani-2026",
-   "pubblicato": "2026-12-17T04:23:02Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "29341269d07137ae",
-   "fonte": "ilgiornale",
-   "titolo": "Newcleo svela il reattore nucleare",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/newcleo-svela-il-reattore-nucleare/",
-   "pubblicato": "2026-12-17T04:20:27Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "11676556bc96f475",
-   "fonte": "internazionale",
-   "titolo": "Il candidato che ha stravolto la corsa per le presidenziali in Francia",
-   "estratto": "I sondaggi danno in grande ascesa il sindaco di Cannes David Lisnard, un liberista che propone una drastica riduzione della spesa pubblica Leggi",
-   "link": "https://www.internazionale.it/notizie/2026/12/17/david-lisnard-presidenziali-francia",
-   "pubblicato": "2026-12-17T04:19:01Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "4bc1f404e6aef3fa",
-   "fonte": "ilgiornale",
-   "titolo": "Unipol, gli analisti: un affare le filiali di Mps",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/banche/unipol-gli-analisti-un-affare-le-filiali-di-mps/",
-   "pubblicato": "2026-12-17T04:15:04Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "d3a1a60eca3c7a00",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "Bari, il diktat del giudice dopo la laurea falsa in Aeroporti: «Fiorella faccia le pulizie o controlli i bagagli»",
-   "estratto": "",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2252950/bari-il-diktat-del-giudice-dopo-la-laurea-falsa-in-aeroporti-fiorella-faccia-le-pulizie-o-controlli-i-bagagli.html",
-   "pubblicato": "2026-12-17T04:11:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "d69e603563cd6e74",
-   "fonte": "ilgiornale",
-   "titolo": "Grana negli Usa, Stellantis crolla in Borsa (-9%)",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/grana-negli-usa-stellantis-crolla-in-borsa-9/",
-   "pubblicato": "2026-12-17T04:08:39Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "c8e0dfd20254efe7",
-   "fonte": "ilgiornale",
-   "titolo": "L’Ilva si affida ad Arvedi. Trattative in esclusiva",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/aziende/lilva-si-affida-ad-arvedi-trattative-in-esclusiva/",
-   "pubblicato": "2026-12-17T04:04:32Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "6886818c373fa309",
-   "fonte": "ilgiornale",
-   "titolo": "“Diffamò il Cav”. Condannato Ranucci",
-   "estratto": "",
-   "link": "https://www.ilgiornale.it/news/magistratura/diffamo-il-cav-condannato-ranucci/",
-   "pubblicato": "2026-12-17T04:03:45Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "aa5004b6445be121",
-   "fonte": "repubblica",
-   "titolo": "Terzo Valico, il nodo dei ritardi: Fs indica la nuova data del 2030, ma potrebbe andare anche oltre",
-   "estratto": "Asettembre il commissario dell’opera Mauceri aveva garantito il 2028, tra i tecnici c’è chi non esclude un ulteriore ritardo al 2031",
-   "link": "https://genova.repubblica.it/cronaca/2026/12/17/news/terzo_valico_ritardi_fs_2030_fine_lavori_webuild-425801380/",
-   "pubblicato": "2026-12-17T04:00:00Z",
-   "raccolto": "2026-12-17T13:14:28Z",
-   "canale": "rss"
-  },
-  {
-   "id": "37f60f6fe2e808dc",
-   "fonte": "linkiesta",
-   "titolo": "Avengers: Doomsday è un divertente mappazzone per nerd, con un gran cattivo dentro",
-   "estratto": "Ci voleva il ritorno di Robert Downey Jr. per rilanciare la Marvel. Tra morti eccellenti e sensi di colpa paterni, i fratelli Russo costruiscono una storia attorno al primo gesto egoistico di…",
-   "link": "https://www.linkiesta.it/2026/12/avengers-doomsday-recensione-marvel-robert-downey-jr/",
-   "pubblicato": "2026-12-17T03:45:59Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "c15f2c9877bc4749",
-   "fonte": "linkiesta",
-   "titolo": "In Giappone la torta delle feste si restringe",
-   "estratto": "In cinque anni il prezzo del tradizionale dolce con panna e fragole è aumentato del 25 per cento. La grande distribuzione risponde riducendo le dimensioni e vendendo prodotti da decorare a casa…",
-   "link": "https://www.linkiesta.it/2026/12/in-giappone-la-torta-delle-feste-si-restringe/",
-   "pubblicato": "2026-12-17T03:45:55Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "d8e345c92a9a71ad",
-   "fonte": "linkiesta",
-   "titolo": "L’Ucraina non è una questione secondaria, ma la sinistra continua a non capirlo",
-   "estratto": "De Pascale e Schlein sembrano convinti che gli italiani abbiano altre priorità, dalla sanità al lavoro. Ma la guerra di Putin riguarda la libertà e la sicurezza dell’Europa, e quindi nostra…",
-   "link": "https://www.linkiesta.it/2026/12/ucraina-sinistra-schlein-de-pascale/",
-   "pubblicato": "2026-12-17T03:45:50Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "fa5082f4c189c8ca",
-   "fonte": "linkiesta",
-   "titolo": "L’Italia denuncia i sabotaggi, ma non spaventa i sabotatori",
-   "estratto": "Il ministro Crosetto descrive un salto di qualità nelle campagne ibride di Mosca e cita il sabotaggio di un traliccio della rete elettrica a Tolmezzo, in provincia di Udine. Ma manca una risposta…",
-   "link": "https://www.linkiesta.it/2026/12/italia-sabotaggi-russia-crosetto/",
-   "pubblicato": "2026-12-17T03:45:49Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "541bfd9a7f5070bc",
-   "fonte": "linkiesta",
-   "titolo": "Dal pandoro allo yuzu al Royale con lamponi, il Natale di Scarpato è variegato",
-   "estratto": "La storica pasticceria veronese presenta le novità per il Natale 2026, tra contaminazioni aromatiche, creme golose e riletture dei grandi classici. Una collezione che racconta come sta cambiando il…",
-   "link": "https://www.linkiesta.it/2026/12/dal-pandoro-allo-yuzu-il-natale-di-scarpato/",
-   "pubblicato": "2026-12-17T03:45:45Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "5ac2a26f3b7903d2",
-   "fonte": "linkiesta",
-   "titolo": "Putin spende 7 miliardi di euro l’anno per l’ecosistema di propaganda",
-   "estratto": "Un rapporto del Centro europeo di eccellenza per il contrasto delle minacce ibride ricostruisce la rete di istituzioni, media, fondazioni, oligarchi e organizzazioni culturali che Mosca utilizza per…",
-   "link": "https://www.linkiesta.it/2026/12/putin-7-miliardi-propaganda/",
-   "pubblicato": "2026-12-17T03:45:45Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "501878e18d32921e",
-   "fonte": "linkiesta",
-   "titolo": "Sei Paesi europei stanno sabotando la macchina da guerra russa",
-   "estratto": "Un’inchiesta del Volkskrant rivela l’esistenza di una rete clandestina di intelligence nata da un’intesa militare guidata da Londra. Hacker e forze speciali lavorano a sostegno di Kyjiv, con…",
-   "link": "https://www.linkiesta.it/2026/12/sei-paesi-europei-stanno-sabotando-la-macchina-da-guerra-russa/",
-   "pubblicato": "2026-12-17T03:45:44Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "a90eaf85a27a5ed7",
-   "fonte": "linkiesta",
-   "titolo": "La Redoute, un’idea di bellezza accessibile per le case di tutti",
-   "estratto": "Dal catalogo di Roubaix al museo, dall’e-commerce allo showroom di Milano: quasi due secoli di storia e un’unica missione, rendere il design alla portata di tutti",
-   "link": "https://www.linkiesta.it/2026/12/casa-accessori-spazio-routine-mobili/",
-   "pubblicato": "2026-12-17T03:45:32Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "95f9396ccf2305a9",
-   "fonte": "laverita",
-   "titolo": "Oggi in edicola del 17 dicembre 2026",
-   "estratto": "La norma Ue sul lavoro voluta dalla Commissione consente all'intelligenza artificiale di sanzionare i dipendenti senza supervisione umana.",
-   "link": "https://www.laverita.info/oggi-in-edicola/oggi-in-edicola-2026-12-17",
-   "pubblicato": "2026-12-17T03:00:29Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "734eaff5b281a280",
-   "fonte": "lastampa",
-   "titolo": "Armi a Kiev, Salvini sfida Meloni ma la premier tiene il punto: “Nuovo decreto entro fine anno”",
-   "estratto": "La possibile soluzione allo studio per evitare il dibattito sul decreto: gli aiuti militari soltanto dopo il voto",
-   "link": "https://www.lastampa.it/politica/2026/12/17/news/armi_a_kiev_salvini_sfida_meloni_ma_la_premier_tiene_il_punto_nuovo_decreto_entro_fine_anno-15830030/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "f8f7f53fbc4611ea",
-   "fonte": "lastampa",
-   "titolo": "Sostegno sì, a patto che non sia militare: il campo largo vira sulla linea di Conte",
-   "estratto": "La nuova proposta di Avs non prevede armi. Schlein: «Non permetterò che la coalizione si divida»",
-   "link": "https://www.lastampa.it/politica/2026/12/17/news/sostegno_si_a_patto_che_non_sia_militare_il_campo_largo_vira_sulla_linea_di_conte-15830042/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "6b2a427a92c73502",
-   "fonte": "lastampa",
-   "titolo": "Il Cremlino evoca di nuovo l’atomica, ma arretra sulle sue linee rosse",
-   "estratto": "Svaniscono il no a truppe occidentali in territorio ucraino e il tetto alle forze armate di Kiev",
-   "link": "https://www.lastampa.it/esteri/2026/12/17/news/cremlino_atomica_arsenale_nucleare_putin_linee_rosse_russia_ucraina_guerra-15829953/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "ce8452dadaaceca5",
-   "fonte": "lastampa",
-   "titolo": "Radosław Sikorski: “Putin accetti l’offerta di Volodymyr. Può chiudere la guerra in cinque minuti”",
-   "estratto": "Il ministro degli Esteri polacco: «Raid in Libia? Kiev ha il diritto di difendersi ovunque, ma non irriti gli amici»",
-   "link": "https://www.lastampa.it/esteri/2026/12/17/news/radosaw_sikorski_putin_accetti_l_offerta_di_volodymyr_puo_chiudere_la_guerra_in_cinque_minuti-15830003/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "a88ef4a917cffda1",
-   "fonte": "lastampa",
-   "titolo": "Fondo da un miliardo per le pensioni delle forze dell’ordine e dei militari",
-   "estratto": "Crosetto e Zangrillo: «Avremmo preferito un’altra soluzione». Soddisfatti i sindacati: «Risultato storico»",
-   "link": "https://www.lastampa.it/economia/2026/12/17/news/fondo_da_un_miliardo_per_le_pensioni_delle_forze_dell_ordine_e_dei_militari-15829977/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "ccbf8c91222f9f30",
-   "fonte": "lastampa",
-   "titolo": "Manovra: condono, affitti e bonus ristrutturazioni, ecco tutte le novità sulla casa",
-   "estratto": "Nella nuova sanatoria potrebbe rientrare anche la Campania esclusa dal condono del 2003. Conferme e proroghe degli incentivi sui lavori, modifiche ai contratti per chi applica la cedolare secca",
-   "link": "https://www.lastampa.it/economia/2026/12/17/news/manovra_condono_affitti_e_bonus_ristrutturazioni_ecco_tutte_le_novita_sulla_casa-15829887/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "f0caa87732478f7d",
-   "fonte": "lastampa",
-   "titolo": "È caccia alla banda della rapina, l’influencer: “Con quei video un milione di visualizzazioni”",
-   "estratto": "Milano, il manager Ruscica: «Mi stavano cercando e mi hanno trovato»",
-   "link": "https://www.lastampa.it/cronaca/2026/12/17/news/e_caccia_alla_banda_della_rapina_l_influencer_con_quei_video_un_milione_di_visualizzazioni-15829987/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "8bfcebf991c51da7",
-   "fonte": "lastampa",
-   "titolo": "Quella rapina così vera da sembrare falsa",
-   "estratto": "Nel processo di uniformazione della vita all’arte non c’è solo la temuta e nebbiosa intelligenza artificiale, che fa dubitare se quello che vediamo sia vero o meno (e a volte neanche ci ...",
-   "link": "https://www.lastampa.it/editoriali/lettere-e-idee/2026/12/17/news/quella_rapina_cosi_vera_da_sembrare_falsa-15829927/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "72c1edaa946d3732",
-   "fonte": "lastampa",
-   "titolo": "El Niño verso il picco, il Pacifico mai così caldo dal 1950: gli effetti sull’Italia e sul clima del 2027",
-   "estratto": "Tra dicembre e gennaio il fenomeno dovrebbe raggiungere la massima intensità: ecco le proiezioni definitive per l’Europa",
-   "link": "https://www.lastampa.it/plus/rubriche/questione-di-tempo/2026/12/16/news/el_nino_picco_pacifico_caldo_record_effetti_clima_2027-15828228/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "e54fa7c174df822b",
-   "fonte": "lastampa",
-   "titolo": "Marina Cuollo: “Tutto quello che Heidi non ci ha insegnato sulla disabilità”",
-   "estratto": "La scrittrice rivendica la libertà di ridere, desiderare e vivere senza dover essere un esempio per nessuno",
-   "link": "https://www.lastampa.it/plus/rubriche/fuori-stereotipo/2026/12/17/news/marina_cuollo_intervista_disabilita_heidi_stereotipi-15822646/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "8a22f4328456959e",
-   "fonte": "lastampa",
-   "titolo": "Frita: “Disegno gente che cerca la pace in una vita invivibile”",
-   "estratto": "Il fumettista e designer romano: «La fantascienza è tra i generi più politici. Nulla è più umano della bruttura»",
-   "link": "https://www.lastampa.it/cultura/2026/12/17/news/frita_disegno_gente_che_cerca_la_pace_in_una_vita_invivibile-15828883/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "5e4eb0664b43e9b7",
-   "fonte": "lastampa",
-   "titolo": "La psicoterapia breve? È un gioco strategico win-win",
-   "estratto": "Giorgio Nardone ha riassunto in 77 stratagemmi altrettante ristrutturazioni mentali ispirate alla Scuola di Palo Alto (California) cresciuta intorno a Jackson, Bateson, Waltzawick, Erikson e Weakland",
-   "link": "https://www.lastampa.it/speciale/scienza/il-cielo/2026/12/17/news/psicoterapia_breve_gioco_strategico_win-win_giorgio_nardone-15829538/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "ebb8ed5c82c83767",
-   "fonte": "lastampa",
-   "titolo": "Caselli: “Da Colosimo diffamazioni gratuite. Basta con il revisionismo su via d’Amelio”",
-   "estratto": "L’ex magistrato durissimo sulla relazione dell’Antimafia: «Non ho mai mentito alla Commissione»",
-   "link": "https://www.lastampa.it/cronaca/2026/12/17/news/da_colosimo_diffamazioni_gratuite_basta_con_il_revisionismo_su_via_d_amelio-15829981/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "6a28fd6351873b00",
-   "fonte": "lastampa",
-   "titolo": "Perché il Garante mette in guardia sulla truffa dei pacchi di Natale",
-   "estratto": "Cosa fare se si ricevono messaggi sospetti sui pacchi che si hanno in consegna",
-   "link": "https://www.lastampa.it/cronaca/2026/12/17/news/truffe_natale_falsi_sms_corrieri_pacchi_garante_privacy-15829581/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "4998482d807a061f",
-   "fonte": "lastampa",
-   "titolo": "Chianti ad alta quota e raccolti anticipati. Il clima stravolto riscrive il menu di Natale",
-   "estratto": "Raffica di deroghe ai disciplinari dei prodotti Dop e Igp: siccità e caldo estremo cambiano le tradizioni",
-   "link": "https://www.lastampa.it/cronaca/2026/12/17/news/chianti_alta_quota_raccolti_anticipati_clima_stravolto_riscrive_menu_natale-15829973/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "bf61b3b52f03f027",
-   "fonte": "lastampa",
-   "titolo": "L’atomo riparte dall’Appennino: “Così Newcleo prepara l’Italia alle mini-centrali al piombo”",
-   "estratto": "Al centro Enea del Brasimone acceso il prototipo al piombo costruito da Newcleo e Fincantieri. L’ad Buono: “Dialogo avviato con i poli energivori, costerà due miliardi”. Il governo spinge con i…",
-   "link": "https://www.lastampa.it/economia/2026/12/17/news/nucleare_brasimone_newcleo_centrali_italia-15829964/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "d322de4c63614c8b",
-   "fonte": "lastampa",
-   "titolo": "Il questore: “A Torino un fiume di crack e più minorenni denunciati”",
-   "estratto": "Massimo Gambino illustra i dati dell’ultimo anno dell’impegno della polizia di Stato a Torino: crescono i sequestri di stupefacenti, in netto calo le spaccate",
-   "link": "https://www.lastampa.it/torino/2026/12/17/news/questore_gambino_bilancio_reati_crack_minorenni_arresti_denunce_dati-15829958/",
-   "pubblicato": "2026-12-17T03:00:00Z",
-   "raccolto": "2026-12-17T13:14:28Z",
-   "canale": "rss"
-  },
-  {
-   "id": "04a2ba8ae301282d",
-   "fonte": "corriere",
-   "titolo": "Trump apre un nuovo fronte di scontro politico: vuole sfrattare la Croce rossa americana dalla sede di Washington",
-   "estratto": "Il presidente ha confermato al Washington post il piano per vendere il complesso immobiliare, di proprietà del governo, alla",
-   "link": "https://www.corriere.it/esteri/26_dicembre_17/trump-apre-un-nuovo-fronte-di-scontro-politico-vuole-sfrattare-la-croce-rossa-americana-dalla-sede-di-washington-e97d909f-985c-4726-b5a7-bb5be54cbxlk.shtml",
-   "pubblicato": "2026-12-17T02:24:55Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "a06bd8fc53a401cc",
-   "fonte": "corriere",
-   "titolo": "«Ballerina, ma con master e PhD». E lei, mr Trump?",
-   "estratto": "",
-   "link": "https://www.corriere.it/newsletter/mondo-capovolto/26_dicembre_17/ballerina-ma-con-master-e-phd-e-lei-mr-trump-46cc5306-6e1f-4913-898a-49a1e5377xlk.shtml",
-   "pubblicato": "2026-12-17T02:10:50Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "c65fef11e3309138",
-   "fonte": "repubblica",
-   "titolo": "Le Pen, doccia fredda dalla Cassazione. Ora il verdetto incombe sulla campagna elettorale",
-   "estratto": "La Cassazione boccia le 11 questioni di costituzionalità: il ricorso contro la condanna in appello sarà esaminato dal 4 marzo, a un mese dal voto. La leader sul braccialetto elettronico: “Per…",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/le_pen_francia_cassazione_ricorso_braccialetto_elettronico-425801792/",
-   "pubblicato": "2026-12-17T01:01:38Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "d5ab4e65f063b81a",
-   "fonte": "libero",
-   "titolo": "Meloni sorride, le divisioni della sinistra costano caro: l’ultimo sondaggio è impietoso",
-   "estratto": "",
-   "link": "https://www.liberoquotidiano.it/news/politica/meloni-sorride-le-divisioni-della-sinistra-costano-caro-lultimo-sondaggio-e-impietoso/",
-   "pubblicato": "2026-12-17T00:58:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "f8fe18857760166f",
-   "fonte": "rainews",
-   "titolo": "Fotorassegna stampa, le prime pagine dei quotidiani di giovedì 17 dicembre",
-   "estratto": "I giornali in edicola oggi",
-   "link": "https://www.rainews.it/photogallery/2026/12/fotorassegna-stampa-le-prime-pagine-dei-quotidiani-di-giovedi-17-dicembre--945841ec-1fa7-4ba9-a521-ff172cac6bc5.html",
-   "pubblicato": "2026-12-17T00:57:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "dadf3b9f6ee5e197",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "Borsa: Tokyo, apertura in rialzo (+0,81%)",
-   "estratto": "",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2253217/borsa-tokyo-apertura-in-rialzo-+0-81.html",
-   "pubblicato": "2026-12-17T00:55:03Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "46e62dbce43f99ca",
-   "fonte": "libero",
-   "titolo": "Sondaggio Bidimedia, vola FdI e precipita il M5s: Vannacci non si schioda",
-   "estratto": "",
-   "link": "https://www.liberoquotidiano.it/news/politica/sondaggio-bidimedia-vola-fdi-e-precipita-il-m5s-vannacci-non-si-schioda/",
-   "pubblicato": "2026-12-17T00:49:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "271a5d1647f5cb83",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "Zelensky: 'Trump ormai sta con Mosca'. E l'Ue gli fa scudo",
-   "estratto": "",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2253216/zelensky-trump-ormai-sta-con-mosca-e-l-ue-gli-fa-scudo.html",
-   "pubblicato": "2026-12-17T00:25:05Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "bb8307261ae2c593",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "Trump: 'Giorno bellissimo per Russia e Ucraina con lo scambio di prigionieri'",
-   "estratto": "",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2253215/trump-giorno-bellissimo-per-russia-e-ucraina-con-lo-scambio-di-prigionieri.html",
-   "pubblicato": "2026-12-17T00:25:03Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "e1ceef95d719ee4c",
-   "fonte": "gazzettamezzogiorno",
-   "titolo": "L'addio di Sanchez al Consiglio europeo, applausi e foto ricordo per il leader",
-   "estratto": "",
-   "link": "https://www.lagazzettadelmezzogiorno.it/news/ultima-ora/2253214/l-addio-di-sanchez-al-consiglio-europeo-applausi-e-foto-ricordo-per-il-leader.html",
-   "pubblicato": "2026-12-17T00:25:02Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "sitemap"
-  },
-  {
-   "id": "1e296cf35fb51c88",
-   "fonte": "quotidianodelsud",
-   "titolo": "Napoli, Allegri: “Questa è una stagione storta. Finito il tempo dell’intervista? Non mi arrabbio…”",
-   "estratto": "Il Quotidiano del Sud Napoli, Allegri: “Questa è una stagione storta. Finito il tempo dell’intervista? Non mi arrabbio…” (Adnkronos) – Massimiliano Allegri amaro dopo l’eliminazione dalla Coppa…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/napoli-allegri-questa-e-una-stagione-storta-finito-il-tempo-dellintervista-non-mi-arrabbio",
-   "pubblicato": "2026-12-17T00:06:43Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "86f34390b8fa6f98",
-   "fonte": "quotidianodelsud",
-   "titolo": "Ucraina, i leader del Consiglio Ue: “Intensificare sostegno militare a Kiev”. Anche Zelensky a Bruxelles",
-   "estratto": "Il Quotidiano del Sud Ucraina, i leader del Consiglio Ue: “Intensificare sostegno militare a Kiev”. Anche Zelensky a Bruxelles (Adnkronos) – Sono terminati in tempi molto rapidi i lavori del…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/ucraina-i-leader-del-consiglio-ue-intensificare-sostegno-militare-a-kiev-anche-zelensky-a-bruxelles",
-   "pubblicato": "2026-12-17T00:06:37Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "78009eac640d11d0",
-   "fonte": "quotidianodelsud",
-   "titolo": "Icardi di nuovo papà, annuncia la gravidanza di ‘China’ Suarez: “Lo sognavamo da tanto tempo”",
-   "estratto": "Il Quotidiano del Sud Icardi di nuovo papà, annuncia la gravidanza di ‘China’ Suarez: “Lo sognavamo da tanto tempo” (Adnkronos) – Mauro Icardi diventerà di nuovo papà. Oggi, mercoledì 16 dicembre…",
-   "link": "https://www.quotidianodelsud.it/quotidiano/icardi-di-nuovo-papa-annuncia-la-gravidanza-di-china-suarez-lo-sognavamo-da-tanto-tempo",
-   "pubblicato": "2026-12-17T00:06:31Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "d51a87cc615cf3e8",
-   "fonte": "quotidianodelsud",
-   "titolo": "“Allegri out”, tifosi del Napoli chiedono l’esonero dopo l’eliminazione in Coppa Italia",
-   "estratto": "Il Quotidiano del Sud “Allegri out”, tifosi del Napoli chiedono l’esonero dopo l’eliminazione in Coppa Italia (Adnkronos) – Il Napoli viene eliminato dalla Coppa Italia e i tifosi tornano a chiedere…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/allegri-out-tifosi-del-napoli-chiedono-lesonero-dopo-leliminazione-in-coppa-italia",
-   "pubblicato": "2026-12-17T00:06:25Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "cb8209f6ef888737",
-   "fonte": "quotidianodelsud",
-   "titolo": "Bce, è ufficiale: de Cos è il nuovo presidente",
-   "estratto": "Il Quotidiano del Sud Bce, è ufficiale: de Cos è il nuovo presidente (Adnkronos) – Il Consiglio Europeo ha nominato Pablo Hernández de Cos presidente della Bce. Hernández de Cos succederà alla…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/bce-e-ufficiale-de-cos-e-il-nuovo-presidente",
-   "pubblicato": "2026-12-17T00:06:19Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "6547225dcfac415f",
-   "fonte": "quotidianodelsud",
-   "titolo": "Rissa furiosa in Napoli-Fiorentina, pugni ed espulsione per McTominay e Viery",
-   "estratto": "Il Quotidiano del Sud Rissa furiosa in Napoli-Fiorentina, pugni ed espulsione per McTominay e Viery (Adnkronos) – Rissa furiosa in Napoli-Fiorentina. Oggi, mercoledì 16 dicembre, gli azzurri hanno…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/rissa-furiosa-in-napoli-fiorentina-pugni-ed-espulsione-per-mctominay-e-viery",
-   "pubblicato": "2026-12-17T00:06:13Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "3b50b40798bf635d",
-   "fonte": "quotidianodelsud",
-   "titolo": "Cantine come caveau per 6 quintali e mezzo di cocaina, la scoperta tra Roma e Fregene",
-   "estratto": "Il Quotidiano del Sud Cantine come caveau per 6 quintali e mezzo di cocaina, la scoperta tra Roma e Fregene (Adnkronos) – Ventotto scatoloni, 556 panetti e due cantine che custodivano oltre sei…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/cantine-come-caveau-per-6-quintali-e-mezzo-di-cocaina-la-scoperta-tra-roma-e-fregene",
-   "pubblicato": "2026-12-17T00:06:07Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "0fc68728eeb9e999",
-   "fonte": "quotidianodelsud",
-   "titolo": "Ambasciatori, Bartoli: dialogo con India a livelli senza precedenti",
-   "estratto": "Il Quotidiano del Sud Ambasciatori, Bartoli: dialogo con India a livelli senza precedenti Roma, 16 dic. (askanews) – L’ambasciatore italiano in India Antonio Bartoli ha rappresentato ad askanews, a…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/ambasciatori-bartoli-dialogo-con-india-a-livelli-senza-precedenti",
-   "pubblicato": "2026-12-17T00:05:56Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "7763736c0fbf29de",
-   "fonte": "quotidianodelsud",
-   "titolo": "Healthcare Napoli 2026, confronto su futuro della sanità campana",
-   "estratto": "Il Quotidiano del Sud Healthcare Napoli 2026, confronto su futuro della sanità campana Roma, 16 dic. (askanews) – Dalla prevenzione oncologica alla resistenza agli antibiotici, dalla tutela dei…",
-   "link": "https://www.quotidianodelsud.it/2026/12/17/healthcare-napoli-2026-confronto-su-futuro-della-sanita-campana",
-   "pubblicato": "2026-12-17T00:05:52Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "9b0817bdc7cd06c6",
-   "fonte": "ilmattino",
-   "titolo": "Bimbo morto a sei mesi in provincia di Salerno, i medici: fratture multiple e emorragia endocranica",
-   "estratto": "Si è concluso ieri intorno alle 18 l?esame autoptico sul corpo del piccolo Giuseppe, morto ad appena sei mesi, arrivato in ospedale in condizioni disperate, e con una versione dei...",
-   "link": "https://www.ilmattino.it/salerno/bimbo_morto_mesi_medici_fratture_multiple_emorragia_endocranica_pagani_salerno-9955790.html",
-   "pubblicato": "2026-12-17T00:05:03Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "fcc52d36eebcddb2",
-   "fonte": "skytg24",
-   "titolo": "Bruxelles, consiglio europeo con Zelensky: sostegno a Kiev e stretta sui visti russi",
-   "estratto": "Dopo la cena con il premier indiano Modi, si è tenuto il vertice su competitività, formalizzazione delle cariche della Bce e dossier Ucraina. Presente il presidente ucraino, che domani incontrerà…",
-   "link": "https://tg24.sky.it/mondo/2026/12/16/consiglio-europeo-cena-modi-meloni",
-   "pubblicato": "2026-12-17T00:03:00Z",
-   "raccolto": "2026-12-17T00:11:14Z",
-   "canale": "rss"
-  },
-  {
-   "id": "7f13b720f1388184",
-   "fonte": "repubblica",
-   "titolo": "La destra si spacca sull’Ucraina e Salvini insiste: “Mai più armi”. Ora il duello è sul programma",
-   "estratto": "Tensioni in maggioranza alla vigilia del provvedimento per l’invio di forniture nel 2027. Forza Italia: “Nostalgie del governo gialloverde”. Il Carroccio vuole l’appoggio a Kiev fuori dal documento…",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/destra_ucraina_programma_armi_salvini-425801620/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "db9a425c87b90871",
-   "fonte": "repubblica",
-   "titolo": "Meloni chiama Salvini: decreto sulle armi a Kiev entro Capodanno ma l’invio solo dopo il voto",
-   "estratto": "Telefonata tra la premier e il leghista che dice: “Così rischiamo di perdere elettori”. A Bruxelles frizioni con la leader danese sui visti turistici ai russi",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/telefonata_meloni_salvini_armi_kiev_decreto_invio-425801668/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "49f3676a4566f474",
-   "fonte": "repubblica",
-   "titolo": "Umiliato da Trump, Zelensky ritrova l’Europa. Con lui anche i dem Usa",
-   "estratto": "Il leader ucraino a Parigi e Bruxelles discute di aiuti militari e civili: “Siamo pronti a dialogare, ma non a cedere il nostro territorio”",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/umiliato_da_trump_zelensky_ritrova_l_europa_con_lui_anche_dem_usa-425801517/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "aa47fc548247a0b4",
-   "fonte": "repubblica",
-   "titolo": "Bremmer: “Quei convenevoli a Putin e Lavrov, una farsa a cui non crede più nessuno”",
-   "estratto": "L’analista Usa: “L’amministrazione è disposta a tutto pur di mostrare che tiene aperto il dialogo. Gli europei non l’avrebbero mai fatto”",
-   "link": "https://www.repubblica.it/esteri/2026/12/17/news/intervista_bremmer_g20_convenevoli_a_putin_e_lavrov_farsa-425801492/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "337ed6290acb0b76",
-   "fonte": "repubblica",
-   "titolo": "Ecco la mediazione su Kiev: “Tutelare le vittime civili”. Mano tesa di Schlein a Conte",
-   "estratto": "Bozza dei leader di Alleanza Verdi-Sinistra a Pd e 5S per un’intesa in 5 punti: il cessate il fuoco, una politica di pace, la tutela dei civili, il no all’Ucraina nella Nato e la riapertura delle…",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/cemtrosinistra_mediazione_kiev_cinque_punti_avs-425801695/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "917cb74c86671597",
-   "fonte": "repubblica",
-   "titolo": "Fratoianni: “Inaccettabile impantanarsi a questo punto sull’Ucraina. Aiuti difensivi? Parliamone”",
-   "estratto": "Intervista a Nicola Fratoianni, co-leader di Avs: “Il sostegno a Kiev è condiviso da tutti ma non si alimenti la guerra. Il dibattito sulle armi cambia a seconda del contesto”",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/fratoianni_avs_intervista_campo_largo_ucraina_aiuti-425801713/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "ce655ecfd62ed347",
-   "fonte": "repubblica",
-   "titolo": "Caccia all’eufemismo, la formula magica per tenere tutti uniti",
-   "estratto": "Da “sostegno” a “materiali”, da “strumenti” a “impegno diplomatico”: si cerca l’espressione più larga per non rompere",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/sostegno_kiev_coalizione_centrosinistra_eufemismo-425801500/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "dc1c388ad09ae1ab",
-   "fonte": "repubblica",
-   "titolo": "La Russa su via D’Amelio sposa la pista mafia-appalti. E non chiude a Vannacci",
-   "estratto": "Il presidente del Senato si schiera con Colosimo (FdI), presidente dell’Antimafia. Poi interviene sulla Costituzione: “Nasce dal pensiero antifascista”",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/la_russa_commissione_antimafia_via_d_amelio_pista_appalti_vannacci-425801472/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "76b391a2531fb61c",
-   "fonte": "repubblica",
-   "titolo": "Rapina in villa, dalla targa la prima traccia: si stringe il cerchio sul covo dei rapinatori",
-   "estratto": "Il commando si è mosso in modo paramilitare, ma quando ha dovuto abbandonare l’auto ha lasciato dietro di sé indizi importanti",
-   "link": "https://milano.repubblica.it/cronaca/2026/12/17/news/rapina_villa_barbieri_indagini_targa_auto_covo_rapinatori-425801644/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "456d3ebef2e6f6bc",
-   "fonte": "repubblica",
-   "titolo": "Ghali: “Al rap è rimasto solo il vestito. Abbiamo superato un limite e bisogna prendere posizione”",
-   "estratto": "Lo vedremo a Sanremo con la sua “Utopia” e il 20 maggio, all’Arena di Verona, dove festeggerà dieci anni di carriera: “Non mi rassegno alla normalizzazione della violenza e del razzismo. L’arte non…",
-   "link": "https://www.repubblica.it/venerdi/2026/12/17/news/ghali_sanremo_razzismo_arena_verona_intervista-425800270/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "0d90f1d74791e994",
-   "fonte": "repubblica",
-   "titolo": "Pensioni, le Quote di Salvini costano più di 38 miliardi allo Stato",
-   "estratto": "La Ragioneria dello Stato aggiorna gli accessi a Quota 100, 102 e 103. Il nuovo anticipo a 64 anni vale altri 2,3 miliardi nel triennio. Con Opzione donna il totale sale a 43,6 miliardi",
-   "link": "https://www.repubblica.it/economia/dossier/manovra-finanziaria-legge-di-bilancio/2026/12/16/news/pensioni_spesa_quote_salvini_lega_uscite_manovra-425800849/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "6deac24b990d0c84",
-   "fonte": "repubblica",
-   "titolo": "Sertori (Lombardia): “Dighe, Roma colpisce i Comuni per tagliare un euro in bolletta”",
-   "estratto": "L’assessore all’energia: “A rischio miliardi d’investimenti sull’idroelettrico”. Trattativa con l’Ue sulle modifiche",
-   "link": "https://www.repubblica.it/economia/2026/12/17/news/massimo_sertori_intervista_lombardia_idroelettrico_bolletta-425801433/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "809f4fac74f18600",
-   "fonte": "repubblica",
-   "titolo": "Pinelli, una ferita mai chiusa. La figlia Claudia: “Non si usi mio padre per la campagna elettorale”",
-   "estratto": "Nel dialogo con Adriano Sofri dice: “Pacificazione? Non metto sullo stesso piano le vittime. Ma no a una faida tra famiglie”",
-   "link": "https://firenze.repubblica.it/cronaca/2026/12/16/news/pinelli_calabresi_sofri_campagna_elettorale_milano-425801599/",
-   "pubblicato": "2026-12-17T00:00:00Z",
-   "raccolto": "2026-12-17T05:57:57Z",
-   "canale": "rss"
-  },
-  {
-   "id": "2db4e65ddb06b035",
-   "fonte": "repubblica",
-   "titolo": "La rivincita dell’eterna Santanchè, ricandidata ma con le preferenze",
-   "estratto": "L’ex ministra, a giudizio per truffa aggravata all’Inps, correrà per le politiche in Lombardia. Decisivo l’appoggio di La Russa",
-   "link": "https://www.repubblica.it/politica/2026/12/17/news/santanche_candidata_lombardia_preferenze-425801547/",
-   "pubblicato": "2026-12-17T00:00:00Z",
    "raccolto": "2026-12-17T05:57:57Z",
    "canale": "rss"
   }

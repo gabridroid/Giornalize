@@ -4946,7 +4946,15 @@
      "da": "feed"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Mélenchon difende la rivale Le Pen dai giudici",
+     "link": "https://www.ilgiornale.it/news/politica-estera/melenchon-difende-la-rivale-le-pen-dai-giudici/",
+     "data": "2026-12-18T11:15:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "1ca09f4d2a9166bd": {
    "id": "1ca09f4d2a9166bd",
@@ -5762,11 +5770,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/spari_in_piazza_mercato_a_casal_di_principe_dopo_una_lite_stradale_quattro_arresti-425809953/",
      "pubblicato": "2026-12-19T11:43:41Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "f1529b3a32660747",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "San Giovanni Rotondo, sparò e uccise il cugino dopo una lite: Michele Piano condannato a 27 anni",
+     "estratto": "È stato riconosciuto colpevole di omicidio aggravato dai motivi abietti e futili",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2256409/san-giovanni-rotondo-sparo-e-uccise-il-cugino-dopo-una-lite-michele-piano-condannato-a-27-anni.html",
+     "pubblicato": "2026-12-19T13:53:49Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "ac8033341e8db79d",
-    "4aa6e816048d3723"
+    "4aa6e816048d3723",
+    "f1529b3a32660747"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-19T19:08:07Z",
@@ -6019,11 +6037,21 @@
      "link": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_sindaco_manzoni_bocciatura_emendamenti_vuol_dire_non_ascoltare_cittadini-9957132.html",
      "pubblicato": "2026-12-17T07:24:14Z",
      "canale": "rss"
+    },
+    {
+     "id": "70697179cf561839",
+     "fonte": "repubblicasud",
+     "titolo": "Milo J a Napoli, l'Arena Flegrea ospita l'unica data al Sud",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/milo_j_a_napoli_l_arena_flegrea_ospita_l_unica_data_al_sud-425803943/",
+     "pubblicato": "2026-12-17T15:03:13Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "b5f47c4f37a81fcf",
-    "54a4d0bb00555b9f"
+    "54a4d0bb00555b9f",
+    "70697179cf561839"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-19T23:54:01Z",
@@ -6167,6 +6195,213 @@
     "controllato": "2026-12-19T23:54:48Z"
    },
    "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "705dec0da734fc7d": {
+   "id": "705dec0da734fc7d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "705dec0da734fc7d",
+    "fonte": "repubblicasud",
+    "titolo": "Passa emendamento per rifare strada del consigliere Pd, l’ira del segretario: “Stop o mi dimetto”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/mi_dimetto_da_segretario_pd_se_passa_emendamento_ad_personam_per_la_strada_del_consigliere-425810323/",
+    "pubblicato": "2026-12-19T14:35:59Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "bedaa0fe49018971",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Pd Puglia, scontro sull’emendamento per la strada dello studio di Vurchio: De Santis minaccia le dimissioni",
+     "estratto": "Il segretario regionale dei dem chiede a Decaro di bloccare il finanziamento da 95mila euro per la riqualificazione di via Canal ad Andria: «È inopportuno e moralmente discutibile. Se non sarà…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2256501/pd-puglia-scontro-sullemendamento-per-la-strada-dello-studio-di-vurchio-de-santis-minaccia-le-dimissioni.html",
+     "pubblicato": "2026-12-19T16:08:25Z",
+     "canale": "rss"
+    },
+    {
+     "id": "84f6a0071f266a81",
+     "fonte": "nicolaporro",
+     "titolo": "Il consigliere fa rifare la strada del suo studio. Rissa nel Pd: “Decaro lo fermi o mi dimetto”",
+     "estratto": "Il segretario dem in Puglia: \"Decaro fermi l'emendamento ad personam del collega oppure lascio\". Ed è caos nel partito",
+     "link": "https://www.nicolaporro.it/politicoquotidiano/il-consigliere-fa-rifare-la-strada-del-suo-studio-rissa-nel-pd-lo-ritiri-o-mi-dimetto/",
+     "pubblicato": "2026-12-19T16:23:24Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "705dec0da734fc7d",
+    "bedaa0fe49018971",
+    "84f6a0071f266a81"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T05:09:06Z",
+   "in_pagina_dal": "2026-12-20T05:09:06Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Segretario Pd Puglia contro 'emendamento ad personam' di collega partito, si blocchi",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORTlvNFBPc0xiYWU1RlFSS0gtYVhqZVg2eTZUc1o2X1dCRE9hZkJob2ttME9MSUdfenl2U181UGdQY2F5bUtadHBUWVBuVHR5Tnk2QnZoZlg2ZFNfN0Z1QXNHcWtWOEZJdlBxbXVGLVlKRXdMVUs2YjEyM0cxMFR4MUk4cDk0UkZyY3BRLXkyN2JUVTFtVTZFZHFIUTFsV0dBSnotTDd0am9FZkJFMVlyLWdubC1XS1Z5dVlGbXR0REZmTU53QV9WVy1hLUhPMTdiZDAzbjViLWVYVGJTSElfRGdQamRDNFcteGJ4Z0RVYlhSSG9BZ0o5Y3o1clZjQdIBgwJBVV95cUxNbDNOQVRNYWZDS2RzaTlSdXZCaWc4b3VuQmpkMDVaaUo2LThpUmpXeGRpeDZLMVZlY1RDWGVFWW1jN2tOSEM0TFVwRnQ3V2NDNG9FUmlacFJ1NWF1b2taTmlfd1JvV2x1dDBhQzVfUUZvcVQ2eHZBZnVZQ1VhYlBjZVZ0ZjNDUTZ6cERielAtVzV1R2V5VWNLTWpwc0lkTEM2Slg2Tkh5NlRLMXQzOGxSNkdmcklZTkVzc3Bad2lWb256NEQ0aThMVjZYRnVKUWlXY3dGWHZMLWpRM2s3aFljUmdWTWtLbzdOQkJ6OEdFYVZhQmJrV2k5dFlVZU1SSW5oRThn?oc=5",
+      "data": "2026-12-19T19:15:00Z"
+     }
+    ],
+    "controllato": "2026-12-20T05:09:24Z"
+   },
+   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Segretario Pd Puglia contro 'emendamento ad personam' di collega partito, si blocchi",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORTlvNFBPc0xiYWU1RlFSS0gtYVhqZVg2eTZUc1o2X1dCRE9hZkJob2ttME9MSUdfenl2U181UGdQY2F5bUtadHBUWVBuVHR5Tnk2QnZoZlg2ZFNfN0Z1QXNHcWtWOEZJdlBxbXVGLVlKRXdMVUs2YjEyM0cxMFR4MUk4cDk0UkZyY3BRLXkyN2JUVTFtVTZFZHFIUTFsV0dBSnotTDd0am9FZkJFMVlyLWdubC1XS1Z5dVlGbXR0REZmTU53QV9WVy1hLUhPMTdiZDAzbjViLWVYVGJTSElfRGdQamRDNFcteGJ4Z0RVYlhSSG9BZ0o5Y3o1clZjQdIBgwJBVV95cUxNbDNOQVRNYWZDS2RzaTlSdXZCaWc4b3VuQmpkMDVaaUo2LThpUmpXeGRpeDZLMVZlY1RDWGVFWW1jN2tOSEM0TFVwRnQ3V2NDNG9FUmlacFJ1NWF1b2taTmlfd1JvV2x1dDBhQzVfUUZvcVQ2eHZBZnVZQ1VhYlBjZVZ0ZjNDUTZ6cERielAtVzV1R2V5VWNLTWpwc0lkTEM2Slg2Tkh5NlRLMXQzOGxSNkdmcklZTkVzc3Bad2lWb256NEQ0aThMVjZYRnVKUWlXY3dGWHZMLWpRM2s3aFljUmdWTWtLbzdOQkJ6OEdFYVZhQmJrV2k5dFlVZU1SSW5oRThn?oc=5",
+     "data": "2026-12-19T19:15:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Consigliere Pd fa approvare norma per rifare la strada dove ha lo studio. Il segretario regionale minaccia le dimissioni",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/19/pd-puglia-segretario-minaccia-dimissioni-norma-ad-personam-giovanni-vurchio/8608143/",
+     "data": "2026-12-19T17:32:06Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "bf0ce1627b1a2a80": {
+   "id": "bf0ce1627b1a2a80",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bf0ce1627b1a2a80",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Medici di base, accordo con Decaro dopo la protesta: «Nuovo contratto entro gennaio»",
+    "estratto": "Intesa siglata oggi tra il governatore Antonio Decaro e le rappresentanze sindacali dei medici, immediatamente dopo la manifestazione di protesta che ha portato un migliaio di persone a sfilare sul…",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2256500/medici-di-base-accordo-con-decaro-dopo-la-protesta-nuovo-contratto-entro-gennaio.html",
+    "pubblicato": "2026-12-19T15:58:20Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "51d65686480c6f0f",
+     "fonte": "repubblicasud",
+     "titolo": "Sanità Puglia, schiarita con i medici di base dopo la protesta a Bari: confermati fondi per il 2027",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/sanita_schiarita_medici_base_protesta_bari_confermati_fondi_2027-425810602/",
+     "pubblicato": "2026-12-19T16:27:58Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bf0ce1627b1a2a80",
+    "51d65686480c6f0f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T05:09:06Z",
+   "in_pagina_dal": "2026-12-20T05:09:06Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-20T05:09:28Z"
+   },
+   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
+     "data": "2026-12-18T07:14:05Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "b9a5e971fcf1940c": {
+   "id": "b9a5e971fcf1940c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b9a5e971fcf1940c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Medici di base, la lite con la Regione è sulle indennità. Ma c'è chi guadagna 10mila euro netti al mese",
+    "estratto": "Nulla di fatto nella riunione di ieri con Decaro: domani manifestazione sindacale. Il nodo delle indennità di «Aft»",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2254334/medici-di-base-la-lite-con-la-regione-e-sulle-indennita-ma-c-e-chi-guadagna-10mila-euro-netti-al-mese.html",
+    "pubblicato": "2026-12-18T08:31:43Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "746587520c5de584",
+     "fonte": "repubblicasud",
+     "titolo": "Regione Sicilia, indennità di 2700 euro al mese ai medici delle isole minori",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/regione_sicilia_indennita_di_2700_euro_al_mese_ai_medici_delle_isole_minori-425811271/",
+     "pubblicato": "2026-12-19T18:39:32Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "b9a5e971fcf1940c",
+    "746587520c5de584"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T05:09:06Z",
+   "in_pagina_dal": "2026-12-20T05:09:06Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Regione indennità guadagna Medici netti | Regione indennità guadagna Medici",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-20T05:09:36Z"
+   },
+   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "4c2b0eec88e508a4": {
+   "id": "4c2b0eec88e508a4",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "4c2b0eec88e508a4",
+    "fonte": "facta",
+    "titolo": "No, Trump non ha detto a Zelensky che se non mette fine alla guerra si schiererà con Putin per liberarsi di lui",
+    "estratto": "La notizia falsa è stata diffusa da un account satirico su X",
+    "link": "https://www.facta.news/antibufale/trump-zelensky-fine-guerra-putin",
+    "pubblicato": "2026-12-18T08:36:32Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "4c2b0eec88e508a4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-20T05:09:06Z",
+   "in_pagina_dal": "2026-12-20T05:09:06Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-20T05:09:44Z"
+   },
+   "ultimo_controllo": "2026-12-20T05:09:06Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
