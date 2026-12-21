@@ -1,0 +1,115 @@
+{
+ "settimana": "2026-W52",
+ "voci": {
+  "ec814fe0a5673717": {
+   "id": "ec814fe0a5673717",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ec814fe0a5673717",
+    "fonte": "ilmattino",
+    "titolo": "Aversa, monsignor Rocco Pennacchio è il nuovo vescovo della diocesi",
+    "estratto": "Monsignor Rocco Pennacchio, attuale arcivescovo di Fermo, è il nuovo pastore della diocesi di Aversa. L'annuncio ufficiale sarà comunicato questa mattina, in contemporanea al...",
+    "link": "https://www.ilmattino.it/caserta/aversa_nuovo_vescovo-9964621.html",
+    "pubblicato": "2026-12-21T08:27:47Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "33a1be69ad82303c",
+     "fonte": "repubblicasud",
+     "titolo": "Monsignor Rocco Pennacchio è il nuovo vescovo della Diocesi di Aversa",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/rocco_pennacchio_e_il_nuovo_vescovo_della_diocesi_di_aversa-425814688/",
+     "pubblicato": "2026-12-21T10:02:15Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ec814fe0a5673717",
+    "33a1be69ad82303c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-21T10:42:30Z",
+   "in_pagina_dal": "2026-12-21T10:42:30Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [],
+    "controllato": "2026-12-21T10:42:50Z"
+   },
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "d07dd6afa4430fee": {
+   "id": "d07dd6afa4430fee",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d07dd6afa4430fee",
+    "fonte": "valigiablu",
+    "titolo": "L’imbarazzante dibattito della sinistra italiana sull’Ucraina",
+    "estratto": "Il Campo largo discute se aiutare l'Ucraina e chiede condizioni solo a Kyiv. Le proposte su tregua, armi e aiuti lasciano a Putin l'ultima parola.",
+    "link": "https://www.valigiablu.it/campo-largo-ucraina-sinistra-armi/",
+    "pubblicato": "2026-12-20T10:31:11Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d07dd6afa4430fee"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-21T10:42:30Z",
+   "in_pagina_dal": "2026-12-21T10:42:30Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-21T10:43:02Z"
+   },
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ceb32184435f5ccf": {
+   "id": "ceb32184435f5ccf",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "ceb32184435f5ccf",
+    "fonte": "pagellapolitica",
+    "titolo": "No, la ricchezza in Italia non è concentrata come nella Francia dell’Ancien Régime",
+    "estratto": "Lo sostiene Sinistra Italiana, ma alla vigilia della Rivoluzione francese la quota di ricchezza in mano ai più ricchi era molto più alta",
+    "link": "https://pagellapolitica.it/articoli/ricchezza-italia-ancien-regime",
+    "pubblicato": "2026-12-21T08:37:24Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "ceb32184435f5ccf"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-21T10:42:30Z",
+   "in_pagina_dal": "2026-12-21T10:42:30Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-21T10:43:10Z"
+   },
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  }
+ }
+}

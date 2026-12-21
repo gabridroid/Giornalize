@@ -1890,11 +1890,11 @@
     "domanda": "Tarantino rientrando frontale Scontro dialisi | Tarantino rientrando frontale Scontro",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-19T23:57:24Z"
+    "controllato": "2026-12-21T10:43:18Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3288,9 +3288,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-19T23:58:24Z"
+    "controllato": "2026-12-21T10:43:26Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3346,7 +3346,7 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 25,
+    "risultati": 24,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3361,11 +3361,25 @@
       "titolo": "Condono, ok al silenzio-assenso. Salta il blitz sulla sanatoria 2003. Idroelettrico, contro tutti gli Enti",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTZzSENhOFZsdnF1dTFDUHRrWWYyaDNPYlBiaXZnUEhQNlMzRzYzaFl0dndUaGkzekRuV2NNTkxDaUFpYUNzRjBmQTFPQ21BMGdKM0tuMlE2aWFseU82NU9jY0hJN01JUlRpeWZmc21RQVpaT01adl9WeUV5V1M0Z1VIRWhzd2FnWVJlSnZQRUdfZFJJdTNhX0ZNeG9QRkx00gGfAUFVX3lxTE1nYWpmS3RYVWZoVzhEV2l4b0V2SXNTcmJ1Mk1HQnhQb0F0aThib1hlT2xTUEZBdVBTbFhPRVJVQ3hsT1JObVVEbVVnUHIwZkRYTnh0cDBTYUtxZ01RMDl6TEJndkQxTXYxMmNoRFd1MmptTE15Qk5OdkxHM0ZLOGVtVXBueEh6SzdDbDJrZVVsVjNZd0x6eDI0bmE5bzZ2WQ?oc=5",
       "data": "2026-12-18T23:05:28Z"
+     },
+     {
+      "testata": "Il Post",
+      "dominio": "ilpost.it",
+      "titolo": "Il governo è ancora incartato sull’idroelettrico",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LVNqUU1qbzJfSTNhMklNSC1kMHJFUlJRbnozQUFqNFlmWENNZWdXazFKQU9qNUpzOENWY0ZHdC1SM2N1U1dOWGZQWFY4YVhNMXIzOUxMZ0Zodm5SSVpEMlJOTmp1QklvUnlrU2hLRUJ5U3c?oc=5",
+      "data": "2026-12-20T09:16:07Z"
+     },
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "Manovra ai tempi supplementari",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
+      "data": "2026-12-21T08:00:00Z"
      }
     ],
-    "controllato": "2026-12-19T23:58:32Z"
+    "controllato": "2026-12-21T10:43:34Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3395,6 +3409,20 @@
      "titolo": "Condono, ok al silenzio-assenso. Salta il blitz sulla sanatoria 2003. Idroelettrico, contro tutti gli Enti",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRTZzSENhOFZsdnF1dTFDUHRrWWYyaDNPYlBiaXZnUEhQNlMzRzYzaFl0dndUaGkzekRuV2NNTkxDaUFpYUNzRjBmQTFPQ21BMGdKM0tuMlE2aWFseU82NU9jY0hJN01JUlRpeWZmc21RQVpaT01adl9WeUV5V1M0Z1VIRWhzd2FnWVJlSnZQRUdfZFJJdTNhX0ZNeG9QRkx00gGfAUFVX3lxTE1nYWpmS3RYVWZoVzhEV2l4b0V2SXNTcmJ1Mk1HQnhQb0F0aThib1hlT2xTUEZBdVBTbFhPRVJVQ3hsT1JObVVEbVVnUHIwZkRYTnh0cDBTYUtxZ01RMDl6TEJndkQxTXYxMmNoRFd1MmptTE15Qk5OdkxHM0ZLOGVtVXBueEh6SzdDbDJrZVVsVjNZd0x6eDI0bmE5bzZ2WQ?oc=5",
      "data": "2026-12-18T23:05:28Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Post",
+     "titolo": "Il governo è ancora incartato sull’idroelettrico",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LVNqUU1qbzJfSTNhMklNSC1kMHJFUlJRbnozQUFqNFlmWENNZWdXazFKQU9qNUpzOENWY0ZHdC1SM2N1U1dOWGZQWFY4YVhNMXIzOUxMZ0Zodm5SSVpEMlJOTmp1QklvUnlrU2hLRUJ5U3c?oc=5",
+     "data": "2026-12-20T09:16:07Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "La Verità",
+     "titolo": "Manovra ai tempi supplementari",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
+     "data": "2026-12-21T08:00:00Z",
      "da": "termometro"
     }
    ],
@@ -6259,11 +6287,21 @@
      "link": "https://www.lacnews24.it/cronaca/acri-incidente-durante-il-lavoro-perde-la-vita-un-uomo-qv5wj8jw",
      "pubblicato": "2026-12-19T15:16:58Z",
      "canale": "rss"
+    },
+    {
+     "id": "5c5be8b0cdaefe8c",
+     "fonte": "quotidianodelsud",
+     "titolo": "Acri, incidente sul lavoro, colpito da un ramo mentre lavora: morto 46enne",
+     "estratto": "Il Quotidiano del Sud Acri, incidente sul lavoro, colpito da un ramo mentre lavora: morto 46enne Acri, 49enne Giovanni Servino, titolare di ditta boschiva, è morto dopo esser stato colpito da un…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/nera/2026/12/19/acri-incidente-sul-lavoro-colpito-da-un-ramo-mentre-lavora-morto-46enne",
+     "pubblicato": "2026-12-19T19:16:22Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "093aae19f9cbdbec",
-    "0b3e5b0f09715f16"
+    "0b3e5b0f09715f16",
+    "5c5be8b0cdaefe8c"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-19T23:54:01Z",
@@ -6405,12 +6443,22 @@
      "link": "https://www.nicolaporro.it/politicoquotidiano/il-consigliere-fa-rifare-la-strada-del-suo-studio-rissa-nel-pd-lo-ritiri-o-mi-dimetto/",
      "pubblicato": "2026-12-19T16:23:24Z",
      "canale": "rss"
+    },
+    {
+     "id": "3903291794c17437",
+     "fonte": "repubblicasud",
+     "titolo": "Lite con Vurchio, De Santis si scusa con Decaro: “Lui non c’entra, ho esagerato tirandolo in ballo”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/lite_con_vurchio_de_santis_si_scusa_con_decaro_lui_non_c_entra_ho_esagerato_tirandolo_in_ballo-425813520/",
+     "pubblicato": "2026-12-20T18:57:26Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "705dec0da734fc7d",
     "bedaa0fe49018971",
-    "84f6a0071f266a81"
+    "84f6a0071f266a81",
+    "3903291794c17437"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-20T05:09:06Z",
@@ -6420,19 +6468,11 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Segretario Pd Puglia contro 'emendamento ad personam' di collega partito, si blocchi",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORTlvNFBPc0xiYWU1RlFSS0gtYVhqZVg2eTZUc1o2X1dCRE9hZkJob2ttME9MSUdfenl2U181UGdQY2F5bUtadHBUWVBuVHR5Tnk2QnZoZlg2ZFNfN0Z1QXNHcWtWOEZJdlBxbXVGLVlKRXdMVUs2YjEyM0cxMFR4MUk4cDk0UkZyY3BRLXkyN2JUVTFtVTZFZHFIUTFsV0dBSnotTDd0am9FZkJFMVlyLWdubC1XS1Z5dVlGbXR0REZmTU53QV9WVy1hLUhPMTdiZDAzbjViLWVYVGJTSElfRGdQamRDNFcteGJ4Z0RVYlhSSG9BZ0o5Y3o1clZjQdIBgwJBVV95cUxNbDNOQVRNYWZDS2RzaTlSdXZCaWc4b3VuQmpkMDVaaUo2LThpUmpXeGRpeDZLMVZlY1RDWGVFWW1jN2tOSEM0TFVwRnQ3V2NDNG9FUmlacFJ1NWF1b2taTmlfd1JvV2x1dDBhQzVfUUZvcVQ2eHZBZnVZQ1VhYlBjZVZ0ZjNDUTZ6cERielAtVzV1R2V5VWNLTWpwc0lkTEM2Slg2Tkh5NlRLMXQzOGxSNkdmcklZTkVzc3Bad2lWb256NEQ0aThMVjZYRnVKUWlXY3dGWHZMLWpRM2s3aFljUmdWTWtLbzdOQkJ6OEdFYVZhQmJrV2k5dFlVZU1SSW5oRThn?oc=5",
-      "data": "2026-12-19T19:15:00Z"
-     }
-    ],
-    "controllato": "2026-12-20T05:09:24Z"
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-21T10:43:42Z"
    },
-   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6447,6 +6487,13 @@
      "titolo": "Consigliere Pd fa approvare norma per rifare la strada dove ha lo studio. Il segretario regionale minaccia le dimissioni",
      "link": "https://www.ilfattoquotidiano.it/2026/12/19/pd-puglia-segretario-minaccia-dimissioni-norma-ad-personam-giovanni-vurchio/8608143/",
      "data": "2026-12-19T17:32:06Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Libero",
+     "titolo": "Legge per rifare la strada al politico del Pd",
+     "link": "https://www.liberoquotidiano.it/news/politica/legge-per-rifare-la-strada-al-politico-del-pd/",
+     "data": "2026-12-21T01:53:00Z",
      "da": "feed"
     }
    ],
@@ -6497,9 +6544,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-20T05:09:28Z"
+    "controllato": "2026-12-21T10:43:50Z"
    },
-   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6556,11 +6603,11 @@
     "domanda": "Regione indennità guadagna Medici netti | Regione indennità guadagna Medici",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-20T05:09:36Z"
+    "controllato": "2026-12-21T10:43:58Z"
    },
-   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6591,9 +6638,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-20T05:09:44Z"
+    "controllato": "2026-12-21T10:44:06Z"
    },
-   "ultimo_controllo": "2026-12-20T05:09:06Z",
+   "ultimo_controllo": "2026-12-21T10:42:30Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
