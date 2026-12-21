@@ -6483,9 +6483,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-19T23:54:56Z"
+    "controllato": "2026-12-21T00:27:23Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6526,12 +6526,28 @@
     "riuscito": true,
     "errore": "",
     "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-19T23:55:00Z"
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Scontro tra auto e moto nel Barese, morti due 19enni e un ferito",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkNiTlNlOVI5cTVnQVhvM1ZOWEFZY2ozOWFzaU1Pb0pwV2I2RDlGa2txcFF5YXpjZEZGQjdQV05SOE94OE1mMDdVMUJlaVRRMHRxckJlSVNwUVN5VHREVFFLYkhrbzFWbWNCVTI3bGlGZzhGb29hWnpWSmpZRUJtclFidVE0eVhObkRIMExlSmVQY0RkSXZsOGgxYWtHdlUtckJ2WjB1RHdUWElLX2xHTTV1eUhwbUt2OTVmTmJWeHhGcUgwc01oSXllRk9KV0RwY3E1SWNHYzMwTFJENFpiYklGRVRRZ9IB6wFBVV95cUxOZC00aFFYemFPRWZCcnZGMzhTeFczLTBVa1hDbnhkSWhFbTlpNV9RVlJUb0NpMlNjWHFNTDRxSWI5cEM0YjlCdUdXQTJNZmNWUVp1MWJPWW5mZm8zVHZkYy0wbXg4UjladjVhZWtqYTlmUTRVcmk1OUhiTmhpeUhTend4dXY2NVVWSERyVnpNTWwwZDFPSGR6WXhQb1M4MVE0RGY1eU04MGY1WUNvM2ZKVmxSR21QZUhoQTVXNWYxaF81b0V4cTFodnk5SlBlMTBDUVVsZW1sRTFwMURtT2R1UXNLSVU4SE50N1VJ?oc=5",
+      "data": "2026-12-16T12:55:00Z"
+     }
+    ],
+    "controllato": "2026-12-21T00:27:23Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Scontro tra auto e moto nel Barese, morti due 19enni e un ferito",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMkNiTlNlOVI5cTVnQVhvM1ZOWEFZY2ozOWFzaU1Pb0pwV2I2RDlGa2txcFF5YXpjZEZGQjdQV05SOE94OE1mMDdVMUJlaVRRMHRxckJlSVNwUVN5VHREVFFLYkhrbzFWbWNCVTI3bGlGZzhGb29hWnpWSmpZRUJtclFidVE0eVhObkRIMExlSmVQY0RkSXZsOGgxYWtHdlUtckJ2WjB1RHdUWElLX2xHTTV1eUhwbUt2OTVmTmJWeHhGcUgwc01oSXllRk9KV0RwY3E1SWNHYzMwTFJENFpiYklGRVRRZ9IB6wFBVV95cUxOZC00aFFYemFPRWZCcnZGMzhTeFczLTBVa1hDbnhkSWhFbTlpNV9RVlJUb0NpMlNjWHFNTDRxSWI5cEM0YjlCdUdXQTJNZmNWUVp1MWJPWW5mZm8zVHZkYy0wbXg4UjladjVhZWtqYTlmUTRVcmk1OUhiTmhpeUhTend4dXY2NVVWSERyVnpNTWwwZDFPSGR6WXhQb1M4MVE0RGY1eU04MGY1WUNvM2ZKVmxSR21QZUhoQTVXNWYxaF81b0V4cTFodnk5SlBlMTBDUVVsZW1sRTFwMURtT2R1UXNLSVU4SE50N1VJ?oc=5",
+     "data": "2026-12-16T12:55:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "45b29afe7a94bf57": {
@@ -6569,11 +6585,11 @@
     "domanda": "Santa Lucia Bari Vecchia fiaccolata | Santa Lucia Bari Vecchia",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 28,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:08Z"
+    "controllato": "2026-12-21T00:27:31Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6613,11 +6629,11 @@
     "domanda": "Trani Barlafante Morirai giudice mirino | Trani Barlafante Morirai giudice",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:16Z"
+    "controllato": "2026-12-21T00:27:39Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6659,9 +6675,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:24Z"
+    "controllato": "2026-12-21T00:27:47Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6703,9 +6719,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:32Z"
+    "controllato": "2026-12-21T00:27:55Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6747,9 +6763,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:40Z"
+    "controllato": "2026-12-21T00:28:03Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6778,11 +6794,11 @@
     "domanda": "AfD italiana destra fiori rose | AfD italiana destra fiori",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-19T23:55:48Z"
+    "controllato": "2026-12-21T00:28:11Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6811,7 +6827,7 @@
     "domanda": "Sassonia Anhalt Russia decisivo servizi | Sassonia Anhalt Russia decisivo",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -6821,9 +6837,9 @@
       "data": "2026-12-18T16:17:04Z"
      }
     ],
-    "controllato": "2026-12-19T23:55:56Z"
+    "controllato": "2026-12-21T00:28:19Z"
    },
-   "ultimo_controllo": "2026-12-19T23:54:01Z",
+   "ultimo_controllo": "2026-12-21T00:25:56Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
