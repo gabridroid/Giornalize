@@ -36,13 +36,29 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
-    "grandi": [],
-    "controllato": "2026-12-21T10:42:50Z"
+    "risultati": 93,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX2_SAfYBQVVfeXFMTlJIREVIYkxoX0VEZkwwaHlqQWJPNWE5OE9mc1ZkZ3cwR1hXU25OVDRfMWdic1hDcUQ2U3czS0wxdG1sSWIxNWFMYmU3Vld3d29KWnJRcjVMN2RCSTFLcWpjUFBCU3RRQVZZNmhsRXhEYTRQOEp2elUxQW8wckt6M05OME1tQVdBU0tOS3hPSnJVeXVqTUpFLTROOVN1d0RTcF9QbjFMQzZmelFJT2hTeDFFNF9hUXNjQS00TDRSWE5Ycmw2d0Z1bWJYdFVFeFZXME9Ha2p0d1pZYlMxYVd0bFU1MTBtYTI0YzNuYUhCMjFjdEYybEN3?oc=5",
+      "data": "2026-12-21T11:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:26:19Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX2_SAfYBQVVfeXFMTlJIREVIYkxoX0VEZkwwaHlqQWJPNWE5OE9mc1ZkZ3cwR1hXU25OVDRfMWdic1hDcUQ2U3czS0wxdG1sSWIxNWFMYmU3Vld3d29KWnJRcjVMN2RCSTFLcWpjUFBCU3RRQVZZNmhsRXhEYTRQOEp2elUxQW8wckt6M05OME1tQVdBU0tOS3hPSnJVeXVqTUpFLTROOVN1d0RTcF9QbjFMQzZmelFJT2hTeDFFNF9hUXNjQS00TDRSWE5Ycmw2d0Z1bWJYdFVFeFZXME9Ha2p0d1pZYlMxYVd0bFU1MTBtYTI0YzNuYUhCMjFjdEYybEN3?oc=5",
+     "data": "2026-12-21T11:44:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "d07dd6afa4430fee": {
@@ -69,11 +85,11 @@
     "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:02Z"
+    "controllato": "2026-12-22T19:26:27Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -102,11 +118,11 @@
     "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:10Z"
+    "controllato": "2026-12-22T19:26:43Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -163,7 +179,15 @@
    "ultimo_controllo": "2026-12-21T21:06:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Dalle lacrime per il caro carburante alle intercettazioni: le carte della condanna di Zangari",
+     "link": "https://www.ilgiornale.it/news/cronaca-giudiziaria/dalle-lacrime-per-il-caro-carburante-alle-intercettazioni-le-carte-della-condanna-di-zangari/",
+     "data": "2026-12-22T17:55:57Z",
+     "da": "feed"
+    }
+   ]
   },
   "ec77f0318a7f0614": {
    "id": "ec77f0318a7f0614",
@@ -454,7 +478,15 @@
    "ultimo_controllo": "2026-12-21T21:06:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Leccese-Laforgia, un altro caso: il sindaco diserta l'assemblea della Giusta Causa. «Invito inviato solo poche ore prima»",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_20/leccese-laforgia-un-altro-caso-il-sindaco-diserta-l-assemblea-della-giusta-causa-invito-inviato-solo-poche-ore-prima-abaf939e-837b-4490-bd0d-df80d3f38xlk.shtml",
+     "data": "2026-12-20T07:19:34Z",
+     "da": "feed"
+    }
+   ]
   },
   "51dec0d2824c02ff": {
    "id": "51dec0d2824c02ff",
@@ -707,7 +739,15 @@
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Leccese-Laforgia, un altro caso: il sindaco diserta l'assemblea della Giusta Causa. «Invito inviato solo poche ore prima»",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_20/leccese-laforgia-un-altro-caso-il-sindaco-diserta-l-assemblea-della-giusta-causa-invito-inviato-solo-poche-ore-prima-abaf939e-837b-4490-bd0d-df80d3f38xlk.shtml",
+     "data": "2026-12-20T07:19:34Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -759,7 +799,15 @@
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Gela-Reggina, guerriglia fra ultras fuori dallo stadio: diversi feriti",
+     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/gela-reggina_guerriglia_fra_ultras_fuori_dallo_stadio_diversi_feriti-425813481/",
+     "data": "2026-12-20T18:57:29Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "la Repubblica",
@@ -839,7 +887,8 @@
    ],
    "membri": [
     "dd6e4edf344c9df5",
-    "9b53567dd96520c8"
+    "9b53567dd96520c8",
+    "28821b3c34fa5b06"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T10:21:10Z",
@@ -898,6 +947,576 @@
     "controllato": "2026-12-22T10:23:09Z"
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "71b0942c940404c2": {
+   "id": "71b0942c940404c2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "71b0942c940404c2",
+    "fonte": "repubblicasud",
+    "titolo": "Sanità, al Di Venere di Bari impiantato il primo pacemaker senza fili. “Va direttamente nel cuore”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/sanita_di_venere_impiantato_primo_pacemaker_senza_fili_asl_bari-425817617/",
+    "pubblicato": "2026-12-22T10:26:37Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f19ba9f24b8846f9",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bari, impiantato il primo pacemaker senza fili: intervento all’ospedale Di Venere",
+     "estratto": "Il Quotidiano del Sud Bari, impiantato il primo pacemaker senza fili: intervento all’ospedale Di Venere All’ospedale Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/salute-e-assistenza/2026/12/22/bari-impiantato-il-primo-pacemaker-senza-fili-intervento-allospedale-di-venere",
+     "pubblicato": "2026-12-22T17:15:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "71b0942c940404c2",
+    "f19ba9f24b8846f9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Sanità Venere Bari direttamente impiantato | Sanità Venere Bari direttamente",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
+      "data": "2026-12-22T10:19:00Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:23:34Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
+     "data": "2026-12-22T10:19:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "9cd3eafba1e517f6": {
+   "id": "9cd3eafba1e517f6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9cd3eafba1e517f6",
+    "fonte": "repubblicasud",
+    "titolo": "Processo depistaggio, l’ex prefetto Savina: “I fondi riservati dei servizi segreti per La Barbera”",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/22/news/processo_depistaggio_caltanissetta_testimoni_savina_sanfilippo-425818129/",
+    "pubblicato": "2026-12-22T13:04:45Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f8acdaef55cdd2fd",
+     "fonte": "lacnews24",
+     "titolo": "La “cassa segreta” del Viminale e le ombre sulle Stragi: i fondi dei servizi segreti nelle carte su La Barbera e De Gennaro",
+     "estratto": "Nelle indagini di Caltanissetta sul depistaggio emergono assegni, finanziamenti riservati e canali informali del Ministero dell’Interno. Le intercettazioni ricostruiscono il ruolo di Luigi…",
+     "link": "https://www.lacnews24.it/cronaca/la-cassa-segreta-del-viminale-e-le-ombre-sulle-stragi-i-fondi-dei-servizi-segreti-nelle-carte-su-la-barbera-e-de-gennaro-kfbua773",
+     "pubblicato": "2026-12-22T16:44:18Z",
+     "canale": "rss"
+    },
+    {
+     "id": "ba1bcd2bd6fba755",
+     "fonte": "giornaledisicilia",
+     "titolo": "Processo depistaggio, i ricordi dell'ex vice capo della polizia Savina: «Non sapevo che La Barbera collaborasse con i Servizi»",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/22/processo-depistaggio-i-ricordi-dellex-vice-capo-della-polizia-savina-non-sapevo-che-la-barbera-collaborasse-con-i-servizi-ad8dbc03-42a4-4f70-8ddc-38a010d49a57/",
+     "pubblicato": "2026-12-22T18:24:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9cd3eafba1e517f6",
+    "f8acdaef55cdd2fd",
+    "ba1bcd2bd6fba755"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Savina Barbera depistaggio riservati Processo | Savina Barbera depistaggio riservati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:42Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/un-testimone-vidi-la-borsa-di-borsellino-nellufficio-di-la-barbera_4ab0e522-e61b-4ac4-a2b9-6172a661b487.html",
+     "data": "2026-12-22T19:01:48Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "b8859803086301d2": {
+   "id": "b8859803086301d2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b8859803086301d2",
+    "fonte": "ilmattino",
+    "titolo": "Allagato l'ospedale di Pozzuoli: chiusi diversi reparti",
+    "estratto": "Reparto di urologia e sale operatorie allagate. È il bilancio dei danni provocati dal maltempo all'ospedale ?Santa Maria delle Grazie? di Pozzuoli dove le infiltrazioni...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/allagato_ospedale_di_pozzuoli_chiusi_diversi_reparti-9964667.html",
+    "pubblicato": "2026-12-21T09:18:38Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9c729dc62cb0c16a",
+     "fonte": "repubblicasud",
+     "titolo": "Per le forti piogge infiltrazioni d'acqua all'ospedale di Pozzuoli",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/per_le_forti_piogge_infiltrazioni_d_acqua_all_ospedale_di_pozzuoli-425814912/",
+     "pubblicato": "2026-12-21T11:07:26Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "b8859803086301d2",
+    "9c729dc62cb0c16a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Pozzuoli Allagato ospedale diversi reparti | Pozzuoli Allagato ospedale diversi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:50Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6ceca73858d7467c": {
+   "id": "6ceca73858d7467c",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6ceca73858d7467c",
+    "fonte": "pagellapolitica",
+    "titolo": "Quanto si risparmierebbe in bolletta con la stretta sull’idroelettrico?",
+    "estratto": "Secondo Calenda la misura farà risparmiare un miliardo a famiglie e imprese, mentre dalla Regione Lombardia hanno parlato di solo un euro a famiglia. Abbiamo controllato",
+    "link": "https://pagellapolitica.it/articoli/risparmio-bolletta-idroelettrico",
+    "pubblicato": "2026-12-22T13:47:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "6ceca73858d7467c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "risparmierebbe idroelettrico bolletta stretta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:58Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "QuiFinanza",
+     "titolo": "Manovra 2027 e idroelettrico, cos’è l’articolo 78 e come cambia le bollette: chi attacca Calenda",
+     "link": "https://quifinanza.it/green/innovazione-sostenibile/manovra-2027-idroelettrico-calenda/1028802/",
+     "data": "2026-12-21T10:06:32Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "284db9d252d1d61a": {
+   "id": "284db9d252d1d61a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "284db9d252d1d61a",
+    "fonte": "repubblicasud",
+    "titolo": "Camera di commercio, il Tar annulla l’elezione: “Favorita l’associazione” del presidente Fiola",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/camera_commercio_il_tar_annulla_la_nomina_del_consiglio_favorita_l_aicast_del_presidente_fiola-425815196/",
+    "pubblicato": "2026-12-21T12:45:40Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f874176e051fdd8c",
+     "fonte": "ilmattino",
+     "titolo": "Camera di Commercio, lo stop del Tar: «Irregolarità nel rinnovo del Consiglio»",
+     "estratto": "È ancora scontro sul rinnovo del Consiglio della Camera di Commercio di Napoli. La sentenza del Tar Campania, che accoglie il ricorso di Confcommercio Campania sulle procedure di...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/camera_di_commercio_stop_tar_irregolarita_rinnovo_consiglio-9965122.html",
+     "pubblicato": "2026-12-22T00:19:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "284db9d252d1d61a",
+    "f874176e051fdd8c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Tar Favorita Fiola associazione presidente | Tar Favorita Fiola associazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:02Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bc1be039d57819c9": {
+   "id": "bc1be039d57819c9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bc1be039d57819c9",
+    "fonte": "ilmattino",
+    "titolo": "Vomero, un ?hacker? nella banda del buco: «Allarme annullato»",
+    "estratto": "Una possibile perizia sui sistemi informatici della banca. Gira e rigira, a distanza di venti giorni dal colpo di via Preti, si torna al punto di partenza. Come è stato possibile che non...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_rapina_vomero_monte_dei_paschi_banca_hacker-9965182.html",
+    "pubblicato": "2026-12-21T23:10:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "698c35168e027f01",
+     "fonte": "repubblicasud",
+     "titolo": "Banda del buco al Vomero, il giallo dell’allarme. L’ipotesi: disattivato da un hacker",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/banda_del_buco_vomero_allarme_disattivato_ipotesi_hacker-425816497/",
+     "pubblicato": "2026-12-22T00:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bc1be039d57819c9",
+    "698c35168e027f01"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vomero Allarme annullato hacker banda | Vomero Allarme annullato hacker",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:10Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a4a78093b31ed979": {
+   "id": "a4a78093b31ed979",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a4a78093b31ed979",
+    "fonte": "repubblicasud",
+    "titolo": "Troina, indagine della procura europea per lavori mai eseguiti su strade rurali: 5 indagati",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/22/news/troina_indagine_della_procura_europea_per_lavori_mai_eseguiti_su_strade_rurali_5_indagati-425817827/",
+    "pubblicato": "2026-12-22T11:28:27Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "1740b37ea200167a",
+     "fonte": "giornaledisicilia",
+     "titolo": "Fondo sociale europeo, la Sicilia supera il target di spesa: 357 milioni certificati",
+     "estratto": "",
+     "link": "https://gds.it/articoli/politica/2026/12/22/fondo-sociale-europeo-la-sicilia-supera-il-target-di-spesa-357-milioni-certificati-d5028e63-176b-463d-a5d5-504b71af996f/",
+     "pubblicato": "2026-12-22T14:17:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a4a78093b31ed979",
+    "1740b37ea200167a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Troina indagine eseguiti indagati procura | Troina indagine eseguiti indagati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:18Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0d4a2ad9a72b986c": {
+   "id": "0d4a2ad9a72b986c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0d4a2ad9a72b986c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Usura, sequestrati 570mila euro a un imprenditore lucano: nel mirino due farmacie, a Lecce e a Gallipoli",
+    "estratto": "L’uomo avrebbe approfittato delle difficoltà economiche di una coppia di farmacisti, acquisendo il 98% delle quote di due attività a un prezzo ritenuto ampiamente inferiore al valore di mercato",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2259844/usura-sequestrati-570mila-euro-a-un-imprenditore-lucano-nel-mirino-due-farmacie-leccesi.html",
+    "pubblicato": "2026-12-22T09:12:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3f2ac7cddd5a3c4b",
+     "fonte": "repubblicasud",
+     "titolo": "Usura, coppia costretta a cedere due farmacie dopo un prestito: denunciato imprenditore usuraio",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/usura_coppia_costretta_a_cedere_due_farmacie_dopo_prestito_denunciato_imprenditore_usuraio-425817804/",
+     "pubblicato": "2026-12-22T11:19:42Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "0d4a2ad9a72b986c",
+    "3f2ac7cddd5a3c4b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Usura Lecce Gallipoli 570 imprenditore | Usura Lecce Gallipoli 570",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:26Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0c96cf2d40fffabe": {
+   "id": "0c96cf2d40fffabe",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0c96cf2d40fffabe",
+    "fonte": "repubblicasud",
+    "titolo": "Treni, a gennaio due settimane di passione per i pugliesi diretti a Roma: viaggi anche di 10 ore",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/treni_gennaio_due_settimane_passione_pugliesi_roma_lavori_alta_velocita_napoli-425818166/",
+    "pubblicato": "2026-12-22T13:26:28Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "cc2fb319df446967",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Treni, a Natale boom di richieste per la Puglia. Ma a gennaio stop di due settimane sulla Roma-Napoli",
+     "estratto": "Raggiungere la Capitale sarà più difficile per i viaggiatori in arrivo dalla Puglia",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2260092/treni-a-natale-boom-di-richieste-per-la-puglia-ma-a-gennaio-stop-di-due-settimane-sulla-roma-napoli.html",
+     "pubblicato": "2026-12-22T13:39:46Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "0c96cf2d40fffabe",
+    "cc2fb319df446967"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Treni Roma settimane passione pugliesi | Treni Roma settimane passione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:34Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "81fe6611a93cb7e5": {
+   "id": "81fe6611a93cb7e5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "81fe6611a93cb7e5",
+    "fonte": "repubblicasud",
+    "titolo": "Bimbi strattonati e percossi in un asilo a Brindisi: maestra condannata a due anni di carcere",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/bimbi_strattonati_asilo_brindisi_maestra_condannata_due_anni-425818685/",
+    "pubblicato": "2026-12-22T16:20:51Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "7869827f3cffe8a0",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Brindisi, bambini maltrattati all’asilo: maestra condannata a due anni",
+     "estratto": "Due anni di reclusione per l’insegnante, accusata di aver maltrattato alunni di 3 e 4 anni. Gli episodi contestati tra settembre e novembre 2025: la pena è stata sospesa",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2260333/brindisi-bambini-maltrattati-allasilo-maestra-condannata-a-due-anni.html",
+     "pubblicato": "2026-12-22T16:57:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "81fe6611a93cb7e5",
+    "7869827f3cffe8a0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Brindisi strattonati condannata percossi maestra | Brindisi strattonati condannata percossi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:42Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "924083a1f6b41ba1": {
+   "id": "924083a1f6b41ba1",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "924083a1f6b41ba1",
+    "fonte": "pagellapolitica",
+    "titolo": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica",
+    "estratto": "Il disegno di legge di Bilancio prevede nuovi fondi per assumere i lavoratori precari e prolungare i contratti in scadenza, ma conferma le restrizioni introdotte due anni fa",
+    "link": "https://pagellapolitica.it/articoli/governo-limiti-assunzioni-ricerca-pubblica",
+    "pubblicato": "2026-12-22T14:22:32Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "924083a1f6b41ba1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "assunzioni mantenere pubblica governo ricerca | assunzioni mantenere pubblica governo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:50Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "dae158b5a9569f25": {
+   "id": "dae158b5a9569f25",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "dae158b5a9569f25",
+    "fonte": "facta",
+    "titolo": "No, Repubblica non ha dato la notizia (falsa) che a Palermo è stato ritrovato il corpo di un carabiniere colluso con la mafia scomparso nel 1998",
+    "estratto": "Il video utilizzato come prova è in realtà un contenuto che circola da tempo online privo di alcun fondamento",
+    "link": "https://www.facta.news/antibufale/repubblica-palermo-ritrovato-corpo-carabiniere-scomparso-nel-1998",
+    "pubblicato": "2026-12-22T15:31:31Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "dae158b5a9569f25"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Repubblica Palermo 1998 carabiniere ritrovato | Repubblica Palermo 1998 carabiniere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:58Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5799bb329b19fd50": {
+   "id": "5799bb329b19fd50",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "5799bb329b19fd50",
+    "fonte": "facta",
+    "titolo": "Questo video di una messinscena palestinese sulla fame a Gaza è falso",
+    "estratto": "È stato generato con l’intelligenza artificiale e fa parte del filone complottista di “Pallywood”",
+    "link": "https://www.facta.news/antibufale/messinscena-palestinese-sulla-fame-a-gaza",
+    "pubblicato": "2026-12-22T15:37:48Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "5799bb329b19fd50"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gaza messinscena palestinese falso fame | Gaza messinscena palestinese falso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:25:06Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

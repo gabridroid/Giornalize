@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-22T10:21:10Z",
+ "aggiornato": "2026-12-22T19:23:13Z",
  "termometro": {
-  "ultimo_successo": "2026-12-22T10:21:10Z",
+  "ultimo_successo": "2026-12-22T19:23:13Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,823 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "35647e144e2ce84e": {
-   "id": "35647e144e2ce84e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "35647e144e2ce84e",
-    "fonte": "quotidianodelsud",
-    "titolo": "Minacce di morte via posta elettronica, il sindaco di Bari Vito Leccese presenta querela",
-    "estratto": "Il Quotidiano del Sud Minacce di morte via posta elettronica, il sindaco di Bari Vito Leccese presenta querela Dopo le minacce di morte ricevute via mail, il sindaco di Bari, Vito Leccese, decide di…",
-    "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/nera/2026/12/12/minacce-di-morte-via-posta-elettronica-il-sindaco-di-bari-vito-leccese-presenta-querela",
-    "pubblicato": "2026-12-12T12:18:46Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "6f70515ac917b82e",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Minacce al sindaco di Bari, massima allerta in Prefettura: la denuncia già trasmessa agli uffici giudiziari",
-     "estratto": "Testimonianze di solidarietà a Vito Leccese. «Ma non mi sento sotto tiro»",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2248218/minacce-al-sindaco-di-bari-massima-allerta-in-prefettura-la-denuncia-gia-trasmessa-agli-uffici-giudiziari.html",
-     "pubblicato": "2026-12-13T08:34:55Z",
-     "canale": "rss"
-    },
-    {
-     "id": "406d8c750c5c8bb4",
-     "fonte": "repubblicasud",
-     "titolo": "Bari, il sindaco Leccese e l’ipotesi scorta dopo le minacce: “Dirò di no, non mi sento sotto tiro”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/13/news/bari_il_sindaco_leccese_e_l_ipotesi_scorta_dopo_le_minacce_diro_di_no_non_mi_sento_sotto_tiro-425792086/",
-     "pubblicato": "2026-12-13T10:09:09Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "35647e144e2ce84e",
-    "6f70515ac917b82e",
-    "406d8c750c5c8bb4"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Vito Leccese elettronica presenta | Bari Vito Leccese elettronica",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:05Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Minacce di morte a Leccese, la prefettura dispone la scorta ma sindaco di Bari pronto a rifiutarla",
-     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_13/la-prefettura-dispone-la-scorta-per-leccese-ma-sindaco-di-bari-orientato-a-non-accettarla-il-suo-staff-non-si-sente-sotto-tiro-617892c8-6fd1-4cd3-a1c8-bc1b91174xlk.shtml",
-     "data": "2026-12-13T07:21:02Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Minacce di morte a Leccese, la prefettura dispone la scorta ma sindaco di Bari pronto a rifiutarla",
-     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_13/la-prefettura-dispone-la-scorta-per-leccese-ma-sindaco-di-bari-orientato-a-non-accettarla-il-suo-staff-non-si-sente-sotto-tiro-617892c8-6fd1-4cd3-a1c8-bc1b91174xlk.shtml",
-     "data": "2026-12-13T07:21:02Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "2b8fa060c466c959": {
-   "id": "2b8fa060c466c959",
-   "sezione": "territori",
-   "notizia": {
-    "id": "2b8fa060c466c959",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Tragico schianto sulla statale 106 allo svincolo per Chiatona, muore una coppia: altri due feriti, uno è grave",
-    "estratto": "Le due vittime, originarie della provincia di Bari, sarebbero rimaste incastrate nell'abitacolo dopo un violento tamponamento",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2248788/tragico-schianto-sulla-statale-106-allo-svincolo-per-chiatona-muore-una-coppia-gravissimo-un-altro-ferito.html",
-    "pubblicato": "2026-12-13T20:19:01Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "8db46a8e4ea24bb1",
-     "fonte": "repubblicasud",
-     "titolo": "Terribile scontro tra due auto sulla statale 106: muore sul colpo coppia del Barese. Due i feriti",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/terribile_scontro_auto_statale_106_muore_coppia_barese_due_feriti-425793572/",
-     "pubblicato": "2026-12-14T08:10:10Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "2b8fa060c466c959",
-    "8db46a8e4ea24bb1"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Chiatona 106 schianto svincolo Tragico | Chiatona 106 schianto svincolo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 37,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:13Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Tragico schianto sulla statale 106: muore coppia di 80enni. Feriti due ragazzi, uno è grave",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_14/taranto-tragico-schianto-sulla-statale-106-muore-una-coppia-feriti-due-ragazzi-uno-e-grave-51bca695-db26-47b1-b7e5-878768cbdxlk.shtml",
-     "data": "2026-12-14T07:39:15Z",
-     "da": "feed"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Scontro tra auto e moto nel Barese, morti due 19enni e un ferito",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/scontro-tra-auto-e-moto-nel-barese-morti-due-19enni-e-un-ferito_2c043aff-3a1c-477f-a3e1-6ab38a44237a.html",
-     "data": "2026-12-16T12:56:04Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Tragico schianto sulla statale 106: muore coppia di 80enni. Feriti due ragazzi, uno è grave",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_14/taranto-tragico-schianto-sulla-statale-106-muore-una-coppia-feriti-due-ragazzi-uno-e-grave-51bca695-db26-47b1-b7e5-878768cbdxlk.shtml",
-     "data": "2026-12-14T07:39:15Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "4ad29fb1e6f96271": {
-   "id": "4ad29fb1e6f96271",
-   "sezione": "territori",
-   "notizia": {
-    "id": "4ad29fb1e6f96271",
-    "fonte": "repubblicasud",
-    "titolo": "Fuochi d'artificio nascosti sotto una coperta in camera da letto, coniugi denunciati",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/trentola_ducenta_fuochi_d_artificio_nascosti_sotto_una_coperta_in_camera_da_letto-425794129/",
-    "pubblicato": "2026-12-14T11:11:07Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "48356a984670d771",
-     "fonte": "ilmattino",
-     "titolo": "Terra dei fuochi, giù i roghi: ora via alle grandi bonifiche. «Ma ci vorranno degli anni»",
-     "estratto": "Nel solo 2026 sono 77 gli arresti, 1515 le persone denunciate, 601 i siti produttivi sequestrati o interdetti. E negli ultimi quindici mesi, quelli trascorsi dopo l?entrata in vigore del...",
-     "link": "https://www.ilmattino.it/napoli/area_metropolitana/terra_dei_fuochi_roghi_bonifiche_tempistiche-9951456.html",
-     "pubblicato": "2026-12-14T23:50:04Z",
-     "canale": "rss"
-    },
-    {
-     "id": "90115fafb24887a3",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Lecce, fuochi d'artificio illegali: sequestrata una tonnellata di prodotti",
-     "estratto": "Nuova operazione della Polizia di Stato contro il traffico illegale di articoli pirotecnici in vista di Natale e Capodanno",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2252301/lecce-fuochi-d-artificio-illegali-sequestrata-una-tonnellata-di-prodotti.html",
-     "pubblicato": "2026-12-16T09:03:17Z",
-     "canale": "rss"
-    },
-    {
-     "id": "bfb998b279dd8994",
-     "fonte": "repubblicasud",
-     "titolo": "Nel furgone trasporta 825 kg di botti illegali, denunciato al casello di Catania",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/nel_furgone_trasporta_825_kg_di_botti_illegali_denunciato_al_casello_di_catania-425799412/",
-     "pubblicato": "2026-12-16T09:59:53Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "4ad29fb1e6f96271",
-    "48356a984670d771",
-    "90115fafb24887a3",
-    "bfb998b279dd8994"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "denunciati artificio nascosti coperta coniugi | denunciati artificio nascosti coperta",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:21Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Terra dei Fuochi, 1.515 denunce, 77 arresti e 601 siti sequestrati",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terra-dei-fuochi-1.515-denunce-77-arresti-e-601-siti-sequestrati_bae7eec0-2460-4dbf-95a1-0230f0c5d434.html",
-     "data": "2026-12-14T13:29:17Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Terra dei Fuochi, 1.515 denunce, 77 arresti e 601 siti sequestrati",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/14/terra-dei-fuochi-1.515-denunce-77-arresti-e-601-siti-sequestrati_bae7eec0-2460-4dbf-95a1-0230f0c5d434.html",
-     "data": "2026-12-14T13:29:17Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Giornale",
-     "titolo": "Capodanno a Olbia con Moby: mini crociera, concerti e fuochi d’artificio sul mare",
-     "link": "https://www.ilgiornale.it/news/viaggi/capodanno-a-olbia-con-moby-mini-crociera-concerti-e-fuochi-dartificio-sul-mare/",
-     "data": "2026-12-17T13:51:44Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "cb870c549efa7f65": {
-   "id": "cb870c549efa7f65",
-   "sezione": "territori",
-   "notizia": {
-    "id": "cb870c549efa7f65",
-    "fonte": "ilmattino",
-    "titolo": "La banda del buco torna a colpire, furto in gioielleria: colpo messo a segno durante la chiusura nel Napoletano",
-    "estratto": "Furto alla gioielleria Esposito, in via Roma a Giugliano. Durante la pausa pranzo, quando il negozio era vuoto, i ladri sono entrati dalle fogne attraverso un foro nel pavimento. Hanno portato via...",
-    "link": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_banda_del_buco_furto_gioielleria-9947144.html",
-    "pubblicato": "2026-12-12T17:39:24Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "d8673d5d1db9883b",
-     "fonte": "repubblicasud",
-     "titolo": "Giugliano, colpo della banda del buco in gioielleria",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/13/news/giuglia_colpo_della_banda_del_buco_in_gioielleria-425792023/",
-     "pubblicato": "2026-12-13T09:41:33Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "6c6b4c57187549a0",
-     "fonte": "ilmattino",
-     "titolo": "Giugliano, colpo della banda del buco in gioielleria. Borrelli: «Servono misure dure per fermare l'escalation»",
-     "estratto": "Torna sotto i riflettori il colpo messo a segno dalla cosiddetta ?banda del buco? ai danni di una gioielleria di via Roma, nel centro cittadino di Giugliano, dove nei giorni scorsi i...",
-     "link": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_colpo_banda_del_buco_gioielleria_borrelli_gara_solidarieta_commercianti-9949201.html",
-     "pubblicato": "2026-12-13T16:51:37Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "cb870c549efa7f65",
-    "d8673d5d1db9883b",
-    "6c6b4c57187549a0"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoletano gioielleria chiusura colpire banda | Napoletano gioielleria chiusura colpire",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 5,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:29Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "2845645aeb7e9f2c": {
-   "id": "2845645aeb7e9f2c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "2845645aeb7e9f2c",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Lecce, chirurgo accusato di aver provocato lesioni con un intervento al seno",
-    "estratto": "",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2247498/lecce-chirurgo-accusato-di-aver-provocato-lesioni-con-un-intervento-al-seno.html",
-    "pubblicato": "2026-12-13T04:18:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "febfbf9b1cc9c70f",
-     "fonte": "repubblicasud",
-     "titolo": "Paziente rischiò di morire dopo intervento estetico al seno: medico a processo per lesioni a Lecce",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/paziente_rischio_di_morire_dopo_intervento_estetico_al_seno_medico_a_processo_per_lesioni_a_lecce-425794954/",
-     "pubblicato": "2026-12-14T16:36:54Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "2845645aeb7e9f2c",
-    "febfbf9b1cc9c70f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Lecce intervento provocato chirurgo accusato | Lecce intervento provocato chirurgo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:37Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "917e3c890141ee7b": {
-   "id": "917e3c890141ee7b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "917e3c890141ee7b",
-    "fonte": "ilmattino",
-    "titolo": "Napoli, Port?Alba ritrova il suo arco monumentale: il sopralluogo del sindaco Gaetano Manfredi",
-    "estratto": "Port?Alba ritrova il suo arco monumentale. Dopo quasi due anni di lavori di restauro e messa in sicurezza, curati dal Comune di Napoli in collaborazione con la Soprintendenza, questa mattina...",
-    "link": "https://www.ilmattino.it/napoli/citta/napoli_port_alba_arco_monumentale_manfredi-9949016.html",
-    "pubblicato": "2026-12-13T11:45:29Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "e4a79fe86347247c",
-     "fonte": "repubblicasud",
-     "titolo": "La città ritrova l’Arco di Port’Alba “Ora diventi come Montmartre”",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/14/news/napoli_la_citta_ritrova_l_arco_di_port_alba_ora_diventi_come_montmartre-425792836/",
-     "pubblicato": "2026-12-14T00:00:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "917e3c890141ee7b",
-    "e4a79fe86347247c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Port Alba Gaetano Manfredi",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 10,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Terminato il restauro di Port'Alba, luogo simbolo e accesso al centro storico",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeU9wZ1FjYUUyeEo2TnRlUXptWW16SHJIanlGaFNiRzNtVHpJbzMyaFBfU25Td1pIdUp0QmxtNUU2VktydTZzdlZ3a05oYXpDMjQwWkFtLUNCUVBzdzVpbGNxRER0dnpjUGRyMXg4OU5pYnNxcFEtV2Z3alRpS1puM1dUZG4zZjNZRzBweGM5X3hDdlg5NDBIQW1lTmFTTHUway1fU3ozWHA5TVc5U0FjdHctM0VSdl9ZVF9VRjdIczE2dGxBNG5XcTdKa2lMT3JLM1M0TkZiSEVJZXFkMjRZUGhuSXNvWTdjbHNXdG0zc25YN09SNlhaV9IB_gFBVV95cUxPRGNNLURIVGJhdS1BZGF1N0VCWGU4YTdvWjd5clZsQ05wMDd5dmFOZHFuTHIxNGxIWGM2dUY5bmdVTG1rc2UycTN3SWVaejM0eXpZbTFheEwyQVEwQ1dzVDVFdkVSaTlRcEQtYzk1Tll1cm9kclc2X0V3RWdYNTBQZ0JOcWJwZnZHeEh4elR3U1hVd1p1LWhSV0ZUUm9MNVBVNW03S2hhWDhSMHlMWTJzaGhBR1NpVnozdkRaRnZJcDlLYjl5WVpoWkNaSWNZcXB6dDBBdnZ6WjZhQUl0WTZIYlktUF80RFJnUVV2WnFSenVJU1hMZEk3dGdpNmRnZw?oc=5",
-      "data": "2026-12-13T12:14:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnEzUmxZZWhud1pHZTk0Mmw1b2lLWUx0M1RTOHUzOEM0RTcwTFhfNzdPSTFjQk45OFZFZ3ljTlpJeXJYMnZIVTZSS1JXVE9DOVowQkRIMmhPWVNhcDJoaERoUEhRR3ViUGR4WGhySTI1dmJCTWVCbnlXNktiR2dVWVFEa2J5dGtDOFkzNU5WaGJVOVNXSXA3cGVueVlILU1vMzY0VFVTWUdNaW9wbUxtUi1COHNiUFFNSGNseVZVa254OWc5b3V4SEIzS2NSQko2X2lrejZDMzdZQ056NmfSAeMBQVVfeXFMTU84clJQYWYxRm9JVlBUQ05zWU1DWUJPaVpBTTU0d24wb1lGV2QweWZZbUlpejlHbHl4azNNWExSUzIyZTRzeW45WjBjd0Z4eTRHUUVzUDk5Sk5QSVFwMWUyMVFBWFY3VU9ERDJ2T3FxS25hX2JrT3EwVGtmWnItRmU1eGlqRkZiMkwwUFBkNG1QSTBzelFQRExGRmFmQkVsdTl3RUNNU1IzQ1otWXkzTEtQSVpUWjNMM1plaDh2NEtGNkMyLW9rSXQxb19JSmdxdk8ybWNySHhwcTZLRmNYWjdxQ1U?oc=5",
-      "data": "2026-12-13T12:45:00Z"
-     }
-    ],
-    "controllato": "2026-12-21T21:09:45Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Napoli, via i ponteggi dall'arco di Port'Alba dopo quasi due anni",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnEzUmxZZWhud1pHZTk0Mmw1b2lLWUx0M1RTOHUzOEM0RTcwTFhfNzdPSTFjQk45OFZFZ3ljTlpJeXJYMnZIVTZSS1JXVE9DOVowQkRIMmhPWVNhcDJoaERoUEhRR3ViUGR4WGhySTI1dmJCTWVCbnlXNktiR2dVWVFEa2J5dGtDOFkzNU5WaGJVOVNXSXA3cGVueVlILU1vMzY0VFVTWUdNaW9wbUxtUi1COHNiUFFNSGNseVZVa254OWc5b3V4SEIzS2NSQko2X2lrejZDMzdZQ056NmfSAeMBQVVfeXFMTU84clJQYWYxRm9JVlBUQ05zWU1DWUJPaVpBTTU0d24wb1lGV2QweWZZbUlpejlHbHl4azNNWExSUzIyZTRzeW45WjBjd0Z4eTRHUUVzUDk5Sk5QSVFwMWUyMVFBWFY3VU9ERDJ2T3FxS25hX2JrT3EwVGtmWnItRmU1eGlqRkZiMkwwUFBkNG1QSTBzelFQRExGRmFmQkVsdTl3RUNNU1IzQ1otWXkzTEtQSVpUWjNMM1plaDh2NEtGNkMyLW9rSXQxb19JSmdxdk8ybWNySHhwcTZLRmNYWjdxQ1U?oc=5",
-     "data": "2026-12-13T12:45:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Terminato il restauro di Port'Alba, luogo simbolo e accesso al centro storico",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeU9wZ1FjYUUyeEo2TnRlUXptWW16SHJIanlGaFNiRzNtVHpJbzMyaFBfU25Td1pIdUp0QmxtNUU2VktydTZzdlZ3a05oYXpDMjQwWkFtLUNCUVBzdzVpbGNxRER0dnpjUGRyMXg4OU5pYnNxcFEtV2Z3alRpS1puM1dUZG4zZjNZRzBweGM5X3hDdlg5NDBIQW1lTmFTTHUway1fU3ozWHA5TVc5U0FjdHctM0VSdl9ZVF9VRjdIczE2dGxBNG5XcTdKa2lMT3JLM1M0TkZiSEVJZXFkMjRZUGhuSXNvWTdjbHNXdG0zc25YN09SNlhaV9IB_gFBVV95cUxPRGNNLURIVGJhdS1BZGF1N0VCWGU4YTdvWjd5clZsQ05wMDd5dmFOZHFuTHIxNGxIWGM2dUY5bmdVTG1rc2UycTN3SWVaejM0eXpZbTFheEwyQVEwQ1dzVDVFdkVSaTlRcEQtYzk1Tll1cm9kclc2X0V3RWdYNTBQZ0JOcWJwZnZHeEh4elR3U1hVd1p1LWhSV0ZUUm9MNVBVNW03S2hhWDhSMHlMWTJzaGhBR1NpVnozdkRaRnZJcDlLYjl5WVpoWkNaSWNZcXB6dDBBdnZ6WjZhQUl0WTZIYlktUF80RFJnUVV2WnFSenVJU1hMZEk3dGdpNmRnZw?oc=5",
-     "data": "2026-12-13T12:14:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "60b1d3ceb09b608e": {
-   "id": "60b1d3ceb09b608e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "60b1d3ceb09b608e",
-    "fonte": "quotidianodelsud",
-    "titolo": "Intimidazione a Rombiolo, incendiato l’escavatore di un imprenditore agricolo. Danni ingenti",
-    "estratto": "Il Quotidiano del Sud Intimidazione a Rombiolo, incendiato l’escavatore di un imprenditore agricolo. Danni ingenti Per l’imprenditore agricolo di Rombiolo è il quinto episodio intimidatorio in…",
-    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/nera/2026/12/14/intimidazione-a-rombiolo-incendiato-lescavatore-di-un-imprenditore-agricolo-danni-ingenti",
-    "pubblicato": "2026-12-14T12:21:15Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "df90e2b34b1b98ad",
-     "fonte": "lacnews24",
-     "titolo": "Incendiato l'escavatore di un imprenditore nel vibonese: è il quinto attentato in cinque anni",
-     "estratto": "Il mezzo, di proprietà di Fabio De Gaetano, è stato distrutto dalle fiamme a Presinaci. Danni per oltre 15mila euro. Indagano i carabinieri, al vaglio l'ipotesi intimidatoria",
-     "link": "https://www.lacnews24.it/cronaca/incendiato-lescavatore-di-un-imprenditore-nel-vibonese-e-il-quinto-attentato-in-cinque-anni-b34uyt0e",
-     "pubblicato": "2026-12-14T17:06:27Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "60b1d3ceb09b608e",
-    "df90e2b34b1b98ad"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Rombiolo Danni Intimidazione imprenditore incendiato | Rombiolo Danni Intimidazione imprenditore",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:49Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "cc518bc3df060022": {
-   "id": "cc518bc3df060022",
-   "sezione": "territori",
-   "notizia": {
-    "id": "cc518bc3df060022",
-    "fonte": "giornaledisicilia",
-    "titolo": "Ars, comincia la maratona per la Finanziaria",
-    "estratto": "Approvato dall'aula il bilancio consolidato",
-    "link": "https://gds.it/articoli/politica/2026/12/14/ars-comincia-la-maratona-per-la-finanziaria-1eb8a9c4-28f5-4d11-a63a-4a0d563eaafa/",
-    "pubblicato": "2026-12-14T16:10:31Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "f614f2febe40b9fd",
-     "fonte": "repubblicasud",
-     "titolo": "Ars, via all’esame della Finanziaria in aula: scontro tra M5s e Galvagno sulle mancette",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/politica/2026/12/14/news/ars_via_all_esame_della_finanziaria_in_aula_scontro_tra_m5s_e_galvagno_sulle_mancette-425795104/",
-     "pubblicato": "2026-12-14T17:23:24Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "cc518bc3df060022",
-    "f614f2febe40b9fd"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ars Finanziaria comincia maratona",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-21T21:09:57Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "ff2a25f67ac3afdc": {
-   "id": "ff2a25f67ac3afdc",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ff2a25f67ac3afdc",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Taranto diventa sempre più universitaria: Uniba apre un secondo dipartimento entro il 2027",
-    "estratto": "Primo risultato del tavolo con i rettori pugliesi: arriva Scienze Biomediche. Sul tavolo nuovi corsi, professioni sanitarie e un hub internazionale per trattenere i giovani e attrarre studenti",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2249926/taranto-diventa-sempre-piu-universitaria-uniba-apre-un-secondo-dipartimento-entro-il-2027.html",
-    "pubblicato": "2026-12-14T17:25:11Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "4f1dae346d0e98ff",
-     "fonte": "repubblicasud",
-     "titolo": "A Taranto apre nuovo dipartimento di Scienze biomediche Uniba: “Rilanciamo la città universitaria”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/a_taranto_apre_nuovo_dipartimento_di_scienze_biomediche_uniba_rilanciamo_la_citta_universitaria-425795185/",
-     "pubblicato": "2026-12-14T17:42:59Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "ff2a25f67ac3afdc",
-    "4f1dae346d0e98ff"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Uniba 2027 universitaria dipartimento Taranto | Uniba 2027 universitaria dipartimento",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Uniba raddoppia a Taranto, nel 2027 nuovo dipartimento di Scienze Biomediche",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMm5aVVdRUUZ5X1hUSlJ4NTFUQnRPNENNT0xXRWd0T2F4OVUtOXhzUmlPUXhha0c2dzdzRWhSVG5CcVAwa2ZJN2RNQWxlam53OS1VRWdoSDNja2UzYWs5UEd4X3ljcXZKQzJoYmk5Qll5RDZkX3NVaHA1dVRrRl9TbHNkbXJvWkRPcTFxQlN1Y19NYTlPZ0tlMG9KZkFPVndCQ1RKaDRReDMyOGprWE1lWmUyU2VDcGMxOXhxWVR5eXFUNHU5akJOZnh4aHpzRThwWXlhVHBRQk5LNWhTZG1iSnZLcllrRFJveFhFZUFnUWtTb2ZjS1HSAfsBQVVfeXFMT3VRdkpzUjJJNkR2cUFFY1lKSHNnVUxFTGcybVRCdElMUm51QmpIZW5zVUlZc2g2dkZjX1JLRWxwTm16ekVJTW5mSllETEpqVVdURTZoZ0JJX2pBbXhIUDNEWk5PMXZqVnhkS3dTRGlFcWFxQkI0SFZKMWtUTG54ejJCS2p4bF9nVDdiVWtNTWhaZjBBLU56bXlOQ0pDQWF0WE40dldtb1JUdWhTWTJzMVVDT3dISlUzVTFDRUtCZkcxd19wSDVUSWI3dE96ZjFvcDNvYVRzZGNSZzFXVTE5S2QyU3VpX1RJOVd6eV9TdTdYck9ObnVxejM1MGM?oc=5",
-      "data": "2026-12-14T16:54:00Z"
-     }
-    ],
-    "controllato": "2026-12-21T21:10:01Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Uniba raddoppia a Taranto, nel 2027 nuovo dipartimento di Scienze Biomediche",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwY9IB-wFBVV95cUxPdVF2SnNSMkk2RHZxQUVjWUpIc2dVTEVMZzJtVEJ0SUxSbnVCakhlbnNVSVlzaDZ2RmNfUktFbHBObXp6RUlNbmZKWURMSmpVV1RFNmhnQklfakFteEhQM0RaTk8xdmpWeGRLd1NEaUVxYXFCQjRIVkoxa1RMbnh6MkJLanhsX2dUN2JVa01NaFpmMEEtTnpteU5DSkNBYXRYTjR2V21vUlR1aFNZMnMxVUNPd0hKVTNVMUNFS0JmRzF3X3BINVRJYjd0T3pmMW9wM29hVHNkY1JnMVdVMTlLZDJTdWlfVEk5V3p5X1N1N1hyT05udXF6MzUwYw?oc=5",
-     "data": "2026-12-14T16:59:51Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "00a186233c9f3142": {
-   "id": "00a186233c9f3142",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "00a186233c9f3142",
-    "fonte": "valigiablu",
-    "titolo": "Dal caos del Campo largo ad Atreju antiwoke – Viaggio nella politica italiana #23",
-    "estratto": "Meloni, Atreju, l'antiwoke e le crepe nelle destre europee, la lettera di Francesca Mannocchi al PD sull'Ucraina e la crisi del campo largo: il punto con Emiliano Fittipaldi, Karma B e Giulia Blasi.",
-    "link": "https://www.valigiablu.it/campo-largo-ucraina-atreje-antiwoke-podcast/",
-    "pubblicato": "2026-12-14T08:08:54Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "00a186233c9f3142"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Campo Atreju Viaggio antiwoke politica | Campo Atreju Viaggio antiwoke",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-21T21:10:09Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "d8de62f08d33102a": {
-   "id": "d8de62f08d33102a",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "d8de62f08d33102a",
-    "fonte": "pagellapolitica",
-    "titolo": "Le armi all’Ucraina dividono il centrosinistra anche fuori dall’Italia",
-    "estratto": "In Germania e in Spagna i socialdemocratici si dividono dalla sinistra radicale, mentre in Francia gli ecologisti hanno trovato un accordo con il partito di Mélenchon",
-    "link": "https://pagellapolitica.it/articoli/armi-ucraina-divisioni-centrosinistra-europa",
-    "pubblicato": "2026-12-14T14:39:35Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "d8de62f08d33102a"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ucraina Italia centrosinistra dividono armi | Ucraina Italia centrosinistra dividono",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 20,
-    "grandi": [
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Aiuti a Kiev dividono i poli, salta tavolo centrosinistra",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkFaWGc4Ujd4aDhFSEVOOFZkWDRnTmtOVE8yT1dXeWZvbXl0YUtxQ3RGN1dybXJkZ1BCV2xDcXl5UnItVThEMmQ0Ql9LY3dZNnNkM3hLNjZ6ejZwZWtBNTZLcjdXMGNzZkZVLXRMV3hRTWFOX2xHb2pvNTIxT2o2TEFLeWd1UQ?oc=5",
-      "data": "2026-12-12T08:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-21T21:10:17Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Aiuti a Kiev dividono i poli, salta tavolo centrosinistra",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUkFaWGc4Ujd4aDhFSEVOOFZkWDRnTmtOVE8yT1dXeWZvbXl0YUtxQ3RGN1dybXJkZ1BCV2xDcXl5UnItVThEMmQ0Ql9LY3dZNnNkM3hLNjZ6ejZwZWtBNTZLcjdXMGNzZkZVLXRMV3hRTWFOX2xHb2pvNTIxT2o2TEFLeWd1UQ?oc=5",
-     "data": "2026-12-12T20:28:56Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "9d2d437b7456d558": {
-   "id": "9d2d437b7456d558",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "9d2d437b7456d558",
-    "fonte": "facta",
-    "titolo": "Non è vero che il segretario generale della NATO ha detto a Macron di smettere di dare all’Ucraina false speranze di vittoria",
-    "estratto": "È un deepfake realizzato per diffondere una notizia del tutto inventata",
-    "link": "https://www.facta.news/antibufale/segretario-nato-rutte-macron-soldi-ucraina",
-    "pubblicato": "2026-12-15T07:59:55Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "9d2d437b7456d558"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "NATO Macron Ucraina segretario generale",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Londra si prepara alla guerra, ma non crede ad attacco russo alla Nato",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQd0lhSmlDX1lfYk5mejIyeUs5eXQxbGZFOGlHaWZLMVdrUFEyeFloU1lDa1h6X2s0VkY0SWFmNi0xa1RjelVJNmUzY2l3c3Vmb3JEclRVeHl4TzJTR1FaaW1hcVd6MExuTDVmQXpYWGVqV1JQRGVWcGdISjhNc2dBX3pyaWRTSmFDTlUtdEVwbkFYWGVkSWNrdkpEMnVlbVJZaEpsMEhOZXl6WnJ5ekJfN0ROcFQyQXF5cVNiR3J5NURlYlhuYjhEZnFVSDkxdUR3ZjFxZkJSdHdUTm90c0YwSFpMbnQtVUFncHk4cUl6MmxzeTDSAfgBQVVfeXFMTUp6UHNwWE9Yc3pmU2szYVMyMXk3RGJJZEdqa1RsbENCTWJoQ1JaaVR0VWdTXzYwYVo4VW1qWnpqRGVvMU5yUGw1OTlDU25LY3JGV0dCRFBBb0ZfYnBJMW1QcURNOWxVZl9VT3FEMDBsb3pYWGZnRW1SRktWZGVKd1ZmaVVMUElYVDZLVE1wSnZxYnFOb3VJUWpiWVN2ZGZBeXVZcmxjVWFMX0RmdnI2VmNpS2cxTHk3QjBHZTZ6S240eExMaVl1RjNYOEpUN0p3WTA2RHl5TGc4a28yUFNFRl9Ya1Y0Y2VmbDlrZUpZRTdzOFhTVEVOQ1Q?oc=5",
-      "data": "2026-12-15T17:09:00Z"
-     },
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "G20, Ue con l’Ucraina. Zelensky: «Servono più aiuti». E per Trump bufera negli Usa",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTdaMHRMbWdWLVpGZkxrV0E1c3g3ZlI5TDBDWmhqTjVnbEV4VFBKMDBrWURHNWFZUkZPU2dZbXlzR1FDVzBSaVFaalRJaW5jYWE5YzVROHpfdU82UzNHQk82bVRXS21ZaHJnX2Z5c2NVaE14YUZSMGVYdW9nRzBCOS1sM2l5bGtSWjVGNjVIODlWYURaaV81bDVKZmpkNmd3QmRF0gGoAUFVX3lxTE5fY3pWNk5uRl9OeGh3Q0UzNUVEQ0lPM1hLREJxR3R5Smlzc1dNY2xGczU0Z3NjaEFxYXJIRGFTTUVrYkZvRVk1UEt3R1BEVm5CUFQzU3ppYl9kTEhuTlY3X29CSmt3N2g0OVhSbEppT2wyYmRFZDItcndRN1BYZHdWNmN1Q011WUZzS3ZqQlhvcG9TN2JZZ05TMXZwNlEtb290b0dKOFM1eA?oc=5",
-      "data": "2026-12-16T23:21:14Z"
-     },
-     {
-      "testata": "Corriere della Sera",
-      "dominio": "corriere.it",
-      "titolo": "Dal Consiglio europeo il messaggio agli Usa: «Stiamo con Zelensky». E Macron è in pressing sullo scudo antimissili",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGh0UGpKR0lQSUhpb1BsOFg5blk5WFhWaUtYRmFZTGdRVUk0VUhOYlctSGtmazVJd3F0VVpxbmoxdmJYTWQ4S0dSQzF0aDVqN1VyOXZGNzM3aHplZWtrNm85ZlZFSVdrXzdOeUFma2NPSzNpQko5V1VDWE1XTjNabllxOXdTaVpmd203dTRjQWUwVW5XYkUtejUwY2x2d0tYMndkU1pVRE8tQ3RzLWc4OEUxVEs4XzZJNnJTaXd4RnRnMWpDVUNuV0RVSG5rYWZGdGZHUDVxdHpKdHFu0gHiAUFVX3lxTFBtbF9pY1NzMlQ5SHRaN2NTNS00WUhPMk41cDAzOGJ4UGF6X2NwZHVpdlZteVh3UjhuS3VNVjNLSTZJSkM2Y2tGb1FmSVl2dEJVSjVuVHJJUHlOd0dpdkFEMkVxNkY5aVlMMjUxZU9qeF93YmFYY01RUWR2ZFZac3VmZTJGLTlvdllCejhCT1ZDQmdmMFM1cUdyamk4Vk1FWmI5NVVudWlnQ25vYjBPVDZJZktUdUhrYVdwSF8tZUlrT2pnT2lkNFBDRG1RXzN3dFFKUHFrRl9OU0tNS1JLTTdROGc?oc=5",
-      "data": "2026-12-17T09:30:48Z"
-     },
-     {
-      "testata": "HuffPost Italia",
-      "dominio": "huffingtonpost.it",
-      "titolo": "La Russia colpisce in Romania. Macron: è un'escalation. Nato in impasse",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmNqX3k5LXYweXp3NmstRjBaT1F4NksyWHVSUXBwV3AxRWRUQV9xYmFiWVdZMUtkQ2FObkQ1bjZCWjQxcnRYWEg1ckhHNlpoVVpJTUN3ZFU2QzgtVGVCM0UwdWJBVGNlU3JfRjNRczJoeFVGSDNkTkFpS2dsVmI5NGw5VkQ5Nzg4cTF4cDljSi1PX2QwekMxN1g4Q3M5c1IzS2daQm10X1dVM20xMXZtZEdoTE5MOUhScnRsQy0waS0tWV9iMzBLTGl3?oc=5",
-      "data": "2026-12-19T15:39:00Z"
-     }
-    ],
-    "controllato": "2026-12-21T21:10:25Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Macron a Trump: 'Se c'è un paese che vuole la pace, questo è l'Ucraina'",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR0l5YjlselppTm9kVmlRTjFHWXhLTEJMbHNjdWJoc3RPSEZDaHFjem9yWjYxTXJfaXQ5dTZ5bnR2NzNrMWZzM192X294elhfTklNRFRydWlsb1pDczFaUzBBd3YySU1scGxMZnpuVGpjejJMZlBjeExacm5uTUYwSDV5YjR3WlVhOVlPaVMxSkRmc0lteG5Fb1VfR3MxSDFzVFBHTmtjclBEdkxYR01rTkxGOFZETDNMYzN4em80ZUhqQ0dITmR6NG43N1l4aVJkZlY0LXhJU1JFdVhFbWUyZml3clbSAeoBQVVfeXFMT0Vzd1VjLTFPblRKclNZd0JFYndSSnZfZ0hMRkk3Nk1MY2xKYmdvTUliWGRaZDRCQy15dnprT1JjaDM1dFVkeEN5Q3JuQUlCOVowemlfUzZnOEIzR3dKSGhETUtydHpmYUQzZmx0SWUwT0MwVlYyOF9WcmhiM1NKRGhMa0VvZDkycDB0MGd3TVd0NldMWnpmZE93S1ZGQzZIYTFNVjF4WkhQckY3NHNwQXRnSHB0TXlOTnRLYzV5Ty1uUU45eWoydUFXaV93d19qcEJuVmdwMW5xc0VlaDNULVFVdGR5a2EtcUl3?oc=5",
-     "data": "2026-12-16T15:44:05Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Il Messaggero",
-     "titolo": "G20, Ue con l’Ucraina. Zelensky: «Servono più aiuti». E per Trump bufera negli Usa",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTdaMHRMbWdWLVpGZkxrV0E1c3g3ZlI5TDBDWmhqTjVnbEV4VFBKMDBrWURHNWFZUkZPU2dZbXlzR1FDVzBSaVFaalRJaW5jYWE5YzVROHpfdU82UzNHQk82bVRXS21ZaHJnX2Z5c2NVaE14YUZSMGVYdW9nRzBCOS1sM2l5bGtSWjVGNjVIODlWYURaaV81bDVKZmpkNmd3QmRF0gGoAUFVX3lxTE5fY3pWNk5uRl9OeGh3Q0UzNUVEQ0lPM1hLREJxR3R5Smlzc1dNY2xGczU0Z3NjaEFxYXJIRGFTTUVrYkZvRVk1UEt3R1BEVm5CUFQzU3ppYl9kTEhuTlY3X29CSmt3N2g0OVhSbEppT2wyYmRFZDItcndRN1BYZHdWNmN1Q011WUZzS3ZqQlhvcG9TN2JZZ05TMXZwNlEtb290b0dKOFM1eA?oc=5",
-     "data": "2026-12-16T23:21:14Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Dal Consiglio europeo il messaggio agli Usa: «Stiamo con Zelensky». E Macron è in pressing sullo scudo antimissili",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGh0UGpKR0lQSUhpb1BsOFg5blk5WFhWaUtYRmFZTGdRVUk0VUhOYlctSGtmazVJd3F0VVpxbmoxdmJYTWQ4S0dSQzF0aDVqN1VyOXZGNzM3aHplZWtrNm85ZlZFSVdrXzdOeUFma2NPSzNpQko5V1VDWE1XTjNabllxOXdTaVpmd203dTRjQWUwVW5XYkUtejUwY2x2d0tYMndkU1pVRE8tQ3RzLWc4OEUxVEs4XzZJNnJTaXd4RnRnMWpDVUNuV0RVSG5rYWZGdGZHUDVxdHpKdHFu0gHiAUFVX3lxTFBtbF9pY1NzMlQ5SHRaN2NTNS00WUhPMk41cDAzOGJ4UGF6X2NwZHVpdlZteVh3UjhuS3VNVjNLSTZJSkM2Y2tGb1FmSVl2dEJVSjVuVHJJUHlOd0dpdkFEMkVxNkY5aVlMMjUxZU9qeF93YmFYY01RUWR2ZFZac3VmZTJGLTlvdllCejhCT1ZDQmdmMFM1cUdyamk4Vk1FWmI5NVVudWlnQ25vYjBPVDZJZktUdUhrYVdwSF8tZUlrT2pnT2lkNFBDRG1RXzN3dFFKUHFrRl9OU0tNS1JLTTdROGc?oc=5",
-     "data": "2026-12-17T09:30:48Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "HuffPost Italia",
-     "titolo": "La Russia colpisce in Romania. Macron: è un'escalation. Nato in impasse",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObmNqX3k5LXYweXp3NmstRjBaT1F4NksyWHVSUXBwV3AxRWRUQV9xYmFiWVdZMUtkQ2FObkQ1bjZCWjQxcnRYWEg1ckhHNlpoVVpJTUN3ZFU2QzgtVGVCM0UwdWJBVGNlU3JfRjNRczJoeFVGSDNkTkFpS2dsVmI5NGw5VkQ5Nzg4cTF4cDljSi1PX2QwekMxN1g4Q3M5c1IzS2daQm10X1dVM20xMXZtZEdoTE5MOUhScnRsQy0waS0tWV9iMzBLTGl3?oc=5",
-     "data": "2026-12-19T15:39:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "85cf4230149c328c": {
-   "id": "85cf4230149c328c",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "85cf4230149c328c",
-    "fonte": "facta",
-    "titolo": "Non è vero che Xi Jinping ha minacciato di attaccare la NATO e difeso la Russia",
-    "estratto": "È una notizia infondata",
-    "link": "https://www.facta.news/antibufale/xi-jinping-minaccia-nato-difendere-russia",
-    "pubblicato": "2026-12-15T08:03:23Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "85cf4230149c328c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Jinping NATO Russia minacciato attaccare | Jinping NATO Russia minacciato",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-21T21:10:29Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "1592038af78e931a": {
-   "id": "1592038af78e931a",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "1592038af78e931a",
-    "fonte": "facta",
-    "titolo": "La “sostituzione etnica” è una teoria del complotto letale",
-    "estratto": "Si è ormai trasformata in un «mito politico» utilizzato da attentatori neonazisti sempre più giovani. L’ultimo caso è l’attacco mortale alla moschea di Milwaukee",
-    "link": "https://www.facta.news/articoli/sostituzione-etnica-teoria-del-complotto-letale",
-    "pubblicato": "2026-12-15T10:01:36Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "1592038af78e931a"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "sostituzione complotto etnica teoria letale | sostituzione complotto etnica teoria",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-21T21:10:37Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "bdf7662958881923": {
-   "id": "bdf7662958881923",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "bdf7662958881923",
-    "fonte": "pagellapolitica",
-    "titolo": "Piantedosi esagera i meriti del governo sulla sicurezza",
-    "estratto": "Ospite di Atreju, il ministro dell’Interno ha parlato di diversi temi, dalla criminalità minorile ai centri in Albania, commettendo diverse imprecisioni",
-    "link": "https://pagellapolitica.it/articoli/piantedosi-atreju-esagera-sicurezza",
-    "pubblicato": "2026-12-15T10:13:24Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "bdf7662958881923"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-15T12:02:09Z",
-   "in_pagina_dal": "2026-12-15T12:02:09Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Piantedosi sicurezza esagera governo meriti | Piantedosi sicurezza esagera governo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-21T21:10:45Z"
-   },
-   "ultimo_controllo": "2026-12-21T21:06:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "7d9cc8f2923cada1": {
    "id": "7d9cc8f2923cada1",
    "sezione": "territori",
@@ -1645,11 +828,11 @@
     "domanda": "Tarantino rientrando frontale Scontro dialisi | Tarantino rientrando frontale Scontro",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:18Z"
+    "controllato": "2026-12-22T19:25:14Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3201,11 +2384,11 @@
     "domanda": "Bari Podgorica Montenegro Puglia istituzionali | Bari Podgorica Montenegro Puglia",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:26Z"
+    "controllato": "2026-12-22T19:25:22Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3261,7 +2444,7 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 32,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3287,14 +2470,21 @@
      {
       "testata": "La Verità",
       "dominio": "laverita.info",
-      "titolo": "Manovra ai tempi supplementari",
+      "titolo": "Manovra ai tempi supplementari: rush finale tra condono e idroelettrico",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
       "data": "2026-12-21T08:00:00Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
+      "data": "2026-12-21T10:29:08Z"
      }
     ],
-    "controllato": "2026-12-21T10:43:34Z"
+    "controllato": "2026-12-22T19:25:39Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3338,6 +2528,13 @@
      "titolo": "Manovra ai tempi supplementari",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
      "data": "2026-12-21T08:00:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
+     "data": "2026-12-21T10:29:08Z",
      "da": "termometro"
     }
    ],
@@ -7185,11 +6382,19 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
-    "grandi": [],
-    "controllato": "2026-12-21T10:43:42Z"
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Puglia, il segretario del Pd contro norma \"ad personam\" di un collega di partito",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnY1clpUU1hMWHVKRVQtVzF0UndvbENfWjdhb1dNRDJvR2tqSGFkWFFjNVM0Y2JXZmxkQjdtMldHYnZ1RXNQdVA4a2lZbGNiaG1IT2ZtdkxCc3ZoNzBQdXdKRnB0NnpMSVJESjc1b1NtbUktQVMzR0pyOUY0ZmZJcEtEdVh3NXBJbnNRMEF5LTBOVHBQWkxOU0VsT2Nzc3k4R0ltbFYya1Q4M1ZYS2ZEMk1GaldpZFpKSWRla0dhRlMtT2h6cTJJ?oc=5",
+      "data": "2026-12-19T17:32:06Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:25:47Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7259,11 +6464,11 @@
     "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:50Z"
+    "controllato": "2026-12-22T19:25:55Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7322,9 +6527,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:58Z"
+    "controllato": "2026-12-22T19:26:03Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7353,11 +6558,11 @@
     "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-21T10:44:06Z"
+    "controllato": "2026-12-22T19:26:11Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8466,11 +7671,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/decaro_tranquillizza_la_sindaca_di_lecce_i_fondi_per_la_nuova_stazione_dei_treni_saranno_trovati-425812916/",
      "pubblicato": "2026-12-20T15:23:38Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "4692b64722f50756",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Nuova stazione di Lecce, Decaro chiama la sindaca Poli Bortone e assicura il finanziamento",
+     "estratto": "La prima cittadina salentina si era lamentata per l'esclusione dai fondi per l'infrastruttura, poi la schiarita in una telefonata con il presidente della Regione",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2257826/nuova-stazione-di-lecce-il-governatore-decaro-chiama-la-sindaca-poli-bortone-e-assicura-il-finanziamento.html",
+     "pubblicato": "2026-12-20T18:47:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "c9ed2cd55f7c9092",
-    "4127c8db5e4e0104"
+    "4127c8db5e4e0104",
+    "4692b64722f50756"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-20T19:21:37Z",
@@ -8705,13 +7920,29 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
-    "grandi": [],
-    "controllato": "2026-12-21T10:42:50Z"
+    "risultati": 93,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX2_SAfYBQVVfeXFMTlJIREVIYkxoX0VEZkwwaHlqQWJPNWE5OE9mc1ZkZ3cwR1hXU25OVDRfMWdic1hDcUQ2U3czS0wxdG1sSWIxNWFMYmU3Vld3d29KWnJRcjVMN2RCSTFLcWpjUFBCU3RRQVZZNmhsRXhEYTRQOEp2elUxQW8wckt6M05OME1tQVdBU0tOS3hPSnJVeXVqTUpFLTROOVN1d0RTcF9QbjFMQzZmelFJT2hTeDFFNF9hUXNjQS00TDRSWE5Ycmw2d0Z1bWJYdFVFeFZXME9Ha2p0d1pZYlMxYVd0bFU1MTBtYTI0YzNuYUhCMjFjdEYybEN3?oc=5",
+      "data": "2026-12-21T11:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:26:19Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX2_SAfYBQVVfeXFMTlJIREVIYkxoX0VEZkwwaHlqQWJPNWE5OE9mc1ZkZ3cwR1hXU25OVDRfMWdic1hDcUQ2U3czS0wxdG1sSWIxNWFMYmU3Vld3d29KWnJRcjVMN2RCSTFLcWpjUFBCU3RRQVZZNmhsRXhEYTRQOEp2elUxQW8wckt6M05OME1tQVdBU0tOS3hPSnJVeXVqTUpFLTROOVN1d0RTcF9QbjFMQzZmelFJT2hTeDFFNF9hUXNjQS00TDRSWE5Ycmw2d0Z1bWJYdFVFeFZXME9Ha2p0d1pZYlMxYVd0bFU1MTBtYTI0YzNuYUhCMjFjdEYybEN3?oc=5",
+     "data": "2026-12-21T11:44:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "edd4811aa4810930": {
@@ -8861,11 +8092,11 @@
     "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:02Z"
+    "controllato": "2026-12-22T19:26:27Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8894,11 +8125,11 @@
     "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:10Z"
+    "controllato": "2026-12-22T19:26:43Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8955,7 +8186,15 @@
    "ultimo_controllo": "2026-12-21T21:06:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Dalle lacrime per il caro carburante alle intercettazioni: le carte della condanna di Zangari",
+     "link": "https://www.ilgiornale.it/news/cronaca-giudiziaria/dalle-lacrime-per-il-caro-carburante-alle-intercettazioni-le-carte-della-condanna-di-zangari/",
+     "data": "2026-12-22T17:55:57Z",
+     "da": "feed"
+    }
+   ]
   },
   "ec77f0318a7f0614": {
    "id": "ec77f0318a7f0614",
@@ -9246,7 +8485,15 @@
    "ultimo_controllo": "2026-12-21T21:06:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Leccese-Laforgia, un altro caso: il sindaco diserta l'assemblea della Giusta Causa. «Invito inviato solo poche ore prima»",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_20/leccese-laforgia-un-altro-caso-il-sindaco-diserta-l-assemblea-della-giusta-causa-invito-inviato-solo-poche-ore-prima-abaf939e-837b-4490-bd0d-df80d3f38xlk.shtml",
+     "data": "2026-12-20T07:19:34Z",
+     "da": "feed"
+    }
+   ]
   },
   "51dec0d2824c02ff": {
    "id": "51dec0d2824c02ff",
@@ -9499,7 +8746,15 @@
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Leccese-Laforgia, un altro caso: il sindaco diserta l'assemblea della Giusta Causa. «Invito inviato solo poche ore prima»",
+     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_20/leccese-laforgia-un-altro-caso-il-sindaco-diserta-l-assemblea-della-giusta-causa-invito-inviato-solo-poche-ore-prima-abaf939e-837b-4490-bd0d-df80d3f38xlk.shtml",
+     "data": "2026-12-20T07:19:34Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -9551,7 +8806,15 @@
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Gela-Reggina, guerriglia fra ultras fuori dallo stadio: diversi feriti",
+     "link": "https://www.repubblica.it/cronaca/2026/12/20/news/gela-reggina_guerriglia_fra_ultras_fuori_dallo_stadio_diversi_feriti-425813481/",
+     "data": "2026-12-20T18:57:29Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "la Repubblica",
@@ -9587,7 +8850,8 @@
    ],
    "membri": [
     "a554f448fd10a1b8",
-    "ca9e385144b1a6db"
+    "ca9e385144b1a6db",
+    "8470d6bf18af74d3"
    ],
    "stato": "coperta",
    "visto_dal": "2026-12-22T10:21:10Z",
@@ -9714,7 +8978,8 @@
    ],
    "membri": [
     "dd6e4edf344c9df5",
-    "9b53567dd96520c8"
+    "9b53567dd96520c8",
+    "28821b3c34fa5b06"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T10:21:10Z",
@@ -9773,6 +9038,658 @@
     "controllato": "2026-12-22T10:23:09Z"
    },
    "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e46b4e7d8cbc976d": {
+   "id": "e46b4e7d8cbc976d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e46b4e7d8cbc976d",
+    "fonte": "repubblicasud",
+    "titolo": "Tangenti per i concorsi forze dell’ordine: indagati militare aeronautica e la moglie poliziotta",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/tangenti_per_i_concorsi_forze_dell_ordine_indagati_militare_aeronautica_e_la_moglie_poliziotta-425814715/",
+    "pubblicato": "2026-12-21T10:09:28Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "7d5e9b4ff13c202e",
+     "fonte": "quotidianodelsud",
+     "titolo": "Campania, tangenti per concorsi in Polizia e forze armate, 10 indagati",
+     "estratto": "Il Quotidiano del Sud Campania, tangenti per concorsi in Polizia e forze armate, 10 indagati Indagine della Procura di Santa Maria Capua Vetere, dieci indagati per corruzione, tra loro un militare…",
+     "link": "https://www.quotidianodelsud.it/campania/caserta/cronache/inchieste/2026/12/21/campania-tangenti-per-concorsi-in-polizia-e-forze-armate-10-indagati",
+     "pubblicato": "2026-12-21T10:38:41Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e46b4e7d8cbc976d",
+    "7d5e9b4ff13c202e"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "aeronautica poliziotta Tangenti concorsi indagati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Tangenti per superare concorsi in forze armate e polizia, 10 indagati",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1hrUWFjUzRRSHQzQTB2Qkp5VWtZTEZiS0tpVktBSTdveUo3ejFoYWJpRmVjWTF3bDVZSVplTDc0aUdWLUNidjFRZHVIelJpSVdiU2phREZFMWJVQ19kb1J5Q1d0N1RJZHhYMkRiRUlpQVRNZm9wcUhuZ3o1XzZtRHlJY0VQR0lCczc2RC1DYzgtaTRMa0I5enljX1ZmWUhuTWFjeE1HQ2JYaDJpNVVhOTFrZTRXZ083STVxRzhaSmJrWHZPRnVsaVl2OUkta3FXS2pQaF85dDFzaGV1Tk04V1NIbXhGQVBRMzFB0gHwAUFVX3lxTFB3UW42cGdsRER2SlllRWlacm9xa18taFVOamw2Q0ZkVVc1YVBKck8yMDAxNlRwbDR5Z0FaQl9ZdndFU25BemFCLUw5U0JIb0FJdWhVaGY4ZERway1BTENQSUpoLV9yYmxwdTVlVGl3dDRHT3dwS0VBeWtzc29SU3Zad2NhekROazNzMXpsSUNhZ1Bnb0Z0RlBsRVNPczlRclFKZ0RkX2RuemhNd0drTVdJSWFLZzR4RHN2SUdlQ1VoVmlZZEhLalhRQWZOSnlzd2xVc0FSSF9Ha3dWajhLYzNuMzhtQ1FWVVNrODFvUGZqTQ?oc=5",
+      "data": "2026-12-21T09:42:00Z"
+     },
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "La poliziotta e il marito militare che facevano passare i concorsi nelle forze dell'ordine: nel box auto Rolex e contanti",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSF9PdGJZUGdveWJ4OGVEQ1Q0RGRCa0EyTzhENFZjNWs0YVlwU0lpeFZKcW91dG92blVjMzAyS0I5RU5YSUNoYjRqbFM1My1Sd1haRC05elF6SEYxSHREUlVEcEI2cEhwNXJkQi1TSm5jX215M2RtSF8wYVk1dl93Yg?oc=5",
+      "data": "2026-12-21T12:53:29Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:23:34Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Tangenti per superare concorsi in forze armate e polizia, 10 indagati",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1hrUWFjUzRRSHQzQTB2Qkp5VWtZTEZiS0tpVktBSTdveUo3ejFoYWJpRmVjWTF3bDVZSVplTDc0aUdWLUNidjFRZHVIelJpSVdiU2phREZFMWJVQ19kb1J5Q1d0N1RJZHhYMkRiRUlpQVRNZm9wcUhuZ3o1XzZtRHlJY0VQR0lCczc2RC1DYzgtaTRMa0I5enljX1ZmWUhuTWFjeE1HQ2JYaDJpNVVhOTFrZTRXZ083STVxRzhaSmJrWHZPRnVsaVl2OUkta3FXS2pQaF85dDFzaGV1Tk04V1NIbXhGQVBRMzFB0gHwAUFVX3lxTFB3UW42cGdsRER2SlllRWlacm9xa18taFVOamw2Q0ZkVVc1YVBKck8yMDAxNlRwbDR5Z0FaQl9ZdndFU25BemFCLUw5U0JIb0FJdWhVaGY4ZERway1BTENQSUpoLV9yYmxwdTVlVGl3dDRHT3dwS0VBeWtzc29SU3Zad2NhekROazNzMXpsSUNhZ1Bnb0Z0RlBsRVNPczlRclFKZ0RkX2RuemhNd0drTVdJSWFLZzR4RHN2SUdlQ1VoVmlZZEhLalhRQWZOSnlzd2xVc0FSSF9Ha3dWajhLYzNuMzhtQ1FWVVNrODFvUGZqTQ?oc=5",
+     "data": "2026-12-21T09:42:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Open",
+     "titolo": "La poliziotta e il marito militare che facevano passare i concorsi nelle forze dell'ordine: nel box auto Rolex e contanti",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSF9PdGJZUGdveWJ4OGVEQ1Q0RGRCa0EyTzhENFZjNWs0YVlwU0lpeFZKcW91dG92blVjMzAyS0I5RU5YSUNoYjRqbFM1My1Sd1haRC05elF6SEYxSHREUlVEcEI2cEhwNXJkQi1TSm5jX215M2RtSF8wYVk1dl93Yg?oc=5",
+     "data": "2026-12-21T12:53:29Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Tangenti per superare concorsi in forze armate e polizia, 10 indagati",
+     "link": "https://www.ansa.it/campania/notizie/2026/12/21/tangenti-per-superare-concorsi-in-forze-armate-e-polizia-10-indagati_a7176cba-9172-4be7-9555-b306c2c81d7e.html",
+     "data": "2026-12-21T20:40:15Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "71b0942c940404c2": {
+   "id": "71b0942c940404c2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "71b0942c940404c2",
+    "fonte": "repubblicasud",
+    "titolo": "Sanità, al Di Venere di Bari impiantato il primo pacemaker senza fili. “Va direttamente nel cuore”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/sanita_di_venere_impiantato_primo_pacemaker_senza_fili_asl_bari-425817617/",
+    "pubblicato": "2026-12-22T10:26:37Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f19ba9f24b8846f9",
+     "fonte": "quotidianodelsud",
+     "titolo": "Bari, impiantato il primo pacemaker senza fili: intervento all’ospedale Di Venere",
+     "estratto": "Il Quotidiano del Sud Bari, impiantato il primo pacemaker senza fili: intervento all’ospedale Di Venere All’ospedale Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili…",
+     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/salute-e-assistenza/2026/12/22/bari-impiantato-il-primo-pacemaker-senza-fili-intervento-allospedale-di-venere",
+     "pubblicato": "2026-12-22T17:15:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "71b0942c940404c2",
+    "f19ba9f24b8846f9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Sanità Venere Bari direttamente impiantato | Sanità Venere Bari direttamente",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
+      "data": "2026-12-22T10:19:00Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:23:34Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
+     "data": "2026-12-22T10:19:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "9cd3eafba1e517f6": {
+   "id": "9cd3eafba1e517f6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9cd3eafba1e517f6",
+    "fonte": "repubblicasud",
+    "titolo": "Processo depistaggio, l’ex prefetto Savina: “I fondi riservati dei servizi segreti per La Barbera”",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/22/news/processo_depistaggio_caltanissetta_testimoni_savina_sanfilippo-425818129/",
+    "pubblicato": "2026-12-22T13:04:45Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f8acdaef55cdd2fd",
+     "fonte": "lacnews24",
+     "titolo": "La “cassa segreta” del Viminale e le ombre sulle Stragi: i fondi dei servizi segreti nelle carte su La Barbera e De Gennaro",
+     "estratto": "Nelle indagini di Caltanissetta sul depistaggio emergono assegni, finanziamenti riservati e canali informali del Ministero dell’Interno. Le intercettazioni ricostruiscono il ruolo di Luigi…",
+     "link": "https://www.lacnews24.it/cronaca/la-cassa-segreta-del-viminale-e-le-ombre-sulle-stragi-i-fondi-dei-servizi-segreti-nelle-carte-su-la-barbera-e-de-gennaro-kfbua773",
+     "pubblicato": "2026-12-22T16:44:18Z",
+     "canale": "rss"
+    },
+    {
+     "id": "ba1bcd2bd6fba755",
+     "fonte": "giornaledisicilia",
+     "titolo": "Processo depistaggio, i ricordi dell'ex vice capo della polizia Savina: «Non sapevo che La Barbera collaborasse con i Servizi»",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/22/processo-depistaggio-i-ricordi-dellex-vice-capo-della-polizia-savina-non-sapevo-che-la-barbera-collaborasse-con-i-servizi-ad8dbc03-42a4-4f70-8ddc-38a010d49a57/",
+     "pubblicato": "2026-12-22T18:24:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9cd3eafba1e517f6",
+    "f8acdaef55cdd2fd",
+    "ba1bcd2bd6fba755"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Savina Barbera depistaggio riservati Processo | Savina Barbera depistaggio riservati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:42Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/un-testimone-vidi-la-borsa-di-borsellino-nellufficio-di-la-barbera_4ab0e522-e61b-4ac4-a2b9-6172a661b487.html",
+     "data": "2026-12-22T19:01:48Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "b8859803086301d2": {
+   "id": "b8859803086301d2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b8859803086301d2",
+    "fonte": "ilmattino",
+    "titolo": "Allagato l'ospedale di Pozzuoli: chiusi diversi reparti",
+    "estratto": "Reparto di urologia e sale operatorie allagate. È il bilancio dei danni provocati dal maltempo all'ospedale ?Santa Maria delle Grazie? di Pozzuoli dove le infiltrazioni...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/allagato_ospedale_di_pozzuoli_chiusi_diversi_reparti-9964667.html",
+    "pubblicato": "2026-12-21T09:18:38Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9c729dc62cb0c16a",
+     "fonte": "repubblicasud",
+     "titolo": "Per le forti piogge infiltrazioni d'acqua all'ospedale di Pozzuoli",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/per_le_forti_piogge_infiltrazioni_d_acqua_all_ospedale_di_pozzuoli-425814912/",
+     "pubblicato": "2026-12-21T11:07:26Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "b8859803086301d2",
+    "9c729dc62cb0c16a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Pozzuoli Allagato ospedale diversi reparti | Pozzuoli Allagato ospedale diversi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:50Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6ceca73858d7467c": {
+   "id": "6ceca73858d7467c",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6ceca73858d7467c",
+    "fonte": "pagellapolitica",
+    "titolo": "Quanto si risparmierebbe in bolletta con la stretta sull’idroelettrico?",
+    "estratto": "Secondo Calenda la misura farà risparmiare un miliardo a famiglie e imprese, mentre dalla Regione Lombardia hanno parlato di solo un euro a famiglia. Abbiamo controllato",
+    "link": "https://pagellapolitica.it/articoli/risparmio-bolletta-idroelettrico",
+    "pubblicato": "2026-12-22T13:47:35Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "6ceca73858d7467c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "risparmierebbe idroelettrico bolletta stretta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-22T19:23:58Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "QuiFinanza",
+     "titolo": "Manovra 2027 e idroelettrico, cos’è l’articolo 78 e come cambia le bollette: chi attacca Calenda",
+     "link": "https://quifinanza.it/green/innovazione-sostenibile/manovra-2027-idroelettrico-calenda/1028802/",
+     "data": "2026-12-21T10:06:32Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "284db9d252d1d61a": {
+   "id": "284db9d252d1d61a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "284db9d252d1d61a",
+    "fonte": "repubblicasud",
+    "titolo": "Camera di commercio, il Tar annulla l’elezione: “Favorita l’associazione” del presidente Fiola",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/camera_commercio_il_tar_annulla_la_nomina_del_consiglio_favorita_l_aicast_del_presidente_fiola-425815196/",
+    "pubblicato": "2026-12-21T12:45:40Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f874176e051fdd8c",
+     "fonte": "ilmattino",
+     "titolo": "Camera di Commercio, lo stop del Tar: «Irregolarità nel rinnovo del Consiglio»",
+     "estratto": "È ancora scontro sul rinnovo del Consiglio della Camera di Commercio di Napoli. La sentenza del Tar Campania, che accoglie il ricorso di Confcommercio Campania sulle procedure di...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/camera_di_commercio_stop_tar_irregolarita_rinnovo_consiglio-9965122.html",
+     "pubblicato": "2026-12-22T00:19:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "284db9d252d1d61a",
+    "f874176e051fdd8c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Tar Favorita Fiola associazione presidente | Tar Favorita Fiola associazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:02Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bc1be039d57819c9": {
+   "id": "bc1be039d57819c9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bc1be039d57819c9",
+    "fonte": "ilmattino",
+    "titolo": "Vomero, un ?hacker? nella banda del buco: «Allarme annullato»",
+    "estratto": "Una possibile perizia sui sistemi informatici della banca. Gira e rigira, a distanza di venti giorni dal colpo di via Preti, si torna al punto di partenza. Come è stato possibile che non...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_rapina_vomero_monte_dei_paschi_banca_hacker-9965182.html",
+    "pubblicato": "2026-12-21T23:10:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "698c35168e027f01",
+     "fonte": "repubblicasud",
+     "titolo": "Banda del buco al Vomero, il giallo dell’allarme. L’ipotesi: disattivato da un hacker",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/banda_del_buco_vomero_allarme_disattivato_ipotesi_hacker-425816497/",
+     "pubblicato": "2026-12-22T00:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bc1be039d57819c9",
+    "698c35168e027f01"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vomero Allarme annullato hacker banda | Vomero Allarme annullato hacker",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:10Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a4a78093b31ed979": {
+   "id": "a4a78093b31ed979",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a4a78093b31ed979",
+    "fonte": "repubblicasud",
+    "titolo": "Troina, indagine della procura europea per lavori mai eseguiti su strade rurali: 5 indagati",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/22/news/troina_indagine_della_procura_europea_per_lavori_mai_eseguiti_su_strade_rurali_5_indagati-425817827/",
+    "pubblicato": "2026-12-22T11:28:27Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "1740b37ea200167a",
+     "fonte": "giornaledisicilia",
+     "titolo": "Fondo sociale europeo, la Sicilia supera il target di spesa: 357 milioni certificati",
+     "estratto": "",
+     "link": "https://gds.it/articoli/politica/2026/12/22/fondo-sociale-europeo-la-sicilia-supera-il-target-di-spesa-357-milioni-certificati-d5028e63-176b-463d-a5d5-504b71af996f/",
+     "pubblicato": "2026-12-22T14:17:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a4a78093b31ed979",
+    "1740b37ea200167a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Troina indagine eseguiti indagati procura | Troina indagine eseguiti indagati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 7,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:18Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0d4a2ad9a72b986c": {
+   "id": "0d4a2ad9a72b986c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0d4a2ad9a72b986c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Usura, sequestrati 570mila euro a un imprenditore lucano: nel mirino due farmacie, a Lecce e a Gallipoli",
+    "estratto": "L’uomo avrebbe approfittato delle difficoltà economiche di una coppia di farmacisti, acquisendo il 98% delle quote di due attività a un prezzo ritenuto ampiamente inferiore al valore di mercato",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2259844/usura-sequestrati-570mila-euro-a-un-imprenditore-lucano-nel-mirino-due-farmacie-leccesi.html",
+    "pubblicato": "2026-12-22T09:12:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3f2ac7cddd5a3c4b",
+     "fonte": "repubblicasud",
+     "titolo": "Usura, coppia costretta a cedere due farmacie dopo un prestito: denunciato imprenditore usuraio",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/usura_coppia_costretta_a_cedere_due_farmacie_dopo_prestito_denunciato_imprenditore_usuraio-425817804/",
+     "pubblicato": "2026-12-22T11:19:42Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "0d4a2ad9a72b986c",
+    "3f2ac7cddd5a3c4b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Usura Lecce Gallipoli 570 imprenditore | Usura Lecce Gallipoli 570",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:26Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0c96cf2d40fffabe": {
+   "id": "0c96cf2d40fffabe",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0c96cf2d40fffabe",
+    "fonte": "repubblicasud",
+    "titolo": "Treni, a gennaio due settimane di passione per i pugliesi diretti a Roma: viaggi anche di 10 ore",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/treni_gennaio_due_settimane_passione_pugliesi_roma_lavori_alta_velocita_napoli-425818166/",
+    "pubblicato": "2026-12-22T13:26:28Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "cc2fb319df446967",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Treni, a Natale boom di richieste per la Puglia. Ma a gennaio stop di due settimane sulla Roma-Napoli",
+     "estratto": "Raggiungere la Capitale sarà più difficile per i viaggiatori in arrivo dalla Puglia",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2260092/treni-a-natale-boom-di-richieste-per-la-puglia-ma-a-gennaio-stop-di-due-settimane-sulla-roma-napoli.html",
+     "pubblicato": "2026-12-22T13:39:46Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "0c96cf2d40fffabe",
+    "cc2fb319df446967"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Treni Roma settimane passione pugliesi | Treni Roma settimane passione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:34Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "81fe6611a93cb7e5": {
+   "id": "81fe6611a93cb7e5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "81fe6611a93cb7e5",
+    "fonte": "repubblicasud",
+    "titolo": "Bimbi strattonati e percossi in un asilo a Brindisi: maestra condannata a due anni di carcere",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/bimbi_strattonati_asilo_brindisi_maestra_condannata_due_anni-425818685/",
+    "pubblicato": "2026-12-22T16:20:51Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "7869827f3cffe8a0",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Brindisi, bambini maltrattati all’asilo: maestra condannata a due anni",
+     "estratto": "Due anni di reclusione per l’insegnante, accusata di aver maltrattato alunni di 3 e 4 anni. Gli episodi contestati tra settembre e novembre 2025: la pena è stata sospesa",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/brindisi/2260333/brindisi-bambini-maltrattati-allasilo-maestra-condannata-a-due-anni.html",
+     "pubblicato": "2026-12-22T16:57:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "81fe6611a93cb7e5",
+    "7869827f3cffe8a0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Brindisi strattonati condannata percossi maestra | Brindisi strattonati condannata percossi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:42Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "924083a1f6b41ba1": {
+   "id": "924083a1f6b41ba1",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "924083a1f6b41ba1",
+    "fonte": "pagellapolitica",
+    "titolo": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica",
+    "estratto": "Il disegno di legge di Bilancio prevede nuovi fondi per assumere i lavoratori precari e prolungare i contratti in scadenza, ma conferma le restrizioni introdotte due anni fa",
+    "link": "https://pagellapolitica.it/articoli/governo-limiti-assunzioni-ricerca-pubblica",
+    "pubblicato": "2026-12-22T14:22:32Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "924083a1f6b41ba1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "assunzioni mantenere pubblica governo ricerca | assunzioni mantenere pubblica governo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:50Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "dae158b5a9569f25": {
+   "id": "dae158b5a9569f25",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "dae158b5a9569f25",
+    "fonte": "facta",
+    "titolo": "No, Repubblica non ha dato la notizia (falsa) che a Palermo è stato ritrovato il corpo di un carabiniere colluso con la mafia scomparso nel 1998",
+    "estratto": "Il video utilizzato come prova è in realtà un contenuto che circola da tempo online privo di alcun fondamento",
+    "link": "https://www.facta.news/antibufale/repubblica-palermo-ritrovato-corpo-carabiniere-scomparso-nel-1998",
+    "pubblicato": "2026-12-22T15:31:31Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "dae158b5a9569f25"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Repubblica Palermo 1998 carabiniere ritrovato | Repubblica Palermo 1998 carabiniere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:24:58Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5799bb329b19fd50": {
+   "id": "5799bb329b19fd50",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "5799bb329b19fd50",
+    "fonte": "facta",
+    "titolo": "Questo video di una messinscena palestinese sulla fame a Gaza è falso",
+    "estratto": "È stato generato con l’intelligenza artificiale e fa parte del filone complottista di “Pallywood”",
+    "link": "https://www.facta.news/antibufale/messinscena-palestinese-sulla-fame-a-gaza",
+    "pubblicato": "2026-12-22T15:37:48Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "5799bb329b19fd50"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-22T19:23:13Z",
+   "in_pagina_dal": "2026-12-22T19:23:13Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gaza messinscena palestinese falso fame | Gaza messinscena palestinese falso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-22T19:25:06Z"
+   },
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

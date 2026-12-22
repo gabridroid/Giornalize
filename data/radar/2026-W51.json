@@ -1890,11 +1890,11 @@
     "domanda": "Tarantino rientrando frontale Scontro dialisi | Tarantino rientrando frontale Scontro",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:18Z"
+    "controllato": "2026-12-22T19:25:14Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3286,11 +3286,11 @@
     "domanda": "Bari Podgorica Montenegro Puglia istituzionali | Bari Podgorica Montenegro Puglia",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:26Z"
+    "controllato": "2026-12-22T19:25:22Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3346,7 +3346,7 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 32,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3372,14 +3372,21 @@
      {
       "testata": "La Verità",
       "dominio": "laverita.info",
-      "titolo": "Manovra ai tempi supplementari",
+      "titolo": "Manovra ai tempi supplementari: rush finale tra condono e idroelettrico",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
       "data": "2026-12-21T08:00:00Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
+      "data": "2026-12-21T10:29:08Z"
      }
     ],
-    "controllato": "2026-12-21T10:43:34Z"
+    "controllato": "2026-12-22T19:25:39Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3423,6 +3430,13 @@
      "titolo": "Manovra ai tempi supplementari",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
      "data": "2026-12-21T08:00:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
+     "data": "2026-12-21T10:29:08Z",
      "da": "termometro"
     }
    ],
@@ -6511,11 +6525,19 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
-    "grandi": [],
-    "controllato": "2026-12-21T10:43:42Z"
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Puglia, il segretario del Pd contro norma \"ad personam\" di un collega di partito",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnY1clpUU1hMWHVKRVQtVzF0UndvbENfWjdhb1dNRDJvR2tqSGFkWFFjNVM0Y2JXZmxkQjdtMldHYnZ1RXNQdVA4a2lZbGNiaG1IT2ZtdkxCc3ZoNzBQdXdKRnB0NnpMSVJESjc1b1NtbUktQVMzR0pyOUY0ZmZJcEtEdVh3NXBJbnNRMEF5LTBOVHBQWkxOU0VsT2Nzc3k4R0ltbFYya1Q4M1ZYS2ZEMk1GaldpZFpKSWRla0dhRlMtT2h6cTJJ?oc=5",
+      "data": "2026-12-19T17:32:06Z"
+     }
+    ],
+    "controllato": "2026-12-22T19:25:47Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6585,11 +6607,11 @@
     "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:50Z"
+    "controllato": "2026-12-22T19:25:55Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6648,9 +6670,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-21T10:43:58Z"
+    "controllato": "2026-12-22T19:26:03Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6679,11 +6701,11 @@
     "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-21T10:44:06Z"
+    "controllato": "2026-12-22T19:26:11Z"
    },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
+   "ultimo_controllo": "2026-12-22T19:23:13Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7485,11 +7507,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/decaro_tranquillizza_la_sindaca_di_lecce_i_fondi_per_la_nuova_stazione_dei_treni_saranno_trovati-425812916/",
      "pubblicato": "2026-12-20T15:23:38Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "4692b64722f50756",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Nuova stazione di Lecce, Decaro chiama la sindaca Poli Bortone e assicura il finanziamento",
+     "estratto": "La prima cittadina salentina si era lamentata per l'esclusione dai fondi per l'infrastruttura, poi la schiarita in una telefonata con il presidente della Regione",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2257826/nuova-stazione-di-lecce-il-governatore-decaro-chiama-la-sindaca-poli-bortone-e-assicura-il-finanziamento.html",
+     "pubblicato": "2026-12-20T18:47:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "c9ed2cd55f7c9092",
-    "4127c8db5e4e0104"
+    "4127c8db5e4e0104",
+    "4692b64722f50756"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-20T19:21:37Z",
