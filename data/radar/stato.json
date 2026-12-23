@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-23T10:12:52Z",
+ "aggiornato": "2026-12-23T19:03:00Z",
  "termometro": {
-  "ultimo_successo": "2026-12-23T10:12:52Z",
+  "ultimo_successo": "2026-12-23T19:03:00Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,543 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "a8fa1ccccfe57ebc": {
-   "id": "a8fa1ccccfe57ebc",
-   "sezione": "territori",
-   "notizia": {
-    "id": "a8fa1ccccfe57ebc",
-    "fonte": "repubblicasud",
-    "titolo": "Lo strano caso di Carmen Fiorella: “Messa alla prova ad Adp”. Società che truffò con laurea falsa",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/lo_strano_caso_di_carmen_fiorella_messa_alla_prova_ad_adp_societa_che_truffo_con_laurea_falsa-425799954/",
-    "pubblicato": "2026-12-16T12:45:33Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "d92ebaaf0fe7b80e",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Fiorella e il concorso con la laurea falsa. Il Tribunale: faccia volontariato in Aeroporti di Puglia",
-     "estratto": "La 40enne di Barletta potrà evitare il processo per il caso scoperto dalla «Gazzetta». Il giudice: ma non è sufficiente un anno alla Caritas",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2252542/fiorella-e-la-laurea-falsa-il-tribunale-faccia-volontariato-in-aeroporti-di-puglia.html",
-     "pubblicato": "2026-12-16T13:47:26Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "a8fa1ccccfe57ebc",
-    "d92ebaaf0fe7b80e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Carmen Fiorella Messa Adp Società | Carmen Fiorella Messa Adp",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 13,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Dirigente Aeroporti Puglia con falsa laurea, farà lavori utili nello scalo",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcG5QRVR3bFNiWXpwNWZNMHpBR0tDZGZBdWJ5TmJETi01OUlhNk8zWnAxYjV5aDlDWUpmTVJLNi11QlQ0MzVhTm9DNDFjT2dPaDB2dnFGWXlUVXlrNDNqSlFMbV91bGppSXQtV1VNejQtcTBHTTlOSDF2cVVPdEJRQi1Ga3JSMUM4UkozUWtUNVRzRDB5OHVnazFsWFdlQWF4c0dMMVlydTg2bGNjbktiejlmS0szTEZacXFPRl9xcGNxMVEtM1RRSDRDVHNUZlFfckdmNUJ4MnAyVmlzeUFYQl91QWpnOWJWVVlv0gHwAUFVX3lxTE9TUF9hSTdSbUxmSUduZWNmZVVJV0NRX0NRWUYxVkxLeURVaFZoMXp2NnUxWVpsenZ0ZzRaQWUyNVpFRndxcFFkcmxjeVRNY2hob0h5eTgxTk1FUHg5WndxUENtdXpUS0R4Q096bUNNUmdvRlBtY214bE9DM2pMSEl6dks1aExVaGdMN25lRUdfZ2IxYUhrWGJZRHJoUG5LdFl5bldLQnNiX0RTMlZjUjFOTzlDeFNTdWNWRjltN2tfUGlDZThoVFBOREV5NzRiNU5KT2RQZ2FDS0hVaU12SHRZbkNDcUltZElaM25yUnduYQ?oc=5",
-      "data": "2026-12-16T16:06:00Z"
-     },
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "Si fece assumere con un curriculum falso: ora la moglie del politico va in \"messa alla prova\" nella stessa azienda che ha truffato",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2xWMmJxZmY4ZlNHanlVOG5UZldWVURxUE1OZFk1QnpsM2JqRC1GM29McjJ1bG02cEI3VUFxNGpmZnJBWGNhT1piZlFUbGkteUx2Z2Q5S3BCWTNudnY1V0dENHhydldPX2dSUkZ4VVVkUUplZWQ1djRWbEZOMy1MaElrZVRUVUItYjNpeFRaa1otOWRBYzlDLW1fSVpJNGVUZDdYSEdVeFBObDEtZW1z?oc=5",
-      "data": "2026-12-16T18:38:26Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:28:43Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Laurea falsa per diventare manager dell'aeroporto: ora Carmen Fiorella sarà addetta a bagagli o pulizie",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_16/laurea-falsa-per-vincere-il-bando-come-manager-dell-aeroporto-ora-carmen-fiorella-dovra-fare-le-pulizie-o-l-addetta-ai-bagagli-96bfeff1-7411-4bf5-99ce-ed99f6df4xlk.shtml",
-     "data": "2026-12-16T13:20:05Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Si fece assumere con un curriculum falso: ora la moglie del politico va in \"messa alla prova\" nella stessa azienda che ha truffato",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2xWMmJxZmY4ZlNHanlVOG5UZldWVURxUE1OZFk1QnpsM2JqRC1GM29McjJ1bG02cEI3VUFxNGpmZnJBWGNhT1piZlFUbGkteUx2Z2Q5S3BCWTNudnY1V0dENHhydldPX2dSUkZ4VVVkUUplZWQ1djRWbEZOMy1MaElrZVRUVUItYjNpeFRaa1otOWRBYzlDLW1fSVpJNGVUZDdYSEdVeFBObDEtZW1z?oc=5",
-     "data": "2026-12-16T18:38:26Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Dirigente Aeroporti Puglia con falsa laurea, farà lavori utili nello scalo",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcG5QRVR3bFNiWXpwNWZNMHpBR0tDZGZBdWJ5TmJETi01OUlhNk8zWnAxYjV5aDlDWUpmTVJLNi11QlQ0MzVhTm9DNDFjT2dPaDB2dnFGWXlUVXlrNDNqSlFMbV91bGppSXQtV1VNejQtcTBHTTlOSDF2cVVPdEJRQi1Ga3JSMUM4UkozUWtUNVRzRDB5OHVnazFsWFdlQWF4c0dMMVlydTg2bGNjbktiejlmS0szTEZacXFPRl9xcGNxMVEtM1RRSDRDVHNUZlFfckdmNUJ4MnAyVmlzeUFYQl91QWpnOWJWVVlv0gHwAUFVX3lxTE9TUF9hSTdSbUxmSUduZWNmZVVJV0NRX0NRWUYxVkxLeURVaFZoMXp2NnUxWVpsenZ0ZzRaQWUyNVpFRndxcFFkcmxjeVRNY2hob0h5eTgxTk1FUHg5WndxUENtdXpUS0R4Q096bUNNUmdvRlBtY214bE9DM2pMSEl6dks1aExVaGdMN25lRUdfZ2IxYUhrWGJZRHJoUG5LdFl5bldLQnNiX0RTMlZjUjFOTzlDeFNTdWNWRjltN2tfUGlDZThoVFBOREV5NzRiNU5KT2RQZ2FDS0hVaU12SHRZbkNDcUltZElaM25yUnduYQ?oc=5",
-     "data": "2026-12-16T16:06:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Laurea falsa per diventare manager dell'aeroporto: ora Carmen Fiorella sarà addetta a bagagli o pulizie",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_16/laurea-falsa-per-vincere-il-bando-come-manager-dell-aeroporto-ora-carmen-fiorella-dovra-fare-le-pulizie-o-l-addetta-ai-bagagli-96bfeff1-7411-4bf5-99ce-ed99f6df4xlk.shtml",
-     "data": "2026-12-16T13:20:05Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "2d7da85caecc3cb7": {
-   "id": "2d7da85caecc3cb7",
-   "sezione": "territori",
-   "notizia": {
-    "id": "2d7da85caecc3cb7",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Rapina in casa a due sorelle anziane, picchiate per un orologio d’oro: arrestato 34enne a Corsano",
-    "estratto": "L'uomo avrebbe fatto irruzione con il volto coperto e aggredito le due donne. I carabinieri lo hanno individuato in poche ore: recuperati la refurtiva e la bicicletta usata per la fuga",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2249928/rapina-in-casa-a-due-sorelle-anziane-picchiate-per-un-orologio-doro-arrestato-34enne-a-corsano.html",
-    "pubblicato": "2026-12-14T17:44:36Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "99396e172fcee438",
-     "fonte": "repubblicasud",
-     "titolo": "Salento, due anziane sorelle aggredite in casa per rubare orologio d’oro: arrestato rapinatore",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/salento_due_anziane_sorelle_aggredite_in_casa_per_rubare_orologio_d_oro_arrestato_rapinatore-425795313/",
-     "pubblicato": "2026-12-14T18:27:27Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "2d7da85caecc3cb7",
-    "99396e172fcee438"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Corsano picchiate arrestato orologio sorelle | Corsano picchiate arrestato orologio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 7,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Entra in casa di due anziane sorelle, le picchia e le manda in ospedale: rapinatore scappa in bici ma è raggiunto a casa",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX01CYnV5cmpma1MwQ05xRVhySU12RlM3TnZjSl9uNUxWdnVjRUtGRnAwYUxETEM2enpPRHdGeEVxZ1RiRnQxN1VHS28wVS1PeV9pbmtBdHhQdDJuVUpvc0U5WlpaMFJnMWdzdHRJRWwwZ1RQWDhxMWVjUFFOcVZiTnBmdk1ycFBCd3FFYU10RVJVLUtGQ0pLM1VXS2x3Um81MFZXX2cxbFQ3V1o3V1RNenRCbG92cDlwcGY2TGNPZXlRRnFndExWbGpiRGtyb3dEaXRzZEJIWkNFal80NGNWWjE2aWNTMnc?oc=5",
-      "data": "2026-12-15T09:51:04Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:28:51Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Fanpage",
-     "titolo": "Entra in casa di due anziane sorelle, le picchia e le manda in ospedale: rapinatore scappa in bici ma è raggiunto a casa",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPX01CYnV5cmpma1MwQ05xRVhySU12RlM3TnZjSl9uNUxWdnVjRUtGRnAwYUxETEM2enpPRHdGeEVxZ1RiRnQxN1VHS28wVS1PeV9pbmtBdHhQdDJuVUpvc0U5WlpaMFJnMWdzdHRJRWwwZ1RQWDhxMWVjUFFOcVZiTnBmdk1ycFBCd3FFYU10RVJVLUtGQ0pLM1VXS2x3Um81MFZXX2cxbFQ3V1o3V1RNenRCbG92cDlwcGY2TGNPZXlRRnFndExWbGpiRGtyb3dEaXRzZEJIWkNFal80NGNWWjE2aWNTMnc?oc=5",
-     "data": "2026-12-15T09:51:04Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "7394688fbd407e70": {
-   "id": "7394688fbd407e70",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7394688fbd407e70",
-    "fonte": "repubblicasud",
-    "titolo": "Acqua pubblica Napoli, Abc diventa Spa benefit: “Nessuna privatizzazione”",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/acqua_pubblica_napoli_abc_diventa_spa_benefit_nessuna_privatizzazione-425795940/",
-    "pubblicato": "2026-12-15T05:15:21Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "3343c44925bf8364",
-     "fonte": "ilmattino",
-     "titolo": "Abc, l?acqua resta pubblica ma è tensione nei comitati",
-     "estratto": "Alla, fine di una notte molto lunga la trasformazione di Abc da Azienda speciale e Spa Società benefit è stata approvata per appello nominale con 28 voti favorevoli, un astenuto,...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/abc_acqua_resta_pubblica_ma_tensione_comitati-9953487.html",
-     "pubblicato": "2026-12-16T00:05:02Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7394688fbd407e70",
-    "3343c44925bf8364"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Abc Spa Nessuna privatizzazione | Napoli Abc Spa Nessuna",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [],
-    "controllato": "2026-12-23T01:28:59Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "fbb2bf3003c05c7d": {
-   "id": "fbb2bf3003c05c7d",
-   "sezione": "territori",
-   "notizia": {
-    "id": "fbb2bf3003c05c7d",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Bari, Laforgia e i consiglieri della Convenzione consegnano a Leccese il «Nuovo patto per la città»",
-    "estratto": "Laforgia: «Regolamentare gli affitti brevi». Il sindaco: «Valuteremo». Dalle politiche abitative alla governance delle partecipate, le priorità per la seconda parte del mandato",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2251243/bari-laforgia-e-i-consiglieri-della-convenzione-consegnano-a-leccese-il-nuovo-patto-per-la-citta.html",
-    "pubblicato": "2026-12-15T15:44:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "75aca4821e740b59",
-     "fonte": "repubblicasud",
-     "titolo": "Comune di Bari, tra Laforgia e Leccese incontro su politiche della casa: “Nuovo patto per la città”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/comune_di_bari_tra_laforgia_e_leccese_incontro_su_politiche_della_casa_nuovo_patto_per_la_citta-425797591/",
-     "pubblicato": "2026-12-15T16:06:53Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "fbb2bf3003c05c7d",
-    "75aca4821e740b59"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Laforgia Convenzione Leccese consiglieri | Bari Laforgia Convenzione Leccese",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-23T01:29:07Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Dagli affitti brevi al salario minimo: Laforgia sfida Leccese sulla mini-crisi",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-dagli-affitti-brevi-al-salario-minimo-laforgia-sfida-leccese-sulla-mini-crisi-5614ea87-47d2-4212-9d44-78c48784exlk.shtml",
-     "data": "2026-12-15T08:51:40Z",
-     "da": "feed",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "La mini-crisi resta aperta: maggioranza in stallo, ipotesi Curcuruto per sostituire Iacovone",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-la-mini-crisi-resta-aperta-maggioranza-in-stalloal-comune-i-laforgiani-chiedono-un-nuovo-patto-di-governo-7c12a13e-5aac-4537-845f-34cd068dexlk.shtml",
-     "data": "2026-12-15T15:15:25Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Dagli affitti brevi al salario minimo: Laforgia sfida Leccese sulla mini-crisi",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-dagli-affitti-brevi-al-salario-minimo-laforgia-sfida-leccese-sulla-mini-crisi-5614ea87-47d2-4212-9d44-78c48784exlk.shtml",
-     "data": "2026-12-15T08:51:40Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "56103f4bcfde4c7c": {
-   "id": "56103f4bcfde4c7c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "56103f4bcfde4c7c",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Medici di base in sciopero in Puglia, braccio di ferro sui fondi: «Servono 80 milioni». Decaro: «Le risorse ci sono»",
-    "estratto": "Il 19 dicembre manifestazione a Bari di Fimmg, Snami, SMI e Fmt per sbloccare il rinnovo dell’accordo integrativo regionale. I sindacati denunciano lo stallo sulle risorse, il governatore rassicura…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2251551/medici-di-base-in-sciopero-in-puglia-braccio-di-ferro-sui-fondi-servono-80-milioni-decaro-le-risorse-ci-sono.html",
-    "pubblicato": "2026-12-15T19:52:29Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "7a9eebb7939210fa",
-     "fonte": "repubblicasud",
-     "titolo": "Scontro tra Decaro e i medici di base: “Meno fondi per loro? Servono per offrire servizi innovativi”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/scontro_tra_decaro_e_i_medici_di_base_meno_fondi_per_loro_servono_per_offrire_servizi_innovativi-425798218/",
-     "pubblicato": "2026-12-16T06:00:00Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "38cc44ed9494533a",
-     "fonte": "giornaledisicilia",
-     "titolo": "Sanità: rivoluzione nelle liste d'attesa, adesso tocca ai medici prenotare le visite",
-     "estratto": "In giunta di governo arriva la delibera dell'assessore Caruso per cambiare il sistema di prenotazione per le liste d'attesa",
-     "link": "https://gds.it/articoli/politica/2026/12/16/sanita-rivoluzione-nelle-liste-dattesa-adesso-tocca-ai-medici-52b7109d-e7ba-4083-b3d6-3f795d9d4548/",
-     "pubblicato": "2026-12-16T14:28:58Z",
-     "canale": "rss"
-    },
-    {
-     "id": "02988156a98623c3",
-     "fonte": "repubblicasud",
-     "titolo": "Via al piano delle liste d’attesa: il medico di base prenoterà le visite specialistiche",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/sanita_piano_liste_attesa_visite_specialistiche_medico_di_base-425800914/",
-     "pubblicato": "2026-12-16T17:11:57Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "b739562dbb66d759",
-     "fonte": "quotidianodelsud",
-     "titolo": "Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef",
-     "estratto": "Il Quotidiano del Sud Puglia, bilancio della regione da 1,5 miliardi varato di notte: confermato l’aumento Irpef Puglia, approvato di notte il bilancio della regione da 1,5 miliardi di Decaro…",
-     "link": "https://www.quotidianodelsud.it/puglia/bari/politica/regionale/2026/12/18/puglia-bilancio-della-regione-da-15-miliardi-varato-di-notte-confermato-laumento-irpef",
-     "pubblicato": "2026-12-18T10:25:48Z",
-     "canale": "rss"
-    },
-    {
-     "id": "d980c05c60bd20a6",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Regione Puglia: approvato il bilancio da 1,5 miliardi con 30 voti favorevoli e 17 no. Confermato l'aumento Irpef",
-     "estratto": "Maratona nella notte: duri scontri sulle tasse. Il Governatore Decaro: «E' una manovra di resistenza, l'alternativa era il commissariamento»",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2255015/regione-puglia-una-maratona-nella-notte-approvato-il-bilancio-da-1-5-miliardi-con-30-voti-favorevoli-e-17-no.html",
-     "pubblicato": "2026-12-18T09:15:32Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "56103f4bcfde4c7c",
-    "7a9eebb7939210fa",
-    "38cc44ed9494533a",
-    "02988156a98623c3",
-    "b739562dbb66d759",
-    "b79ceeac6333d21c",
-    "d980c05c60bd20a6"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Puglia Servono Decaro sciopero braccio | Puglia Servono Decaro sciopero",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-23T01:29:15Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
-     "data": "2026-12-18T07:14:05Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
-     "data": "2026-12-18T07:14:05Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "29c4e83ff5b96073": {
-   "id": "29c4e83ff5b96073",
-   "sezione": "territori",
-   "notizia": {
-    "id": "29c4e83ff5b96073",
-    "fonte": "repubblicasud",
-    "titolo": "Borgo Mezzanone, migrante muore di freddo in baracca: \"Prefettura stacca energia a giorni alterni”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/borgo_mezzanone_migrante_muore_di_freddo_in_baracca_prefettura_stacca_energia_a_giorni_alterni-425799743/",
-    "pubblicato": "2026-12-16T11:43:13Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "1ae1894e29270763",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Senza acqua, luce e riscaldamento: muore a 41 anni nel ghetto dei braccianti di Borgo Mezzanone",
-     "estratto": "",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2252779/senza-acqua-luce-e-riscaldamento-muore-a-41-anni-nel-ghetto-dei-braccianti-di-borgo-mezzanone.html",
-     "pubblicato": "2026-12-16T16:53:07Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "bbf1d7275abe6eaa",
-     "fonte": "repubblicasud",
-     "titolo": "“Nel ghetto si muore di freddo per la luce a singhiozzo”. La Prefettura: “Colpa del sovraccarico”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/nel_ghetto_si_muore_di_freddo_luce_a_singhiozzo_borgo_mezzanone_migranti-425805252/",
-     "pubblicato": "2026-12-18T06:00:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "29c4e83ff5b96073",
-    "1ae1894e29270763",
-    "bbf1d7275abe6eaa"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Borgo Mezzanone Prefettura migrante baracca | Borgo Mezzanone Prefettura migrante",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Migrante muore a Borgo Mezzanone, la Cgil: \"Energia elettrica a singhiozzo\"",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOazVsRVFrcERyQlNMZ3J3NnB5U1JQWlBIbi14ZUxiSkQyYmRGcVY3MWljYTdrUUg3TmgzTlM2VDNsenJiVC11REVaUkU4WEJwLTFHX250aWZZUUhrV0JIQ3J4Y0M4SUZVUWlMamFCSmJGUE50ZzNnNXE3Mzk2NDZ6UXFmMWhsN0cwWTkzanVTYk1ubVljQXFkdEV0ak9OV1pRY05TclBLWGN6andiQ1otVjk5QkVoMWx0eWo4VWRETVVrOS10ZHhSZEpEbHpKbUNmQ3ZZMTJBX1V3QmpTTEhsdEtwX1BjbTlfa3ZrUlU3NWhfcDRBYk9QU1c0cXJ3bktwaXg00gGIAkFVX3lxTE5Fb0Z6T3dlRjRvQUVmbkZZM0hTM3l6QXh1d0FVMEZGbjlqMGhCblhSNnlZUE5kWE9qQlUtMWlzVzVmdk9YbENOTjJTbTBtb2Zoa3d0UVNrVWt2cmxZTk93MnJOUUtSUXNvVS1hSVRGd2JhQUhwMVR4Z2tHMUJOeE1zZGo1YjFyTjJfd0NzLU1SN0d6VC0wdHh2VGs5OU9hazlFcllmZm8wekNOX19GWWhicFp3NkpHdnRRc3owOU16N2VYSDVpZU0ySHg0aW9nWW9iTnFrbHBNQ2NyU0Jna2JCd0FVc2lub3Z5a1B1OXZ2d3hwdmxuNmZHNjM5RTB1VjBKVS1OVFhLaw?oc=5",
-      "data": "2026-12-16T14:39:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:29:23Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Migrante muore a Borgo Mezzanone, la Cgil: \"Energia elettrica a singhiozzo\"",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOazVsRVFrcERyQlNMZ3J3NnB5U1JQWlBIbi14ZUxiSkQyYmRGcVY3MWljYTdrUUg3TmgzTlM2VDNsenJiVC11REVaUkU4WEJwLTFHX250aWZZUUhrV0JIQ3J4Y0M4SUZVUWlMamFCSmJGUE50ZzNnNXE3Mzk2NDZ6UXFmMWhsN0cwWTkzanVTYk1ubVljQXFkdEV0ak9OV1pRY05TclBLWGN6andiQ1otVjk5QkVoMWx0eWo4VWRETVVrOS10ZHhSZEpEbHpKbUNmQ3ZZMTJBX1V3QmpTTEhsdEtwX1BjbTlfa3ZrUlU3NWhfcDRBYk9QU1c0cXJ3bktwaXg00gGIAkFVX3lxTE5Fb0Z6T3dlRjRvQUVmbkZZM0hTM3l6QXh1d0FVMEZGbjlqMGhCblhSNnlZUE5kWE9qQlUtMWlzVzVmdk9YbENOTjJTbTBtb2Zoa3d0UVNrVWt2cmxZTk93MnJOUUtSUXNvVS1hSVRGd2JhQUhwMVR4Z2tHMUJOeE1zZGo1YjFyTjJfd0NzLU1SN0d6VC0wdHh2VGs5OU9hazlFcllmZm8wekNOX19GWWhicFp3NkpHdnRRc3owOU16N2VYSDVpZU0ySHg0aW9nWW9iTnFrbHBNQ2NyU0Jna2JCd0FVc2lub3Z5a1B1OXZ2d3hwdmxuNmZHNjM5RTB1VjBKVS1OVFhLaw?oc=5",
-     "data": "2026-12-16T14:39:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "38cc44ed9494533a": {
-   "id": "38cc44ed9494533a",
-   "sezione": "territori",
-   "notizia": {
-    "id": "38cc44ed9494533a",
-    "fonte": "giornaledisicilia",
-    "titolo": "Sanità: rivoluzione nelle liste d'attesa, adesso tocca ai medici prenotare le visite",
-    "estratto": "In giunta di governo arriva la delibera dell'assessore Caruso per cambiare il sistema di prenotazione per le liste d'attesa",
-    "link": "https://gds.it/articoli/politica/2026/12/16/sanita-rivoluzione-nelle-liste-dattesa-adesso-tocca-ai-medici-52b7109d-e7ba-4083-b3d6-3f795d9d4548/",
-    "pubblicato": "2026-12-16T14:28:58Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "02988156a98623c3",
-     "fonte": "repubblicasud",
-     "titolo": "Via al piano delle liste d’attesa: il medico di base prenoterà le visite specialistiche",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/16/news/sanita_piano_liste_attesa_visite_specialistiche_medico_di_base-425800914/",
-     "pubblicato": "2026-12-16T17:11:57Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "38cc44ed9494533a",
-    "02988156a98623c3"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Sanità rivoluzione prenotare attesa medici | Sanità rivoluzione prenotare attesa",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-23T01:29:31Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "e24feba942182838": {
-   "id": "e24feba942182838",
-   "sezione": "territori",
-   "notizia": {
-    "id": "e24feba942182838",
-    "fonte": "repubblicasud",
-    "titolo": "Bari, il faro avvolto nella nebbia vince Wiki Loves Puglia. “Offre uno sguardo inedito sulla città”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/bari_faro_avvolto_nebbia_wiki_loves_puglia_paky_cassano-425800691/",
-    "pubblicato": "2026-12-16T16:14:14Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "f0a3f3751ff6fb5a",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "«Sentinella nella nebbia-faro di Bari» è lo scatto che vince Wiki Loves Puglia",
-     "estratto": "",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2252786/sentinella-nella-nebbia-faro-di-bari-e-lo-scatto-che-vince-wiki-loves-puglia.html",
-     "pubblicato": "2026-12-16T17:01:03Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "e24feba942182838",
-    "f0a3f3751ff6fb5a"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T17:18:37Z",
-   "in_pagina_dal": "2026-12-16T17:18:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Wiki Loves Puglia Offre | Bari Wiki Loves Puglia",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "'Sentinella nella nebbia-faro di Bari' è lo scatto che vince Wiki Loves Puglia",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUk9OTVg0d0htb3ZzODJVa19WYnJpNTJuLVlWMkJRTDhIbnJoTTdLS2dscWE4cU9oU0h4c2Yzalk4bUl0aDZndm9sMFA0OW9WckdSU1QzcXQwRmw0V0hWVkxBaWhjcDM5SXItRk9LYmNCUEE1d2VLZ1NiQzdtTmlOMTlaTFphN2hnalduLU9haHN4UHBPV1FrUU9OZTdMYjZybXZ4UndWOFFHdkxGSXFIcUxaYlVDenZGQllMUHBJS3lzeEdldzJGekt0WDJUSU1OdVN3bUZIcVM4OUxUV2RZSlQ3ck00a2tJcFBGbThCbzRRdjR1aWtlY2NKYVNDVndLWHRuRtIBigJBVV95cUxPNFZ0T3drYThRNlBLaWh5TzBXRkdBczBpb2lMTE1fcFhZbGUzWlVnTElEU0ZNX0tjUE9JaG1yUXFoLTJQMWxNSTBvbFM1dmVXYjhWenc1SFNZOWs2VVRNSWpYSXZpOXlkT2hEZTB3UzlJOGxzRDJpSEtIakEzUHBPWmkxODhGSjNJanRqRExvZWRyd0taSFdMQU9BUEdrZVh3VVJfTVJiWG52NlRiemV1VGR2ZkhvSWJGUmdtUGdSNnpiTlZMc184UUktOWpfWkRxdnFCSmVSX2hGeEVyQ1J1YjV4dkpLSVpWcUFWeU1MYlN0Z3l4M3EtTDkzS25mUl80MTJ4VXJUX0ZZdw?oc=5",
-      "data": "2026-12-16T12:33:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:29:39Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "'Sentinella nella nebbia-faro di Bari' è lo scatto che vince Wiki Loves Puglia",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNFZ0T3drYThRNlBLaWh5TzBXRkdBczBpb2lMTE1fcFhZbGUzWlVnTElEU0ZNX0tjUE9JaG1yUXFoLTJQMWxNSTBvbFM1dmVXYjhWenc1SFNZOWs2VVRNSWpYSXZpOXlkT2hEZTB3UzlJOGxzRDJpSEtIakEzUHBPWmkxODhGSjNJanRqRExvZWRyd0taSFdMQU9BUEdrZVh3VVJfTVJiWG52NlRiemV1VGR2ZkhvSWJGUmdtUGdSNnpiTlZMc184UUktOWpfWkRxdnFCSmVSX2hGeEVyQ1J1YjV4dkpLSVpWcUFWeU1MYlN0Z3l4M3EtTDkzS25mUl80MTJ4VXJUX0ZZd9IBigJBVV95cUxPNFZ0T3drYThRNlBLaWh5TzBXRkdBczBpb2lMTE1fcFhZbGUzWlVnTElEU0ZNX0tjUE9JaG1yUXFoLTJQMWxNSTBvbFM1dmVXYjhWenc1SFNZOWs2VVRNSWpYSXZpOXlkT2hEZTB3UzlJOGxzRDJpSEtIakEzUHBPWmkxODhGSjNJanRqRExvZWRyd0taSFdMQU9BUEdrZVh3VVJfTVJiWG52NlRiemV1VGR2ZkhvSWJGUmdtUGdSNnpiTlZMc184UUktOWpfWkRxdnFCSmVSX2hGeEVyQ1J1YjV4dkpLSVpWcUFWeU1MYlN0Z3l4M3EtTDkzS25mUl80MTJ4VXJUX0ZZdw?oc=5",
-     "data": "2026-12-16T13:34:45Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "7215beb3171e7c75": {
    "id": "7215beb3171e7c75",
    "sezione": "territori",
@@ -1931,9 +1394,9 @@
       "data": "2026-12-18T09:16:58Z"
      }
     ],
-    "controllato": "2026-12-22T10:23:17Z"
+    "controllato": "2026-12-23T19:06:40Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1988,9 +1451,9 @@
       "data": "2026-12-17T21:38:41Z"
      }
     ],
-    "controllato": "2026-12-22T10:23:25Z"
+    "controllato": "2026-12-23T19:06:48Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2029,9 +1492,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-22T10:23:33Z"
+    "controllato": "2026-12-23T19:06:56Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2071,19 +1534,19 @@
     "domanda": "McTominay Pulisic Napoli Milan abbraccia | McTominay Pulisic Napoli Milan",
     "riuscito": true,
     "errore": "",
-    "risultati": 58,
+    "risultati": 62,
     "grandi": [
      {
       "testata": "Corriere della Sera",
       "dominio": "corriere.it",
       "titolo": "Napoli - Milan: 1-1 | Serie A - Risultati | Corriere della Sera",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOWpYRWE4ZjVJclZRelBrd2RIUkhXeEp4N0FXZHpGWDlIazBhcC0tXzV6RFlZTWF5TnpHTDk4NVBBeXVTUzFPOUF4VEVNSjZYQmZKQmRkUW5xUDc4MlZxQ29Cd3c4YlJRLTF3YVNOb1NvVk91TURFR1hBOTJWbE5mU2V5anpreFY4SFE?oc=5",
-      "data": "2026-12-22T01:30:02Z"
+      "data": "2026-12-23T04:22:27Z"
      }
     ],
-    "controllato": "2026-12-22T10:23:41Z"
+    "controllato": "2026-12-23T19:07:04Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2139,9 +1602,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-22T10:23:49Z"
+    "controllato": "2026-12-23T19:07:12Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2172,9 +1635,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T10:23:53Z"
+    "controllato": "2026-12-23T19:07:16Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3868,9 +3331,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-22T10:24:01Z"
+    "controllato": "2026-12-23T19:07:24Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4007,9 +3470,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-22T10:24:09Z"
+    "controllato": "2026-12-23T19:07:32Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4224,9 +3687,9 @@
     "errore": "",
     "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-22T10:24:17Z"
+    "controllato": "2026-12-23T19:07:40Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4266,11 +3729,11 @@
     "domanda": "Puglia straordinari festività arrivano Natale | Puglia straordinari festività arrivano",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 25,
     "grandi": [],
-    "controllato": "2026-12-22T10:24:25Z"
+    "controllato": "2026-12-23T19:07:48Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4310,7 +3773,7 @@
     "domanda": "Salerno Placido Domingo Teatro Verdi | Salerno Placido Domingo Teatro",
     "riuscito": true,
     "errore": "",
-    "risultati": 53,
+    "risultati": 38,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4320,9 +3783,9 @@
       "data": "2026-12-19T15:57:00Z"
      }
     ],
-    "controllato": "2026-12-22T10:24:33Z"
+    "controllato": "2026-12-23T19:07:56Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4372,9 +3835,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T10:24:41Z"
+    "controllato": "2026-12-23T19:08:04Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4414,11 +3877,19 @@
     "domanda": "Gallipoli Fasano centrodestra consiglieri Terremoto | Gallipoli Fasano centrodestra consiglieri",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-22T10:24:49Z"
+    "risultati": 18,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Gallipoli, si dimettono in 9, consiglio comunale verso lo scioglimento",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnJ5VERXemFjRXJJZzhYSUJJaE1QUjNScThIZlBlRlRTOHdESGdabjVWR1RwbzlrT2w4YkdGVjVIZk4tM1BZT2tfd3h3UmZIQ1h4T2JSTXR4eF9Ta0tCaVlxVHlzWXk3Wk13YVB6V043ZS1zUFUyUXBoaG9EdzBndzU3R0c0cF96Nko2SkZuZnNKbWtxbExOZXB3bDl5YVo2T1Q1aEFaT2JsWDVlajJ4UGR4LUbSAboBQVVfeXFMUGRlRHBsXzRPa29PLWxtcUJqb28taXhCQm83dXJJclhBNmtEMFhEdkFRSlQwc3g4aWFZY2tSaDRfREZqNHhCeDBUZ0ZhU3d1dTAxV0ZDWFNOVzd4cTh5V19aOTNybF9tMFJmYUZOamZDTGdGTHNvMFJXR0kyUDZydTlHRXE1OE16YnNuZzZwRGtVMUJFNXE5S1dBdk80ZXBOYk5vOXFsRnl1dE1pMFYyX2d3R1NxZWRaMkRR?oc=5",
+      "data": "2026-12-19T05:02:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:08:12Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4426,6 +3897,13 @@
      "titolo": "Si dimettono 9 consiglieri, cade la giunta del sindaco di Gallipoli",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0MtN25vSXhUYnVHREpocXQtaVRVVGVsTHVXNlpkdGdRMXdyQ1VFWVZwTTFuYk5vSzVIZFhPTW4tNHZFbGtpZVczcV92WlZvSWxNUHN5SzRoazNkdEpmaHFkV1F2YlA3eWJyQ3BiVUYxbHl2d2hjanphTjZrVXN1ZmlHV04zTTA4N3FKcDRrSEpZcllmSTJPaU9SdXFXeWQweXRaaHZ0aGs5c2w2VWRnQTBiMlZXSmRmSlktRGtXTmFyS1pwUFpaSjRmTUwwVVZyc2tlcGZrV1Y0ejNBQTJkbnhLcDFja3F5NVHSAe8BQVVfeXFMUG45c0VXU2FmUWVJSWxHWGFyVV9IQ1BJTTItX1pyaGdfX2xiQ0J3SHMtSFBhaW5icmEyQTFqcnhic1lwZ3pLWjl0ajcwa3lYdlF0cDkyT2s1SU45SUluNGhlazVlUjROVVBsY1lzN21RQzA1ZTJNNVlUZVVnUTNHWDdvcUhoQUxtb2dLSXllWVBCM0xacTdub0RBRGk0ZWRSNkstZ1JTTGl2MUE5WmpHQ3pobEhiQ0x2WF9oRlJfS25hTG5aREFwcmZwUDlIWF9rNEdXMGpEZkJLUjhzcmtJT2hmckVoTHdpbXNHOUhOeG8?oc=5",
      "data": "2026-12-18T21:05:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Gallipoli, si dimettono in 9, consiglio comunale verso lo scioglimento",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnJ5VERXemFjRXJJZzhYSUJJaE1QUjNScThIZlBlRlRTOHdESGdabjVWR1RwbzlrT2w4YkdGVjVIZk4tM1BZT2tfd3h3UmZIQ1h4T2JSTXR4eF9Ta0tCaVlxVHlzWXk3Wk13YVB6V043ZS1zUFUyUXBoaG9EdzBndzU3R0c0cF96Nko2SkZuZnNKbWtxbExOZXB3bDl5YVo2T1Q1aEFaT2JsWDVlajJ4UGR4LUbSAboBQVVfeXFMUGRlRHBsXzRPa29PLWxtcUJqb28taXhCQm83dXJJclhBNmtEMFhEdkFRSlQwc3g4aWFZY2tSaDRfREZqNHhCeDBUZ0ZhU3d1dTAxV0ZDWFNOVzd4cTh5V19aOTNybF9tMFJmYUZOamZDTGdGTHNvMFJXR0kyUDZydTlHRXE1OE16YnNuZzZwRGtVMUJFNXE5S1dBdk80ZXBOYk5vOXFsRnl1dE1pMFYyX2d3R1NxZWRaMkRR?oc=5",
+     "data": "2026-12-19T05:02:00Z",
      "da": "termometro"
     }
    ],
@@ -4455,7 +3933,7 @@
     "domanda": "Ucraina Putin territori arriverà cedendo | Ucraina Putin territori arriverà",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "Domani",
@@ -4465,6 +3943,13 @@
       "data": "2026-12-21T07:17:00Z"
      },
      {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "Putin, lo zar delle mappe immaginarie: la strategia di fingere una potenza che la Russia non ha più",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTElfQ01wSGlORVB6S2FPaFFoQmV1T1BHMkkxM1dkWEh6QXIzdXVLWnpNTEpfbWpvRS10R0xycUlXUm5tNEJWOEVjZ204YTlmVmxWcWdkdlZaNUtqS3p6Um9QaG9SZHR1bmFXejlJQkxhT2xGOGJfazdoNTdtZ25aRDVmQVI4Zi1HUmtUM0xGQ21IWDhYRUlOcVpFMkZFTDlqZHJnanpwWFpoZFJGZUlreldrdEYxYnUyVUMxcGJsZ3MwU0lvVHY4MHVRZXhjajZGalVyQlRlQnAtclZS0gHiAUFVX3lxTE1aVmJTUkRiLUU4UkwtamNIaUJxS1BXdEVNQVJhSjg5VVpRR016X1MtTEFkdWREa0NkWDVpbUZUYnlxZlNKZ2FTLVhsTkVnRUdMbFMyQjRWTGhJdjk2ZlRoSDZhaW9SOTF6aFQtcmhfRW1rSERyaFp3d0dkTFhZNTAxWmdVZW9tR0V3bzl5bUcwNU1wSjVvTUhYVjA5bTIxV3V2bXFPNjFxZ0YyVktwcjUwVl83UHdKc0R0d2N2aGlZYndyMWRiR0x0S2tvT1ZJRHZkaGZmSGRoWTZibjZBdXpacmc?oc=5",
+      "data": "2026-12-21T07:26:21Z"
+     },
+     {
       "testata": "Il Foglio",
       "dominio": "ilfoglio.it",
       "titolo": "L’operazione ucraina contro il Ponte di Crimea è nata da un documento trafugato a Mosca",
@@ -4472,9 +3957,9 @@
       "data": "2026-12-22T05:00:00Z"
      }
     ],
-    "controllato": "2026-12-22T10:24:57Z"
+    "controllato": "2026-12-23T19:08:20Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5263,7 +4748,7 @@
     "domanda": "Napoli San Pasquale Piazza Vittoria | Napoli San Pasquale Piazza",
     "riuscito": true,
     "errore": "",
-    "risultati": 41,
+    "risultati": 38,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -5273,9 +4758,9 @@
       "data": "2026-12-16T18:52:45Z"
      }
     ],
-    "controllato": "2026-12-22T10:25:05Z"
+    "controllato": "2026-12-23T19:08:28Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5334,11 +4819,11 @@
     "domanda": "Campi Flegrei Salvini sindaci treni | Campi Flegrei Salvini sindaci",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-22T10:25:13Z"
+    "controllato": "2026-12-23T19:08:36Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5396,11 +4881,11 @@
     "domanda": "Agrigentino Incidente mortale perde vita | Agrigentino Incidente mortale perde",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-22T10:25:21Z"
+    "controllato": "2026-12-23T19:08:44Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5440,7 +4925,7 @@
     "domanda": "Ambiente San Giorgio Ionico condizionare | Ambiente San Giorgio Ionico",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5450,9 +4935,9 @@
       "data": "2026-12-19T21:21:00Z"
      }
     ],
-    "controllato": "2026-12-22T10:25:29Z"
+    "controllato": "2026-12-23T19:08:52Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5491,9 +4976,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-22T10:25:37Z"
+    "controllato": "2026-12-23T19:09:00Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6230,11 +5715,11 @@
     "domanda": "Scilla motociclista incidente direzioni entrambe | Scilla motociclista incidente direzioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 44,
+    "risultati": 35,
     "grandi": [],
-    "controllato": "2026-12-22T02:42:43Z"
+    "controllato": "2026-12-23T19:04:56Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6276,9 +5761,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-22T02:42:51Z"
+    "controllato": "2026-12-23T19:05:04Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6355,7 +5840,7 @@
     "domanda": "Cosenza Cicco candidato sindaco tradito | Cosenza Cicco candidato sindaco",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 25,
     "grandi": [
      {
       "testata": "ANSA",
@@ -6365,9 +5850,9 @@
       "data": "2026-12-21T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:42:59Z"
+    "controllato": "2026-12-23T19:05:20Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6404,19 +5889,33 @@
     "domanda": "Putin Germania Ucraina minacciato uccidere | Putin Germania Ucraina minacciato",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
+      "data": "2026-12-16T11:25:00Z"
+     },
      {
       "testata": "HuffPost Italia",
       "dominio": "huffingtonpost.it",
       "titolo": "La prossima mossa di Putin. Cresce il rischio di un attacco russo all'Europa",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazVDTzE2cS1RNklheDVzQ2pTenM2ODZ1aGhHRVRYRlhmU082Mlg0d05mUTJqaDA4cE9EU0FfaVhsVGhtOURLR0oxaXJHbUczU1RiZWNGYjRaSmJ6VHYyQmdWSFpRMnE2bG9VNUNjZ1lKNi1fSllxVk80VTJvNll5MGw3WmMzbnlaamNuQ0xCeDdUTlMxMTJlSExwQ2toYWRLWU5ydENDYVFQX0x0?oc=5",
       "data": "2026-12-19T17:15:00Z"
+     },
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Putin pensa l’impensabile, di nuovo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnRFMm4xX0ZQV2MxanZtcnp4YnRQYXRsR1MwQV8wUHdhOV9XYndCcUtxeDY0R0dvemVqTXloZFBfUTdSUGhKa08wLS1Hc3BoTWlfS1NNeFBGU1RjbUNDdlQweXdfQ1U5cEtRVWswQkw0emFPRVlONGhEVi05VmgzWFhFcVFuY1g5dXpYRGluNWphdw?oc=5",
+      "data": "2026-12-21T07:00:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:43:07Z"
+    "controllato": "2026-12-23T19:05:28Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6424,6 +5923,21 @@
      "titolo": "La prossima mossa di Putin. Cresce il rischio di un attacco russo all'Europa",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazVDTzE2cS1RNklheDVzQ2pTenM2ODZ1aGhHRVRYRlhmU082Mlg0d05mUTJqaDA4cE9EU0FfaVhsVGhtOURLR0oxaXJHbUczU1RiZWNGYjRaSmJ6VHYyQmdWSFpRMnE2bG9VNUNjZ1lKNi1fSllxVk80VTJvNll5MGw3WmMzbnlaamNuQ0xCeDdUTlMxMTJlSExwQ2toYWRLWU5ydENDYVFQX0x0?oc=5",
      "data": "2026-12-19T17:15:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
+     "data": "2026-12-16T11:25:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Foglio",
+     "titolo": "Putin pensa l’impensabile, di nuovo",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnRFMm4xX0ZQV2MxanZtcnp4YnRQYXRsR1MwQV8wUHdhOV9XYndCcUtxeDY0R0dvemVqTXloZFBfUTdSUGhKa08wLS1Hc3BoTWlfS1NNeFBGU1RjbUNDdlQweXdfQ1U5cEtRVWswQkw0emFPRVlONGhEVi05VmgzWFhFcVFuY1g5dXpYRGluNWphdw?oc=5",
+     "data": "2026-12-21T07:00:00Z",
      "da": "termometro"
     }
    ],
@@ -6573,7 +6087,7 @@
     "domanda": "Gioia Tauro 120 sequestrate tonnellate | Gioia Tauro 120 sequestrate",
     "riuscito": true,
     "errore": "",
-    "risultati": 31,
+    "risultati": 25,
     "grandi": [
      {
       "testata": "Rai News",
@@ -6583,9 +6097,9 @@
       "data": "2026-12-19T12:44:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:47:21Z"
+    "controllato": "2026-12-23T19:05:36Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6740,11 +6254,11 @@
     "domanda": "denunciano supplente schiaffi sostegno genitori | denunciano supplente schiaffi sostegno",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:29Z"
+    "controllato": "2026-12-23T19:05:44Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6822,11 +6336,11 @@
     "domanda": "Napoli Marina tentata rapina feriti | Napoli Marina tentata rapina",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
+    "risultati": 25,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:37Z"
+    "controllato": "2026-12-23T19:05:52Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6884,11 +6398,11 @@
     "domanda": "Lecce Poli Bortone Regione Amarezza | Lecce Poli Bortone Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:45Z"
+    "controllato": "2026-12-23T19:06:00Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6928,11 +6442,11 @@
     "domanda": "Salernitano Incidente soffocare rischia mangia | Salernitano Incidente soffocare rischia",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:53Z"
+    "controllato": "2026-12-23T19:06:08Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6974,9 +6488,9 @@
     "errore": "",
     "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-22T02:48:01Z"
+    "controllato": "2026-12-23T19:06:16Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7024,7 +6538,7 @@
     "domanda": "Taurianova esplosione feriti fuga casa | Taurianova esplosione feriti fuga",
     "riuscito": true,
     "errore": "",
-    "risultati": 32,
+    "risultati": 21,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7034,9 +6548,9 @@
       "data": "2026-12-21T08:38:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:48:09Z"
+    "controllato": "2026-12-23T19:06:24Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7073,11 +6587,11 @@
     "domanda": "Lecce Mykolaiv Ucraina solidarietà concreta | Lecce Mykolaiv Ucraina solidarietà",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T02:48:17Z"
+    "controllato": "2026-12-23T19:06:32Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7937,11 +7451,11 @@
     "domanda": "Bari Giusta Emiliano Boccia Centrosinistra | Bari Giusta Emiliano Boccia",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T10:22:37Z"
+    "controllato": "2026-12-23T19:09:08Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7983,11 +7497,31 @@
      "link": "https://palermo.repubblica.it/cronaca/2026/12/22/news/scontri_in_gela-reggina_sette_ultras_arrestati_contestato_il_nuovo_reato_di_violenza_organizzata-425817592/",
      "pubblicato": "2026-12-22T10:15:36Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "11f5395378746d6a",
+     "fonte": "lacnews24",
+     "titolo": "Scontri tra ultras di Gela e Reggina, sette arresti dopo la partita di domenica al Presti",
+     "estratto": "I provvedimenti sono stati eseguiti in flagranza differita dopo i disordini di domenica scorsa. Tra le contestazioni resistenza a pubblico ufficiale e violenza organizzata durante manifestazioni…",
+     "link": "https://www.lacnews24.it/cronaca/scontri-tra-ultras-di-gela-e-reggina-sette-arresti-dopo-la-partita-di-domenica-al-presti-g218od6a",
+     "pubblicato": "2026-12-22T10:26:44Z",
+     "canale": "rss"
+    },
+    {
+     "id": "0dcaea859c7749cc",
+     "fonte": "giornaledisicilia",
+     "titolo": "Scontri dopo Gela-Reggina, divieto di dimora per sette ultras",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/23/scontri-dopo-gela-reggina-divieto-di-dimora-per-sette-ultras-bb4de418-920d-4c19-bd95-cc049e358431/",
+     "pubblicato": "2026-12-23T15:49:13Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "e082aa8efb4c4de5",
-    "d979a847160246b6"
+    "d979a847160246b6",
+    "11f5395378746d6a",
+    "0dcaea859c7749cc"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T10:21:10Z",
@@ -7997,11 +7531,11 @@
     "domanda": "Gela Reggina tifoserie bottiglie spranghe | Gela Reggina tifoserie bottiglie",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-22T10:22:41Z"
+    "controllato": "2026-12-23T19:09:16Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -8141,11 +7675,11 @@
     "domanda": "Santobono Napoli pediatrico ospedale donati | Santobono Napoli pediatrico ospedale",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-22T10:22:53Z"
+    "controllato": "2026-12-23T19:09:24Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8188,9 +7722,9 @@
     "errore": "",
     "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-22T10:23:01Z"
+    "controllato": "2026-12-23T19:09:32Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8230,11 +7764,11 @@
     "domanda": "Tornelli Molfetta sparatoria sicurezza detector | Tornelli Molfetta sparatoria sicurezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-22T10:23:09Z"
+    "controllato": "2026-12-23T19:09:40Z"
    },
-   "ultimo_controllo": "2026-12-22T10:21:10Z",
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -9155,6 +8689,13 @@
      "link": "https://www.ilfattoquotidiano.it/2026/12/22/scioglimento-gioia-tauro-mafia-ndrangheta-notizie/8611210/",
      "data": "2026-12-22T21:48:36Z",
      "da": "feed"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Gioia Tauro sciolta per ’ndrangheta, la sindaca attacca prefettura, opposizione e “comunisti”. Ma la decisione è del governo di destra",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/23/scioglimento-gioia-tauro-ndrangheta-scarcella-notizie/8611922/",
+     "data": "2026-12-23T16:52:31Z",
+     "da": "feed"
     }
    ]
   },
@@ -9259,7 +8800,15 @@
    },
    "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
+     "data": "2026-12-23T07:01:24Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -9763,6 +9312,725 @@
      "prima": true
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "9806af024ca3074d": {
+   "id": "9806af024ca3074d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9806af024ca3074d",
+    "fonte": "repubblicasud",
+    "titolo": "Sequestrate 21 tonnellate di botti illegali nel Casertano, due denunce",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/sequestrate_21_tonnellate_di_botti_illegali_nel_casertano_due_denunce-425814481/",
+    "pubblicato": "2026-12-21T08:54:28Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "21e9eb79607b88d1",
+     "fonte": "quotidianodelsud",
+     "titolo": "Soriano, i carabinieri sequestrano botti illegali, cocaina e munizioni",
+     "estratto": "Il Quotidiano del Sud Soriano, i carabinieri sequestrano botti illegali, cocaina e munizioni Attività dei carabinieri che a Soriano Calabro sequestrano due quintali di botti illegali nascosti in una…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/nera/2026/12/23/soriano-i-carabinieri-sequestrano-botti-illegali-cocaina-e-munizioni",
+     "pubblicato": "2026-12-23T15:06:31Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9806af024ca3074d",
+    "21e9eb79607b88d1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Casertano Sequestrate tonnellate illegali denunce | Casertano Sequestrate tonnellate illegali",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 37,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Scoperti due depositi di botti illegali, sequestrate 21 tonnellate di fuochi d'artificio",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxON3dYdllnMzZGamY2TExScThzWUVJcGNta0RHTFI0WG93V29kVEN1ZEI1U1Uxc1NuX2ZuaUU0aDYwczZkR0VqVHc4OG1UYzBRUWJ4bmFwWnctMFhsaG5ySDNyM0NMZl9SZWpfYjFWU3phNXBLWUhLOW9vaFZZNkpFUm5ObzcxbEVvMERmdTVtbG5JbDlnNWhMVF9QTnoydHZVV1J2N2JRU0staHFqQ2dzT3RtTEF5YlJDdzROdmplQjN6dkc1NHF5dnpGa2owTWF6ZVBoa21Tcml1R0FnclFvMkhoLWRLcW5kNUNDOFZDREpqT0JiR1FWenRkVlRJTC05MkVLeGtzaHBXalppZFHSAZMCQVVfeXFMTXloRER5STdDVG9KbG1zX1lTVl91RVVVLTY1TjY5Z0V5dVdSRTNLRS1POEJfYVFsTWJwMjNEN2dsWmtMa1dVbnhaeWVtWXd5ZDlSUTgxZ2tKX2VBVTNxc0RFYjVQR0NiYmI0NE1aVnZxXzdPbE95RzFSNnVLYXRQNFYxNG8tUXE0bzRxWTFraE9MYzR5YU1fZmg2NEtDVERDa3VfRzRyZktyQlNXbEU0b25OVEJILU5ERWxaSFBtTEZGRjFZVk93QkE4ZWp0dHhFRThPbGsxbklleEM4T05ZRGF1c1VUdjhMaWV0Z296N1E1Smx5dzkxWDJONjFCSC1ER1NUZ2xCcmtLX2gtdm4zSHVuRW8?oc=5",
+      "data": "2026-12-21T07:48:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:03:19Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Scoperti due depositi di botti illegali, sequestrate 21 tonnellate di fuochi d'artificio",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxON3dYdllnMzZGamY2TExScThzWUVJcGNta0RHTFI0WG93V29kVEN1ZEI1U1Uxc1NuX2ZuaUU0aDYwczZkR0VqVHc4OG1UYzBRUWJ4bmFwWnctMFhsaG5ySDNyM0NMZl9SZWpfYjFWU3phNXBLWUhLOW9vaFZZNkpFUm5ObzcxbEVvMERmdTVtbG5JbDlnNWhMVF9QTnoydHZVV1J2N2JRU0staHFqQ2dzT3RtTEF5YlJDdzROdmplQjN6dkc1NHF5dnpGa2owTWF6ZVBoa21Tcml1R0FnclFvMkhoLWRLcW5kNUNDOFZDREpqT0JiR1FWenRkVlRJTC05MkVLeGtzaHBXalppZFHSAZMCQVVfeXFMTXloRER5STdDVG9KbG1zX1lTVl91RVVVLTY1TjY5Z0V5dVdSRTNLRS1POEJfYVFsTWJwMjNEN2dsWmtMa1dVbnhaeWVtWXd5ZDlSUTgxZ2tKX2VBVTNxc0RFYjVQR0NiYmI0NE1aVnZxXzdPbE95RzFSNnVLYXRQNFYxNG8tUXE0bzRxWTFraE9MYzR5YU1fZmg2NEtDVERDa3VfRzRyZktyQlNXbEU0b25OVEJILU5ERWxaSFBtTEZGRjFZVk93QkE4ZWp0dHhFRThPbGsxbklleEM4T05ZRGF1c1VUdjhMaWV0Z296N1E1Smx5dzkxWDJONjFCSC1ER1NUZ2xCcmtLX2gtdm4zSHVuRW8?oc=5",
+     "data": "2026-12-21T07:48:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Sequestrate 21 tonnellate di botti illegali nel Casertano, due denunce",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/sequestrate-21-tonnellate-di-botti-illegali-nel-casertano-due-denunce_e76b644d-4b04-40d9-8422-a2b14629a0bc.html",
+     "data": "2026-12-21T08:21:17Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6a8960179021be89": {
+   "id": "6a8960179021be89",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6a8960179021be89",
+    "fonte": "ilmattino",
+    "titolo": "Apre il cantiere per la riqualificazione del Parco Verde. Il taglio del nastro con il sottosegretario Alfredo Mantovano e il prefetto Fabio Ciciliano",
+    "estratto": "Sedici milioni di euro impegnati e l?apertura del cantiere per la prima fase dei lavori di riqualificazione degli isolati del Parco Verde. C?è tutto questo sotto...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/cantiere_riqualificazione_parco_verde_taglio_nastro_sottosegretario_alfredo_mantovano_prefetto_fabio_ciciliano-9966578.html",
+    "pubblicato": "2026-12-22T10:04:38Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9e457b725d9f05e9",
+     "fonte": "repubblicasud",
+     "titolo": "Caivano, il sottosegretario Mantovano al Parco Verde per l'inizio dei lavori nelle case popolari",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/caivano_il_sottosegretario_mantovano_al_parco_verde_per_l_inizio_dei_lavori_nelle_case_popolari-425821817/",
+     "pubblicato": "2026-12-23T15:06:56Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6a8960179021be89",
+    "9e457b725d9f05e9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Parco Verde Alfredo Mantovano Fabio | Parco Verde Alfredo Mantovano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Mantovano 'svolta a Caivano, ora spazi per bimbi e genitori'",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjJFakhJbFZpd2V2YnJET3hGYmtxVmV1eTNpb1NVaGZ6YTJRQkthcmRZeUJuSm5zVzJjaGlNVENFeFFyQ3dHVnYyTWJFT3dkRDBOVWVNMi1rVFFldVNaMklsSDBJV1luRFhOeFJwb0ZIMDJ3VkR0MjlIcDg5WUItWGR2bnh3aGp4V2xCMFBfN2NZdjM5VXpXSm05WEl1SFdHTk9YSEF3dzBHbXhHWGdncW1Wa0RjM1pFd1RJaEZQaGtTaGhHbzlQeE41cWpfZUdKUEYtb3FrckhNX1JDTHhwR9IB5gFBVV95cUxOQ3hqeVRVejBjQWVpcFdhM0F4QnR2Y2pXMGkzSGQtamNMbmZoQVNKZGpNV2YyWFFyc1FvX3dBTEdSUGtfaWlQR0l6QjNwUUtWTWYzdmZlY3lranB2M3EzalpBbG1qNXVSNnIxTllhUVBZelpPTURNcEJkZlU0cm12WWludGVpS3VRamV3bnlfbnRwVVp2Q2VRWklieDZfNmtETlk5NWFoeDRRY2o1YUhWa0l1cHhYMV9TekN4M0VsUHlLYlpkdEVfUG95T1JfYkkxMWpuYWZacV91bVJqYk5KSnVmZEQwZw?oc=5",
+      "data": "2026-12-23T11:53:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:03:24Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Mantovano 'svolta a Caivano, ora spazi per bimbi e genitori'",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcjJFakhJbFZpd2V2YnJET3hGYmtxVmV1eTNpb1NVaGZ6YTJRQkthcmRZeUJuSm5zVzJjaGlNVENFeFFyQ3dHVnYyTWJFT3dkRDBOVWVNMi1rVFFldVNaMklsSDBJV1luRFhOeFJwb0ZIMDJ3VkR0MjlIcDg5WUItWGR2bnh3aGp4V2xCMFBfN2NZdjM5VXpXSm05WEl1SFdHTk9YSEF3dzBHbXhHWGdncW1Wa0RjM1pFd1RJaEZQaGtTaGhHbzlQeE41cWpfZUdKUEYtb3FrckhNX1JDTHhwR9IB5gFBVV95cUxOQ3hqeVRVejBjQWVpcFdhM0F4QnR2Y2pXMGkzSGQtamNMbmZoQVNKZGpNV2YyWFFyc1FvX3dBTEdSUGtfaWlQR0l6QjNwUUtWTWYzdmZlY3lranB2M3EzalpBbG1qNXVSNnIxTllhUVBZelpPTURNcEJkZlU0cm12WWludGVpS3VRamV3bnlfbnRwVVp2Q2VRWklieDZfNmtETlk5NWFoeDRRY2o1YUhWa0l1cHhYMV9TekN4M0VsUHlLYlpkdEVfUG95T1JfYkkxMWpuYWZacV91bVJqYk5KSnVmZEQwZw?oc=5",
+     "data": "2026-12-23T11:53:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ad69b77034919369": {
+   "id": "ad69b77034919369",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ad69b77034919369",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Lecce, la «grana» strisce blu: il Tar decide sullo stop o il semaforo verde",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2261560/lecce-la-grana-strisce-blu-il-tar-decide-sullo-stop-o-il-semaforo-verde.html",
+    "pubblicato": "2026-12-23T14:44:06Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "be5b5a890f6bb77f",
+     "fonte": "repubblicasud",
+     "titolo": "Lecce, stop a 1.234 parcheggi a pagamento: Tar accoglie il ricorso dei cittadini",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/lecce_stop_1234_parcheggi_pagamento_tar_accoglie_ricorso_cittadini-425821958/",
+     "pubblicato": "2026-12-23T15:55:36Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ad69b77034919369",
+    "be5b5a890f6bb77f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Tar semaforo strisce decide | Lecce Tar semaforo strisce",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-23T19:03:32Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5d524626e55e0b34": {
+   "id": "5d524626e55e0b34",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5d524626e55e0b34",
+    "fonte": "lacnews24",
+    "titolo": "Porto di Reggio, a bordo della Ocean Viking 108 migranti tra cui anche bambini",
+    "estratto": "Reduce da almeno due interventi nella zona Sar (ricerca e salvataggio) maltese, ha tratto in salvo e portato in luogo sicuro persone provenienti da Somalia, Eritrea, Etiopia, Nord Sudan, Sud Sudan…",
+    "link": "https://www.lacnews24.it/cronaca/porto-di-reggio-a-bordo-della-ocean-viking-108-migranti-tra-cui-anche-bambini-liknyegl",
+    "pubblicato": "2026-12-21T09:12:34Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "0877be7f1fb05a52",
+     "fonte": "quotidianodelsud",
+     "titolo": "Ocean Viking a Reggio Calabria, sbarcate 108 persone",
+     "estratto": "Il Quotidiano del Sud Ocean Viking a Reggio Calabria, sbarcate 108 persone La nave di Sos Méditerranée, Ocean Viking, è approdata a Reggio Calabria con 108 migranti, tra cui donne e bambini. La…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/attualita/2026/12/21/ocean-viking-a-reggio-calabria-sbarcate-108-persone",
+     "pubblicato": "2026-12-21T11:09:05Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5d524626e55e0b34",
+    "0877be7f1fb05a52"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Reggio Ocean Viking 108 migranti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 27,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Migrante morta all’ospedale Civico di Palermo, è una ragazzina di 14 anni",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGFROXRBTUtVMjM3dExiSS0yemhTdWZSWDF3ZmpDNldieTNmT2F4a3NSdWVDZHVtM2t3WHpwWkFZZDNGbFpxdElQT2JENWlIV1lhTF95cVRva0ZpLVFPNU9QYW1UcGhKRm1JZDRyVUg1SzhxcE82S2ZGMjFWUWFNMFVUdXBCam8wOGp4Z1M5QVJIelc4YUpOOW56MUtKcnVJcXlHS2dWWTM0MnlpR2c?oc=5",
+      "data": "2026-12-20T11:16:40Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Migranti: Ocean Viking approda a Reggio Calabria con 108 persone",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRUEtNWdBMjNscXowbm0xdWFfQW95WHdTYmRrMnJRN01oaHlNUzk0OEZsRTZrZWZWY2QwUWxTTjdQSmdrYk0tb05HZkM3cjFKVU1rVUpud19RT09NQ0RfRkFaOWpzUUdyRzhlZG9KSFNLVFBKaDRlNDE2aHF6V2JvMzg4Q3VfMHNGMDU0RnQ5VzJMWEtRb0phLS02bFlOVV9OX2hZMTNkaWZUQ25RVHFwRDUwVDZvb2lwWWNPUExBdXVySXZxUzB2bVBWcFpqaW9CTlZSeDh0VEFaUDZ6NW0tMDNET1dOWUk10gHuAUFVX3lxTFBzaVo3SVVzS1ZreUtWckR1dTVfUHA2MGRWc1lSRkxYY29Cb1BOZjFaYm9zU1ZYbndVZ2hSeXNDa0NfZk5ESlBaSDNqTExtc3BWMF8xanlwSzEzNzBXdEp2bE9sTXFYYlBNR19WazA3bUw0dGE3OTBMdXo5eDlLQmJMcE1pN3pTTnMyMFpQTmVtZzdGNXVuRzl5MG1VWk84MTRGQnVzcWhXemZ1MHpBb2pzX21NYXpyUnh4eVBHdzlRMTB5ajdJOWhiR1RwelZCTkJwNFRXTXI3S0RpWUFnX205T0ZaVjhPY18zZXlGWUE?oc=5",
+      "data": "2026-12-21T09:59:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:03:40Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Migrante morta all’ospedale Civico di Palermo, è una ragazzina di 14 anni",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRGFROXRBTUtVMjM3dExiSS0yemhTdWZSWDF3ZmpDNldieTNmT2F4a3NSdWVDZHVtM2t3WHpwWkFZZDNGbFpxdElQT2JENWlIV1lhTF95cVRva0ZpLVFPNU9QYW1UcGhKRm1JZDRyVUg1SzhxcE82S2ZGMjFWUWFNMFVUdXBCam8wOGp4Z1M5QVJIelc4YUpOOW56MUtKcnVJcXlHS2dWWTM0MnlpR2c?oc=5",
+     "data": "2026-12-20T11:16:40Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Migranti: Ocean Viking approda a Reggio Calabria con 108 persone",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRUEtNWdBMjNscXowbm0xdWFfQW95WHdTYmRrMnJRN01oaHlNUzk0OEZsRTZrZWZWY2QwUWxTTjdQSmdrYk0tb05HZkM3cjFKVU1rVUpud19RT09NQ0RfRkFaOWpzUUdyRzhlZG9KSFNLVFBKaDRlNDE2aHF6V2JvMzg4Q3VfMHNGMDU0RnQ5VzJMWEtRb0phLS02bFlOVV9OX2hZMTNkaWZUQ25RVHFwRDUwVDZvb2lwWWNPUExBdXVySXZxUzB2bVBWcFpqaW9CTlZSeDh0VEFaUDZ6NW0tMDNET1dOWUk10gHuAUFVX3lxTFBzaVo3SVVzS1ZreUtWckR1dTVfUHA2MGRWc1lSRkxYY29Cb1BOZjFaYm9zU1ZYbndVZ2hSeXNDa0NfZk5ESlBaSDNqTExtc3BWMF8xanlwSzEzNzBXdEp2bE9sTXFYYlBNR19WazA3bUw0dGE3OTBMdXo5eDlLQmJMcE1pN3pTTnMyMFpQTmVtZzdGNXVuRzl5MG1VWk84MTRGQnVzcWhXemZ1MHpBb2pzX21NYXpyUnh4eVBHdzlRMTB5ajdJOWhiR1RwelZCTkJwNFRXTXI3S0RpWUFnX205T0ZaVjhPY18zZXlGWUE?oc=5",
+     "data": "2026-12-21T09:59:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Senza nome, con ustioni sul 70 per cento del corpo: la migrante 14enne morta in ospedale a Palermo. Ocean Viking: 'Malta non l’ha voluta salvare'",
+     "link": "https://www.corriere.it/cronache/26_dicembre_22/migrante-14enne-nigeria-morta-in-ospedale-palermo-ocean-viking-accusa-malta-ff71234f-7e24-4198-944e-4f7e1ee41xlk.shtml",
+     "data": "2026-12-22T10:03:53Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "e69492e7076dfce9": {
+   "id": "e69492e7076dfce9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e69492e7076dfce9",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Bari, al Policlinico una macchina per testare i fegati prima del trapianto: «Così gli interventi sono più sicuri»",
+    "estratto": "È stata utilizzata per la prima volta una tecnica di ricondizionamento dell’organo in due fasi, attraverso il passaggio dalla perfusione a bassa temperatura a quella a temperatura corporea",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2258657/bari-al-policlinico-una-macchina-per-testare-i-fegati-prima-del-trapianto-cosi-gli-interventi-sono-piu-sicuri.html",
+    "pubblicato": "2026-12-21T12:12:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "59af04f32123327c",
+     "fonte": "repubblicasud",
+     "titolo": "Trapianti fegato, al Policlinico di Bari la macchina che “prova” l’organo prima dell’intervento",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/21/news/trapianti_fegato_policlinico_bari_macchina_prova_organo_prima_intervento-425815157/",
+     "pubblicato": "2026-12-21T12:31:29Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "e69492e7076dfce9",
+    "59af04f32123327c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Policlinico interventi trapianto macchina | Bari Policlinico interventi trapianto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Trapianti, al Policlinico la macchina che testa il fegato prima dell'intervento",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcUl4VWQ3ZWJES190SUZzcWpSU1BsZFdxcFZvMFY4MXAwcndzYnFwNmdfekxNdDZ6VkItZ2xsWFllYklNSkIyTHI0MjRfeXZxb2xyYUdhVk92MVBaMEFPTS1WUEJseElKeFZlSjF3Z19wUlVoYzhtVmxhX29qLXRiQXlORXd0WHdwMEs0ci1RZ3dxS2dUOHRPMW9pbWxUSDd5M0tMWW1iZ0s0aENDRnF0eGFmZGtmbzBQd3pLM1VSWmU0aG8ya2tLZ1M1RHMxWTlQVDN4ZGdGSnBjY2UzUTBaUUVkOC1wVVVCOVdwemRveGNlMkNFOER2d09LcFlrU0hpV0QxUWFVRUlValM2NmZj?oc=5",
+      "data": "2026-12-21T11:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:03:44Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Trapianti, al Policlinico la macchina che testa il fegato prima dell'intervento",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcUl4VWQ3ZWJES190SUZzcWpSU1BsZFdxcFZvMFY4MXAwcndzYnFwNmdfekxNdDZ6VkItZ2xsWFllYklNSkIyTHI0MjRfeXZxb2xyYUdhVk92MVBaMEFPTS1WUEJseElKeFZlSjF3Z19wUlVoYzhtVmxhX29qLXRiQXlORXd0WHdwMEs0ci1RZ3dxS2dUOHRPMW9pbWxUSDd5M0tMWW1iZ0s0aENDRnF0eGFmZGtmbzBQd3pLM1VSWmU0aG8ya2tLZ1M1RHMxWTlQVDN4ZGdGSnBjY2UzUTBaUUVkOC1wVVVCOVdwemRveGNlMkNFOER2d09LcFlrU0hpV0QxUWFVRUlValM2NmZj?oc=5",
+     "data": "2026-12-21T11:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ab5ddc4284c6ec23": {
+   "id": "ab5ddc4284c6ec23",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ab5ddc4284c6ec23",
+    "fonte": "lacnews24",
+    "titolo": "Incidente mortale a Polistena: 46enne muore in uno scontro tra auto e camion",
+    "estratto": "Tragedia sulla Circonvallazione che costeggia il centro abitato: l’uomo lascia una moglie e due figli. Le forze dell'ordine indagano per ricostruire l'esatta dinamica di quanto accaduto",
+    "link": "https://www.lacnews24.it/cronaca/incidente-mortale-a-polistena-46enne-muore-in-uno-scontro-tra-auto-e-camion-m288xd3s",
+    "pubblicato": "2026-12-21T14:01:45Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d82f72736fe4ad59",
+     "fonte": "quotidianodelsud",
+     "titolo": "Incidente a Polistena, scontro frontale auto e camion: morto barbiere 46enne",
+     "estratto": "Il Quotidiano del Sud Incidente a Polistena, scontro frontale auto e camion: morto barbiere 46enne Incidente a Polistena, scontro frontale tra auto e camion sulla Circonvallazione: morto Alessandro…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/21/incidente-a-polistena-scontro-frontale-auto-e-camion-morto-barbiere-46enne",
+     "pubblicato": "2026-12-21T15:28:36Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ab5ddc4284c6ec23",
+    "d82f72736fe4ad59"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Polistena Incidente mortale scontro camion | Polistena Incidente mortale scontro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 67,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Scontro tra auto e camion a Polistena, muore un 46enne",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMGpWaWdxbWFCMkwzQUs5NWctZjNCWjFXV1ptS1RMa2JUMzE1R1FSaW1xRGh0eldHR3dqdjM2U2EzV0NMNFY3NGRtZ3J0cGIxcF9MVjBOdzZMelN5eW1IemZfNUxYcXNJVUE4djFVd3lFcU42N2ZDYXlEdW93NFh0U0N0cnZxN3VEcHR0NF9HdlBmTlROSVFraVRPUWlzRTVnc2Q5TGtWSzVrM3NyNlVEbVhfRGJwQTRJSFlLc2FpRGF5U1pOYjlWUnpOS1lkS1VBbnlRZFJzZEFKT2vSAeABQVVfeXFMTkROZDNSbXNkV182SDJzWTEtRFNKSUNyUXBoM2R1OExuYXVFVGhacjJSMnc5Q1owWXVhcjJ4VXFuUHJRSVBLQWQ1TktwZG5IN1pBanlPZmdoVFBnNW05V1B2TjhpQWNoOGNScXJpQkRUQzc1dkN2M191R1QzNUZPcGZHQU9PU1BadUlobndMMWhxQWtOczFHd2RvbG96OXl2VF80ak5LVExoeG9rdHlSbDJnS2dxUzVUNE1QTlpxZmdTdlNxcXpXVkx0UXkyMHcya0NSWDRKdFhyMlRwbmgwLTg?oc=5",
+      "data": "2026-12-21T13:42:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:03:52Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Scontro tra auto e camion a Polistena, muore un 46enne",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMGpWaWdxbWFCMkwzQUs5NWctZjNCWjFXV1ptS1RMa2JUMzE1R1FSaW1xRGh0eldHR3dqdjM2U2EzV0NMNFY3NGRtZ3J0cGIxcF9MVjBOdzZMelN5eW1IemZfNUxYcXNJVUE4djFVd3lFcU42N2ZDYXlEdW93NFh0U0N0cnZxN3VEcHR0NF9HdlBmTlROSVFraVRPUWlzRTVnc2Q5TGtWSzVrM3NyNlVEbVhfRGJwQTRJSFlLc2FpRGF5U1pOYjlWUnpOS1lkS1VBbnlRZFJzZEFKT2vSAeABQVVfeXFMTkROZDNSbXNkV182SDJzWTEtRFNKSUNyUXBoM2R1OExuYXVFVGhacjJSMnc5Q1owWXVhcjJ4VXFuUHJRSVBLQWQ1TktwZG5IN1pBanlPZmdoVFBnNW05V1B2TjhpQWNoOGNScXJpQkRUQzc1dkN2M191R1QzNUZPcGZHQU9PU1BadUlobndMMWhxQWtOczFHd2RvbG96OXl2VF80ak5LVExoeG9rdHlSbDJnS2dxUzVUNE1QTlpxZmdTdlNxcXpXVkx0UXkyMHcya0NSWDRKdFhyMlRwbmgwLTg?oc=5",
+     "data": "2026-12-21T13:42:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "9b811fef929a0ee7": {
+   "id": "9b811fef929a0ee7",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "9b811fef929a0ee7",
+    "fonte": "facta",
+    "titolo": "Non è vero che Putin ha detto che la Russia non c’entra nulla con gli attacchi a tre navi mercantili nel Mar Nero",
+    "estratto": "È una dichiarazione inventata e attribuita al presidente russo",
+    "link": "https://www.facta.news/antibufale/putin-russia-responsabilita-attacchi-navi-romania",
+    "pubblicato": "2026-12-23T09:53:21Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "9b811fef929a0ee7"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Putin Russia Mar Nero mercantili | Putin Russia Mar Nero",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "L'attacco della Russia alle navi rumene e le indagini per l'esplosione della fabbrica in Serbia",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPblFSREdLUWtsMHBmZ1dfaFhPbFVBenZLV2lrbDdSNXZWQ195MlZKSWVvMTRTYWFSR0NwWHUzVHNWSEx5dTkwekc0dlZZTk1tcFRxSXR2U2x0TTdadFZ2a3VEc1Frd3J2UmJxb18zOVQ3dzkyN19DUkNKTlBSa1V3OTRraFZDMFBaLThJYW1iYU5uNlUzZ29BRXY3UmxwdzBnaV8wNkM2aDQwQnhSMkhveGx0NTRvRGRBOUxTWXBKLU5mWVBrd1dNbDJVWkwxYk5PdXdJYTdvR1pkc2dpWmRVVGln?oc=5",
+      "data": "2026-12-21T09:33:00Z"
+     },
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Ucraina, uno schiaffo a Mosca: nuovo attacco al ponte di Kerch",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTFFQ2owU3UtYVcxOXluamZjdDR3SXlpZV9jWG1wSWdfTVJVZHk0bEpkb3Y4SFJTenZvSTRSREtTTzVpcmxaSDJOU21TaVF3LXJRZ3Y0V0c0MXk4RDRveW51Tks1SDhOODFzSXNKdFBQZm1KdmswR0NVTU1XbThaaWFZbHNocGJnMFBpZXdCTmp3TEVBVDJ2dHVhbEZXenZa?oc=5",
+      "data": "2026-12-21T11:15:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:04:00Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Foglio",
+     "titolo": "L'attacco della Russia alle navi rumene e le indagini per l'esplosione della fabbrica in Serbia",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPblFSREdLUWtsMHBmZ1dfaFhPbFVBenZLV2lrbDdSNXZWQ195MlZKSWVvMTRTYWFSR0NwWHUzVHNWSEx5dTkwekc0dlZZTk1tcFRxSXR2U2x0TTdadFZ2a3VEc1Frd3J2UmJxb18zOVQ3dzkyN19DUkNKTlBSa1V3OTRraFZDMFBaLThJYW1iYU5uNlUzZ29BRXY3UmxwdzBnaV8wNkM2aDQwQnhSMkhveGx0NTRvRGRBOUxTWXBKLU5mWVBrd1dNbDJVWkwxYk5PdXdJYTdvR1pkc2dpWmRVVGln?oc=5",
+     "data": "2026-12-21T09:33:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Ucraina, uno schiaffo a Mosca: nuovo attacco al ponte di Kerch",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTFFQ2owU3UtYVcxOXluamZjdDR3SXlpZV9jWG1wSWdfTVJVZHk0bEpkb3Y4SFJTenZvSTRSREtTTzVpcmxaSDJOU21TaVF3LXJRZ3Y0V0c0MXk4RDRveW51Tks1SDhOODFzSXNKdFBQZm1KdmswR0NVTU1XbThaaWFZbHNocGJnMFBpZXdCTmp3TEVBVDJ2dHVhbEZXenZa?oc=5",
+     "data": "2026-12-21T11:15:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Tre navi colpite e droni nei cieli della Nato: scatta il piano dell’Alleanza contro la minaccia russa nel Mar Nero",
+     "link": "https://www.ilgiornale.it/news/difesa/tre-navi-colpite-e-droni-nei-cieli-della-nato-scatta-il-piano-dellalleanza-contro-la-minaccia-russa-nel-mar-nero/",
+     "data": "2026-12-22T16:22:06Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "3ca02f69c736d9fd": {
+   "id": "3ca02f69c736d9fd",
+   "sezione": "territori",
+   "notizia": {
+    "id": "3ca02f69c736d9fd",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Piano Casa, Arca Puglia candida 316 alloggi tra Bari e Bat: 130 sono nel capoluogo",
+    "estratto": "De Nicolo: «Già individuati gli appartamenti da riqualificare». Dalla Regione 45 milioni per recuperare oltre 1.500 alloggi in Puglia. Altri 10 milioni da Cdp per abbattere le barriere architettoniche",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2260497/piano-casa-arca-puglia-candida-316-alloggi-tra-bari-e-bat-130-sono-nel-capoluogo.html",
+    "pubblicato": "2026-12-22T19:06:10Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "baa4b15cf07db0ca",
+     "fonte": "repubblicasud",
+     "titolo": "Case popolari, Arca Puglia individua 316 alloggi da recuperare: sul piatto fondi per 94 milioni",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/case_popolari_arca_puglia_individua_316_alloggi_recuperare-425822417/",
+     "pubblicato": "2026-12-23T18:22:30Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "3ca02f69c736d9fd",
+    "baa4b15cf07db0ca"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Piano Casa Arca Puglia Bari | Piano Casa Arca Puglia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-23T19:04:08Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "36f785b64c56da76": {
+   "id": "36f785b64c56da76",
+   "sezione": "territori",
+   "notizia": {
+    "id": "36f785b64c56da76",
+    "fonte": "quotidianodelsud",
+    "titolo": "Cambio della guardia in due Prefetture calabresi, a Reggio arriva Falco e a Crotone Minutoli",
+    "estratto": "Il Quotidiano del Sud Cambio della guardia in due Prefetture calabresi, a Reggio arriva Falco e a Crotone Minutoli Cambio al vertice in due Prefetture strategiche della Calabria: nominati Falco a…",
+    "link": "https://www.quotidianodelsud.it/calabria/cronache/criminalita/2026/12/22/cambio-della-guardia-in-due-prefetture-calabresi-a-reggio-arriva-falco-e-a-crotone-minutoli",
+    "pubblicato": "2026-12-22T21:05:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "6bece2b9cae1fe63",
+     "fonte": "lacnews24",
+     "titolo": "Crotone, arriva una nuova prefetta: Caterina Minutoli ha già lavorato in Calabria, succede a Franca Ferraro",
+     "estratto": "La nomina è arrivata dal Consiglio dei ministri del 22 dicembre. Minutoli, proveniente dalla Prefettura di Reggio Emilia, succede a Franca Ferraro. Nel suo percorso anche incarichi a Reggio…",
+     "link": "https://www.lacnews24.it/cronaca/crotone-arriva-una-nuova-prefetta-caterina-minutoli-ha-gia-lavorato-in-calabria-succede-a-franca-ferraro-b4ggxr48",
+     "pubblicato": "2026-12-23T15:36:25Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "36f785b64c56da76",
+    "6bece2b9cae1fe63"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Prefetture Reggio Falco Crotone Minutoli | Prefetture Reggio Falco Crotone",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 22,
+    "grandi": [],
+    "controllato": "2026-12-23T19:04:16Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5d34661df4176533": {
+   "id": "5d34661df4176533",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5d34661df4176533",
+    "fonte": "repubblicasud",
+    "titolo": "Comunali, Fico alla destra: “Non mettete una scopa da 30 anni, Manfredi sarà di nuovo sindaco”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/comunali_fico_alla_destra_non_mettete_una_scopa_manfredi_vesuvian-425821285/",
+    "pubblicato": "2026-12-23T12:17:50Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "9b51299058548aef",
+     "fonte": "ilmattino",
+     "titolo": "Consiglio regionale Campania, Fico attacca il centrodestra: «Non metterete mai una scopa a Napoli e Manfredi governerà altri 5 anni»",
+     "estratto": "La giornata della maratona per la Finanziaria inizia con uno scontro tra il capo dell?opposizione Gennaro Sangiuliano ed il governatore Fico. Con il primo che accusa la maggioranza. Non solo...",
+     "link": "https://www.ilmattino.it/napoli/politica/consiglio_regionale_campania_fico_attacca_centrodestra_manfredi_governera_altri_5_anni-9968808.html",
+     "pubblicato": "2026-12-23T12:39:20Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5d34661df4176533",
+    "9b51299058548aef"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Comunali Fico Manfredi mettete sindaco | Comunali Fico Manfredi mettete",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-23T19:04:24Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c51a0e8a318d3e91": {
+   "id": "c51a0e8a318d3e91",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c51a0e8a318d3e91",
+    "fonte": "repubblicasud",
+    "titolo": "Padre Distante chiude il mandato di priore della basilica di san Nicola: “Grato per questi 9 anni”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/padre_giovanni_distante_priore_basilica_san_nicola_fine_mandato_vito_leccese-425821333/",
+    "pubblicato": "2026-12-23T12:32:03Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "604eec513e964bff",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, padre Distante saluta la città: «Grato a tutti, la Basilica di San Nicola è un crocevia di popoli»",
+     "estratto": "La lettera del priore giunto al termine del mandato: «Anni intensi, ricordo il silenzio del Covid». Il sindaco Leccese: «Per me è stato un riferimento costante»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2261559/bari-padre-distante-saluta-la-citta-grato-a-tutti-la-basilica-di-san-nicola-e-un-crocevia-di-popoli.html",
+     "pubblicato": "2026-12-23T15:31:17Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c51a0e8a318d3e91",
+    "604eec513e964bff"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Padre Distante Nicola Grato basilica | Padre Distante Nicola Grato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Bari, priore San Nicola saluta la città, 'sono grato, Basilica crocevia di popoli'",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWEk3MFpwSUlwc2lwOTZUeU9ocjlMM1dncVhFd2Z3aHpIanBaeDhoUFd5ZFNkLWQ1MFRVTzh3aU94Z0ZOR0hMWlN4ekRwam5fZHBycFZwbi1SWnFsenozNGhEeVdaY3FHR1A5QWoyOFVTX1BPWE5EQ3JKaUlJaUhQdjNaQnNwVkFsY01Ed2NUbEFBRFFWeGhpbzk2ZFJFVjRTOHY5NzlxREo0RE41U3BTYXY4eEx4V3d3NDA5N3FhQjB5czVLd0hiSjF4bGwzb0wwdlYtWnBaNUFuMF9JX0FJdnliUjVsdHFUWklR0gHwAUFVX3lxTFB1QjdQd29HM1VhTXNmd3R2c0dGeUF2RFBab0dvT3hfZ0FYODlWSG5XYWwwZzVRa0R5SlNlbWlfMENXclNPRUt1QXdYU1RSVU9fS3dpWkZNMzhiTE5uaG82ajBjeXFfNWk3SGdsNnp4a0Z3elRDSUtSU3dqZERQd1k2REdqR05qMUxJYUQ2Wmlsc3ZTN2JkTjFWdW1ybXVpRmtJUE5fdFgxYlBVQXdvdXktbGtZVlFZbU5xNzE5cTVwazNmUWhVdXgzYXJqT3VLa3gwRUFuMGV2Y3pPQlJ0WGlPRl9kdnZqdUU2UFl6QUJ1Yw?oc=5",
+      "data": "2026-12-23T11:59:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T19:04:32Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Bari, priore San Nicola saluta la città, 'sono grato, Basilica crocevia di popoli'",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWEk3MFpwSUlwc2lwOTZUeU9ocjlMM1dncVhFd2Z3aHpIanBaeDhoUFd5ZFNkLWQ1MFRVTzh3aU94Z0ZOR0hMWlN4ekRwam5fZHBycFZwbi1SWnFsenozNGhEeVdaY3FHR1A5QWoyOFVTX1BPWE5EQ3JKaUlJaUhQdjNaQnNwVkFsY01Ed2NUbEFBRFFWeGhpbzk2ZFJFVjRTOHY5NzlxREo0RE41U3BTYXY4eEx4V3d3NDA5N3FhQjB5czVLd0hiSjF4bGwzb0wwdlYtWnBaNUFuMF9JX0FJdnliUjVsdHFUWklR0gHwAUFVX3lxTFB1QjdQd29HM1VhTXNmd3R2c0dGeUF2RFBab0dvT3hfZ0FYODlWSG5XYWwwZzVRa0R5SlNlbWlfMENXclNPRUt1QXdYU1RSVU9fS3dpWkZNMzhiTE5uaG82ajBjeXFfNWk3SGdsNnp4a0Z3elRDSUtSU3dqZERQd1k2REdqR05qMUxJYUQ2Wmlsc3ZTN2JkTjFWdW1ybXVpRmtJUE5fdFgxYlBVQXdvdXktbGtZVlFZbU5xNzE5cTVwazNmUWhVdXgzYXJqT3VLa3gwRUFuMGV2Y3pPQlJ0WGlPRl9kdnZqdUU2UFl6QUJ1Yw?oc=5",
+     "data": "2026-12-23T11:59:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "b16ea7b4b914e1b9": {
+   "id": "b16ea7b4b914e1b9",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b16ea7b4b914e1b9",
+    "fonte": "repubblicasud",
+    "titolo": "La guardia di finanza al mercato ortofrutticolo di Palermo, sequestrati stand e carrettelle",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/23/news/la_guardia_di_finanza_al_mercato_ortofrutticolo_di_palermo_sequestrati_stand_e_carrettelle-425821883/",
+    "pubblicato": "2026-12-23T15:34:07Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "97caf4b0786d29bd",
+     "fonte": "giornaledisicilia",
+     "titolo": "Blitz della Finanza al mercato ortofrutticolo di Palermo, l'ombra della mafia sulla logistica",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/23/blitz-della-finanza-al-mercato-ortofrutticolo-di-palermo-lombra-della-mafia-sulla-logistica-2dd75566-e86e-42b5-8975-467aa0b7c75d/",
+     "pubblicato": "2026-12-23T15:39:48Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b16ea7b4b914e1b9",
+    "97caf4b0786d29bd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Palermo ortofrutticolo sequestrati carrettelle guardia | Palermo ortofrutticolo sequestrati carrettelle",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-23T19:04:40Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f68a70c9b8dfeffe": {
+   "id": "f68a70c9b8dfeffe",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "f68a70c9b8dfeffe",
+    "fonte": "facta",
+    "titolo": "Questo Natale potreste aver regalato un libro scritto con l’IA",
+    "estratto": "La diffusione dell’intelligenza artificiale nella scrittura sta mettendo l’editoria davanti a dubbi e domande, che non hanno ancora trovato una risposta definitiva",
+    "link": "https://www.facta.news/articoli/natale-libro-scritto-con-intelligenza-artificiale",
+    "pubblicato": "2026-12-23T10:26:58Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "f68a70c9b8dfeffe"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T19:03:00Z",
+   "in_pagina_dal": "2026-12-23T19:03:00Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natale potreste regalato scritto libro | Natale potreste regalato scritto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-23T19:04:48Z"
+   },
+   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
