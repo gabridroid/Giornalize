@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-23T01:26:52Z",
+ "aggiornato": "2026-12-23T10:12:52Z",
  "termometro": {
-  "ultimo_successo": "2026-12-23T01:26:52Z",
+  "ultimo_successo": "2026-12-23T10:12:52Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,867 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "7d9cc8f2923cada1": {
-   "id": "7d9cc8f2923cada1",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7d9cc8f2923cada1",
-    "fonte": "repubblicasud",
-    "titolo": "Cinque tonnellate di sigarette nascoste tra le arance su tir dalla Grecia: blitz al porto di Bari",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/sigarette_nascoste_tra_arance_dalla_grecia_in_germania_maxi_blitz_porto_bari-425796403/",
-    "pubblicato": "2026-12-15T09:01:34Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "27876b47bdb50f83",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Porto di Bari, sigarette di contrabbando nascoste tra le arance: sequestrato un milione di euro di tabacchi",
-     "estratto": "",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2250937/porto-di-bari-sigarette-di-contrabbando-nascoste-tra-le-arance-sequestrato-un-milione-di-euro-di-tabacchi.html",
-     "pubblicato": "2026-12-15T09:42:41Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "bf8939cd52baabba",
-     "fonte": "quotidianodelsud",
-     "titolo": "Bari, sequestrate tonnellate di sigarette di contrabbando nascoste tra le arance",
-     "estratto": "Il Quotidiano del Sud Bari, sequestrate tonnellate di sigarette di contrabbando nascoste tra le arance Oltre cinque tonnellate di sigarette di contrabbando sequestrate al Porto di Bari, nascoste in…",
-     "link": "https://www.quotidianodelsud.it/puglia/bari/cronache/giudiziaria/2026/12/15/bari-sequestrate-tonnellate-di-sigarette-di-contrabbando-nascoste-tra-le-arance",
-     "pubblicato": "2026-12-15T09:54:27Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7d9cc8f2923cada1",
-    "27876b47bdb50f83",
-    "bf8939cd52baabba"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Grecia Bari tonnellate sigarette nascoste | Grecia Bari tonnellate sigarette",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Sigarette di contrabbando in un carico di arance",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0RDaW1RRTJjT0tRYXdBR1FKaThwcDlkTGRWODZ2VGg0S3FZVDNxY1Z3RG84S0wyQ1R4OXJIOUI4d3J1SDk4c091bU5MNy1mcFQyNVFHTVZsSVhBbWpvTGpmM2o1UEVrWlpXbkV0ZGNoclVTRWxaMGRBZjBkM3ZZR19CMGZkRERrenVrc3VpSGxBd1pvNGFnajFJZkctSGp2ZDF0aXo3cG1yUTc1akhrZ0g4dTk2bTdSZTJadEgzUdIBxAFBVV95cUxPT19RMGpORkttOTFjYnh0eGlEU2t3NGNUUldmbHRtZFFZV1Y5bFJJZHE2d3VxREJzOXh2Rzh3b2JLd0tvcGpiYVY4R3NOZUhHTXZhWGpsaGFPbU5oSmtyRXhuOWY3UlVnWWx2Z1F3ZkN1dmJPNW9OczZnMy1nMVk1SUYxSTMyQk1RekZGNHFiZXcxU2ZqaFFzZDktbFY0aHlwZVVOZDB5aXlKU2RvQXd2SlpxbEhocEpuYVc0SmtGYTBXMzNy?oc=5",
-      "data": "2026-12-15T10:09:00Z"
-     }
-    ],
-    "controllato": "2026-12-22T02:48:25Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "La Verità",
-     "titolo": "Bari, cinque tonnellate di sigarette di contrabbando nascoste tra le arance",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54YXA5bFJUdE5xTFZhNzlpbFpVT29xTTNiOEFBQmUxOWtlVzl4T1hmMTRoSldYUEJIWGhXWkZzLXhxc1ZRcEhVTS1pVENzMC1lXy1hOTJaRFEzUlUxVnpUNUFwd0NjTThRNC1hUHljZ1JfUEpiRWRDMEtPaXlfUQ?oc=5",
-     "data": "2026-12-15T10:30:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Contrabbando, sequestrato carico di sigarette da 5 tonnellate",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-sigarette-di-contrabbando-nascoste-in-un-carico-di-arance-sequestro-da-5-tonnellate-al-porto-1e297364-7114-48c1-87fe-f9443259cxlk.shtml",
-     "data": "2026-12-15T09:38:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Sigarette di contrabbando in un carico di arance",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0RDaW1RRTJjT0tRYXdBR1FKaThwcDlkTGRWODZ2VGg0S3FZVDNxY1Z3RG84S0wyQ1R4OXJIOUI4d3J1SDk4c091bU5MNy1mcFQyNVFHTVZsSVhBbWpvTGpmM2o1UEVrWlpXbkV0ZGNoclVTRWxaMGRBZjBkM3ZZR19CMGZkRERrenVrc3VpSGxBd1pvNGFnajFJZkctSGp2ZDF0aXo3cG1yUTc1akhrZ0g4dTk2bTdSZTJadEgzUdIBxAFBVV95cUxPT19RMGpORkttOTFjYnh0eGlEU2t3NGNUUldmbHRtZFFZV1Y5bFJJZHE2d3VxREJzOXh2Rzh3b2JLd0tvcGpiYVY4R3NOZUhHTXZhWGpsaGFPbU5oSmtyRXhuOWY3UlVnWWx2Z1F3ZkN1dmJPNW9OczZnMy1nMVk1SUYxSTMyQk1RekZGNHFiZXcxU2ZqaFFzZDktbFY0aHlwZVVOZDB5aXlKU2RvQXd2SlpxbEhocEpuYVc0SmtGYTBXMzNy?oc=5",
-     "data": "2026-12-15T10:09:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Contrabbando, sequestrato carico di sigarette da 5 tonnellate",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_15/bari-sigarette-di-contrabbando-nascoste-in-un-carico-di-arance-sequestro-da-5-tonnellate-al-porto-1e297364-7114-48c1-87fe-f9443259cxlk.shtml",
-     "data": "2026-12-15T09:38:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "c7d0b82a483924bd": {
-   "id": "c7d0b82a483924bd",
-   "sezione": "territori",
-   "notizia": {
-    "id": "c7d0b82a483924bd",
-    "fonte": "quotidianodelsud",
-    "titolo": "Centrosinistra, Gratteri: «Non scendo in politica, felice di fare il procuratore di Napoli»",
-    "estratto": "Il Quotidiano del Sud Centrosinistra, Gratteri: «Non scendo in politica, felice di fare il procuratore di Napoli» Scioglie il campo da ogni dubbio Nicola Gratteri dopo che negli scorsi giorni erano…",
-    "link": "https://www.quotidianodelsud.it/campania/napoli/politica/elezioni/2026/12/13/centrosinistra-gratteri-non-scendo-in-politica-felice-di-fare-il-procuratore-di-napoli",
-    "pubblicato": "2026-12-13T12:00:39Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "7a32ecb518a10c6b",
-     "fonte": "lacnews24",
-     "titolo": "Sondaggi, il Pd scende sotto il 20% e Conte risale: il campo largo resta avanti, ma il centrodestra si avvicina",
-     "estratto": "Nella rilevazione Swg Fratelli d’Italia arretra al 28,2%, i democratici scendono al 19,8% e il Movimento 5 Stelle sale al 13,4%. Vannacci consolida il sorpasso sulla Lega, mentre Forza Italia perde…",
-     "link": "https://www.lacnews24.it/politica/sondaggi-il-pd-scende-sotto-il-20-e-conte-risale-il-campo-largo-resta-avanti-ma-il-centrodestra-si-avvicina-cof04izg",
-     "pubblicato": "2026-12-15T06:21:52Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "c7d0b82a483924bd",
-    "7a32ecb518a10c6b"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Centrosinistra Gratteri Napoli procuratore politica",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Centrosinistra, resiste suggestione ‘terzo nome’: nella rosa spunta anche Gratteri",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUFvQzZuN29OTDJWTUQ0dHQ5VjVqYkR1Y2tzNkJRWWo4cjFOT2JTMC14UE1WNFZzX1hjTV9leTVFdTZSUXM2eGpEQkMyQkpyMnJsY0RVN3JWTWg2ZTRySVJqUmd6VDY1TDhfSE1EaEg5aWliTVU4Z1VqbUk1a1dSdGotTnBnaDJNa0dnZnVoN2NKQUFoMEhEb3E4VWNDNUdWRHNn?oc=5",
-      "data": "2026-12-12T08:00:00Z"
-     },
-     {
-      "testata": "Libero",
-      "dominio": "liberoquotidiano.it",
-      "titolo": "“Lei scende in politica?”: la risposta di Gratteri che fa discutere",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDFrZ0dmVDFHdHFDYjRrbFBvcDU2aHRmMEF6bG8yWGUwUVVCQ2VVRXlWUE1rejRyZUxXbmR4UVNkTm01dEFiT1E2TktidXhPdENhRUhubEk2REZCR1l3SXEzVzkzM1NxUW9JUzN3QmFwcEIyOXhBUmhER2xfa2w2cmROQ2tXUy1uY0dTSlVkV0p0SS14VjNLTmQ2bWR5cng1UkVfQzhucmZHSWIyQVkw?oc=5",
-      "data": "2026-12-12T08:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-22T02:48:33Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Adnkronos",
-     "titolo": "Centrosinistra, resiste suggestione ‘terzo nome’: nella rosa spunta anche Gratteri",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcUFvQzZuN29OTDJWTUQ0dHQ5VjVqYkR1Y2tzNkJRWWo4cjFOT2JTMC14UE1WNFZzX1hjTV9leTVFdTZSUXM2eGpEQkMyQkpyMnJsY0RVN3JWTWg2ZTRySVJqUmd6VDY1TDhfSE1EaEg5aWliTVU4Z1VqbUk1a1dSdGotTnBnaDJNa0dnZnVoN2NKQUFoMEhEb3E4VWNDNUdWRHNn?oc=5",
-     "data": "2026-12-12T12:10:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "la Repubblica",
-     "titolo": "Sondaggi politici: M5S sale, il Pd scende ma il centrosinistra resta avanti dell’1,5 per cento",
-     "link": "https://www.repubblica.it/politica/2026/12/15/news/sondaggi_politici_m5s_pd_centrosinistra_centrodestra_fn-425796728/",
-     "data": "2026-12-15T11:18:53Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Libero",
-     "titolo": "“Lei scende in politica?”: la risposta di Gratteri che fa discutere",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUDFrZ0dmVDFHdHFDYjRrbFBvcDU2aHRmMEF6bG8yWGUwUVVCQ2VVRXlWUE1rejRyZUxXbmR4UVNkTm01dEFiT1E2TktidXhPdENhRUhubEk2REZCR1l3SXEzVzkzM1NxUW9JUzN3QmFwcEIyOXhBUmhER2xfa2w2cmROQ2tXUy1uY0dTSlVkV0p0SS14VjNLTmQ2bWR5cng1UkVfQzhucmZHSWIyQVkw?oc=5",
-     "data": "2026-12-12T09:53:34Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "la Repubblica",
-     "titolo": "Sondaggi politici: M5S sale, il Pd scende ma il centrosinistra resta avanti dell’1,5 per cento",
-     "link": "https://www.repubblica.it/politica/2026/12/15/news/sondaggi_politici_m5s_pd_centrosinistra_centrodestra_fn-425796728/",
-     "data": "2026-12-15T11:18:53Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "b26456d82670628c": {
-   "id": "b26456d82670628c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "b26456d82670628c",
-    "fonte": "ilmattino",
-    "titolo": "Napoli, fiaccolata ai Quartieri Spagnoli per Giovanni Santuzzo: l'appello per il lutto cittadino ai funerali",
-    "estratto": "Si terrà domani, alle 15:30 a Napoli, con partenza da Salita Vetriera e arrivo alla Chiesa di San Carlo alle Mortelle, una fiaccolata per ricordare Giovanni Santuzzo, ucciso ai...",
-    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_fiaccolata_quartieri_spagnoli_giovanni_santuzzo_lutto_cittadino-9949128.html",
-    "pubblicato": "2026-12-13T15:02:37Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "555140e945ea6b31",
-     "fonte": "quotidianodelsud",
-     "titolo": "Napoli, fiaccolata per Giovanni Santuzzo: i familiari chiedono giustizia",
-     "estratto": "Il Quotidiano del Sud Napoli, fiaccolata per Giovanni Santuzzo: i familiari chiedono giustizia Un intero quartiere a Napoli ha sfilato con una fiaccolata per ricordare Giovanni Santuzzo, 34enne…",
-     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/locale/2026/12/15/napoli-fiaccolata-per-giovanni-santuzzo-i-familiari-chiedono-giustizia",
-     "pubblicato": "2026-12-15T09:29:50Z",
-     "canale": "rss"
-    },
-    {
-     "id": "42081bbb866e810b",
-     "fonte": "ilmattino",
-     "titolo": "Giovanni Santuzzo, domani i funerali del 34enne morto ai Quartieri Spagnoli: ucciso durante una lite tra vicini",
-     "estratto": "Saranno celebrati domani, alle 11, nella chiesa di San Carlo alle Mortelle di Napoli, i funerali di Giovanni Santuzzo, il 34enne ucciso con due colpi di pistola mercoledì scorso durante una...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/giovanni_santuzzo_domani_i_funerali_del_34enne_morto_ai_quartieri_spagnoli_ucciso_durante_una_lite_tra_vicini-9952710.html",
-     "pubblicato": "2026-12-15T08:21:15Z",
-     "canale": "rss"
-    },
-    {
-     "id": "3f286c10243740cb",
-     "fonte": "repubblicasud",
-     "titolo": "Omicidio ai Quartieri, a Napoli i funerali di Santuzzo: “Giustizia per Giovanni”",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/omicidio_ai_quartieri_a_napoli_i_funerali_di_santuzzo_giustizia_per_giovanni-425799980/",
-     "pubblicato": "2026-12-16T12:52:14Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "6b226d97a8164597",
-     "fonte": "ilmattino",
-     "titolo": "Omicidio Zambrano, arrestato dalla DIA di Napoli 48enne che avrebbe preso parte all'omicidio di 17 anni fa",
-     "estratto": "Avrebbe preso parte all'esecuzione di un omicidio di camorra 17 anni fa, il 48enne arrestato questa mattina. La Dia di Napoli ha eseguito l'ordinanza di custodia cautelare in carcere...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/omicidio_zambrano_arrestato_colpevole_napoli-9957339.html",
-     "pubblicato": "2026-12-17T11:12:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "b26456d82670628c",
-    "555140e945ea6b31",
-    "c58dc0123be16c80",
-    "42081bbb866e810b",
-    "3f286c10243740cb",
-    "2c64ff5f04f584aa",
-    "32726a998fec5044",
-    "6b226d97a8164597"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Quartieri Spagnoli Giovanni Santuzzo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 100,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Omicidio ai Quartieri Spagnoli, si presenta in Procura il presunto assassino",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmx6VU5sVTdKYjkybDJDMnhSS3JuRjdCWXBlZVYxd25oWHRYbmFkMDVudjNDS0YxU1Fmc2lHT0RQeHhWMmt0RFloY1hhdzJaRjk5UzlOdXRsQzlHWmxSM1YwblU1Wm84RVJCWDdxMGQwSDBocEdrYy1wblkxUlFXeTI2d2g4ZnotWjVvRTlndUhOa0NKdy02dVF4ZWp4dEdrZzZRZkl1bWVaWndhaVp1Rzd6QdIBuAFBVV95cUxNeDcyMjFCdXBodTFCNFdvTkpDRHRqZi05V24zdHMtTUx4UlFnTWlhRC0tY01NcDdxaXhaX1p3SmNaWkJpRVh2Q0czcE5nYzdaMGNsZ1JwSUJ4dW5KSjkzOGczdEh6ZjJOUkpUYzJyQmVCdmhDYUpScUF0OEtJNUE1azNBQi1iSkJkeW5pbnVDYzNkREJ5al93eWRtZlc1c2swLXZqVVlPV253Mk1UN1JVeWRLTW9HRy14?oc=5",
-      "data": "2026-12-11T14:56:00Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Giovanni Santuzzo, ucciso ai Quartieri Spagnoli: si costituiscono il presunto killer e il complice",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2xVRnhia3Bmc1hwS3F6Qmh0OVFqMkNMRTQ2U2NWRDNZMzhXZ1RkSGxrM0p0NWdrdjltZDdGRWhablVISEZUYU81VWJkaVJRbWt1dnF3VWY3RDBQWjJtOTR6LUpxMS16anVJRWJhejN0TVNUSGpxb3JqTW1NUHNqcFEwblBRU3dTamg0NTVzWmhDNWFFWk16VWU5N3NmWndvMEg5clNaSVg2SC1TVUpFVVNB?oc=5",
-      "data": "2026-12-11T17:40:36Z"
-     },
-     {
-      "testata": "TGCom24",
-      "dominio": "tgcom24.mediaset.it",
-      "titolo": "\"Mamma, mi hanno ucciso\", 34enne assassinato in una lite condominiale | Fermati l'omicida e il complice",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1CbjdKOWw5Wk9rSDEtNlY3eG15NGg1VzRNbWZHei00d0RqaWViUnItRGg3RHVJSmlGQXFJbW5lX1Q0X3FZbExMeURQLVJWUkRraWpYVHNycWc1TnU4TzlWSW5Va2FRdVlqR29wQUlkTmVNQkJwWG9fWFRweHpzbGk3RjRfQ1l5aHZyTFRVbnRaZDBORTc2TXAyaXNJeG14RVHSAWhBVV95cUxQdWJwOVR2VE5VZXVNdUFKc045ekFXMHhSc0F5Y0g1cmdydVgxOGQyYV90cDRfZWprbTdOd1RGc3l4MWk2Q24yMDF0T1FDZms5ZExDYVloS1VDdEFiVUtyM3c4alBDSVE3Ug?oc=5",
-      "data": "2026-12-13T17:22:57Z"
-     }
-    ],
-    "controllato": "2026-12-16T05:59:14Z"
-   },
-   "ultimo_controllo": "2026-12-16T05:58:37Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Omicidio ai Quartieri Spagnoli, si presenta in Procura il presunto assassino",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmx6VU5sVTdKYjkybDJDMnhSS3JuRjdCWXBlZVYxd25oWHRYbmFkMDVudjNDS0YxU1Fmc2lHT0RQeHhWMmt0RFloY1hhdzJaRjk5UzlOdXRsQzlHWmxSM1YwblU1Wm84RVJCWDdxMGQwSDBocEdrYy1wblkxUlFXeTI2d2g4ZnotWjVvRTlndUhOa0NKdy02dVF4ZWp4dEdrZzZRZkl1bWVaWndhaVp1Rzd6QdIBuAFBVV95cUxNeDcyMjFCdXBodTFCNFdvTkpDRHRqZi05V24zdHMtTUx4UlFnTWlhRC0tY01NcDdxaXhaX1p3SmNaWkJpRVh2Q0czcE5nYzdaMGNsZ1JwSUJ4dW5KSjkzOGczdEh6ZjJOUkpUYzJyQmVCdmhDYUpScUF0OEtJNUE1azNBQi1iSkJkeW5pbnVDYzNkREJ5al93eWRtZlc1c2swLXZqVVlPV253Mk1UN1JVeWRLTW9HRy14?oc=5",
-     "data": "2026-12-11T14:56:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Giovanni Santuzzo, ucciso ai Quartieri Spagnoli: si costituiscono il presunto killer e il complice",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2xVRnhia3Bmc1hwS3F6Qmh0OVFqMkNMRTQ2U2NWRDNZMzhXZ1RkSGxrM0p0NWdrdjltZDdGRWhablVISEZUYU81VWJkaVJRbWt1dnF3VWY3RDBQWjJtOTR6LUpxMS16anVJRWJhejN0TVNUSGpxb3JqTW1NUHNqcFEwblBRU3dTamg0NTVzWmhDNWFFWk16VWU5N3NmWndvMEg5clNaSVg2SC1TVUpFVVNB?oc=5",
-     "data": "2026-12-11T17:40:36Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "TGCom24",
-     "titolo": "\"Mamma, mi hanno ucciso\", 34enne assassinato in una lite condominiale | Fermati l'omicida e il complice",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMU1CbjdKOWw5Wk9rSDEtNlY3eG15NGg1VzRNbWZHei00d0RqaWViUnItRGg3RHVJSmlGQXFJbW5lX1Q0X3FZbExMeURQLVJWUkRraWpYVHNycWc1TnU4TzlWSW5Va2FRdVlqR29wQUlkTmVNQkJwWG9fWFRweHpzbGk3RjRfQ1l5aHZyTFRVbnRaZDBORTc2TXAyaXNJeG14RVHSAWhBVV95cUxQdWJwOVR2VE5VZXVNdUFKc045ekFXMHhSc0F5Y0g1cmdydVgxOGQyYV90cDRfZWprbTdOd1RGc3l4MWk2Q24yMDF0T1FDZms5ZExDYVloS1VDdEFiVUtyM3c4alBDSVE3Ug?oc=5",
-     "data": "2026-12-13T17:22:57Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "f8a025c3636254ac": {
-   "id": "f8a025c3636254ac",
-   "sezione": "territori",
-   "notizia": {
-    "id": "f8a025c3636254ac",
-    "fonte": "repubblicasud",
-    "titolo": "Capodichino, lite furiosa all'aeroporto tra turisti e un tassista: viaggiatore finisce in ospedale",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/capodichino_lite_furiosa_all_aeroporto_tra_turisti_e_un_tassista_viaggiatore_finisce_in_ospedale-425796860/",
-    "pubblicato": "2026-12-15T11:44:02Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "1838c006bc1a0edb",
-     "fonte": "ilmattino",
-     "titolo": "Aeroporto di Napoli, lite nel sangue: botte tra tassisisti e turisti. La bagarre per il pagamento della corsa",
-     "estratto": "Tariffa della discordia o corsa a scrocco, sta di fatto che dalle parole pesanti alla violenza cieca il passo è stato assai breve. Sarà il prosieguo delle indagini a individuare con...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/aeroporto_napoli_capodichino_lite_sangue_ultime_notizie_taxi_cosa_e_successo-9953395.html",
-     "pubblicato": "2026-12-16T00:45:03Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "f8a025c3636254ac",
-    "1838c006bc1a0edb"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Capodichino viaggiatore aeroporto tassista ospedale | Capodichino viaggiatore aeroporto tassista",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 12,
-    "grandi": [],
-    "controllato": "2026-12-22T02:48:37Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "e1e3d5951df6419c": {
-   "id": "e1e3d5951df6419c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "e1e3d5951df6419c",
-    "fonte": "repubblicasud",
-    "titolo": "Bilancio Puglia, la coperta è corta: tagli alle mancette. Tesoretto ai consiglieri dimezzato a 5 mln",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/13/news/bilancio_puglia_tagli_mancette_tesoretto_a_consiglieri_dimezzato-425791300/",
-    "pubblicato": "2026-12-13T06:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "de16975bcbafbd02",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Bilancio, focus sui conti in Puglia: solo 5 milioni per gli emendamenti",
-     "estratto": "Previsti 150mila euro a consigliere per le misure territoriali. Quest’anno l’iter di approvazione del provvedimento (che andrà in aula venerdì), ha ricalcato lo schema adottato da Camera e Senato…",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2249539/bilancio-focus-sui-conti-in-puglia-solo-5-milioni-per-gli-emendamenti.html",
-     "pubblicato": "2026-12-14T11:24:17Z",
-     "canale": "rss"
-    },
-    {
-     "id": "c2c4114ad9d5f245",
-     "fonte": "repubblicasud",
-     "titolo": "Bilancio, in Puglia l’accordo sulle mancette: 180mila euro per ogni consigliere",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/bilancio_in_puglia_l_accordo_sulle_mancette_180mila_euro_per_ogni_consigliere-425795507/",
-     "pubblicato": "2026-12-15T06:00:00Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "e1e3d5951df6419c",
-    "de16975bcbafbd02",
-    "c2c4114ad9d5f245"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bilancio Puglia Tesoretto consiglieri dimezzato | Bilancio Puglia Tesoretto consiglieri",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2026-12-22T02:48:45Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Social freezing per uomini, sagre e campane nel borgo: nel bilancio della Puglia anche le «mancette» per i consiglieri regionali",
-     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_16/social-freezing-per-gli-uomini-sagra-del-torcinello-e-far-suonare-le-campane-nel-borgo-ecco-la-manovra-di-bilancio-della-puglia-d3931f62-6da1-4182-a9ba-41fb63a32xlk.shtml",
-     "data": "2026-12-16T10:16:32Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Social freezing per uomini, sagre e campane nel borgo: nel bilancio della Puglia anche le «mancette» per i consiglieri regionali",
-     "link": "https://bari.corriere.it/notizie/politica/26_dicembre_16/social-freezing-per-gli-uomini-sagra-del-torcinello-e-far-suonare-le-campane-nel-borgo-ecco-la-manovra-di-bilancio-della-puglia-d3931f62-6da1-4182-a9ba-41fb63a32xlk.shtml",
-     "data": "2026-12-16T10:16:32Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "b1df2247dec6385c": {
-   "id": "b1df2247dec6385c",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "b1df2247dec6385c",
-    "fonte": "facta",
-    "titolo": "Questo video di una parlamentare di sinistra che infilza una bambola con il logo di AfD è falso",
-    "estratto": "È stato realizzato con l’IA",
-    "link": "https://www.facta.news/antibufale/parlamentare-sinistra-germania-bambola-vudu-afd",
-    "pubblicato": "2026-12-15T14:19:49Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "b1df2247dec6385c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "AfD parlamentare sinistra infilza bambola | AfD parlamentare sinistra infilza",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 0,
-    "grandi": [],
-    "controllato": "2026-12-22T02:48:53Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Open",
-     "titolo": "Bundestag, il video della bambola AfD accoltellata dalla “parlamentare di sinistra” è IA",
-     "link": "https://www.open.online/2026/12/13/bundestag-bambola-afd-video-modificato-ia-fact-check/",
-     "data": "2026-12-13T14:20:51Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "9a42da7bf8b1d5de": {
-   "id": "9a42da7bf8b1d5de",
-   "sezione": "territori",
-   "notizia": {
-    "id": "9a42da7bf8b1d5de",
-    "fonte": "ilmattino",
-    "titolo": "Blitz anticamorra tra Giugliano e Pozzuoli,11 arresti tra gli affiliati del clan Longobardi - Beneduce",
-    "estratto": "I Carabinieri di Giugliano in Campania hanno eseguito un'ordinanza di misura cautelare nei confronti di 11 persone, emessa dal Gip di Napoli su richiesta della Direzione Distrettuale...",
-    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_blitz_anti_droga_dei_carabinieri_il_caso-9952720.html",
-    "pubblicato": "2026-12-15T08:59:29Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "6766ef602c1e4cb1",
-     "fonte": "repubblicasud",
-     "titolo": "Giugliano e Pozzuoli, droga acquistata dal clan: 11 arresti",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/giugliano_e_pozzuoli_droga_acquistata_dal_clan_11_arresti-425796461/",
-     "pubblicato": "2026-12-15T09:21:31Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "2e11e35eecaec3ff",
-     "fonte": "quotidianodelsud",
-     "titolo": "Bisceglie, tentato omicidio di un 18enne nel 2024: cinque arresti",
-     "estratto": "Il Quotidiano del Sud Bisceglie, tentato omicidio di un 18enne nel 2024: cinque arresti Bisceglie, svolta sul tentato omicidio di un 18enne avvenuto due anni fa: cinque arresti nell’operazione…",
-     "link": "https://www.quotidianodelsud.it/puglia/bat/cronache/nera/2026/12/17/bisceglie-tentato-omicidio-di-un-18enne-nel-2024-cinque-arresti",
-     "pubblicato": "2026-12-17T09:07:00Z",
-     "canale": "rss"
-    },
-    {
-     "id": "5c1b3dc99849c486",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Bisceglie, tentato omicidio di un 18enne: cinque arresti dopo due anni",
-     "estratto": "I fatti risalgono ad ottobre 2024: il movente sarebbe una faida tra clan per lo spaccio di droga",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2253632/bisceglie-tentato-omicidio-di-un-18enne-cinque-arresti-dopo-due-anni.html",
-     "pubblicato": "2026-12-17T09:11:00Z",
-     "canale": "rss"
-    },
-    {
-     "id": "d8989b36d59b66bb",
-     "fonte": "repubblicasud",
-     "titolo": "Agguato a un 18enne, dietro tentato omicidio di Bisceglie la guerra Strisciuglio-Capriati: 5 arresti",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/17/news/agguato_a_un_18enne_dietro_tentato_omicidio_di_bisceglie_la_guerra_strisciuglio-capriati_5_arresti-425802811/",
-     "pubblicato": "2026-12-17T10:24:23Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "9a42da7bf8b1d5de",
-    "6766ef602c1e4cb1",
-    "2e11e35eecaec3ff",
-    "5c1b3dc99849c486",
-    "d8989b36d59b66bb"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Giugliano Pozzuoli Longobardi Beneduce anticamorra | Giugliano Pozzuoli Longobardi Beneduce",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 17,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Droga tra Giugliano e Pozzuoli, 11 misure cautelari: 8 in carcere, 3 ai domiciliari",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRmpscDdrZ3ZWWUlodlhISlAwYzR2QzFQbmE3OHAwd1p6alJPaEEtLUdtVG9zYXNDVzZGTmtiUWJmZU1OV3Uxemh6TnlObUZjcVNOYWhIWDBySTlNX3o0T1dfOWJad0hsVVJvSkhIWU5uNzc2WVVLc2hCa2NUNnotSzNJR1pHZXJPZkRnUzJLMDJPV2dhZHhQTEZKc2JLRGduLXZLVmlJZ04yemkzei1vNGd0WGFwRm5CdG9icFJ5SzlYU2NucVJJMUhvbnJYN09qWHZXZUlNLWt3Um5BUXNFUTA5V25IRThCVHVKQjQ4TW1uRTlZcTFGeHg1Z0YtZnBkanlJV0FB0gGLAkFVX3lxTE52ZkllVXlPblF4QS00Q1U5YjJfOHJnLWhyVHpFNUtJdjhJYXZQT184UkJCeU9aVmwxQ1pCdlVoNEVZTndrajNjYjFQZGQ4SnNqbERkd3ptR3ZqbTRGaGQ2NmxOaGFzZzFsVDd4Zy1YWVV3ekFtVnhfeUx5VW9TR2NhZ3A1SVRvOWxHMEJweWxMek5meEJ4Zm1aSkJHdGhSWVZmQ1V3RDNZeUZ2RHk2SUR4Qm5uZ3dkM2VPay1FVjc0NS1uUnpxRUFmY3VsWDdmak1zLVVBT3h3SS0zQnVlbGtXTUk3UzI0NFpJdk5ZY3ZYM3hxOEJUY2o2ZWpKSE0xeVlMdjJHS2FOOEkxYw?oc=5",
-      "data": "2026-12-15T08:21:00Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Blitz contro lo spaccio di droga tra Pozzuoli e Giugliano: 11 arresti nel clan Longobardi-Beneduce",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo3NGNBSFJxazI5YTBWY01jandRdTNPa3dfNzV5RmI0MFVoN0hVT1hyRWdad0JqTS1maGt1Ums5aEdLSFc2NF9tRFdPcUJrMGUwak55TXZhaXVXY0dyaE1vbWhSOHl5RGt6UG5JVWRaZDgwUUZrbE5BSUhBMkdGbzR0SWxveVJnVDIzU0N2YlRwM1VoMzA4ZUE4RnYtSWx1dnV0cE5PVmR5c2FKQjBnUzc3VFIyQlhJZl90RnBIdVFrRFY4dmdj?oc=5",
-      "data": "2026-12-15T09:05:29Z"
-     }
-    ],
-    "controllato": "2026-12-22T02:49:01Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Fanpage",
-     "titolo": "Blitz contro lo spaccio di droga tra Pozzuoli e Giugliano: 11 arresti nel clan Longobardi-Beneduce",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHo3NGNBSFJxazI5YTBWY01jandRdTNPa3dfNzV5RmI0MFVoN0hVT1hyRWdad0JqTS1maGt1Ums5aEdLSFc2NF9tRFdPcUJrMGUwak55TXZhaXVXY0dyaE1vbWhSOHl5RGt6UG5JVWRaZDgwUUZrbE5BSUhBMkdGbzR0SWxveVJnVDIzU0N2YlRwM1VoMzA4ZUE4RnYtSWx1dnV0cE5PVmR5c2FKQjBnUzc3VFIyQlhJZl90RnBIdVFrRFY4dmdj?oc=5",
-     "data": "2026-12-15T09:05:29Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Scontro tra gruppi legati ai clan baresi: 18enne ferito in centro, cinque arresti",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/bisceglie-scontro-tra-gruppi-legati-ai-clan-baresi-18enne-ferito-in-storico-5-arresti-fu-una-spedizione-punitiva-3ac6ceb1-2d35-406a-b6ce-dcc1d6d97xlk.shtml",
-     "data": "2026-12-17T13:44:23Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Droga tra Giugliano e Pozzuoli, 11 misure cautelari: 8 in carcere, 3 ai domiciliari",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNRmpscDdrZ3ZWWUlodlhISlAwYzR2QzFQbmE3OHAwd1p6alJPaEEtLUdtVG9zYXNDVzZGTmtiUWJmZU1OV3Uxemh6TnlObUZjcVNOYWhIWDBySTlNX3o0T1dfOWJad0hsVVJvSkhIWU5uNzc2WVVLc2hCa2NUNnotSzNJR1pHZXJPZkRnUzJLMDJPV2dhZHhQTEZKc2JLRGduLXZLVmlJZ04yemkzei1vNGd0WGFwRm5CdG9icFJ5SzlYU2NucVJJMUhvbnJYN09qWHZXZUlNLWt3Um5BUXNFUTA5V25IRThCVHVKQjQ4TW1uRTlZcTFGeHg1Z0YtZnBkanlJV0FB0gGLAkFVX3lxTE52ZkllVXlPblF4QS00Q1U5YjJfOHJnLWhyVHpFNUtJdjhJYXZQT184UkJCeU9aVmwxQ1pCdlVoNEVZTndrajNjYjFQZGQ4SnNqbERkd3ptR3ZqbTRGaGQ2NmxOaGFzZzFsVDd4Zy1YWVV3ekFtVnhfeUx5VW9TR2NhZ3A1SVRvOWxHMEJweWxMek5meEJ4Zm1aSkJHdGhSWVZmQ1V3RDNZeUZ2RHk2SUR4Qm5uZ3dkM2VPay1FVjc0NS1uUnpxRUFmY3VsWDdmak1zLVVBT3h3SS0zQnVlbGtXTUk3UzI0NFpJdk5ZY3ZYM3hxOEJUY2o2ZWpKSE0xeVlMdjJHS2FOOEkxYw?oc=5",
-     "data": "2026-12-15T08:21:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Scontro tra gruppi legati ai clan baresi: 18enne ferito in centro, cinque arresti",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_17/bisceglie-scontro-tra-gruppi-legati-ai-clan-baresi-18enne-ferito-in-storico-5-arresti-fu-una-spedizione-punitiva-3ac6ceb1-2d35-406a-b6ce-dcc1d6d97xlk.shtml",
-     "data": "2026-12-17T13:44:23Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "e57d24078ca99984": {
-   "id": "e57d24078ca99984",
-   "sezione": "territori",
-   "notizia": {
-    "id": "e57d24078ca99984",
-    "fonte": "lacnews24",
-    "titolo": "Reggio, incendio in via Cappuccinelli: il Comune coordina le operazioni di assistenza alle famiglie evacuate",
-    "estratto": "La Protezione Civile, la Polizia Locale, i Servizi sociali e gli altri uffici competenti al fianco dei dieci nuclei che hanno dovuto lasciare lo stabile",
-    "link": "https://www.lacnews24.it/cronaca/reggio-incendio-in-via-cappuccinelli-il-comune-coordina-le-operazioni-di-assistenza-alle-famiglie-evacuate-tex3qxvy",
-    "pubblicato": "2026-12-15T11:17:13Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ff341cadcce634bf",
-     "fonte": "quotidianodelsud",
-     "titolo": "Reggio Calabria, incendio in un garage: 33 persone evacuate",
-     "estratto": "Il Quotidiano del Sud Reggio Calabria, incendio in un garage: 33 persone evacuate Incendio in un garage di via Cappuccinelli a Reggio Calabria: sono 33 le persone evacuate per precauzione Sono 33 le…",
-     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/cronaca/2026/12/15/reggio-calabria-incendio-in-un-garage-33-persone-evacuate",
-     "pubblicato": "2026-12-15T17:50:52Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "e57d24078ca99984",
-    "ff341cadcce634bf"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Reggio Cappuccinelli Comune operazioni assistenza | Reggio Cappuccinelli Comune operazioni",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 17,
-    "grandi": [],
-    "controllato": "2026-12-22T02:49:09Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "db13053123bb777b": {
-   "id": "db13053123bb777b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "db13053123bb777b",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Esame da avvocato a Bari, oggi al Palaflorio solo 344 candidati: l’avvocatura perde il suo fascino",
-    "estratto": "",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2250966/esame-da-avvocato-a-bari-oggi-al-palaflorio-solo-344-candidati-lavvocatura-perde-il-suo-fascino.html",
-    "pubblicato": "2026-12-15T11:19:54Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "4ab0f0fa31138edf",
-     "fonte": "repubblicasud",
-     "titolo": "Bari, in 344 all’esame da avvocato: dieci anni fa erano quattro volte di più",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/bari_in_344_all_esame_da_avvocato_dieci_anni_fa_erano_quattro_volte_di_piu-425797456/",
-     "pubblicato": "2026-12-15T15:29:51Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "db13053123bb777b",
-    "4ab0f0fa31138edf"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Palaflorio 344 avvocatura candidati | Bari Palaflorio 344 avvocatura",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 12,
-    "grandi": [],
-    "controllato": "2026-12-22T02:49:17Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "afe4db110813b466": {
-   "id": "afe4db110813b466",
-   "sezione": "territori",
-   "notizia": {
-    "id": "afe4db110813b466",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Incidenti stradali in Puglia, nel 2025 le vittime calano del 21,2% : 190 i morti. SS16 la strada con più sinistri",
-    "estratto": "I dati Istat: aumentano incidenti (+2%) e feriti (+1,2%), ma diminuiscono i decessi rispetto al 2024. Luglio, agosto e aprile si confermano tra i mesi più critici",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2251130/incidenti-stradali-in-puglia-nel-2025-le-vittime-calano-del-21-2-190-i-morti-ss16-la-strada-con-piu-sinistri.html",
-    "pubblicato": "2026-12-15T13:34:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ab4fe3a39b2ba977",
-     "fonte": "lacnews24",
-     "titolo": "Nel 2025 in Calabria aumentano gli incidenti (oltre 3500) ma diminuiscono le vittime: 78 in un anno",
-     "estratto": "In Calabria l'incidentalità continua a concentrarsi lungo la fascia costiera e nei comuni capoluogo di provincia. Il maggior numero di incidenti sulla Statale 106. Il report dell’Istat",
-     "link": "https://www.lacnews24.it/cronaca/nel-2025-in-calabria-aumentano-gli-incidenti-oltre-3500-ma-diminuiscono-le-vittime-78-in-un-anno-qu1pv21o",
-     "pubblicato": "2026-12-15T17:13:20Z",
-     "canale": "rss"
-    },
-    {
-     "id": "283a69114808ee92",
-     "fonte": "repubblicasud",
-     "titolo": "Rientrate in Italia le due donne rimaste ferite in un incidente stradale in Norvegia",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/15/news/rientrate_in_italia_le_due_donne_rimaste_ferite_in_un_incidente_stradale_in_norvegia-425797995/",
-     "pubblicato": "2026-12-15T18:21:02Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "3e1dad6841b09882",
-     "fonte": "giornaledisicilia",
-     "titolo": "Sono tornate in Italia le due ragazze ferite nell'incidente stradale in Norvegia",
-     "estratto": "",
-     "link": "https://gds.it/articoli/cronaca/2026/12/15/sono-tornate-in-italia-le-due-ragazze-ferite-nellincidente-stradale-in-norvegia-af80a30b-62ac-4957-bc8b-7eeb92a00a0e/",
-     "pubblicato": "2026-12-15T18:26:01Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "afe4db110813b466",
-    "ab4fe3a39b2ba977",
-    "283a69114808ee92",
-    "3e1dad6841b09882"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Puglia 2025 190 Incidenti stradali | Puglia 2025 190 Incidenti",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 10,
-    "grandi": [],
-    "controllato": "2026-12-22T02:49:25Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Grave incidente stradale nella notte a Roma: morti due giovani di 21 e 23 anni, tre feriti",
-     "link": "https://www.rainews.it/articoli/2026/12/grave-incidente-stradale-nella-notte-a-roma-morti-due-giovani-di-23-e-25-anni-13f6ce9e-f807-4d0c-9ec4-bfccb4afd47b.html",
-     "data": "2026-12-17T11:01:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "0cbd4b780f8ef7d6": {
-   "id": "0cbd4b780f8ef7d6",
-   "sezione": "territori",
-   "notizia": {
-    "id": "0cbd4b780f8ef7d6",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "«Dammi 20 euro che appartengo ai Cipriano»: a Bitonto due giovani arrestati per estorsione I NOMI",
-    "estratto": "I fatti risalgono alla tarda serata del 14 settembre scorso, quando gli indagati avrebbero minacciato il titolare di un locale per cibo da asporto",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2251245/dammi-20-euro-che-appartengo-ai-cipriano-a-bitonto-due-giovani-arrestati-per-estorsione-i-nomi.html",
-    "pubblicato": "2026-12-15T15:47:25Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "42610397a136f1aa",
-     "fonte": "repubblicasud",
-     "titolo": "Bitonto, punta la pistola contro un commerciante per estorcere 20 euro: “Appartengo”. Arrestati in 2",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/bitonto_punta_la_pistola_contro_un_commerciante_per_estorcere_20_euro_appartengo_arrestati_in_2-425797626/",
-     "pubblicato": "2026-12-15T16:20:22Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "0cbd4b780f8ef7d6",
-    "42610397a136f1aa"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Cipriano Bitonto NOMI appartengo estorsione | Cipriano Bitonto NOMI appartengo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-22T02:49:33Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "2da13f20a122bbbd": {
-   "id": "2da13f20a122bbbd",
-   "sezione": "territori",
-   "notizia": {
-    "id": "2da13f20a122bbbd",
-    "fonte": "repubblicasud",
-    "titolo": "Scontro frontale nel Tarantino: muore un uomo di 75 anni: stava rientrando a casa dopo la dialisi",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/scontro_frontale_nel_tarantino_muore_un_uomo_di_75_anni_stava_rientrando_a_casa_dopo_la_dialisi-425798390/",
-    "pubblicato": "2026-12-15T20:26:25Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "252626594fc679ac",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Frontale tra due auto nel Tarantino: muore un uomo di San Giorgio, rientrava dalla dialisi. Due i feriti",
-     "estratto": "La vittima viaggiava come passeggero su una delle vetture. In codice rosso al Santissima Annunziata di Taranto i due conducenti, entrambi tarantini",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2251659/frontale-tra-due-auto-nel-tarantino-muore-un-uomo-di-san-giorgio-rientrava-dalla-dialisi.html",
-     "pubblicato": "2026-12-15T20:42:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "2da13f20a122bbbd",
-    "252626594fc679ac"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Tarantino rientrando frontale Scontro dialisi | Tarantino rientrando frontale Scontro",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-22T19:25:14Z"
-   },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
-   "tentativi_falliti": 1,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "1c3a116a87fce0ef": {
-   "id": "1c3a116a87fce0ef",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "1c3a116a87fce0ef",
-    "fonte": "irpimedia",
-    "titolo": "In Senegal la migrazione si intreccia con pesca, energia e crisi climatica",
-    "estratto": "La città di Saint Louis è uno degli storici punti di partenza della rotta verso le Canarie, lungo la quale arrivi e vittime sono tornati a crescere fortemente nelle ultime settimane",
-    "link": "https://www.irpimedia.eu/senegal-migrazione-pesca-energia-crisi-climatica/",
-    "pubblicato": "2026-12-16T04:00:00Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "1c3a116a87fce0ef"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-16T05:58:37Z",
-   "in_pagina_dal": "2026-12-16T05:58:37Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Senegal migrazione intreccia climatica energia | Senegal migrazione intreccia climatica",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-22T02:49:41Z"
-   },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "a8fa1ccccfe57ebc": {
    "id": "a8fa1ccccfe57ebc",
    "sezione": "territori",
@@ -2012,11 +1151,11 @@
     "domanda": "Bari dissestato direttori processo asfalto | Bari dissestato direttori processo",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-22T02:43:15Z"
+    "controllato": "2026-12-23T10:16:27Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2056,7 +1195,7 @@
     "domanda": "Calabria Occhiuto riusciamo risparmio velocità | Calabria Occhiuto riusciamo risparmio",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2066,9 +1205,9 @@
       "data": "2026-12-16T12:14:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:49:49Z"
+    "controllato": "2026-12-23T10:16:35Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -2118,9 +1257,9 @@
     "errore": "",
     "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-22T02:49:57Z"
+    "controllato": "2026-12-23T10:16:43Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2160,19 +1299,19 @@
     "domanda": "Brindisi Taranto sospesi Furto treni | Brindisi Taranto sospesi Furto",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Furto di cavi di rame, sospesi i treni sulla linea Brindisi-Taranto",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPUW9iNXVnX19WSURUQTZwaTZTRkx2US10cjRuaXBydjdHVVRtQTFyX1pITEo1RFdudVNZY1dsb0VEM3NjbzhrYzI4M0JJeUJ2Q2doOF85WlZ1NlpPRklSUFdHcnFsekFoLVJuZTgxU093RnpGdDVGdXhVUjVSa0tacjVLcmZqbGF1eVBGal9VdmFpLUZibjRpZkFFcjhaSFp5OVRkNTRrY3F0X0RJdVNQT0NRSk5GTDB6QmFiZVdsZkxLRmo3aXprOEpqVFY2OFRaVTRPM1BZV1hYLVpHTGMxWEVYUElTU2hhX2czYXFpRdIB7wFBVV95cUxPUW9iNXVnX19WSURUQTZwaTZTRkx2US10cjRuaXBydjdHVVRtQTFyX1pITEo1RFdudVNZY1dsb0VEM3NjbzhrYzI4M0JJeUJ2Q2doOF85WlZ1NlpPRklSUFdHcnFsekFoLVJuZTgxU093RnpGdDVGdXhVUjVSa0tacjVLcmZqbGF1eVBGal9VdmFpLUZibjRpZkFFcjhaSFp5OVRkNTRrY3F0X0RJdVNQT0NRSk5GTDB6QmFiZVdsZkxLRmo3aXprOEpqVFY2OFRaVTRPM1BZV1hYLVpHTGMxWEVYUElTU2hhX2czYXFpRQ?oc=5",
-      "data": "2026-12-17T09:54:11Z"
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQejVtQmRzb1pyOWxBWTB0c0dNc01DSjRtMTg5bGtTc2dZTWUzY3pJeGMxMnYyQldqeHRGOGtUUGg3d2Nkakw3aW9tVW9ZY3JvZVpsLWtIeTRwVzNJTzNuZTFyZmR5d0pPTmlPT1BfSmlXdTVEQXJveVJKVXRkMDJONkpxa0dPeTRrbVNfd2NDY1p4UmFwb2NiLUtMb212TUNWQ19rREs4c0s4TjdFV2dnRl9qRDdGdkVaLXAzUDUtd1VhaWdkVWg0elpucHByeEdKd1JEbm8wcS1GR24tTEExLVFCbmsxcy1BU0HSAe8BQVVfeXFMT1FvYjV1Z19fVklEVEE2cGk2U0ZMdlEtdHI0bmlwcnY3R1VUbUExcl9aSExKNURXbnVTWWNXbG9FRDNzY284a2MyODNCSXlCdkNnaDhfOVpWdTZaT0ZJUlBXR3JxbHpBaC1SbmU4MVNPd0Z6RnQ1RnV4VVI1UmtLWnI1S3JmamxhdXlQRmpfVXZhaS1GYm40aWZBRXI4WkhaeTlUZDU0a2NxdF9ESXVTUE9DUUpORkwwekJhYmVXbGZMS0ZqN2l6azhKalRWNjhUWlU0TzNQWVdYWC1aR0xjMVhFWFBJU1NoYV9nM2FxaUU?oc=5",
+      "data": "2026-12-17T09:50:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:50:05Z"
+    "controllato": "2026-12-23T10:16:51Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -2276,9 +1415,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:50:13Z"
+    "controllato": "2026-12-23T10:16:59Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2309,9 +1448,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:50:30Z"
+    "controllato": "2026-12-23T10:17:07Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2342,9 +1481,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:50:34Z"
+    "controllato": "2026-12-23T10:17:11Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2593,11 +1732,11 @@
     "domanda": "Bari Brt segnaletica lungomare riservata | Bari Brt segnaletica lungomare",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-22T02:50:42Z"
+    "controllato": "2026-12-23T10:17:19Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2647,9 +1786,9 @@
       "data": "2026-12-17T11:22:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:50:50Z"
+    "controllato": "2026-12-23T10:17:27Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3510,9 +2649,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-22T02:43:32Z"
+    "controllato": "2026-12-23T10:17:35Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3568,7 +2707,7 @@
     "domanda": "Riace commissariamento consiglieri cautelare sospende | Riace commissariamento consiglieri cautelare",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3585,9 +2724,9 @@
       "data": "2026-12-18T10:07:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:43:40Z"
+    "controllato": "2026-12-23T10:17:43Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3671,11 +2810,11 @@
     "domanda": "Autobus Bari Pane Brt pomodoro | Autobus Bari Pane Brt",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T02:43:48Z"
+    "controllato": "2026-12-23T10:17:51Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3712,10 +2851,10 @@
    "in_pagina_dal": "2026-12-18T09:42:36Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Galatone Pos arrestati pagate droga | Galatone Pos arrestati pagate",
+    "domanda": "Galatone Pos arrestati pagate droga",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3723,11 +2862,18 @@
       "titolo": "Dosi di droga pagate con il Pos, due arresti in Salento",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYlVFbjFpY0FXYXFvejAtSTRaaG1Zem9YQmRxSnd1TEFTU1JJUmRCN214a0FpX25OYnJWa1pNMFZFRmxYel9QUzlqRWhyZ1k5MTkzVVJMcGVtVDZXQXdLbFFqZ2tkeGZ1Tll2UTZFRjJUbjNPVkx5NW1zMmItZ0VCY2FZN0RDb2dVZWVYaEx3Sk1mek9QNG1WM2UtbGZmT2hPUklhQUFXd2s2LWJZaWhBUFlJT2NLU1U2QlF4SzJrLWtfNkFDcEdkaFNwaUNRSm8wTEFyZXRONk9md9IB3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v?oc=5",
       "data": "2026-12-16T10:26:00Z"
+     },
+     {
+      "testata": "TGCom24",
+      "dominio": "tgcom24.mediaset.it",
+      "titolo": "Lecce, droga acquistata con il bancomat: gli spacciatori si organizzano con il pos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2dkdE1tenpJRV9FUE5US0J4NjRRZEtYUmQ3ckhnQ3FDaUxLNE0tZDFLcmlMYmljb0FJampQWXBYaWpPQ2NtREVTaURkQ3JmT09MNGlLdFEyZ1QtcXlRLTUzeWxFck1uREI2cThGLWVjWmw4c0cwc0o3bEdDS0gwcm1ndEJlNkZScHlUc28yRERsbDVuSFhHWTk1ZzV3Rk5pZFFBNTJSRUxjZ9IBb0FVX3lxTFBaR1dCNk95NnJmVVhxUDJqSFJhLVg3dS1NdkE4YTJHOTM5c2NQTTJOQmFEektPaGxVTzVUS3VYYWVjT2d4ajA1TkdjcmZOdHRsLXpvQU9BbWxxYk5QeWxrRkdaUlh0QW1HcEhXRWRITQ?oc=5",
+      "data": "2026-12-16T10:57:29Z"
      }
     ],
-    "controllato": "2026-12-22T02:43:56Z"
+    "controllato": "2026-12-23T10:17:59Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3735,6 +2881,14 @@
      "titolo": "Dosi di droga pagate con il Pos, due arresti in Salento",
      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUnRWYmFvUHJwUm4xRzdRMTBsNnZEY3ZqQ3JXNENsakdaMWllbUd1N2poVjFnaVM5VEc1Rk5GLTNrYTc0V1h3ZnpnT25ORnpXZU9ud3FUV3pZTjNNSFUtay1oZGVvRHpPOVZDOFlYeHBsaXUxZElvdC1VSldSZGJZTDc1S290STJtWGVNVUt0VnpzRGFITDJvcW9aRWx2WEFxTjhPc19kWkcxRUd3Sy1naHR5ZkNyUFNHZHFzZVVMa0lhdzFsVG9wU1EyUU1tLUlacms3S3N1czFDWFJaYm1v0gHfAUFVX3lxTE5SdFZiYW9QcnBSbjFHN1ExMGw2dkRjdmpDclc0Q2xqR1oxaWVtR3U3amhWMWdpUzlURzVGTkYtM2thNzRXWHdmemdPbk5GeldlT253cVRXellOM01IVS1rLWhkZW9Eek85VkM4WVh4cGxpdTFkSW90LVVKV1JkYllMNzVLb3RJMm1YZU1VS3RWenNEYUhMMm9xb1pFbHZYQXFOOE9zX2RaRzFFR3dLLWdodHlmQ3JQU0dkcXNlVUxrSWF3MWxUb3BTUTJRTW0tSVpyazdLc3VzMUNYUlpibW8?oc=5",
      "data": "2026-12-16T10:31:30Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "TGCom24",
+     "titolo": "Lecce, droga acquistata con il bancomat: gli spacciatori si organizzano con il pos",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM2dkdE1tenpJRV9FUE5US0J4NjRRZEtYUmQ3ckhnQ3FDaUxLNE0tZDFLcmlMYmljb0FJampQWXBYaWpPQ2NtREVTaURkQ3JmT09MNGlLdFEyZ1QtcXlRLTUzeWxFck1uREI2cThGLWVjWmw4c0cwc0o3bEdDS0gwcm1ndEJlNkZScHlUc28yRERsbDVuSFhHWTk1ZzV3Rk5pZFFBNTJSRUxjZ9IBb0FVX3lxTFBaR1dCNk95NnJmVVhxUDJqSFJhLVg3dS1NdkE4YTJHOTM5c2NQTTJOQmFEektPaGxVTzVUS3VYYWVjT2d4ajA1TkdjcmZOdHRsLXpvQU9BbWxxYk5QeWxrRkdaUlh0QW1HcEhXRWRITQ?oc=5",
+     "data": "2026-12-16T10:57:29Z",
      "da": "termometro",
      "prima": true
     }
@@ -3776,11 +2930,11 @@
     "domanda": "Catanzaro Talerico Anac Corte Università | Catanzaro Talerico Anac Corte",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T02:44:04Z"
+    "controllato": "2026-12-23T10:18:03Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3811,9 +2965,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-22T02:44:28Z"
+    "controllato": "2026-12-23T10:18:11Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3989,7 +3143,7 @@
       "dominio": "open.online",
       "titolo": "Dai selfie sulle tombe dei boss alle crociere con il figlio di Provenzano: il business del turismo legato alla mafia",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkRBRzd0S0dLa2NIR0FXUURKMDNQR0hZYnVweW1WOEdBNXhuTXFTdUFyaE9MNHQ3VnJuQ2RJUnM2OVdMZ1d0T0Itd2R5MUdDcVRmNTBXbTVIVWlMQmdXR3lzX202WlcxS1hVOTREbGRRczg1Z2djZzdZT3JFczA1R1R1NjNkUndwMlRzN2E3bVVzbjhvOWtSa3pGS1lCUUhfOW85UWF3?oc=5",
-      "data": "2026-12-14T17:03:33Z"
+      "data": "2026-12-14T08:00:00Z"
      },
      {
       "testata": "La Stampa",
@@ -3999,9 +3153,9 @@
       "data": "2026-12-15T04:00:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:44:36Z"
+    "controllato": "2026-12-23T10:18:19Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4073,11 +3227,11 @@
     "domanda": "Caccia Galli Singapore 100 superbonus | Caccia Galli Singapore 100",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T02:44:40Z"
+    "controllato": "2026-12-23T10:18:23Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4106,7 +3260,7 @@
     "domanda": "Rosario Aitala Corte Penale Internazionale | Rosario Aitala Corte Penale",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "HuffPost Italia",
@@ -4116,9 +3270,9 @@
       "data": "2026-12-21T13:48:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:44:48Z"
+    "controllato": "2026-12-23T10:18:31Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4184,9 +3338,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:44:56Z"
+    "controllato": "2026-12-23T10:18:39Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4302,9 +3456,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:45:04Z"
+    "controllato": "2026-12-23T10:18:47Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4344,11 +3498,11 @@
     "domanda": "Casertano testamento sequestro ottenere eredità | Casertano testamento sequestro ottenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-22T02:45:21Z"
+    "controllato": "2026-12-23T10:18:55Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4388,11 +3542,11 @@
     "domanda": "Foggia Gaza famiglia pensiero rimaste | Foggia Gaza famiglia pensiero",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-22T02:45:29Z"
+    "controllato": "2026-12-23T10:19:03Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4442,7 +3596,7 @@
     "domanda": "Lecce Mariano intimidazione trafitto animale",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4459,9 +3613,9 @@
       "data": "2026-12-19T16:07:55Z"
      }
     ],
-    "controllato": "2026-12-22T02:45:37Z"
+    "controllato": "2026-12-23T10:19:11Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4537,9 +3691,9 @@
       "data": "2026-12-15T23:00:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:45:41Z"
+    "controllato": "2026-12-23T10:19:23Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4679,11 +3833,11 @@
     "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T02:45:49Z"
+    "controllato": "2026-12-23T10:19:31Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5444,9 +4598,9 @@
     "errore": "",
     "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-22T02:45:57Z"
+    "controllato": "2026-12-23T10:19:39Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5533,9 +4687,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-22T02:46:05Z"
+    "controllato": "2026-12-23T10:19:47Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5662,9 +4816,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T02:46:13Z"
+    "controllato": "2026-12-23T10:19:55Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5693,13 +4847,30 @@
     "domanda": "Valditara festeggia governo scuola deciso | Valditara festeggia governo scuola",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-22T02:46:29Z"
+    "risultati": 5,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Valditara, soppresso il taglio di docenti e personale Ata della scuola, come promesso",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd3RxNjNjd1BkbnVRbjlNTmtySVFxRnlfSGJTNHh3bjJOWFJSdEMzU0tXMnZ3bXkwck1CVDNkUHV2Nkh1by1ieDZlZm5fY1l0YzlueXk1Q0RrZzBqYTZLTThFaEt3TEhZRnpQaDMzdVhMcmMyN29RZm1jZmQwRk9ySGZTSm1KRWFqOUstaks4eFlOTWNPZE1JR2J6ZEdwTnRhdlZzZXRRTTVUUFprdGljSFpxQVZ1UTM5WHU3Wl9uWXNmcjFDVGlGX1FGZmhGLVlRV1huaE1FVnJBMEpOWEJYRExwVmlaNUZqcnFOSF9mRDJISlF5dnZxWUdfZGhHczd1X3RpWkpEVjc?oc=5",
+      "data": "2026-12-15T19:35:00Z"
+     }
+    ],
+    "controllato": "2026-12-23T10:20:03Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Valditara, soppresso il taglio di docenti e personale Ata della scuola, come promesso",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd3RxNjNjd1BkbnVRbjlNTmtySVFxRnlfSGJTNHh3bjJOWFJSdEMzU0tXMnZ3bXkwck1CVDNkUHV2Nkh1by1ieDZlZm5fY1l0YzlueXk1Q0RrZzBqYTZLTThFaEt3TEhZRnpQaDMzdVhMcmMyN29RZm1jZmQwRk9ySGZTSm1KRWFqOUstaks4eFlOTWNPZE1JR2J6ZEdwTnRhdlZzZXRRTTVUUFprdGljSFpxQVZ1UTM5WHU3Wl9uWXNmcjFDVGlGX1FGZmhGLVlRV1huaE1FVnJBMEpOWEJYRExwVmlaNUZqcnFOSF9mRDJISlF5dnZxWUdfZGhHczd1X3RpWkpEVjc?oc=5",
+     "data": "2026-12-15T19:35:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": []
   },
   "ef020041b32bf56d": {
@@ -5747,7 +4918,7 @@
     "domanda": "Giugliano Aggredisce carabinieri incendiare materiali | Giugliano Aggredisce carabinieri incendiare",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5757,9 +4928,9 @@
       "data": "2026-12-19T08:08:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:46:37Z"
+    "controllato": "2026-12-23T10:20:11Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5824,9 +4995,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-22T02:46:45Z"
+    "controllato": "2026-12-23T10:20:19Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5876,11 +5047,11 @@
     "domanda": "Casal Principe precedenza scoppia quattro | Casal Principe precedenza scoppia",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-22T02:46:49Z"
+    "controllato": "2026-12-23T10:20:23Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5935,7 +5106,7 @@
     "domanda": "Napoli Bagnoli carbonizzati parcheggio coinvolti | Napoli Bagnoli carbonizzati parcheggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5945,9 +5116,9 @@
       "data": "2026-12-19T09:10:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:46:57Z"
+    "controllato": "2026-12-23T10:20:31Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5997,9 +5168,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:05Z"
+    "controllato": "2026-12-23T10:20:39Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6041,9 +5212,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T02:47:13Z"
+    "controllato": "2026-12-23T10:20:47Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6945,11 +6116,11 @@
     "domanda": "Castellaneta Marina Consiglio Comune assegnazione | Castellaneta Marina Consiglio Comune",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T02:42:31Z"
+    "controllato": "2026-12-23T10:20:55Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7009,9 +6180,9 @@
       "data": "2026-12-19T15:13:00Z"
      }
     ],
-    "controllato": "2026-12-22T02:42:35Z"
+    "controllato": "2026-12-23T10:21:03Z"
    },
-   "ultimo_controllo": "2026-12-22T02:42:08Z",
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7807,7 +6978,15 @@
    },
    "ultimo_controllo": "2026-12-22T02:42:08Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "La mostra che svela scene e retroscena di Raffaella Carrà",
+     "link": "https://www.ilgiornale.it/news/tv/la-mostra-che-svela-scene-e-retroscena-di-raffaella-carra/",
+     "data": "2026-12-23T05:36:54Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "d883082dea8c6ed1": {
@@ -9511,11 +8690,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/usura_coppia_costretta_a_cedere_due_farmacie_dopo_prestito_denunciato_imprenditore_usuraio-425817804/",
      "pubblicato": "2026-12-22T11:19:42Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "4cbe4540d24506a7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Usura ai danni di farmacisti leccesi, sequestro da 570mila euro a un imprenditore materano",
+     "estratto": "Il Quotidiano del Sud Usura ai danni di farmacisti leccesi, sequestro da 570mila euro a un imprenditore materano La Finanza di Lecce sequestra 570mila euro a un imprenditore di Matera, accusato di…",
+     "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/giudiziaria/2026/12/23/usura-ai-danni-di-farmacisti-leccesi-sequestro-da-570mila-euro-a-un-imprenditore-materano",
+     "pubblicato": "2026-12-23T09:19:18Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "0d4a2ad9a72b986c",
-    "3f2ac7cddd5a3c4b"
+    "3f2ac7cddd5a3c4b",
+    "4cbe4540d24506a7"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T19:23:13Z",
@@ -9860,7 +9049,16 @@
    },
    "ultimo_controllo": "2026-12-23T01:26:52Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il fallimento (col botto) delle ordinanze anti-botti",
+     "link": "https://www.ilgiornale.it/news/attualita/il-fallimento-col-botto-delle-ordinanze-anti-botti/",
+     "data": "2026-12-20T11:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
@@ -10016,6 +9214,553 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjBHQXUyRnU3V3pXWk9ZLWVYbDlSMm10RUU1NXZ1SnBQajdDbUN5NGdlV2ozUHJzZ21zbDhnMl9kTTU5Q1htUlRsSU5Ya1E4Y0VNcXdKRnN3dXFza2ViU2lYSDB5WWNJblpHeXl1b2xiOVNqWEpLaFdUUzY5NjJqeUszUXYxRm1YbS1USUc3bjItTTNaUktoRDVmYV9fT2VpZFN6SnRkRk9kb01KU3hzRTJrTEY1VXM0UzZhREk1VERmcXBiMzhBUTNtdm9XNmtOLTFPRWxSRFcyUQ?oc=5",
      "data": "2026-12-21T12:39:43Z",
      "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "fc5bf0c766dab43d": {
+   "id": "fc5bf0c766dab43d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fc5bf0c766dab43d",
+    "fonte": "lacnews24",
+    "titolo": "Arsenale da guerra nascosto nel cuore dell’Aspromonte: i carabinieri sequestrano 12 armi, oltre 1.100 munizioni e tre bombe",
+    "estratto": "Il deposito clandestino è stato individuato in una zona impervia di Sant’Agata del Bianco. Necessario l’intervento degli artificieri per la messa in sicurezza e la distruzione degli ordigni militari",
+    "link": "https://www.lacnews24.it/cronaca/arsenale-da-guerra-nascosto-nel-cuore-dellaspromonte-i-carabinieri-sequestrano-12-armi-oltre-1100-munizioni-e-tre-bombe-fmt274ns",
+    "pubblicato": "2026-12-23T06:10:19Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "61e6a49abfc6e365",
+     "fonte": "quotidianodelsud",
+     "titolo": "Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano",
+     "estratto": "Il Quotidiano del Sud Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano I Carabinieri scoprono a Sant’Agata del Bianco un deposito clandestino con 12 armi, oltre 1.100…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/criminalita/2026/12/23/aspromonte-arsenale-nascosto-a-santagata-del-bianco-12-armi-e-3-bombe-a-mano",
+     "pubblicato": "2026-12-23T07:30:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "fc5bf0c766dab43d",
+    "61e6a49abfc6e365"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Aspromonte carabinieri sequestrano munizioni Arsenale | Aspromonte carabinieri sequestrano munizioni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:14Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
+     "data": "2026-12-23T07:01:24Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "c442f5b567cccd67": {
+   "id": "c442f5b567cccd67",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c442f5b567cccd67",
+    "fonte": "ilmattino",
+    "titolo": "Comune di Napoli, Avs decide di non arretrare: in ballo liste e assessorati, domani i vertici del partito in città",
+    "estratto": "Non si sbroglierà domani, almeno non del tutto, la vicenda della ricomposizione del rapporto di Avs con la coalizione che sostiene la ricandidatura di Gaetano Manfredi. Da Angelo Bonelli e...",
+    "link": "https://www.ilmattino.it/napoli/politica/comune_di_napoli_avs_decide_di_non_arretrare_in_ballo_liste_e_assessorati-9963523.html",
+    "pubblicato": "2026-12-20T22:40:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ba531a3769f239b4",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, Manfredi: “Stadio patrimonio identitario, aspetto progetto di De Laurentiis”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_manfredi_stadio_patrimonio_identitario_aspetto_progetto_di_de_laurentiis-425818577/",
+     "pubblicato": "2026-12-22T15:53:49Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c442f5b567cccd67",
+    "ba531a3769f239b4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Avs assessorati arretrare vertici | Napoli Avs assessorati arretrare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:18Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
+     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
+     "data": "2026-12-22T19:55:04Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "21d262687ba2637a": {
+   "id": "21d262687ba2637a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "21d262687ba2637a",
+    "fonte": "lacnews24",
+    "titolo": "Un chilo di cocaina da consegnare nel Potentino, scatta il blitz della polizia: arrestate 3 persone tra cui una coppia calabrese",
+    "estratto": "L’operazione degli agenti a Tito dopo gli accertamenti su un’auto proveniente dalla Calabria. Disposta la custodia cautelare in carcere per i due uomini, domiciliari per la donna",
+    "link": "https://www.lacnews24.it/cronaca/un-chilo-di-cocaina-da-consegnare-nel-potentino-scatta-il-blitz-della-polizia-arrestate-3-persone-tra-cui-una-coppia-calabrese-hjg4amx0",
+    "pubblicato": "2026-12-22T17:03:13Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7f80f89927e55821",
+     "fonte": "repubblicasud",
+     "titolo": "Aversa, oltre mezzo chilo di cocaina e crack nascosto in cucina: arrestato un 21enne",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/aversa_oltre_mezzo_chilo_di_cocaina_e_crack_nascosto_in_cucina_arrestato_un_21enne-425819940/",
+     "pubblicato": "2026-12-22T17:55:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "21d262687ba2637a",
+    "7f80f89927e55821"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Potentino consegnare arrestate calabrese cocaina | Potentino consegnare arrestate calabrese",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:26Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e228fade896a0e1f": {
+   "id": "e228fade896a0e1f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e228fade896a0e1f",
+    "fonte": "lacnews24",
+    "titolo": "Consiglio regionale, le opposizioni contro la legge omnibus: «Manca il confronto nelle Commissioni»",
+    "estratto": "Dieci consiglieri di minoranza contestano l’esame della proposta di legge da 34 articoli, che modifica numerose norme regionali, senza il preventivo passaggio nelle Commissioni. Nel mirino i soli…",
+    "link": "https://www.lacnews24.it/politica/consiglio-regionale-le-opposizioni-contro-la-legge-omnibus-manca-il-confronto-nelle-commissioni-c012xrhz",
+    "pubblicato": "2026-12-21T09:50:18Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7c4802a7a3ef8bf0",
+     "fonte": "quotidianodelsud",
+     "titolo": "Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro",
+     "estratto": "Il Quotidiano del Sud Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro Il Consiglio regionale della Calabria approva la manovra 2027-2029 dopo otto ore di seduta…",
+     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/regionale/2026/12/23/manovra-regione-calabria-si-dopo-otto-ore-sanita-e-omnibus-accendono-lo-scontro",
+     "pubblicato": "2026-12-23T07:50:27Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e228fade896a0e1f",
+    "7c4802a7a3ef8bf0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Manca Commissioni opposizioni Consiglio regionale | Manca Commissioni opposizioni Consiglio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:34Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "650013a4089fa8fd": {
+   "id": "650013a4089fa8fd",
+   "sezione": "territori",
+   "notizia": {
+    "id": "650013a4089fa8fd",
+    "fonte": "lacnews24",
+    "titolo": "Processo Maestrale: i motivi dell’assoluzione di Cesare Pasqua dalle accuse di scambio elettorale e concorso esterno",
+    "estratto": "Il Tribunale di Vibo Valentia deposita le motivazioni del verdetto che ha preso in esame anche le risultanze investigative confluite nelle operazioni Olimpo e Imperium. Per l’ex dirigente dell’Asp…",
+    "link": "https://www.lacnews24.it/cronaca/processo-maestrale-i-motivi-dellassoluzione-di-cesare-pasqua-dalle-accuse-di-scambio-elettorale-e-concorso-esterno-ci12qski",
+    "pubblicato": "2026-12-22T11:38:29Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7d30a4c2b4a2f7fb",
+     "fonte": "quotidianodelsud",
+     "titolo": "Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani",
+     "estratto": "Il Quotidiano del Sud Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani Il Tribunale di Vibo deposita le 2600 pagine delle motivazioni del verdetto del…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/giudiziaria/2026/12/22/processo-maestrale-imperium-olimpo-i-motivi-dellassoluzione-dei-fratelli-stillitani",
+     "pubblicato": "2026-12-22T14:49:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "650013a4089fa8fd",
+    "7d30a4c2b4a2f7fb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Processo Maestrale Cesare Pasqua assoluzione | Processo Maestrale Cesare Pasqua",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:42Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0a8c9ee39ed64f45": {
+   "id": "0a8c9ee39ed64f45",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0a8c9ee39ed64f45",
+    "fonte": "lacnews24",
+    "titolo": "Più presenze, ma soggiorni più brevi nell’estate 2026: il paradosso del turismo in Calabria",
+    "estratto": "Il report di Osserva Calabria evidenzia il calo dei turisti italiani, compensato dalla crescita degli stranieri. Cosenza e Vibo trainano il settore, Crotone unica provincia in negativo. Le proposte…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/piu-presenza-ma-soggiorni-piu-brevi-nellestate-2026-il-paradosso-del-turismo-in-calabria-rteeatku",
+    "pubblicato": "2026-12-21T08:50:15Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9d21523ddf0a2ff7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Calabria, più turisti ma i soggiorni sono più brevi",
+     "estratto": "Il Quotidiano del Sud Calabria, più turisti ma i soggiorni sono più brevi Turisti in Calabria, calano gli italiani, aumentano gli stranieri. Le province di Cosenza e Vibo concentrano insieme oltre…",
+     "link": "https://www.quotidianodelsud.it/calabria/economia/statistiche/2026/12/22/calabria-piu-turisti-ma-i-soggiorni-sono-piu-brevi",
+     "pubblicato": "2026-12-22T08:45:28Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "0a8c9ee39ed64f45",
+    "9d21523ddf0a2ff7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Calabria 2026 soggiorni paradosso presenze | Calabria 2026 soggiorni paradosso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:50Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "59144511a699bc3f": {
+   "id": "59144511a699bc3f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "59144511a699bc3f",
+    "fonte": "repubblicasud",
+    "titolo": "Taormina, il sindaco De Luca pronto alle dimissioni: “Ma farò il mio dovere fino in fondo”",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/politica/2026/12/21/news/taormina_de_luca_pronto_alle_dimissioni_dopo_l_epifania_ma_faro_il_mio_dovere_fino_in_fondo-425816265/",
+    "pubblicato": "2026-12-21T19:07:38Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "b95d951a358775b8",
+     "fonte": "lacnews24",
+     "titolo": "Taormina, De Luca evoca le dimissioni ma resta sindaco: la partita delle Regionali siciliane",
+     "estratto": "Il leader di Sud chiama Nord annuncia un possibile addio anticipato al Comune, ma non indica una data. La scelta è legata al calendario elettorale del 2027: nessun atto di dimissioni risulta…",
+     "link": "https://www.lacnews24.it/politica/taormina-de-luca-evoca-le-dimissioni-ma-resta-sindaco-la-partita-delle-regionali-siciliane-l8sxb9dw",
+     "pubblicato": "2026-12-23T07:50:46Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "59144511a699bc3f",
+    "b95d951a358775b8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taormina Luca dimissioni sindaco pronto | Taormina Luca dimissioni sindaco",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:58Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a79ad740b6a80eb5": {
+   "id": "a79ad740b6a80eb5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a79ad740b6a80eb5",
+    "fonte": "repubblicasud",
+    "titolo": "Natuzzi, la second life tra arredi per yacht e hotel: c’è il sì della Regione ma i sindacati frenano",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/natuzzi_second_life_yacht_hotel_si_regione_sindacati_frenano-425819330/",
+    "pubblicato": "2026-12-23T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "8a54d2d355f2fb01",
+     "fonte": "quotidianodelsud",
+     "titolo": "Natuzzi, il nuovo piano industriale punta a zero esuberi",
+     "estratto": "Il Quotidiano del Sud Natuzzi, il nuovo piano industriale punta a zero esuberi Vertenza Natuzzi, l’azienda presenta il piano: zero esuberi e nuova strategia. I sindacati valutano positivamente. Il…",
+     "link": "https://www.quotidianodelsud.it/puglia/economia/economia/industria/2026/12/23/natuzzi-il-nuovo-piano-industriale-punta-a-zero-esuberi",
+     "pubblicato": "2026-12-23T09:37:58Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a79ad740b6a80eb5",
+    "8a54d2d355f2fb01"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natuzzi Regione sindacati frenano second | Natuzzi Regione sindacati frenano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:06Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
+     "link": "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-AJ5gHDtC",
+     "data": "2026-12-21T18:13:36Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "8a91a6d46b41b352": {
+   "id": "8a91a6d46b41b352",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8a91a6d46b41b352",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Copertino, 18enne attraversa i binari con le cuffie e viene urtato da un treno: ferito",
+    "estratto": "L'incidente intorno alle 13.45 sulla tratta Carmiano-Copertino. Il giovane, trasportato in ospedale in codice giallo, ha riportato un lieve trauma alla coscia",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2260582/copertino-18enne-attraversa-i-binari-con-le-cuffie-e-viene-urtato-da-un-treno-ferito.html",
+    "pubblicato": "2026-12-22T20:42:19Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b8b6750e6f9ac65a",
+     "fonte": "repubblicasud",
+     "titolo": "Attraversa con le sbarre abbassate e le cuffie: 18enne urtato da un treno, è ferito a una gamba",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/attraversa_sbarre_abbassate_cuffie_18enne_urtato_da_treno_ferito-425819655/",
+     "pubblicato": "2026-12-22T21:07:45Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "8a91a6d46b41b352",
+    "b8b6750e6f9ac65a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Copertino attraversa binari cuffie urtato | Copertino attraversa binari cuffie",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 23,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:14Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ce74ee6d4c553182": {
+   "id": "ce74ee6d4c553182",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ce74ee6d4c553182",
+    "fonte": "lacnews24",
+    "titolo": "Santa Maria del Cedro, cade l'amministrazione Vetere: si dimettono in sette",
+    "estratto": "Il Comune finirà sotto gestione commissariale dopo l'accordo tra quattro esponenti dell'opposizione e tre della maggioranza. Cittadini alle urne nella prossima primavera",
+    "link": "https://www.lacnews24.it/politica/santa-maria-del-cedro-cade-lamministrazione-vetere-si-dimettono-in-sette-v90fr9b7",
+    "pubblicato": "2026-12-23T07:49:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b9181786837522d7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta",
+     "estratto": "Il Quotidiano del Sud Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta Sette consiglieri sfiduciano il sindaco, Ugo Vetere, e la giunta a Santa Maria del Cedro. Con la sfiducia il…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/attualita/2026/12/23/santa-maria-del-cedro-sfiduciato-il-sindaco-ugo-vetere-e-la-giunta",
+     "pubblicato": "2026-12-23T08:01:50Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ce74ee6d4c553182",
+    "b9181786837522d7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Santa Maria Cedro Vetere amministrazione | Santa Maria Cedro Vetere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:22Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8f17445bc3fd1ee9": {
+   "id": "8f17445bc3fd1ee9",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "8f17445bc3fd1ee9",
+    "fonte": "irpimedia",
+    "titolo": "La società di Beretta in Russia è stata sanzionata (troppo tardi) dall’Unione europea",
+    "estratto": "Due anni fa IrpiMedia ha svelato come Russian Eagle, di proprietà dell’azienda italiana, importasse fucili e munizioni in Russia nonostante l’embargo. Le sanzioni Ue arrivano quando Russian Eagle è…",
+    "link": "https://www.irpimedia.eu/unione-europea-societa-beretta-in-russia-sanzionata-troppo-tardi/",
+    "pubblicato": "2026-12-23T04:00:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "8f17445bc3fd1ee9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Beretta Russia Unione sanzionata società | Beretta Russia Unione sanzionata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:30Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "57acc397ead15460": {
+   "id": "57acc397ead15460",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "57acc397ead15460",
+    "fonte": "valigiablu",
+    "titolo": "Rete Pace e Disarmo e Ucraina: perché la proposta non regge",
+    "estratto": "La proposta di usare i 210 miliardi di asset russi congelati come garanzia per la pace chiede finalmente qualcosa a Mosca. Ma da sola non basta: la leva esiste già, l'Onu può solo raccomandare e gli…",
+    "link": "https://www.valigiablu.it/asset-russi-congelati-ucraina-armi-pacifismo/",
+    "pubblicato": "2026-12-23T09:32:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "57acc397ead15460"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rete Pace Disarmo Ucraina proposta | Rete Pace Disarmo Ucraina",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [
+     {
+      "testata": "il manifesto",
+      "dominio": "ilmanifesto.it",
+      "titolo": "“L’Europa non chiuda la porta a chi in Ucraina rifiuta di combattere”",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZhZlozb1ZGZEdGdzdlbFRDRXVjU1pKMUtPMGt6V1paZjdJVFN2UFdXWG1lU3lSTFNITTdDaVpoSWlOV2pGSG9JOTRZdF8weF9IT2JEcW9WMjlRdTdjbHBqXy1xVVlKTk9JS1VUYWtQOEZITlVEeE9vdUhkalItR25ISFhnd1Z3VXRyczlvWVBkVDI5YkZuNFZONkwxQQ?oc=5",
+      "data": "2026-12-22T10:26:30Z"
+     }
+    ],
+    "controllato": "2026-12-23T10:14:38Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "il manifesto",
+     "titolo": "“L’Europa non chiuda la porta a chi in Ucraina rifiuta di combattere”",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZhZlozb1ZGZEdGdzdlbFRDRXVjU1pKMUtPMGt6V1paZjdJVFN2UFdXWG1lU3lSTFNITTdDaVpoSWlOV2pGSG9JOTRZdF8weF9IT2JEcW9WMjlRdTdjbHBqXy1xVVlKTk9JS1VUYWtQOEZITlVEeE9vdUhkalItR25ISFhnd1Z3VXRyczlvWVBkVDI5YkZuNFZONkwxQQ?oc=5",
+     "data": "2026-12-22T10:26:30Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []

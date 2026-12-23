@@ -1320,11 +1320,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/usura_coppia_costretta_a_cedere_due_farmacie_dopo_prestito_denunciato_imprenditore_usuraio-425817804/",
      "pubblicato": "2026-12-22T11:19:42Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "4cbe4540d24506a7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Usura ai danni di farmacisti leccesi, sequestro da 570mila euro a un imprenditore materano",
+     "estratto": "Il Quotidiano del Sud Usura ai danni di farmacisti leccesi, sequestro da 570mila euro a un imprenditore materano La Finanza di Lecce sequestra 570mila euro a un imprenditore di Matera, accusato di…",
+     "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/giudiziaria/2026/12/23/usura-ai-danni-di-farmacisti-leccesi-sequestro-da-570mila-euro-a-un-imprenditore-materano",
+     "pubblicato": "2026-12-23T09:19:18Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "0d4a2ad9a72b986c",
-    "3f2ac7cddd5a3c4b"
+    "3f2ac7cddd5a3c4b",
+    "4cbe4540d24506a7"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T19:23:13Z",
@@ -1587,7 +1597,16 @@
    },
    "ultimo_controllo": "2026-12-23T01:26:52Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il fallimento (col botto) delle ordinanze anti-botti",
+     "link": "https://www.ilgiornale.it/news/attualita/il-fallimento-col-botto-delle-ordinanze-anti-botti/",
+     "data": "2026-12-20T11:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
@@ -1661,6 +1680,553 @@
      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjBHQXUyRnU3V3pXWk9ZLWVYbDlSMm10RUU1NXZ1SnBQajdDbUN5NGdlV2ozUHJzZ21zbDhnMl9kTTU5Q1htUlRsSU5Ya1E4Y0VNcXdKRnN3dXFza2ViU2lYSDB5WWNJblpHeXl1b2xiOVNqWEpLaFdUUzY5NjJqeUszUXYxRm1YbS1USUc3bjItTTNaUktoRDVmYV9fT2VpZFN6SnRkRk9kb01KU3hzRTJrTEY1VXM0UzZhREk1VERmcXBiMzhBUTNtdm9XNmtOLTFPRWxSRFcyUQ?oc=5",
      "data": "2026-12-21T12:39:43Z",
      "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "fc5bf0c766dab43d": {
+   "id": "fc5bf0c766dab43d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fc5bf0c766dab43d",
+    "fonte": "lacnews24",
+    "titolo": "Arsenale da guerra nascosto nel cuore dell’Aspromonte: i carabinieri sequestrano 12 armi, oltre 1.100 munizioni e tre bombe",
+    "estratto": "Il deposito clandestino è stato individuato in una zona impervia di Sant’Agata del Bianco. Necessario l’intervento degli artificieri per la messa in sicurezza e la distruzione degli ordigni militari",
+    "link": "https://www.lacnews24.it/cronaca/arsenale-da-guerra-nascosto-nel-cuore-dellaspromonte-i-carabinieri-sequestrano-12-armi-oltre-1100-munizioni-e-tre-bombe-fmt274ns",
+    "pubblicato": "2026-12-23T06:10:19Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "61e6a49abfc6e365",
+     "fonte": "quotidianodelsud",
+     "titolo": "Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano",
+     "estratto": "Il Quotidiano del Sud Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano I Carabinieri scoprono a Sant’Agata del Bianco un deposito clandestino con 12 armi, oltre 1.100…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/criminalita/2026/12/23/aspromonte-arsenale-nascosto-a-santagata-del-bianco-12-armi-e-3-bombe-a-mano",
+     "pubblicato": "2026-12-23T07:30:56Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "fc5bf0c766dab43d",
+    "61e6a49abfc6e365"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Aspromonte carabinieri sequestrano munizioni Arsenale | Aspromonte carabinieri sequestrano munizioni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:14Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
+     "data": "2026-12-23T07:01:24Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "c442f5b567cccd67": {
+   "id": "c442f5b567cccd67",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c442f5b567cccd67",
+    "fonte": "ilmattino",
+    "titolo": "Comune di Napoli, Avs decide di non arretrare: in ballo liste e assessorati, domani i vertici del partito in città",
+    "estratto": "Non si sbroglierà domani, almeno non del tutto, la vicenda della ricomposizione del rapporto di Avs con la coalizione che sostiene la ricandidatura di Gaetano Manfredi. Da Angelo Bonelli e...",
+    "link": "https://www.ilmattino.it/napoli/politica/comune_di_napoli_avs_decide_di_non_arretrare_in_ballo_liste_e_assessorati-9963523.html",
+    "pubblicato": "2026-12-20T22:40:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ba531a3769f239b4",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, Manfredi: “Stadio patrimonio identitario, aspetto progetto di De Laurentiis”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_manfredi_stadio_patrimonio_identitario_aspetto_progetto_di_de_laurentiis-425818577/",
+     "pubblicato": "2026-12-22T15:53:49Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c442f5b567cccd67",
+    "ba531a3769f239b4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Avs assessorati arretrare vertici | Napoli Avs assessorati arretrare",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:18Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
+     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
+     "data": "2026-12-22T19:55:04Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "21d262687ba2637a": {
+   "id": "21d262687ba2637a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "21d262687ba2637a",
+    "fonte": "lacnews24",
+    "titolo": "Un chilo di cocaina da consegnare nel Potentino, scatta il blitz della polizia: arrestate 3 persone tra cui una coppia calabrese",
+    "estratto": "L’operazione degli agenti a Tito dopo gli accertamenti su un’auto proveniente dalla Calabria. Disposta la custodia cautelare in carcere per i due uomini, domiciliari per la donna",
+    "link": "https://www.lacnews24.it/cronaca/un-chilo-di-cocaina-da-consegnare-nel-potentino-scatta-il-blitz-della-polizia-arrestate-3-persone-tra-cui-una-coppia-calabrese-hjg4amx0",
+    "pubblicato": "2026-12-22T17:03:13Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7f80f89927e55821",
+     "fonte": "repubblicasud",
+     "titolo": "Aversa, oltre mezzo chilo di cocaina e crack nascosto in cucina: arrestato un 21enne",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/aversa_oltre_mezzo_chilo_di_cocaina_e_crack_nascosto_in_cucina_arrestato_un_21enne-425819940/",
+     "pubblicato": "2026-12-22T17:55:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "21d262687ba2637a",
+    "7f80f89927e55821"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Potentino consegnare arrestate calabrese cocaina | Potentino consegnare arrestate calabrese",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:26Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e228fade896a0e1f": {
+   "id": "e228fade896a0e1f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e228fade896a0e1f",
+    "fonte": "lacnews24",
+    "titolo": "Consiglio regionale, le opposizioni contro la legge omnibus: «Manca il confronto nelle Commissioni»",
+    "estratto": "Dieci consiglieri di minoranza contestano l’esame della proposta di legge da 34 articoli, che modifica numerose norme regionali, senza il preventivo passaggio nelle Commissioni. Nel mirino i soli…",
+    "link": "https://www.lacnews24.it/politica/consiglio-regionale-le-opposizioni-contro-la-legge-omnibus-manca-il-confronto-nelle-commissioni-c012xrhz",
+    "pubblicato": "2026-12-21T09:50:18Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7c4802a7a3ef8bf0",
+     "fonte": "quotidianodelsud",
+     "titolo": "Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro",
+     "estratto": "Il Quotidiano del Sud Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro Il Consiglio regionale della Calabria approva la manovra 2027-2029 dopo otto ore di seduta…",
+     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/regionale/2026/12/23/manovra-regione-calabria-si-dopo-otto-ore-sanita-e-omnibus-accendono-lo-scontro",
+     "pubblicato": "2026-12-23T07:50:27Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e228fade896a0e1f",
+    "7c4802a7a3ef8bf0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Manca Commissioni opposizioni Consiglio regionale | Manca Commissioni opposizioni Consiglio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:34Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "650013a4089fa8fd": {
+   "id": "650013a4089fa8fd",
+   "sezione": "territori",
+   "notizia": {
+    "id": "650013a4089fa8fd",
+    "fonte": "lacnews24",
+    "titolo": "Processo Maestrale: i motivi dell’assoluzione di Cesare Pasqua dalle accuse di scambio elettorale e concorso esterno",
+    "estratto": "Il Tribunale di Vibo Valentia deposita le motivazioni del verdetto che ha preso in esame anche le risultanze investigative confluite nelle operazioni Olimpo e Imperium. Per l’ex dirigente dell’Asp…",
+    "link": "https://www.lacnews24.it/cronaca/processo-maestrale-i-motivi-dellassoluzione-di-cesare-pasqua-dalle-accuse-di-scambio-elettorale-e-concorso-esterno-ci12qski",
+    "pubblicato": "2026-12-22T11:38:29Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7d30a4c2b4a2f7fb",
+     "fonte": "quotidianodelsud",
+     "titolo": "Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani",
+     "estratto": "Il Quotidiano del Sud Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani Il Tribunale di Vibo deposita le 2600 pagine delle motivazioni del verdetto del…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/giudiziaria/2026/12/22/processo-maestrale-imperium-olimpo-i-motivi-dellassoluzione-dei-fratelli-stillitani",
+     "pubblicato": "2026-12-22T14:49:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "650013a4089fa8fd",
+    "7d30a4c2b4a2f7fb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Processo Maestrale Cesare Pasqua assoluzione | Processo Maestrale Cesare Pasqua",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:42Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0a8c9ee39ed64f45": {
+   "id": "0a8c9ee39ed64f45",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0a8c9ee39ed64f45",
+    "fonte": "lacnews24",
+    "titolo": "Più presenze, ma soggiorni più brevi nell’estate 2026: il paradosso del turismo in Calabria",
+    "estratto": "Il report di Osserva Calabria evidenzia il calo dei turisti italiani, compensato dalla crescita degli stranieri. Cosenza e Vibo trainano il settore, Crotone unica provincia in negativo. Le proposte…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/piu-presenza-ma-soggiorni-piu-brevi-nellestate-2026-il-paradosso-del-turismo-in-calabria-rteeatku",
+    "pubblicato": "2026-12-21T08:50:15Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "9d21523ddf0a2ff7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Calabria, più turisti ma i soggiorni sono più brevi",
+     "estratto": "Il Quotidiano del Sud Calabria, più turisti ma i soggiorni sono più brevi Turisti in Calabria, calano gli italiani, aumentano gli stranieri. Le province di Cosenza e Vibo concentrano insieme oltre…",
+     "link": "https://www.quotidianodelsud.it/calabria/economia/statistiche/2026/12/22/calabria-piu-turisti-ma-i-soggiorni-sono-piu-brevi",
+     "pubblicato": "2026-12-22T08:45:28Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "0a8c9ee39ed64f45",
+    "9d21523ddf0a2ff7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Calabria 2026 soggiorni paradosso presenze | Calabria 2026 soggiorni paradosso",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:50Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "59144511a699bc3f": {
+   "id": "59144511a699bc3f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "59144511a699bc3f",
+    "fonte": "repubblicasud",
+    "titolo": "Taormina, il sindaco De Luca pronto alle dimissioni: “Ma farò il mio dovere fino in fondo”",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/politica/2026/12/21/news/taormina_de_luca_pronto_alle_dimissioni_dopo_l_epifania_ma_faro_il_mio_dovere_fino_in_fondo-425816265/",
+    "pubblicato": "2026-12-21T19:07:38Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "b95d951a358775b8",
+     "fonte": "lacnews24",
+     "titolo": "Taormina, De Luca evoca le dimissioni ma resta sindaco: la partita delle Regionali siciliane",
+     "estratto": "Il leader di Sud chiama Nord annuncia un possibile addio anticipato al Comune, ma non indica una data. La scelta è legata al calendario elettorale del 2027: nessun atto di dimissioni risulta…",
+     "link": "https://www.lacnews24.it/politica/taormina-de-luca-evoca-le-dimissioni-ma-resta-sindaco-la-partita-delle-regionali-siciliane-l8sxb9dw",
+     "pubblicato": "2026-12-23T07:50:46Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "59144511a699bc3f",
+    "b95d951a358775b8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taormina Luca dimissioni sindaco pronto | Taormina Luca dimissioni sindaco",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 21,
+    "grandi": [],
+    "controllato": "2026-12-23T10:13:58Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a79ad740b6a80eb5": {
+   "id": "a79ad740b6a80eb5",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a79ad740b6a80eb5",
+    "fonte": "repubblicasud",
+    "titolo": "Natuzzi, la second life tra arredi per yacht e hotel: c’è il sì della Regione ma i sindacati frenano",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/natuzzi_second_life_yacht_hotel_si_regione_sindacati_frenano-425819330/",
+    "pubblicato": "2026-12-23T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "8a54d2d355f2fb01",
+     "fonte": "quotidianodelsud",
+     "titolo": "Natuzzi, il nuovo piano industriale punta a zero esuberi",
+     "estratto": "Il Quotidiano del Sud Natuzzi, il nuovo piano industriale punta a zero esuberi Vertenza Natuzzi, l’azienda presenta il piano: zero esuberi e nuova strategia. I sindacati valutano positivamente. Il…",
+     "link": "https://www.quotidianodelsud.it/puglia/economia/economia/industria/2026/12/23/natuzzi-il-nuovo-piano-industriale-punta-a-zero-esuberi",
+     "pubblicato": "2026-12-23T09:37:58Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a79ad740b6a80eb5",
+    "8a54d2d355f2fb01"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natuzzi Regione sindacati frenano second | Natuzzi Regione sindacati frenano",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:06Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
+     "link": "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-AJ5gHDtC",
+     "data": "2026-12-21T18:13:36Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "8a91a6d46b41b352": {
+   "id": "8a91a6d46b41b352",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8a91a6d46b41b352",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Copertino, 18enne attraversa i binari con le cuffie e viene urtato da un treno: ferito",
+    "estratto": "L'incidente intorno alle 13.45 sulla tratta Carmiano-Copertino. Il giovane, trasportato in ospedale in codice giallo, ha riportato un lieve trauma alla coscia",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2260582/copertino-18enne-attraversa-i-binari-con-le-cuffie-e-viene-urtato-da-un-treno-ferito.html",
+    "pubblicato": "2026-12-22T20:42:19Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b8b6750e6f9ac65a",
+     "fonte": "repubblicasud",
+     "titolo": "Attraversa con le sbarre abbassate e le cuffie: 18enne urtato da un treno, è ferito a una gamba",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/attraversa_sbarre_abbassate_cuffie_18enne_urtato_da_treno_ferito-425819655/",
+     "pubblicato": "2026-12-22T21:07:45Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "8a91a6d46b41b352",
+    "b8b6750e6f9ac65a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Copertino attraversa binari cuffie urtato | Copertino attraversa binari cuffie",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 23,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:14Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ce74ee6d4c553182": {
+   "id": "ce74ee6d4c553182",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ce74ee6d4c553182",
+    "fonte": "lacnews24",
+    "titolo": "Santa Maria del Cedro, cade l'amministrazione Vetere: si dimettono in sette",
+    "estratto": "Il Comune finirà sotto gestione commissariale dopo l'accordo tra quattro esponenti dell'opposizione e tre della maggioranza. Cittadini alle urne nella prossima primavera",
+    "link": "https://www.lacnews24.it/politica/santa-maria-del-cedro-cade-lamministrazione-vetere-si-dimettono-in-sette-v90fr9b7",
+    "pubblicato": "2026-12-23T07:49:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "b9181786837522d7",
+     "fonte": "quotidianodelsud",
+     "titolo": "Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta",
+     "estratto": "Il Quotidiano del Sud Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta Sette consiglieri sfiduciano il sindaco, Ugo Vetere, e la giunta a Santa Maria del Cedro. Con la sfiducia il…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/attualita/2026/12/23/santa-maria-del-cedro-sfiduciato-il-sindaco-ugo-vetere-e-la-giunta",
+     "pubblicato": "2026-12-23T08:01:50Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ce74ee6d4c553182",
+    "b9181786837522d7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Santa Maria Cedro Vetere amministrazione | Santa Maria Cedro Vetere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:22Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "8f17445bc3fd1ee9": {
+   "id": "8f17445bc3fd1ee9",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "8f17445bc3fd1ee9",
+    "fonte": "irpimedia",
+    "titolo": "La società di Beretta in Russia è stata sanzionata (troppo tardi) dall’Unione europea",
+    "estratto": "Due anni fa IrpiMedia ha svelato come Russian Eagle, di proprietà dell’azienda italiana, importasse fucili e munizioni in Russia nonostante l’embargo. Le sanzioni Ue arrivano quando Russian Eagle è…",
+    "link": "https://www.irpimedia.eu/unione-europea-societa-beretta-in-russia-sanzionata-troppo-tardi/",
+    "pubblicato": "2026-12-23T04:00:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "8f17445bc3fd1ee9"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Beretta Russia Unione sanzionata società | Beretta Russia Unione sanzionata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-23T10:14:30Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "57acc397ead15460": {
+   "id": "57acc397ead15460",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "57acc397ead15460",
+    "fonte": "valigiablu",
+    "titolo": "Rete Pace e Disarmo e Ucraina: perché la proposta non regge",
+    "estratto": "La proposta di usare i 210 miliardi di asset russi congelati come garanzia per la pace chiede finalmente qualcosa a Mosca. Ma da sola non basta: la leva esiste già, l'Onu può solo raccomandare e gli…",
+    "link": "https://www.valigiablu.it/asset-russi-congelati-ucraina-armi-pacifismo/",
+    "pubblicato": "2026-12-23T09:32:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "57acc397ead15460"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-23T10:12:52Z",
+   "in_pagina_dal": "2026-12-23T10:12:52Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rete Pace Disarmo Ucraina proposta | Rete Pace Disarmo Ucraina",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [
+     {
+      "testata": "il manifesto",
+      "dominio": "ilmanifesto.it",
+      "titolo": "“L’Europa non chiuda la porta a chi in Ucraina rifiuta di combattere”",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZhZlozb1ZGZEdGdzdlbFRDRXVjU1pKMUtPMGt6V1paZjdJVFN2UFdXWG1lU3lSTFNITTdDaVpoSWlOV2pGSG9JOTRZdF8weF9IT2JEcW9WMjlRdTdjbHBqXy1xVVlKTk9JS1VUYWtQOEZITlVEeE9vdUhkalItR25ISFhnd1Z3VXRyczlvWVBkVDI5YkZuNFZONkwxQQ?oc=5",
+      "data": "2026-12-22T10:26:30Z"
+     }
+    ],
+    "controllato": "2026-12-23T10:14:38Z"
+   },
+   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "il manifesto",
+     "titolo": "“L’Europa non chiuda la porta a chi in Ucraina rifiuta di combattere”",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZhZlozb1ZGZEdGdzdlbFRDRXVjU1pKMUtPMGt6V1paZjdJVFN2UFdXWG1lU3lSTFNITTdDaVpoSWlOV2pGSG9JOTRZdF8weF9IT2JEcW9WMjlRdTdjbHBqXy1xVVlKTk9JS1VUYWtQOEZITlVEeE9vdUhkalItR25ISFhnd1Z3VXRyczlvWVBkVDI5YkZuNFZONkwxQQ?oc=5",
+     "data": "2026-12-22T10:26:30Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []
