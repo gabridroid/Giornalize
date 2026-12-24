@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-23T19:03:00Z",
+ "aggiornato": "2026-12-24T01:30:24Z",
  "termometro": {
-  "ultimo_successo": "2026-12-23T19:03:00Z",
+  "ultimo_successo": "2026-12-24T01:30:24Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,439 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "7215beb3171e7c75": {
-   "id": "7215beb3171e7c75",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7215beb3171e7c75",
-    "fonte": "repubblicasud",
-    "titolo": "Lucera, lite familiare in strada finisce in sparatoria fra la gente: un ferito. Arrestati in quattro",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/14/news/lucera_lite_familiare_sparatoria_un_ferito_quattro_arresti-425793667/",
-    "pubblicato": "2026-12-14T08:36:30Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "aa9b72c3b3cac875",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "La lite in famiglia degenera in una sparatoria in strada: quattro arresti a Lucera per tentato omicidio",
-     "estratto": "In carcere due uomini che avrebbero esploso complessivamente circa una decina di colpi d’arma da fuoco, ai domiciliari invece la moglie e il padre dell’uomo ferito",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2249436/la-lite-in-famiglia-degenera-in-una-sparatoria-in-strada-quattro-arresti-a-lucera-per-tentato-omicidio.html",
-     "pubblicato": "2026-12-14T09:00:10Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7215beb3171e7c75",
-    "aa9b72c3b3cac875"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "2026-12-17T00:11:14Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Lucera Arrestati sparatoria familiare finisce | Lucera Arrestati sparatoria familiare",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-23T01:29:47Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Lite in strada tra parenti finisce in sparatoria: un ferito e 4 persone arrestate",
-     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_14/a-lucera-lite-in-strada-tra-parenti-finisce-in-sparatoria-un-ferito-e-quattro-persone-arrestate-be145195-d87f-4ea5-95ec-6bf015666xlk.shtml",
-     "data": "2026-12-14T11:06:26Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Lite in strada tra parenti finisce in sparatoria: un ferito e 4 persone arrestate",
-     "link": "https://foggia.corriere.it/notizie/cronaca/26_dicembre_14/a-lucera-lite-in-strada-tra-parenti-finisce-in-sparatoria-un-ferito-e-quattro-persone-arrestate-be145195-d87f-4ea5-95ec-6bf015666xlk.shtml",
-     "data": "2026-12-14T11:06:26Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "4eec2bb5490efcac": {
-   "id": "4eec2bb5490efcac",
-   "sezione": "territori",
-   "notizia": {
-    "id": "4eec2bb5490efcac",
-    "fonte": "ilmattino",
-    "titolo": "Bimbo morto per trauma cranico, la Procura ascolta tutti i familiari. «Non credo che sia caduto, lo avrei sentito piangere»",
-    "estratto": "«Non credo che sia caduto, lo avrei sentito piangere», la nonna del bimbo di sei mesi morto a causa di un trauma cranico non sa spiegare com?è che il piccolo si sia...",
-    "link": "https://www.ilmattino.it/salerno/bambino_sei_mesi_morto_scafati_santobono_procura_ascolta_familiari-9951448.html",
-    "pubblicato": "2026-12-14T22:50:04Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "a89d3d6f6ccce7bc",
-     "fonte": "quotidianodelsud",
-     "titolo": "Napoli, bimbo morto per trauma cranico: ecco quando si farà l’autopsia",
-     "estratto": "Il Quotidiano del Sud Napoli, bimbo morto per trauma cranico: ecco quando si farà l’autopsia Bimbo morto per un grave trauma cranico, oggi l’autopsia sul piccolo Giuseppe. La Procura di Nocera…",
-     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/nera/2026/12/16/napoli-bimbo-morto-per-trauma-cranico-ecco-quando-si-fara-lautopsia",
-     "pubblicato": "2026-12-16T11:48:25Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "4eec2bb5490efcac",
-    "a89d3d6f6ccce7bc"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Procura familiari piangere cranico ascolta | Procura familiari piangere cranico",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 15,
-    "grandi": [
-     {
-      "testata": "Open",
-      "dominio": "open.online",
-      "titolo": "La nonna del bimbo di sei mesi morto al Santobono di Napoli: «Non è caduto dalla culla, non ho sentito piangere». Si indaga per omicidio contro ignoti",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzRFUjNIdmx1QnV1Q2txeU9UdkVsOVh2VGREZzVDTGIxaXVmTVRwbHZZdllidVQxRG1hSVA2SE9VOC1tX05sUmlvOFptc1oyYjd6djA2Qm9mcVJxNnV1MEVPSjIwTTlZZUZrekN3RXNjYzRPVm5oMTFDSzFlVXg4X1JFMmwtNnVVb0JZcURPWm5hVTVUbXc?oc=5",
-      "data": "2026-12-14T22:36:47Z"
-     },
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "Bimbo morto per trauma cranico, sotto torchio uno zio di 15 anni",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUsxbVM2bTcwVVVwOUxLdEp0U0NIV3B1N2lSM0xhV2hMbllUNGt1Skp4SWJYSFgtWnVBa1FCWUdIa3k2VGtuRE5lcHdaUVE1ZUI4VThmc0NVYjZ0SlJUUlExdmNERTFuMG9kLVJKWllaMm5iekNieEdrWWY4RmpLMUF1cXBzTEsxVll5YmhwclF4dzRSeWMwUlBYONIBoAFBVV95cUxOaUU5Um1OVnZUN0M5OUdvVXpocVNVMjdpdzZhY09BNk91RFhpak1oaUlOd0JVYXo3R3JHdkNjQU81Y0o4RTdtT1hPWnJLaDJKZWFuT0xnS0d5R3gwZkl6dF9PdVFFODBuRm9KMTdiM0owTjg4NzVsaFhEWHIxZkowcDVpWWR2b2RlTFY0OWs0ZnF1NUtSZ19UWHVqRGFOY0t4?oc=5",
-      "data": "2026-12-15T00:50:04Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Bimbo di 6 mesi morto al Santobono, la mamma e la nonna: \"Non è caduto\"",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnJtZ2hyUV83NGxtOElyR0ZNTXZla0VZLUxuR0ZyMXVRdmFSZWlXRmg3YTMyMkRDc0tSTHlTXzZHa2lyRWxZOFEzUjZWTFNtQTJTNER4TGRaRWJ0S0VueE4zUUtmTy1scW9yT0tOcGVGNTFMTjE2bk1HQy02R01KMXM4VEQ1N0RQNERCZnhNZDh0TlpEZDFDbmg5enVIejQ?oc=5",
-      "data": "2026-12-15T07:25:01Z"
-     }
-    ],
-    "controllato": "2026-12-17T00:12:45Z"
-   },
-   "ultimo_controllo": "2026-12-17T00:11:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Open",
-     "titolo": "La nonna del bimbo di sei mesi morto al Santobono di Napoli: «Non è caduto dalla culla, non ho sentito piangere». Si indaga per omicidio contro ignoti",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQzRFUjNIdmx1QnV1Q2txeU9UdkVsOVh2VGREZzVDTGIxaXVmTVRwbHZZdllidVQxRG1hSVA2SE9VOC1tX05sUmlvOFptc1oyYjd6djA2Qm9mcVJxNnV1MEVPSjIwTTlZZUZrekN3RXNjYzRPVm5oMTFDSzFlVXg4X1JFMmwtNnVVb0JZcURPWm5hVTVUbXc?oc=5",
-     "data": "2026-12-14T22:36:47Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Bimbo morto per trauma cranico, sotto torchio uno zio di 15 anni",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUsxbVM2bTcwVVVwOUxLdEp0U0NIV3B1N2lSM0xhV2hMbllUNGt1Skp4SWJYSFgtWnVBa1FCWUdIa3k2VGtuRE5lcHdaUVE1ZUI4VThmc0NVYjZ0SlJUUlExdmNERTFuMG9kLVJKWllaMm5iekNieEdrWWY4RmpLMUF1cXBzTEsxVll5YmhwclF4dzRSeWMwUlBYONIBoAFBVV95cUxOaUU5Um1OVnZUN0M5OUdvVXpocVNVMjdpdzZhY09BNk91RFhpak1oaUlOd0JVYXo3R3JHdkNjQU81Y0o4RTdtT1hPWnJLaDJKZWFuT0xnS0d5R3gwZkl6dF9PdVFFODBuRm9KMTdiM0owTjg4NzVsaFhEWHIxZkowcDVpWWR2b2RlTFY0OWs0ZnF1NUtSZ19UWHVqRGFOY0t4?oc=5",
-     "data": "2026-12-15T00:50:04Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Bimbo di 6 mesi morto al Santobono, la mamma e la nonna: \"Non è caduto\"",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnJtZ2hyUV83NGxtOElyR0ZNTXZla0VZLUxuR0ZyMXVRdmFSZWlXRmg3YTMyMkRDc0tSTHlTXzZHa2lyRWxZOFEzUjZWTFNtQTJTNER4TGRaRWJ0S0VueE4zUUtmTy1scW9yT0tOcGVGNTFMTjE2bk1HQy02R01KMXM4VEQ1N0RQNERCZnhNZDh0TlpEZDFDbmg5enVIejQ?oc=5",
-     "data": "2026-12-15T07:25:01Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Open",
-     "titolo": "Bimbo di 6 mesi morto in ospedale, la madre: «Se scopro chi l’ha ucciso, l’ammazzo io». Sentito lo zio 15enne, giallo sulle ferite e il ricovero",
-     "link": "https://www.open.online/2026/12/15/salerno-bimbo-6-mesi-morto-madre-no-caduta-indagini/",
-     "data": "2026-12-15T11:17:58Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "0d135da3d994f868": {
-   "id": "0d135da3d994f868",
-   "sezione": "territori",
-   "notizia": {
-    "id": "0d135da3d994f868",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Carmiano, blitz antimafia dei Carabinieri: tre arresti per estorsione aggravata dal metodo mafioso",
-    "estratto": "Operazione del Nucleo Investigativo, coordinata dalla Direzione Distrettuale Antimafia: nel mirino tre soggetti gravemente indiziati di aver costretto un imprenditore a pagare rilevanti somme di…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2250717/carmiano-blitz-antimafia-dei-carabinieri-tre-arresti-per-estorsione-aggravata-dal-metodo-mafioso.html",
-    "pubblicato": "2026-12-15T07:39:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "37f50471c2a62e9a",
-     "fonte": "repubblicasud",
-     "titolo": "Area flegrea, tre arresti per maltrattamenti in famiglia",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/15/news/area_flegrea_tre_arresti_per_maltrattamenti_in_famiglia-425796256/",
-     "pubblicato": "2026-12-15T08:06:22Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "370ab27dbc05205e",
-     "fonte": "repubblicasud",
-     "titolo": "“Ti brucio vivo, oggi me ne devi due ma domani sono quattro”: tre arresti per estorsione a Carmiano",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/15/news/ti_brucio_vivo_oggi_me_ne_devi_due_ma_domani_sono_quattro_due_arresti_per_estorsione_a_carmiano-425797124/",
-     "pubblicato": "2026-12-15T13:39:38Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "0d135da3d994f868",
-    "37f50471c2a62e9a",
-    "370ab27dbc05205e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "2026-12-17T00:11:14Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Carmiano Carabinieri estorsione antimafia aggravata | Carmiano Carabinieri estorsione antimafia",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Estorsione con metodo mafioso a un imprenditore: tre arresti",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlIzSVlmeTNVSkZiX3BaZk9hZ3hUVHMydmZjQUtWUUQ1T0hvVlZ6cFppd3JmZFJxd0NVdzVoZEJzWjJxaVJnUnVZcnV2QjdRc1NHSHhzVnRydklOTmQ3QXBXLVhSN1RjN0xtTUlBWDVSVEc5ODJSVUR6NURrMEpHUmVoV2Z6Vms1YTY3cTdRdFhMcUwyclNfVzB2MldaUS1MbEF1R0R0ZFdoNENTZ0ttbVlEWTZWUzhHYXhTdS13dlU1QVduN3dXQ3JqUWxIQ3l1QXNYdGVnbUJTNmNUc00zZGdUV0TSAeoBQVVfeXFMTXNsMTFJZ0U2S1F2VEUxdEZfYi1uN3pUQUEwOGNnQm5aQkloenhiZFk5bnhmSlRBQUEyem5Ob1luT2tQVEN2bklNUDlSbEdUUGF0V3lzVHBiWVR6MHEtLUV2Vk1Sd0F0TzZaY1dLdmpveDBJVHBtRHMwUTZHRWlnRmpTSy1veE4tN1FXanRnTnpFWVdyM1VZcmtyNmg2TVFCX3MzY2tIUm9WM3ZYa0psUVBYQXcxeDhTOGtzU0JkMHphTGo4T0wybThYcEh3b3JELXlfVkMtbjlGSV95eDhIVnVKUzJIRGVoMFlB?oc=5",
-      "data": "2026-12-15T12:44:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:29:55Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Estorsione con metodo mafioso a un imprenditore: tre arresti",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlIzSVlmeTNVSkZiX3BaZk9hZ3hUVHMydmZjQUtWUUQ1T0hvVlZ6cFppd3JmZFJxd0NVdzVoZEJzWjJxaVJnUnVZcnV2QjdRc1NHSHhzVnRydklOTmQ3QXBXLVhSN1RjN0xtTUlBWDVSVEc5ODJSVUR6NURrMEpHUmVoV2Z6Vms1YTY3cTdRdFhMcUwyclNfVzB2MldaUS1MbEF1R0R0ZFdoNENTZ0ttbVlEWTZWUzhHYXhTdS13dlU1QVduN3dXQ3JqUWxIQ3l1QXNYdGVnbUJTNmNUc00zZGdUV0TSAeoBQVVfeXFMTXNsMTFJZ0U2S1F2VEUxdEZfYi1uN3pUQUEwOGNnQm5aQkloenhiZFk5bnhmSlRBQUEyem5Ob1luT2tQVEN2bklNUDlSbEdUUGF0V3lzVHBiWVR6MHEtLUV2Vk1Sd0F0TzZaY1dLdmpveDBJVHBtRHMwUTZHRWlnRmpTSy1veE4tN1FXanRnTnpFWVdyM1VZcmtyNmg2TVFCX3MzY2tIUm9WM3ZYa0psUVBYQXcxeDhTOGtzU0JkMHphTGo4T0wybThYcEh3b3JELXlfVkMtbjlGSV95eDhIVnVKUzJIRGVoMFlB?oc=5",
-     "data": "2026-12-15T12:44:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "ddc5d80575acff9a": {
-   "id": "ddc5d80575acff9a",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ddc5d80575acff9a",
-    "fonte": "ilmattino",
-    "titolo": "Ospedale Santobono di Napoli, Babbo Natale si cala dall'alto e consegna i regali ai bambini",
-    "estratto": "«All'Ospedale Pediatrico Santobono di Napoli la magia del Natale ha preso il volo. Babbo Natale si è calato dall'alto per consegnare regali e portare un momento di...",
-    "link": "https://www.ilmattino.it/napoli/citta/ospedale_santobono_napoli_babbo_natale_regali_video-9954739.html",
-    "pubblicato": "2026-12-16T06:40:49Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "8c71fc548b62f457",
-     "fonte": "nicolaporro",
-     "titolo": "La letterina a Babbo Natale dei bimbi nel bosco: “Vogliamo tornare a casa per sempre”",
-     "estratto": "Dopo oltre un anno lontani dai genitori, i tre piccoli affidano a una letterina il loro desiderio più semplice. Ma il tribunale prende tempo e rimanda la decisione sulle feste di Natale",
-     "link": "https://www.nicolaporro.it/la-letterina-a-babbo-natale-dei-bimbi-nel-bosco-vogliamo-tornare-a-casa-per-sempre/",
-     "pubblicato": "2026-12-15T20:00:24Z",
-     "canale": "rss"
-    },
-    {
-     "id": "0a8479726b8582d2",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli, al Santobono Babbo Natale si cala dal tetto: doni ai piccoli pazienti in ospedale",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/16/news/napoli_al_santobono_babbo_natale_si_cala_dal_tetto_doni_ai_piccoli_pazienti_in_ospedale-425799659/",
-     "pubblicato": "2026-12-16T11:10:19Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "ddc5d80575acff9a",
-    "8c71fc548b62f457",
-    "0a8479726b8582d2"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "2026-12-17T00:11:14Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ospedale Santobono Napoli Babbo Natale | Ospedale Santobono Napoli Babbo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 17,
-    "grandi": [],
-    "controllato": "2026-12-23T01:30:03Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "“Vogliamo tornare a casa per sempre”, la commovente letterina a Babbo Natale dei bambini della famiglia nel bosco",
-     "link": "https://www.ilgiornale.it/news/nazionale/vogliamo-tornare-a-casa-per-sempre-la-commovente-letterina-a-babbo-natale-dei-bambini-della-famiglia-nel-bosco/",
-     "data": "2026-12-15T08:37:58Z",
-     "da": "feed",
-     "prima": true
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Corde e imbragature, Babbo Natale giù dal tetto per i bimbi del Santobono",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNm9OVC01NFdCbzFPVC1YTkVmOXRLOWtRM1NVQnNHMmVJdnlmelg5cVBwVllnVi1keldVeVBaN3IxazNwVEJ0UlozSE1GLWQ3dUZueHFvTXIxamJfWE1wcjlqVkFnVFp3YTkzamoyUGxPekcwUFoxR28ycU5vOWZESFhnY3pjNHFOZ2Y5UHZoUmhtaU1kZGFCckxnUFBFaDh0VExzeGRzMkc4bnFrX1lCa0s5ZzREdUJpTUZod1N2MFctczMxX2UyVVpodWNidkxUdGNhTjZBOGF2X2JNMWpKMVhkM2dTSmvSAewBQVVfeXFMTnpFaU1ta01TYmR5UFNfQ1BxQ1B3akpCNFFxdEZ1TEFsZFkyZDNXM2NMalU0STBRclcyX09TdWZmcElQODB2a2ExcnlwTWxpWDJwejREQlBQaUk0N184eHNPT1dpU2hjVHZvWmcySzZ0dWdiTkNjY180dUhpZW1NY3AxempyS2VxSFpvYVFJSTZwQ05VRjlsTzhESmVrdzhmYXVqLVBmby1WaXhFQXRtZmMxNG1BczV4cmdYUC13UWhCb1FsWWZxcFVyeVdKMzF0VWR3djRjWGhFVU5BeFlqY0o4dWZ6TldxbEhPMk4?oc=5",
-     "data": "2026-12-15T16:09:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "“Vogliamo tornare a casa per sempre”, la commovente letterina a Babbo Natale dei bambini della famiglia nel bosco",
-     "link": "https://www.ilgiornale.it/news/nazionale/vogliamo-tornare-a-casa-per-sempre-la-commovente-letterina-a-babbo-natale-dei-bambini-della-famiglia-nel-bosco/",
-     "data": "2026-12-15T08:37:58Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "c84c1e8594580009": {
-   "id": "c84c1e8594580009",
-   "sezione": "territori",
-   "notizia": {
-    "id": "c84c1e8594580009",
-    "fonte": "repubblicasud",
-    "titolo": "Gela, la beffa dei fondi ambientali: è un’area a rischio, ma la Regione la esclude dai finanziamenti",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/cronaca/2026/12/15/news/gela_la_beffa_dei_fondi_ambientali_e_un_area_a_rischio_ma_la_regione_la_esclude_dai_finanziamenti-425797878/",
-    "pubblicato": "2026-12-15T17:40:28Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "1b0da2d23c4bf2b8",
-     "fonte": "giornaledisicilia",
-     "titolo": "Ospedale di Gela: la Regione stanzia altri 104 milioni adesso ci sono i fondi per realizzarlo",
-     "estratto": "",
-     "link": "https://gds.it/articoli/politica/2026/12/16/ospedale-di-gela-la-regione-stanzia-altri-104-milioni-adesso-ci-sono-i-fondi-per-realizzarlo-e37b1c06-1b0a-470e-8383-97e462142296/",
-     "pubblicato": "2026-12-16T17:27:30Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "c84c1e8594580009",
-    "1b0da2d23c4bf2b8"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "2026-12-17T00:11:14Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gela Regione finanziamenti ambientali rischio | Gela Regione finanziamenti ambientali",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-23T01:30:11Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Sole 24 Ore",
-     "titolo": "Regione Lazio stanzia 20 milioni per potenziare il Fondo di Garanzia a favore delle PMI locali",
-     "link": "https://www.ilsole24ore.com/art/regione-lazio-stanzia-20-milioni-potenziare-fondo-garanzia-favore-pmi-locali-AJaEB8mC",
-     "data": "2026-12-15T17:02:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Sole 24 Ore",
-     "titolo": "Regione Lazio stanzia 20 milioni per potenziare il Fondo di Garanzia a favore delle PMI locali",
-     "link": "https://www.ilsole24ore.com/art/regione-lazio-stanzia-20-milioni-potenziare-fondo-garanzia-favore-pmi-locali-AJaEB8mC",
-     "data": "2026-12-15T17:02:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "7eb8bb2e539ccec1": {
-   "id": "7eb8bb2e539ccec1",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7eb8bb2e539ccec1",
-    "fonte": "lacnews24",
-    "titolo": "Polizia, rivoluzione ai vertici in Calabria: cambiano i questori di Cosenza e Crotone",
-    "estratto": "Angela Lauretta arriva a Cosenza al posto di Antonio Borelli, destinato a Caltanissetta. A Crotone Francesco Marino raccoglie il testimone di Renato Panvino, che guiderà la Questura di Rimini. I…",
-    "link": "https://www.lacnews24.it/cronaca/polizia-rivoluzione-ai-vertici-in-calabria-cambiano-i-questori-di-cosenza-e-crotone-hvnfdsw9",
-    "pubblicato": "2026-12-16T18:58:46Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "935797bc632efad9",
-     "fonte": "quotidianodelsud",
-     "titolo": "Cambio al vertice delle Questure di Crotone e Cosenza, trasferiti Panvino e Borelli, arrivano Marino e Lauretta",
-     "estratto": "Il Quotidiano del Sud Cambio al vertice delle Questure di Crotone e Cosenza, trasferiti Panvino e Borelli, arrivano Marino e Lauretta Cambio alla guida delle Questure calabresi, Panvino da Crotone a…",
-     "link": "https://www.quotidianodelsud.it/calabria/cronache/criminalita/2026/12/16/cambio-al-vertice-delle-questure-di-crotone-e-cosenza-trasferiti-panvino-e-borelli-arrivano-marino-e-lauretta",
-     "pubblicato": "2026-12-16T19:11:29Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7eb8bb2e539ccec1",
-    "935797bc632efad9"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-17T00:11:14Z",
-   "in_pagina_dal": "2026-12-17T00:11:14Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Polizia Calabria Cosenza Crotone rivoluzione | Polizia Calabria Cosenza Crotone",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 50,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "A Cosenza arriva una nuova questora, Angela Lauretta. Oggi l'insediamento",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVGxGNTJTWVg1a3A0T19IV3EwXzQzeEZPcXJweTRZSzlsR3cwUzJYS2FiWEVTZU9ON25fMWZZajJsbzU2N3FOcFVvRURDSWZvRnhadWVaN0FrbkNUTmJkakVaUnB1cHdNd1huRWZMRmJQQkhTZmJCb3lWd3RZTDhLVUVsSDdXQ2QzSm5LUERsc1c2bDVtNGxqaVJXSDUzYmp3Q1RBeVhELUlvQ2JoanVkN0REMEtIbXN3OW1PRTQ1YmN0ckJ2QUw0cjlEU0tYYlF5OFZVTnY3Yk1RbWgxa0ZRVDFGLWlGeGV5UWxlZF8yMUo2Sm9n0gH6AUFVX3lxTE5fNTNpNkE5eXZiUE5lV09fODM5YmpWVFNTM3BuMkMzVFVjamdhUTMxWGlwOUlydjlqbmxlTXFVSWo3T2RkWGJacFZMLWNuWXVVZTlQUHVEb05BQjlfeDBPVHBpQ0tsMlh5SnFqWlNsS3luemZNMUZudGlyMzZvd3BiTTd5MU13SXM0YTVScGkxRDVYdXhGOWNHN2t5WXozcUFZc2hkWFNZT0pEdFRDRlc1V2JUb3BZWHJWTHJCWFk4ellCZnF1R28yMHdrcERFZUNld1ZySzA2RGx3SmJYS0VTb0VxVERyX1JVYTl1XzFSeUczRUktRHpmREE?oc=5",
-      "data": "2026-12-22T14:47:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:30:19Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Polizia, cambio in Questura a Crotone, arriva Francesco Marino, Panvino a Rimini",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS3U4SFV2b1h2c3hRZmNSTG11aThfZ3pLU1dMUUtBQXBMTDdWWjJYRjJrR012MHl2dV9KUFNTaWR0ZXpUcDVMeUc4cEJkQjV3REMxaHpUSnZlQzJ4eFJ5RnE5YlZYb0lKYkdENzhLT29fYmd2bkFtdGhub2NpZVZmQm5IeUlEUTRub3hPYmpsaUZWejhoWjRWNmNjNklZdDdEanBpTFRlR3pCR3RIZFpwcWpuMjNLWnUycUZ0N0xmVmtRdmRRbnVvamw5Vi1tREVCOEo2aFpRQ1FkWjlQNDBudThaZlZTVnlfRVQ5bVY3Q051ckN3QXFPVWhOTdIBgAJBVV95cUxOb3cxOGFDTFRjN3JoQ283SEIxbDh3S1ZfS0FoaGlOQm1US0otNDlja01aTllQaVRMMTA3Rk84SkNvOHNqbTBfa0ctVmJaMk9teF8yampoU0NfVDBhY2pSLUpVbUQ3QjRmbUZkOTRZVlprUW0wdy1oNEJYWXlQbEREOTd0LTk4S0ZGZ3FaM3MtTHlfM3E5ank5Zkw0NW56OUNfMnYwZWkzVTNwZTRrLTV5ZTVTc0s5VXFTNVVteG1wUnczMDZpNUtrWGdhcVRINWZFNnhnQjhJcjlwZ2Y0YjhwenNVekVJNGgzcnB4WUpORHBscjRoSHlaT2h0Vl9UaWlO?oc=5",
-     "data": "2026-12-16T17:51:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Nuovi questori. A Cosenza Angela Lauretta, a Crotone Francesco Marino",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRVJJclhLbHdReVlvX29qc0NnQmYyY2YwRGJUenhMTGxHNi1BaFJXeHdvSEN3UXg4MXFjSGpfdHFxWm4wb0ZkU29WekYxYUt1cENjZ19pTFk3UENYWXlPS3ZSTE8yZ0FNV1plak54ODJ5T0RST3hZeTRGakplN3lxUW8tSVRFRlUyUGJ3RmQ1NkU4X25LMC1Oa2QtSkNmdnBzU0MtOU8wekdxUU11MGhjdmFyXzdfWm5pSS1iVFdZV3BGaDQtRDJUTjZyWkhtVWN4dTlRTUpCeVBZX1lyQzBJT0N3eENtR3pSeU5XQnMxWnc1OFJ50gH6AUFVX3lxTE9EY3VQZU9fS2VCSUlmcEFRWXBhVjc2QXAyRDlWMVFmUHU4TkhObF9VM3IzR2lyX1FkR19Fc0t6bWh1dEZ2ejJqVTFaTDhBdjRndmZGYUJoYzZqZUdHWjRHZTdjNWdsYWpKNndOX2E3RTRFNGJEaHNIbHVZcjM4aHNzbGpfb0VCWjNvM2ZzbHRyM0hrNi1WVXRFbnlWWUliOFlDYlVMSkRQLURzQVl6QW45bC1JOFRHUVlsOW9UaGI5VUgxRGRwRlF6WFFQNXU2VG1QZjZhWF9HMGUzckxVUU5Kd3hDNFUzamRzdG1GRmdPUWxXOURyT3dLV1E?oc=5",
-     "data": "2026-12-16T20:02:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "1c61d85e274d22c5": {
    "id": "1c61d85e274d22c5",
    "sezione": "inchieste",
@@ -477,11 +44,19 @@
     "domanda": "Avengers Doomsday 400 incassato milioni | Avengers Doomsday 400 incassato",
     "riuscito": true,
     "errore": "",
-    "risultati": 33,
-    "grandi": [],
-    "controllato": "2026-12-23T01:30:27Z"
+    "risultati": 34,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWF8tMHNkd3g1a21TVWFKOUVELVFzU3hKdUF1YUZENWdMa0xVSmR6QTAtYVFtZ29vNXI4cVBmOUpfQUhfZXJQLWkwRGxvNTgxZW9ld24xMkFkdzlqa0kzVzZPblZNWEY0eVFBdGtIOWJxTGdhWmZ0ZkRhbld6TmFfQUVhN094MWRSTkNfSW1pZ1RoQ3NXOWdHbjU5NWsyTXNXX1Q5V2NR?oc=5",
+      "data": "2026-12-15T08:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-24T01:34:47Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -497,6 +72,14 @@
      "link": "https://www.ilpost.it/2026/12/14/guida-avengers-doomsday/",
      "data": "2026-12-14T15:37:27Z",
      "da": "feed",
+     "prima": true
+    },
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWF8tMHNkd3g1a21TVWFKOUVELVFzU3hKdUF1YUZENWdMa0xVSmR6QTAtYVFtZ29vNXI4cVBmOUpfQUhfZXJQLWkwRGxvNTgxZW9ld24xMkFkdzlqa0kzVzZPblZNWEY0eVFBdGtIOWJxTGdhWmZ0ZkRhbld6TmFfQUVhN094MWRSTkNfSW1pZ1RoQ3NXOWdHbjU5NWsyTXNXX1Q5V2NR?oc=5",
+     "data": "2026-12-15T08:00:00Z",
+     "da": "termometro",
      "prima": true
     }
    ],
@@ -562,11 +145,11 @@
     "domanda": "Bagnoli contaminante dragate nessun acque | Bagnoli contaminante dragate nessun",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:35Z"
+    "controllato": "2026-12-24T01:34:55Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -986,11 +569,11 @@
     "domanda": "Bari Podgorica Montenegro Puglia istituzionali | Bari Podgorica Montenegro Puglia",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T19:25:22Z"
+    "controllato": "2026-12-24T01:31:15Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -1046,14 +629,14 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 32,
+    "risultati": 31,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Commemorazione di Pinelli, polemiche sulle frasi di De Corato",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjFYbHVRcjcybU1iOENMWTB0cDNaWmZQVDNwQmxmWFNJREc5VEh6U0RzWUZlSGpFOUhhTjR4bUFFWWdPRS1HRUNyS1Bnd3BDUHE5SDlHWmFWZXVSaTR1eDhhWkROSnhVRWV5TWtSdVZQdEp3OTlvbTlRMFJwZUo0bEVIR0Vnd2xVMzdwWkFNQ052cFY4Tml3YlJTWE83VzVFSnBrTXJVTWtsckRIcmVfdUR1X25KeGlaYTY5dE9UeW9Hdm5OZW5jQVdac0tEMXFoN1HSAdcBQVVfeXFMTjFPSi1GN2c5R0d1QU8xQTRJbFVWaXZrdlNJS2MyUVFYV2lTR0M1bmUySVFFUUlfTnlBeU9la29wTUdCcmNRSUt5Qmhqek1YeTB5elNFbUtoLVA4RkNvdnp1dmFmT3VhR21iQmthSkd5M0FHRFc1TDNERG10OWlhUEZoMXpUX2FqYzVmTmJubV9wOFdpQkkza2NPdjNRUEwtbUJ5Y21ya0NVLTRkbDFSTmthMXdBelNjNkF4bUdKNmpoYUVQT2VKaHZLOXVMcnViNHU4WWFqUkk?oc=5",
-      "data": "2026-12-15T20:11:00Z"
+      "data": "2026-12-15T08:00:00Z"
      },
      {
       "testata": "Il Messaggero",
@@ -1075,18 +658,11 @@
       "titolo": "Manovra ai tempi supplementari: rush finale tra condono e idroelettrico",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
       "data": "2026-12-21T08:00:00Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
-      "data": "2026-12-21T10:29:08Z"
      }
     ],
-    "controllato": "2026-12-22T19:25:39Z"
+    "controllato": "2026-12-24T01:31:23Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -1744,9 +1320,9 @@
     "errore": "",
     "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:43Z"
+    "controllato": "2026-12-24T01:35:03Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1845,9 +1421,9 @@
     "errore": "",
     "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:51Z"
+    "controllato": "2026-12-24T01:35:11Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1922,9 +1498,9 @@
     "errore": "",
     "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:59Z"
+    "controllato": "2026-12-24T01:35:19Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1964,7 +1540,7 @@
     "domanda": "Napoli App selvaggio cellulare tavolino | Napoli App selvaggio cellulare",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -1974,9 +1550,9 @@
       "data": "2026-12-17T10:53:11Z"
      }
     ],
-    "controllato": "2026-12-23T01:31:15Z"
+    "controllato": "2026-12-24T01:35:27Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2014,11 +1590,11 @@
     "domanda": "opposizione altezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:23Z"
+    "controllato": "2026-12-24T01:35:35Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2049,9 +1625,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:27Z"
+    "controllato": "2026-12-24T01:35:39Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4031,9 +3607,9 @@
       "data": "2026-12-18T16:58:00Z"
      }
     ],
-    "controllato": "2026-12-23T01:31:44Z"
+    "controllato": "2026-12-24T01:35:47Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5038,7 +4614,7 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Il Fatto Quotidiano",
@@ -5048,9 +4624,9 @@
       "data": "2026-12-19T17:32:06Z"
      }
     ],
-    "controllato": "2026-12-22T19:25:47Z"
+    "controllato": "2026-12-24T01:31:31Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5120,11 +4696,11 @@
     "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T19:25:55Z"
+    "controllato": "2026-12-24T01:31:39Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5183,9 +4759,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:03Z"
+    "controllato": "2026-12-24T01:31:47Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5214,11 +4790,11 @@
     "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:11Z"
+    "controllato": "2026-12-24T01:31:55Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5270,9 +4846,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:52Z"
+    "controllato": "2026-12-24T01:35:55Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5331,9 +4907,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:08Z"
+    "controllato": "2026-12-24T01:36:03Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5496,9 +5072,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:16Z"
+    "controllato": "2026-12-24T01:36:11Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5551,9 +5127,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:24Z"
+    "controllato": "2026-12-24T01:36:19Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6631,7 +6207,7 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 93,
+    "risultati": 90,
     "grandi": [
      {
       "testata": "ANSA",
@@ -6641,9 +6217,9 @@
       "data": "2026-12-21T11:44:00Z"
      }
     ],
-    "controllato": "2026-12-22T19:26:19Z"
+    "controllato": "2026-12-24T01:32:03Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6803,11 +6379,11 @@
     "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:27Z"
+    "controllato": "2026-12-24T01:32:11Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6838,9 +6414,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:43Z"
+    "controllato": "2026-12-24T01:32:19Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6890,11 +6466,11 @@
     "domanda": "Puglia agricole gasolio milioni imprese | Puglia agricole gasolio milioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:32Z"
+    "controllato": "2026-12-24T01:36:27Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6952,11 +6528,11 @@
     "domanda": "Pontedera Casagiove TikTok carabiniere arrestato | Pontedera Casagiove TikTok carabiniere",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:40Z"
+    "controllato": "2026-12-24T01:36:35Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6996,11 +6572,11 @@
     "domanda": "Foggia 104 sequestrati rivendute business | Foggia 104 sequestrati rivendute",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:48Z"
+    "controllato": "2026-12-24T01:36:43Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7059,9 +6635,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:56Z"
+    "controllato": "2026-12-24T01:36:51Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7103,9 +6679,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-23T01:33:04Z"
+    "controllato": "2026-12-24T01:36:59Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7147,9 +6723,9 @@
     "errore": "",
     "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-23T01:33:12Z"
+    "controllato": "2026-12-24T01:37:07Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7189,11 +6765,11 @@
     "domanda": "Bari Leccese Anas sospendere statale | Bari Leccese Anas sospendere",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-23T01:33:20Z"
+    "controllato": "2026-12-24T01:37:15Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -7243,9 +6819,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T01:33:28Z"
+    "controllato": "2026-12-24T01:37:23Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7284,9 +6860,9 @@
       "data": "2026-12-21T06:00:48Z"
      }
     ],
-    "controllato": "2026-12-23T01:33:36Z"
+    "controllato": "2026-12-24T01:37:31Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7334,9 +6910,9 @@
       "data": "2026-12-19T15:39:00Z"
      }
     ],
-    "controllato": "2026-12-23T01:33:44Z"
+    "controllato": "2026-12-24T01:37:39Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7376,9 +6952,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:33:52Z"
+    "controllato": "2026-12-24T01:37:47Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7407,11 +6983,11 @@
     "domanda": "Big Tech davvero",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T01:34:00Z"
+    "controllato": "2026-12-24T01:37:55Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7896,13 +7472,13 @@
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObFZseWJkaHhjWVNlYjJHaGZrT2lQUm9POERteDA2T00wWDdiWWZhTkdCYXg3VDlFN0h5YVAxWGRzMUhPMDlfbVg5cnlDX1lGcnhxTkkza0Q1NTJoRGFJUTUzb1l0enZ1QnhHTVZmMXRGbFUzR2F4SnVIUWpOU0Zkcy1DRmxJOEhmaW5KZjNZZmFsSV9kX1JyTmNYRzBicnFSR0w0cTFpakNMTllYc0lDYl9SWWNKVXRtdzhQX0d4OS1wVHk2OEhaWGtETDRLWWRaYm5fVHh4cklfY2lvWjExZ2lLOHZPTEw1WkZQSk9HdjZCUG9NV0V6STRQR2hja3PSAYQCQVVfeXFMT1NOS2otQV9aLWlCeWVXNVNMbXVNOWNhc3pXaXBzYV9DUkxabVJxQXFNVVI3RG91V1BncXZRdmxCME1HTkNPS05CeG1pTFNUSnI1NnZ4QW56MUY1RWFxU3l2aUt5SFNFQi1CRDd3UFhDTmNQMUpnZGhsdTZwQWpSQzBReUxGRVZkWWJxdWxOOHZfdlUybDJhUi1rQVROM21yV3pqaVJ2cEV4ajdma1JGRWVGV0RtVU13UmdmOXV1aXJHQTUxbWRsdWFsaldLX1MwQ0NlU3VFcHBLaGRHaThnZ0szMlNVT0JtTEIyUkFZbTBILWV2QV9RRDZTWURZQ0NNOFBUYm0?oc=5",
       "data": "2026-12-22T10:19:00Z"
      }
     ],
-    "controllato": "2026-12-22T19:23:34Z"
+    "controllato": "2026-12-24T01:32:27Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7960,13 +7536,29 @@
     "domanda": "Savina Barbera depistaggio riservati Processo | Savina Barbera depistaggio riservati",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2026-12-22T19:23:42Z"
+    "risultati": 11,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHd5SVJNb0M5aVVLOTBvSmVhZm1WTkxUYTBGZHBPT1hGU0taSzZnNlhBY3NVbV9oWHhXT1ZINUlJRWU4UTBrb0tYNHVwaTl5Vm5lbXNqNVMyeGVkSW42ZGVWcGZja0pkYmNkVDZqc1dRd3pDY2d5OFJFaGtCX1ByOV9UQlVZTkk3b1VXQm9tNzN5bThUbHJnYVJvdHk1bnNTUHROQ1hyUTA1Um9iZTUxeElZbnZtaDZ3aUU1UmgwcUlIQVVYbmFmcG50T3VGM180Y0h2MUotSHUwWTMwVVVpNHkyUXlqRENVR1V2dGQxcURfQdIB9wFBVV95cUxNN2lHd0x5X2xjanQtZHV4QXNmbmxOcFN5aVY4T1BaTjJRN3Z6VmtCLTJuc3g4R2ZwWnR5VDIybkxrbHdjR3ZDY2lLSXNBOUcxNDVhNzNTdkF0UW1UVzZMYmh5X2dudzN6VWhiSGNnNHE1VjVTaHFfSkpUaTlKVkpRd3lWOVdjUEFsdmdJQ3FGMFBpNnhoRDZZNTlVWlVrUnpqY3dlLVU3WTlyNHhTVGRwM0tGOXlhRHNSU195d1ZaYWZaWnZPYnJkNnUyZ2tEU1hxbGhMSmQ3RWlfRExIaTdrMUFrN1R6SC05ck9McWozeG5kejNrTkE0?oc=5",
+      "data": "2026-12-22T16:56:00Z"
+     }
+    ],
+    "controllato": "2026-12-24T01:32:35Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Un testimone: 'Vidi la borsa di Borsellino nell'ufficio di La Barbera'",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSHd5SVJNb0M5aVVLOTBvSmVhZm1WTkxUYTBGZHBPT1hGU0taSzZnNlhBY3NVbV9oWHhXT1ZINUlJRWU4UTBrb0tYNHVwaTl5Vm5lbXNqNVMyeGVkSW42ZGVWcGZja0pkYmNkVDZqc1dRd3pDY2d5OFJFaGtCX1ByOV9UQlVZTkk3b1VXQm9tNzN5bThUbHJnYVJvdHk1bnNTUHROQ1hyUTA1Um9iZTUxeElZbnZtaDZ3aUU1UmgwcUlIQVVYbmFmcG50T3VGM180Y0h2MUotSHUwWTMwVVVpNHkyUXlqRENVR1V2dGQxcURfQdIB9wFBVV95cUxNN2lHd0x5X2xjanQtZHV4QXNmbmxOcFN5aVY4T1BaTjJRN3Z6VmtCLTJuc3g4R2ZwWnR5VDIybkxrbHdjR3ZDY2lLSXNBOUcxNDVhNzNTdkF0UW1UVzZMYmh5X2dudzN6VWhiSGNnNHE1VjVTaHFfSkpUaTlKVkpRd3lWOVdjUEFsdmdJQ3FGMFBpNnhoRDZZNTlVWlVrUnpqY3dlLVU3WTlyNHhTVGRwM0tGOXlhRHNSU195d1ZaYWZaWnZPYnJkNnUyZ2tEU1hxbGhMSmQ3RWlfRExIaTdrMUFrN1R6SC05ck9McWozeG5kejNrTkE0?oc=5",
+     "data": "2026-12-22T16:56:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -8012,11 +7604,11 @@
     "domanda": "Pozzuoli Allagato ospedale diversi reparti | Pozzuoli Allagato ospedale diversi",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-22T19:23:50Z"
+    "controllato": "2026-12-24T01:32:43Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8045,11 +7637,11 @@
     "domanda": "risparmierebbe idroelettrico bolletta stretta",
     "riuscito": true,
     "errore": "",
-    "risultati": 1,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T19:23:58Z"
+    "controllato": "2026-12-24T01:32:51Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -8108,9 +7700,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:02Z"
+    "controllato": "2026-12-24T01:32:55Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8152,9 +7744,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:10Z"
+    "controllato": "2026-12-24T01:33:03Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8196,9 +7788,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:18Z"
+    "controllato": "2026-12-24T01:33:11Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8248,11 +7840,19 @@
     "domanda": "Usura Lecce Gallipoli 570 imprenditore | Usura Lecce Gallipoli 570",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-22T19:24:26Z"
+    "risultati": 7,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Usura ai danni di due farmacisti, indagato un materano",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbkFMbFdrVUN6UExDd1lxNkRzOFJmX1ZmYXkzZ0tKMXBjNF8zRjdGbjU3R1JPUDdQY1hLQlpYQjBWOHBqS0p1RDAwSkd6bnlpckRkRUVZQ2dPd2dWSDdYZ1ZJM1k4SmNGdkp3SjNLbF9BVU9MT0NubW9aSk9ybTJIdEVoYjdsaHhOYkVqTWNreTVSa0RtOFhLdTM2eFpBbmtaQWJMbnVPVGdLU2RkQ0xWbXlocHF5T053TUdmWld0ZHNXV3FWcmU3Zml4aDlrbDJlRUpacFJ4VHU1WkI2bzdVRGhWZkrSAeoBQVVfeXFMT1BZRnA3SVdFT282a2lWOUp5MXQyV05tTWg4U1BYdzRjbFBXcW5GVTR0eWdmN3UtbHRfVlBWbFlKVmUtX0RLNTVPSFBtempNVDVoYXhEaTBXUFRTUlhST2t1SW02ZmVTOGZYRWgzNEstbGEyZFMtUzVPd0IwSUEwSUlwZS1kRmZRMktSbnMtZXVNYUFrVEtBT2QyOVBBeUtocUlkTTRBTmlVSjRZZVJDS2RtdnZleTc4UnRyNWQwMDUtSU1mWU1ZZVdFeGdBWFNaYWJqOExYdWtUWmlyOUlLekxKd1dodnF5NDFn?oc=5",
+      "data": "2026-12-22T09:13:00Z"
+     }
+    ],
+    "controllato": "2026-12-24T01:33:19Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -8261,6 +7861,13 @@
      "link": "https://lecce.corriere.it/notizie/cronaca/26_dicembre_22/due-farmacie-per-30-mila-euro-coppia-di-lecce-costretta-a-cedere-le-attivita-a-un-usuraio-lucano-per-i-debiti-scatta-il-sequestro-b88866a0-cc7b-4b97-b950-188afd799xlk.shtml",
      "data": "2026-12-22T09:18:20Z",
      "da": "feed"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Usura ai danni di due farmacisti, indagato un materano",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbkFMbFdrVUN6UExDd1lxNkRzOFJmX1ZmYXkzZ0tKMXBjNF8zRjdGbjU3R1JPUDdQY1hLQlpYQjBWOHBqS0p1RDAwSkd6bnlpckRkRUVZQ2dPd2dWSDdYZ1ZJM1k4SmNGdkp3SjNLbF9BVU9MT0NubW9aSk9ybTJIdEVoYjdsaHhOYkVqTWNreTVSa0RtOFhLdTM2eFpBbmtaQWJMbnVPVGdLU2RkQ0xWbXlocHF5T053TUdmWld0ZHNXV3FWcmU3Zml4aDlrbDJlRUpacFJ4VHU1WkI2bzdVRGhWZkrSAeoBQVVfeXFMT1BZRnA3SVdFT282a2lWOUp5MXQyV05tTWg4U1BYdzRjbFBXcW5GVTR0eWdmN3UtbHRfVlBWbFlKVmUtX0RLNTVPSFBtempNVDVoYXhEaTBXUFRTUlhST2t1SW02ZmVTOGZYRWgzNEstbGEyZFMtUzVPd0IwSUEwSUlwZS1kRmZRMktSbnMtZXVNYUFrVEtBT2QyOVBBeUtocUlkTTRBTmlVSjRZZVJDS2RtdnZleTc4UnRyNWQwMDUtSU1mWU1ZZVdFeGdBWFNaYWJqOExYdWtUWmlyOUlLekxKd1dodnF5NDFn?oc=5",
+     "data": "2026-12-22T09:13:00Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -8310,9 +7917,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:34Z"
+    "controllato": "2026-12-24T01:33:27Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8354,9 +7961,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:42Z"
+    "controllato": "2026-12-24T01:33:35Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8385,11 +7992,11 @@
     "domanda": "assunzioni mantenere pubblica governo ricerca | assunzioni mantenere pubblica governo",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:50Z"
+    "controllato": "2026-12-24T01:33:43Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8420,9 +8027,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T19:24:58Z"
+    "controllato": "2026-12-24T01:33:51Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8453,9 +8060,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-22T19:25:06Z"
+    "controllato": "2026-12-24T01:33:59Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8577,11 +8184,11 @@
     "domanda": "Capodanno Bari ordinanza artificio vietati | Capodanno Bari ordinanza artificio",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-23T01:28:23Z"
+    "controllato": "2026-12-24T01:37:59Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -8744,9 +8351,9 @@
       "data": "2026-12-21T12:39:43Z"
      }
     ],
-    "controllato": "2026-12-23T01:28:35Z"
+    "controllato": "2026-12-24T01:38:07Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -8844,7 +8451,8 @@
    ],
    "membri": [
     "c442f5b567cccd67",
-    "ba531a3769f239b4"
+    "ba531a3769f239b4",
+    "35af5e9775668319"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T10:12:52Z",
@@ -9335,11 +8943,21 @@
      "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/nera/2026/12/23/soriano-i-carabinieri-sequestrano-botti-illegali-cocaina-e-munizioni",
      "pubblicato": "2026-12-23T15:06:31Z",
      "canale": "rss"
+    },
+    {
+     "id": "af7e9b333f4e95cd",
+     "fonte": "lacnews24",
+     "titolo": "Bombe e bamba: sequestrati a Soriano oltre due quintali di botti, 137 ordigni artigianali nascosti in un condominio, munizioni e cocaina",
+     "estratto": "Il materiale pirotecnico era custodito in una cantina chiusa a chiave. Tra gli esplosivi rinvenuti anche numerosi ordigni ad alto potenziale distruttivo. Necessario l’intervento del personale…",
+     "link": "https://www.lacnews24.it/cronaca/bombe-e-bamba-sequestrati-a-soriano-oltre-due-quintali-di-botti-137-ordigni-artigianali-nascosti-in-un-condominio-munizioni-e-cocaina-itx9tgwr",
+     "pubblicato": "2026-12-23T15:23:47Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "9806af024ca3074d",
-    "21e9eb79607b88d1"
+    "21e9eb79607b88d1",
+    "af7e9b333f4e95cd"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -9371,6 +8989,13 @@
      "data": "2026-12-21T07:48:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Sequestrate 21 tonnellate di botti illegali nel Casertano, due denunce",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/sequestrate-21-tonnellate-di-botti-illegali-nel-casertano-due-denunce_e76b644d-4b04-40d9-8422-a2b14629a0bc.html",
+     "data": "2026-12-21T08:21:17Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -9629,7 +9254,15 @@
      "prima": true
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Fegato diviso in due salva un uomo e un bambino di 3 anni: intervento record alle Molinette. Prelevato organo da donatore a cuore fermo",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/23/fegato-diviso-in-due-salva-un-uomo-e-un-bambino-di-3-anni-intervento-record-alle-molinette-prelevato-organo-da-donatore-a-cuore-fermo/8611480/",
+     "data": "2026-12-23T10:12:20Z",
+     "da": "feed"
+    }
+   ]
   },
   "ab5ddc4284c6ec23": {
    "id": "ab5ddc4284c6ec23",
@@ -10029,6 +9662,190 @@
     "controllato": "2026-12-23T19:04:48Z"
    },
    "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f9129362abd55b89": {
+   "id": "f9129362abd55b89",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f9129362abd55b89",
+    "fonte": "repubblicasud",
+    "titolo": "Napoli, si viaggia nella storia di Castel dell’Ovo con un visore vr: tour immersivo con “Ovum”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_si_viaggia_nella_storia_di_castel_dell_ovo_con_un_visore_vr_tour_immersivo_con_ovum-425817660/",
+    "pubblicato": "2026-12-22T10:43:05Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f8e0324ae09fb7e8",
+     "fonte": "ilmattino",
+     "titolo": "Natale a Napoli, grande bellezza tra cultura, musei e tesori d?arte: «Riecco Castel dell?Ovo»",
+     "estratto": "Da Castel dell?Ovo, alle catacombe di San Gennaro e San Gaudioso al Rione Sanità, ai capolavori dei grandi pittori in mostra a Capodimonte, fino alle opere site specific create dal...",
+     "link": "https://www.ilmattino.it/napoli/citta/natale_cosa_fare_a_napoli_musei_arte_riapertura_castel_dell_ovo-9969263.html",
+     "pubblicato": "2026-12-23T22:45:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f9129362abd55b89",
+    "f8e0324ae09fb7e8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T01:30:24Z",
+   "in_pagina_dal": "2026-12-24T01:30:24Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 18,
+    "grandi": [],
+    "controllato": "2026-12-24T01:30:46Z"
+   },
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7ccff5afeb4540e2": {
+   "id": "7ccff5afeb4540e2",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7ccff5afeb4540e2",
+    "fonte": "quotidianodelsud",
+    "titolo": "‘Ndrangheta del Vibonese, Riunite le inchieste “Jerakarni” e “Confitto”: 85 indagati",
+    "estratto": "Il Quotidiano del Sud ‘Ndrangheta del Vibonese, Riunite le inchieste “Jerakarni” e “Confitto”: 85 indagati La Dda di Catanzaro ha proceduto alla riunione delle inchieste “Jerakarni” e “Conflitto”…",
+    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/giudiziaria/2026/12/23/ndrangheta-del-vibonese-riunite-le-inchieste-jerakarni-e-confitto-85-indagati",
+    "pubblicato": "2026-12-23T17:47:30Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "a6a10e2971359364",
+     "fonte": "lacnews24",
+     "titolo": "'Ndrangheta nel Vibonese, riunite le inchieste Jerakarni e Conflitto: 85 indagati, c’è anche Marco Ferdico – NOMI",
+     "estratto": "La Dda di Catanzaro chiude la prima fase di accertamenti sui due procedimenti e li riconduce a un unico filone processato. Tra le contestazioni gli omicidi di Filippo Ceravolo e Antonino Zupo…",
+     "link": "https://www.lacnews24.it/cronaca/ndrangheta-nel-vibonese-riunite-le-inchieste-jerakarni-e-conflitto-85-indagati-ce-anche-marco-ferdico-nomi-csp5o04o",
+     "pubblicato": "2026-12-23T21:08:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "7ccff5afeb4540e2",
+    "a6a10e2971359364"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T01:30:24Z",
+   "in_pagina_dal": "2026-12-24T01:30:24Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vibonese Riunite Jerakarni Confitto Ndrangheta | Vibonese Riunite Jerakarni Confitto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-24T01:30:51Z"
+   },
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "704bf844b2addf50": {
+   "id": "704bf844b2addf50",
+   "sezione": "territori",
+   "notizia": {
+    "id": "704bf844b2addf50",
+    "fonte": "giornaledisicilia",
+    "titolo": "Ponte sullo Stretto di Messina, Salvini: «Manca solo l'ok della Corte dei Conti»",
+    "estratto": "",
+    "link": "https://gds.it/articoli/politica/2026/12/22/ponte-sullo-stretto-di-messina-salvini-manca-solo-lok-della-corte-dei-conti-5f5d6f41-cceb-44e4-b49c-207a390d236b/",
+    "pubblicato": "2026-12-22T18:07:08Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "fc344fb2d6f79f2c",
+     "fonte": "repubblicasud",
+     "titolo": "Messina, donna muore dopo le dimissioni dal Policlinico. La procura apre un’inchiesta",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/23/news/messina_donna_muore_dopo_le_dimissioni_dal_policlinico_la_procura_apre_un_inchiesta-425821419/",
+     "pubblicato": "2026-12-23T13:01:26Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "704bf844b2addf50",
+    "fc344fb2d6f79f2c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T01:30:24Z",
+   "in_pagina_dal": "2026-12-24T01:30:24Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Stretto Messina Salvini Manca Corte | Stretto Messina Salvini Manca",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-24T01:30:59Z"
+   },
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Ponte di Messina, De Gennaro voleva Arcuri",
+     "link": "https://www.ilgiornale.it/news/magistratura/ponte-di-messina-de-gennaro-voleva-arcuri/",
+     "data": "2026-12-23T11:10:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "5a9c88fa7d4fa4f0": {
+   "id": "5a9c88fa7d4fa4f0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5a9c88fa7d4fa4f0",
+    "fonte": "repubblicasud",
+    "titolo": "Gratteri: “Sì, farei il ministro della Giustizia, ma solo se avessi carta bianca”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/gratteri_ministro_giustizia-425822812/",
+    "pubblicato": "2026-12-24T00:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "81a8c250f27852e3",
+     "fonte": "ilmattino",
+     "titolo": "Napoli, le parole del procuratore Nicola Gratteri: «Io Guardasigilli? Solo se avessi pieni poteri»",
+     "estratto": "Non ci pensa un secondo nel rispondere alla domanda di un radioascoltatore, che gli chiede se fosse disponibile a fare il ministro della Giustizia: «Certo che lo farei, certo che accetterei...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_il_procuratore_nicola_gratteri_io_guardasigilli_solo_se_avessi_pieni_poteri-9969269.html",
+     "pubblicato": "2026-12-24T00:40:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "5a9c88fa7d4fa4f0",
+    "81a8c250f27852e3"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T01:30:24Z",
+   "in_pagina_dal": "2026-12-24T01:30:24Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Gratteri Giustizia ministro avessi bianca | Gratteri Giustizia ministro avessi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-24T01:31:07Z"
+   },
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

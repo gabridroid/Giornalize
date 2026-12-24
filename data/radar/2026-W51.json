@@ -2499,9 +2499,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:29:47Z"
+    "controllato": "2026-12-24T01:34:07Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2567,19 +2567,19 @@
     "domanda": "Carmiano Carabinieri estorsione antimafia aggravata | Carmiano Carabinieri estorsione antimafia",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Estorsione con metodo mafioso a un imprenditore: tre arresti",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdlIzSVlmeTNVSkZiX3BaZk9hZ3hUVHMydmZjQUtWUUQ1T0hvVlZ6cFppd3JmZFJxd0NVdzVoZEJzWjJxaVJnUnVZcnV2QjdRc1NHSHhzVnRydklOTmQ3QXBXLVhSN1RjN0xtTUlBWDVSVEc5ODJSVUR6NURrMEpHUmVoV2Z6Vms1YTY3cTdRdFhMcUwyclNfVzB2MldaUS1MbEF1R0R0ZFdoNENTZ0ttbVlEWTZWUzhHYXhTdS13dlU1QVduN3dXQ3JqUWxIQ3l1QXNYdGVnbUJTNmNUc00zZGdUV0TSAeoBQVVfeXFMTXNsMTFJZ0U2S1F2VEUxdEZfYi1uN3pUQUEwOGNnQm5aQkloenhiZFk5bnhmSlRBQUEyem5Ob1luT2tQVEN2bklNUDlSbEdUUGF0V3lzVHBiWVR6MHEtLUV2Vk1Sd0F0TzZaY1dLdmpveDBJVHBtRHMwUTZHRWlnRmpTSy1veE4tN1FXanRnTnpFWVdyM1VZcmtyNmg2TVFCX3MzY2tIUm9WM3ZYa0psUVBYQXcxeDhTOGtzU0JkMHphTGo4T0wybThYcEh3b3JELXlfVkMtbjlGSV95eDhIVnVKUzJIRGVoMFlB?oc=5",
-      "data": "2026-12-15T12:44:00Z"
+      "data": "2026-12-15T08:00:00Z"
      }
     ],
-    "controllato": "2026-12-23T01:29:55Z"
+    "controllato": "2026-12-24T01:34:15Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2637,11 +2637,11 @@
     "domanda": "Ospedale Santobono Napoli Babbo Natale | Ospedale Santobono Napoli Babbo",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:03Z"
+    "controllato": "2026-12-24T01:34:23Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2708,9 +2708,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:11Z"
+    "controllato": "2026-12-24T01:34:31Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2766,7 +2766,7 @@
     "domanda": "Polizia Calabria Cosenza Crotone rivoluzione | Polizia Calabria Cosenza Crotone",
     "riuscito": true,
     "errore": "",
-    "risultati": 50,
+    "risultati": 47,
     "grandi": [
      {
       "testata": "Rai News",
@@ -2776,9 +2776,9 @@
       "data": "2026-12-22T14:47:00Z"
      }
     ],
-    "controllato": "2026-12-23T01:30:19Z"
+    "controllato": "2026-12-24T01:34:39Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2834,11 +2834,19 @@
     "domanda": "Avengers Doomsday 400 incassato milioni | Avengers Doomsday 400 incassato",
     "riuscito": true,
     "errore": "",
-    "risultati": 33,
-    "grandi": [],
-    "controllato": "2026-12-23T01:30:27Z"
+    "risultati": 34,
+    "grandi": [
+     {
+      "testata": "Il Sole 24 Ore",
+      "dominio": "ilsole24ore.com",
+      "titolo": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWF8tMHNkd3g1a21TVWFKOUVELVFzU3hKdUF1YUZENWdMa0xVSmR6QTAtYVFtZ29vNXI4cVBmOUpfQUhfZXJQLWkwRGxvNTgxZW9ld24xMkFkdzlqa0kzVzZPblZNWEY0eVFBdGtIOWJxTGdhWmZ0ZkRhbld6TmFfQUVhN094MWRSTkNfSW1pZ1RoQ3NXOWdHbjU5NWsyTXNXX1Q5V2NR?oc=5",
+      "data": "2026-12-15T08:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-24T01:34:47Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2854,6 +2862,14 @@
      "link": "https://www.ilpost.it/2026/12/14/guida-avengers-doomsday/",
      "data": "2026-12-14T15:37:27Z",
      "da": "feed",
+     "prima": true
+    },
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Cinema, il «Dunesday» vale 1 miliardo: sarà il week-end più ricco di sempre",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWF8tMHNkd3g1a21TVWFKOUVELVFzU3hKdUF1YUZENWdMa0xVSmR6QTAtYVFtZ29vNXI4cVBmOUpfQUhfZXJQLWkwRGxvNTgxZW9ld24xMkFkdzlqa0kzVzZPblZNWEY0eVFBdGtIOWJxTGdhWmZ0ZkRhbld6TmFfQUVhN094MWRSTkNfSW1pZ1RoQ3NXOWdHbjU5NWsyTXNXX1Q5V2NR?oc=5",
+     "data": "2026-12-15T08:00:00Z",
+     "da": "termometro",
      "prima": true
     }
    ],
@@ -2919,11 +2935,11 @@
     "domanda": "Bagnoli contaminante dragate nessun acque | Bagnoli contaminante dragate nessun",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:35Z"
+    "controllato": "2026-12-24T01:34:55Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -3279,11 +3295,11 @@
     "domanda": "Bari Podgorica Montenegro Puglia istituzionali | Bari Podgorica Montenegro Puglia",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-22T19:25:22Z"
+    "controllato": "2026-12-24T01:31:15Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3339,14 +3355,14 @@
     "domanda": "Lombardia Fontana Fratelli Italia Rumor | Lombardia Fontana Fratelli Italia",
     "riuscito": true,
     "errore": "",
-    "risultati": 32,
+    "risultati": 31,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
       "titolo": "Commemorazione di Pinelli, polemiche sulle frasi di De Corato",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjFYbHVRcjcybU1iOENMWTB0cDNaWmZQVDNwQmxmWFNJREc5VEh6U0RzWUZlSGpFOUhhTjR4bUFFWWdPRS1HRUNyS1Bnd3BDUHE5SDlHWmFWZXVSaTR1eDhhWkROSnhVRWV5TWtSdVZQdEp3OTlvbTlRMFJwZUo0bEVIR0Vnd2xVMzdwWkFNQ052cFY4Tml3YlJTWE83VzVFSnBrTXJVTWtsckRIcmVfdUR1X25KeGlaYTY5dE9UeW9Hdm5OZW5jQVdac0tEMXFoN1HSAdcBQVVfeXFMTjFPSi1GN2c5R0d1QU8xQTRJbFVWaXZrdlNJS2MyUVFYV2lTR0M1bmUySVFFUUlfTnlBeU9la29wTUdCcmNRSUt5Qmhqek1YeTB5elNFbUtoLVA4RkNvdnp1dmFmT3VhR21iQmthSkd5M0FHRFc1TDNERG10OWlhUEZoMXpUX2FqYzVmTmJubV9wOFdpQkkza2NPdjNRUEwtbUJ5Y21ya0NVLTRkbDFSTmthMXdBelNjNkF4bUdKNmpoYUVQT2VKaHZLOXVMcnViNHU4WWFqUkk?oc=5",
-      "data": "2026-12-15T20:11:00Z"
+      "data": "2026-12-15T08:00:00Z"
      },
      {
       "testata": "Il Messaggero",
@@ -3368,18 +3384,11 @@
       "titolo": "Manovra ai tempi supplementari: rush finale tra condono e idroelettrico",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNmpsT1N5TVZUWDZPVW94V3pQMVZXMnZhU1Eyc2F3eklWcEJodjVsQ1JYalhpeVdJV2dfT3kwN1V2SWMwTWNBWnN4S0djcDVXT1FyQS1XSFZtdVpLUW5WWXh0SWxpalh1Vkg5T2hoQnpudw?oc=5",
       "data": "2026-12-21T08:00:00Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Migranti, Filini (FdI): \"Valutiamo opzione Ruanda\"",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0s2ekxuUGtBVEg4VHBrVl9mNXh5RlEtaHhMUjVXd0d6c2oyY0xpT3huTzcxSlo1NmdrVGVZaDFQWEtlVUQ5ald0MXJoalJNeUhMLWFGUWpWeXAtMTVQSmZ0d0NTQjFpTTlBSG9NVXZ3TW5rRU45QnIwNkVOYnBQZmg2Qi1zWThnbllzVWNULVZOZXUyQlc1V1NBQ1RMRTQ?oc=5",
-      "data": "2026-12-21T10:29:08Z"
      }
     ],
-    "controllato": "2026-12-22T19:25:39Z"
+    "controllato": "2026-12-24T01:31:23Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -3887,9 +3896,9 @@
     "errore": "",
     "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:43Z"
+    "controllato": "2026-12-24T01:35:03Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3988,9 +3997,9 @@
     "errore": "",
     "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:51Z"
+    "controllato": "2026-12-24T01:35:11Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4065,9 +4074,9 @@
     "errore": "",
     "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-23T01:30:59Z"
+    "controllato": "2026-12-24T01:35:19Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4107,7 +4116,7 @@
     "domanda": "Napoli App selvaggio cellulare tavolino | Napoli App selvaggio cellulare",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -4117,9 +4126,9 @@
       "data": "2026-12-17T10:53:11Z"
      }
     ],
-    "controllato": "2026-12-23T01:31:15Z"
+    "controllato": "2026-12-24T01:35:27Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4157,11 +4166,11 @@
     "domanda": "opposizione altezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:23Z"
+    "controllato": "2026-12-24T01:35:35Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4192,9 +4201,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:27Z"
+    "controllato": "2026-12-24T01:35:39Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5640,9 +5649,9 @@
       "data": "2026-12-18T16:58:00Z"
      }
     ],
-    "controllato": "2026-12-23T01:31:44Z"
+    "controllato": "2026-12-24T01:35:47Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6572,7 +6581,7 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Il Fatto Quotidiano",
@@ -6582,9 +6591,9 @@
       "data": "2026-12-19T17:32:06Z"
      }
     ],
-    "controllato": "2026-12-22T19:25:47Z"
+    "controllato": "2026-12-24T01:31:31Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6654,11 +6663,11 @@
     "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-22T19:25:55Z"
+    "controllato": "2026-12-24T01:31:39Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6717,9 +6726,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:03Z"
+    "controllato": "2026-12-24T01:31:47Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6748,11 +6757,11 @@
     "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-22T19:26:11Z"
+    "controllato": "2026-12-24T01:31:55Z"
    },
-   "ultimo_controllo": "2026-12-22T19:23:13Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6804,9 +6813,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:31:52Z"
+    "controllato": "2026-12-24T01:35:55Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6865,9 +6874,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:08Z"
+    "controllato": "2026-12-24T01:36:03Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6917,9 +6926,9 @@
     "errore": "",
     "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:16Z"
+    "controllato": "2026-12-24T01:36:11Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6972,9 +6981,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T01:32:24Z"
+    "controllato": "2026-12-24T01:36:19Z"
    },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
+   "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
