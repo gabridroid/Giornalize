@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-24T10:30:03Z",
+ "aggiornato": "2026-12-24T18:49:01Z",
  "termometro": {
-  "ultimo_successo": "2026-12-24T10:30:03Z",
+  "ultimo_successo": "2026-12-24T18:49:01Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -154,70 +154,6 @@
      "data": "2026-12-17T09:50:00Z",
      "da": "termometro",
      "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "510b8177dde07121": {
-   "id": "510b8177dde07121",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "510b8177dde07121",
-    "fonte": "pagellapolitica",
-    "titolo": "Come funziona il nuovo accordo tra i Popolari, Socialisti e Liberali",
-    "estratto": "L’intesa rafforza il coordinamento tra i tre gruppi in Unione europea, ma non esclude maggioranza alternative con la destra",
-    "link": "https://pagellapolitica.it/articoli/nuovo-accordo-popolari-socialisti-liberali",
-    "pubblicato": "2026-12-16T09:02:35Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "510b8177dde07121"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-17T13:14:28Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Popolari Socialisti Liberali funziona accordo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [
-     {
-      "testata": "Il Foglio",
-      "dominio": "ilfoglio.it",
-      "titolo": "Vox minaccia di restare fuori dal governo di Feijóo, e la colpa sarebbe del Ppe",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0I0SHNhSG1aYndnQjZYOWRoYTFLTUNMX0hSY2U0OFVxS1VpQXV2MDVpbVFyZUJfaWxOT2xmWGllTDhZajN6dkZLOS1UemJ4TWE4Um1RNE1UTlNjdXE3Q2UzN3VhYXJSd3BXT2JrcWlYSGdSYS1uOUdqMjZDWk9RQjRmTkFTMEFMRDE3Q2pEWUt5YW9FNFp0c2l3UGNkZzZ1X1lCNkVIeXp0SUdnRVQycVFTb180dU9VY1FBb2wtRnhPTVVhVGNnZGVZZThLQQ?oc=5",
-      "data": "2026-12-15T10:09:00Z"
-     },
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Ue, Corrado (Pd): 'no a strategia due forni, Ppe rispetti patti con lealtà'",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXAzSkRWYzN6Z1FWZ05PWW5yaUZCS29QTXJ6VnMwSXdQRXJxVTA3c1BwUmhHMS1hX293c2VTVmVUa2hVbG1COVVYM0F4UFRyTmk2RjJVSzhVZjhfM19pM3hDM0RJc3JQb0pCb1Nrbi1YeDRCMWhNclJodExZWWlRaFF1czFYVXZ4U1lUbnlDamV0cGwtZklCLVBHNHpxRFdMamRpR0E3SnRNNWZxNUtvbU9NdW9hV2pERjg4S0VRUUtJVkxRbDRzRHVLUUVyNGlXYk95aEJR?oc=5",
-      "data": "2026-12-16T17:38:48Z"
-     }
-    ],
-    "controllato": "2026-12-17T19:46:37Z"
-   },
-   "ultimo_controllo": "2026-12-17T19:45:55Z",
-   "tentativi_falliti": 1,
-   "riprese": [
-    {
-     "testata": "Il Foglio",
-     "titolo": "Vox minaccia di restare fuori dal governo di Feijóo, e la colpa sarebbe del Ppe",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0I0SHNhSG1aYndnQjZYOWRoYTFLTUNMX0hSY2U0OFVxS1VpQXV2MDVpbVFyZUJfaWxOT2xmWGllTDhZajN6dkZLOS1UemJ4TWE4Um1RNE1UTlNjdXE3Q2UzN3VhYXJSd3BXT2JrcWlYSGdSYS1uOUdqMjZDWk9RQjRmTkFTMEFMRDE3Q2pEWUt5YW9FNFp0c2l3UGNkZzZ1X1lCNkVIeXp0SUdnRVQycVFTb180dU9VY1FBb2wtRnhPTVVhVGNnZGVZZThLQQ?oc=5",
-     "data": "2026-12-15T10:09:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Adnkronos",
-     "titolo": "Ue, Corrado (Pd): 'no a strategia due forni, Ppe rispetti patti con lealtà'",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXAzSkRWYzN6Z1FWZ05PWW5yaUZCS29QTXJ6VnMwSXdQRXJxVTA3c1BwUmhHMS1hX293c2VTVmVUa2hVbG1COVVYM0F4UFRyTmk2RjJVSzhVZjhfM19pM3hDM0RJc3JQb0pCb1Nrbi1YeDRCMWhNclJodExZWWlRaFF1czFYVXZ4U1lUbnlDamV0cGwtZklCLVBHNHpxRFdMamRpR0E3SnRNNWZxNUtvbU9NdW9hV2pERjg4S0VRUUtJVkxRbDRzRHVLUUVyNGlXYk95aEJR?oc=5",
-     "data": "2026-12-16T17:38:48Z",
-     "da": "termometro"
     }
    ],
    "grandi_nei_feed": []
@@ -7597,7 +7533,15 @@
    },
    "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Teleborsa",
+     "titolo": "FEAMPA 2026, Lollobrigida: l'Italia supera il target di spesa di 18,6 milioni di euro per sostenere pesca e acquacoltura",
+     "link": "https://www.teleborsa.it/DettaglioNews/49_2026-12-24_TLB/FEAMPA-2026-Lollobrigida-lItalia-supera-il-target-di-spesa-di-186-milioni-di-euro-per-sostenere-pesca-e-acquacoltura.html",
+     "data": "2026-12-24T10:56:09Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "0d4a2ad9a72b986c": {
@@ -8320,11 +8264,22 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/aversa_oltre_mezzo_chilo_di_cocaina_e_crack_nascosto_in_cucina_arrestato_un_21enne-425819940/",
      "pubblicato": "2026-12-22T17:55:00Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "2ce5f53e39eff310",
+     "fonte": "ilmattino",
+     "titolo": "Droga a Fuorigrotta, spaccio tra universita? e oratorio: l?allarme del gip nel firmare due arresti",
+     "estratto": "Hanno continuato a spacciare fumo e cocaina, anche nei pressi del locale che era stato sequestrato alcuni mesi fa grazie a un blitz dei carabinieri. Via Orazio Coclite, siamo nella zona di...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/droga_a_fuorigrotta_spaccio_tra_universita_e_oratorio_l_allarme_del_gip_nel_firmare_due_arresti-9968844.html",
+     "pubblicato": "2026-12-23T13:13:36Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "21d262687ba2637a",
-    "7f80f89927e55821"
+    "7f80f89927e55821",
+    "7d2065ba9dc9f9aa",
+    "2ce5f53e39eff310"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T10:12:52Z",
@@ -8341,7 +8296,15 @@
    "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Oltre 700 km di gittata e una testata da 480 chili: Germania e Svezia preparano il nuovo super missile Taurus",
+     "link": "https://www.ilgiornale.it/news/difesa/oltre-700-km-di-gittata-e-una-testata-da-480-chili-germania-e-svezia-preparano-il-nuovo-super-missile-taurus/",
+     "data": "2026-12-24T14:10:51Z",
+     "da": "feed"
+    }
+   ]
   },
   "e228fade896a0e1f": {
    "id": "e228fade896a0e1f",
@@ -9374,7 +9337,8 @@
    ],
    "membri": [
     "c51a0e8a318d3e91",
-    "604eec513e964bff"
+    "604eec513e964bff",
+    "caa2a5b2f218cbdd"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -9736,6 +9700,404 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "81d5845571b1bf75": {
+   "id": "81d5845571b1bf75",
+   "sezione": "territori",
+   "notizia": {
+    "id": "81d5845571b1bf75",
+    "fonte": "lacnews24",
+    "titolo": "Pesce tropicale mai visto nel Mediterraneo pescato in Calabria: la scoperta al largo di Pizzo",
+    "estratto": "La cattura è avvenuta il 22 dicembre nel Golfo di Sant'Eufemia. Si tratta di un esemplare di pesce balestra maculato. Le analisi genetiche affidate all'Ispra dovranno confermare quella che potrebbe…",
+    "link": "https://www.lacnews24.it/ambiente/pesce-tropicale-mai-visto-nel-mediterraneo-pescato-in-calabria-la-scoperta-al-largo-di-pizzo-aaul7f67",
+    "pubblicato": "2026-12-24T09:13:33Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "dffa57eaa5ff764d",
+     "fonte": "giornaledisicilia",
+     "titolo": "Pesce tropicale mai trovato nel Mediterraneo catturato al largo di Pizzo Calabro",
+     "estratto": "L'esemplare di pesce balestra maculato (Canthidermis maculata) è una specie diffusa nei mari tropicali e subtropicali di tutto il mondo",
+     "link": "https://gds.it/articoli/societa/2026/12/24/pesce-tropicale-mai-trovato-nel-mediterraneo-catturato-al-largo-di-pizzo-calabro-3c36a496-6cdf-47c7-ad6c-5f215573d791/",
+     "pubblicato": "2026-12-24T11:17:31Z",
+     "canale": "rss"
+    },
+    {
+     "id": "ef0bba826f4bca7e",
+     "fonte": "quotidianodelsud",
+     "titolo": "Un pesce dei mari tropicali, mai visto prima nel Mediterraneo, pescato al largo di Pizzo",
+     "estratto": "Il Quotidiano del Sud Un pesce dei mari tropicali, mai visto prima nel Mediterraneo, pescato al largo di Pizzo Catturato il 22 dicembre al largo di Pizzo un esemplare di pesce balestra maculato…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/territorio-e-ambiente/2026/12/24/un-pesce-dei-mari-tropicali-mai-visto-prima-nel-mediterraneo-pescato-al-largo-di-pizzo",
+     "pubblicato": "2026-12-24T17:16:18Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "81d5845571b1bf75",
+    "dffa57eaa5ff764d",
+    "ef0bba826f4bca7e"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Mediterraneo Calabria Pizzo tropicale scoperta | Mediterraneo Calabria Pizzo tropicale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Pescato in Calabria pesce tropicale mai trovato prima nel Mediterraneo. FOTO",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GRG1wNjBNaFpRZXJpd3lRY3ZlWnhMUWJSbTFqalcxd1Q1M2tUeGVmS1kyaXZDa0xrWXZHcmRSWnNraGhzdHVERWpIRGxxUGtYZk1ydDMtakxLYWZyLVJKc3dSZ1p3TGtuaml5TFNXQ1BUTWY4cFBvWVE4Zw?oc=5",
+      "data": "2026-12-24T10:16:03Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "In Calabria pescato un pesce tropicale, potrebbe essere il primo mai segnalato nel Mediterraneo",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3lEdzNxMUYzU3dTcDlrbVc5Zk5EUkY1bFpQU2lPQ0VWQlhmZ3BrSWZoeDNRNFc0TmhWclhxUDN6djk0a3RwRjlPSEpEM3owM0ZPM1pzZ0lPLTNKUUc1QmRySjdKT3dJZEFUNHhTNnh3SThTZThmVFJ6UllYVElmZWRKV1VSODQxQ245clkzUmwyRHptX2xrNWpVR1FYd1NOYUFjS3Q3V1JNTkdwNXNyY0k1V1ZJc2RlYnA5V19QWlhncjQ?oc=5",
+      "data": "2026-12-24T12:19:02Z"
+     }
+    ],
+    "controllato": "2026-12-24T18:49:18Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Pescato in Calabria pesce tropicale mai trovato prima nel Mediterraneo. FOTO",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GRG1wNjBNaFpRZXJpd3lRY3ZlWnhMUWJSbTFqalcxd1Q1M2tUeGVmS1kyaXZDa0xrWXZHcmRSWnNraGhzdHVERWpIRGxxUGtYZk1ydDMtakxLYWZyLVJKc3dSZ1p3TGtuaml5TFNXQ1BUTWY4cFBvWVE4Zw?oc=5",
+     "data": "2026-12-24T10:16:03Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "In Calabria pescato un pesce tropicale, potrebbe essere il primo mai segnalato nel Mediterraneo",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3lEdzNxMUYzU3dTcDlrbVc5Zk5EUkY1bFpQU2lPQ0VWQlhmZ3BrSWZoeDNRNFc0TmhWclhxUDN6djk0a3RwRjlPSEpEM3owM0ZPM1pzZ0lPLTNKUUc1QmRySjdKT3dJZEFUNHhTNnh3SThTZThmVFJ6UllYVElmZWRKV1VSODQxQ245clkzUmwyRHptX2xrNWpVR1FYd1NOYUFjS3Q3V1JNTkdwNXNyY0k1V1ZJc2RlYnA5V19QWlhncjQ?oc=5",
+     "data": "2026-12-24T12:19:02Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Scoperto in Calabria il primo esemplare di pesce balestra maculato nel Mediterraneo",
+     "link": "https://www.ilsole24ore.com/art/natale-pescato-calabria-pesce-tropicale-mai-segnalato-prima-mediterraneo-AJQd8PwC",
+     "data": "2026-12-24T15:52:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "f0a1ad9209952a1a": {
+   "id": "f0a1ad9209952a1a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f0a1ad9209952a1a",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Taranto, pistola con matricola abrasa nascosta in camera da letto: arrestato un 44enne",
+    "estratto": "I Carabinieri trovano anche un giubbotto in Kevlar e 65 cartucce in un garage. L'arma sequestrata sarà sottoposta ad accertamenti per verificare un eventuale utilizzo in precedenti episodi criminali",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2261688/taranto-pistola-con-matricola-abrasa-nascosta-in-camera-da-letto-arrestato-un-44enne.html",
+    "pubblicato": "2026-12-23T17:48:05Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ee64e3e1a7a6190f",
+     "fonte": "lacnews24",
+     "titolo": "Siderno, armi nascoste nel barbecue e in un tubo dell'acqua: arrestato un uomo",
+     "estratto": "I Carabinieri hanno scoperto una pistola con matricola abrasa e un fucile artigianale durante una perquisizione domiciliare, con il supporto dei Cacciatori di Calabria",
+     "link": "https://www.lacnews24.it/cronaca/siderno-armi-nascoste-nel-barbecue-e-in-un-tubo-dellacqua-arrestato-un-uomo-lq1o45dj",
+     "pubblicato": "2026-12-24T11:54:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f0a1ad9209952a1a",
+    "ee64e3e1a7a6190f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:23Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a9a56d6b7792a806": {
+   "id": "a9a56d6b7792a806",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a9a56d6b7792a806",
+    "fonte": "lacnews24",
+    "titolo": "Cenone della Vigilia, che prezzi! Per quattro a tavola si sfiorano i 193 euro",
+    "estratto": "Il menu di pesce del 24 dicembre costa il 4% in più rispetto al Natale scorso. Per un chilo di vongole servono quasi 31 euro e per una bottiglia di spumante o prosecco ne occorrono in media nove…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/cenone-della-vigilia-che-prezzi-per-quattro-a-tavola-si-sfiorano-i-193-euro-rbmk9qdx",
+    "pubblicato": "2026-12-24T05:30:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "284cf9a4f7e9055b",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli da sogno, cenoni a 5 stelle e vista sul Golfo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/napoli_da_sogno_cenoni_a_5_stelle_e_vista_sul_golfo-425823675/",
+     "pubblicato": "2026-12-24T09:22:05Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "a9a56d6b7792a806",
+    "284cf9a4f7e9055b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vigilia 193 sfiorano quattro Cenone | Vigilia 193 sfiorano quattro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:31Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il cenone largo",
+     "link": "https://www.ilgiornale.it/news/giu-la-maschera/il-cenone-largo/",
+     "data": "2026-12-24T11:00:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il cenone meno caro in due mosse",
+     "link": "https://www.ilgiornale.it/news/cittadini/il-cenone-meno-caro-in-due-mosse/",
+     "data": "2026-12-22T11:20:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "4fe8a1cf2b24b162": {
+   "id": "4fe8a1cf2b24b162",
+   "sezione": "territori",
+   "notizia": {
+    "id": "4fe8a1cf2b24b162",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, si torna a sparare ai Quartieri Spagnoli: trovati decine di bossoli in piazza Montecalvario",
+    "estratto": "Si torna a sparare a Montesanto, anche alla vigilia di Natale. I carabinieri del Nucleo Radiomobile sono intervenuti in Piazza Montecalvario per l?esplosione di colpi d?arma da...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_spari_quartieri_spagnoli_bossoli_in_piazza_montecalvario_ultime_notizie-9970566.html",
+    "pubblicato": "2026-12-24T07:05:09Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "007379884af60fb6",
+     "fonte": "repubblicasud",
+     "titolo": "Spari in piazza Montecalvario nella notte, decine di bossoli su asfalto",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/spari_in_piazza_montecalvario_nella_notte_decine_di_bossoli_su_asfalto-425823652/",
+     "pubblicato": "2026-12-24T09:12:56Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "4fe8a1cf2b24b162",
+    "007379884af60fb6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Quartieri Spagnoli Montecalvario sparare | Napoli Quartieri Spagnoli Montecalvario",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
+      "data": "2026-12-24T07:12:04Z"
+     }
+    ],
+    "controllato": "2026-12-24T18:49:39Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
+     "data": "2026-12-24T07:12:04Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ba9c6acf09f4e7f6": {
+   "id": "ba9c6acf09f4e7f6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ba9c6acf09f4e7f6",
+    "fonte": "quotidianodelsud",
+    "titolo": "Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia",
+    "estratto": "Il Quotidiano del Sud Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia Il decreto del ministro dell’Interno del 16 dicembre non inserisce il Commissariato di Polizia di Serra…",
+    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/pubblica-amministrazione/2026/12/24/ufficiale-serra-san-bruno-esclusa-dalle-sedi-disagiate-della-polizia",
+    "pubblicato": "2026-12-24T16:15:44Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "a56b4a5121e43f22",
+     "fonte": "lacnews24",
+     "titolo": "Il commissariato di Serra San Bruno perde lo status di sede disagiata, il Siulp torna alla carica dopo la polemica con Barillari",
+     "estratto": "Il decreto ministeriale conferma i timori del sindacato degli agenti di polizia. Addio al pasto gratuito e tempi raddoppiati per chiedere il trasferimento. A novembre il sindaco aveva respinto le…",
+     "link": "https://www.lacnews24.it/cronaca/il-commissariato-di-serra-san-bruno-perde-lo-status-di-sede-disagiata-il-siulp-torna-alla-carica-dopo-la-polemica-con-barillari-qx03jh0x",
+     "pubblicato": "2026-12-24T16:35:08Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ba9c6acf09f4e7f6",
+    "a56b4a5121e43f22"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:47Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "48092671c557877b": {
+   "id": "48092671c557877b",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "48092671c557877b",
+    "fonte": "valigiablu",
+    "titolo": "Le mani di Trump sull’Africa",
+    "estratto": "Salute in cambio di minerali, visti negati ed espulsioni verso paesi terzi: l'analisi della politica di Trump in Africa dopo lo smantellamento di USAID.",
+    "link": "https://www.valigiablu.it/trump-africa-g20-affari-cina-russia/",
+    "pubblicato": "2026-12-24T10:44:44Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "48092671c557877b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Trump Africa mani",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:55Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0ee200551939f6da": {
+   "id": "0ee200551939f6da",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "0ee200551939f6da",
+    "fonte": "facta",
+    "titolo": "Questi non sono “jihadisti” che danno fuoco agli addobbi natalizi in Francia",
+    "estratto": "Sono manifestanti albanesi che protestano contro il governo di Edi Rama",
+    "link": "https://www.facta.news/antibufale/jihadisti-danno-fuoco-addobbi-natalizi-francia",
+    "pubblicato": "2026-12-24T14:04:55Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "0ee200551939f6da"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Francia jihadisti natalizi addobbi danno | Francia jihadisti natalizi addobbi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:59Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "534bdfbbb210070e": {
+   "id": "534bdfbbb210070e",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "534bdfbbb210070e",
+    "fonte": "facta",
+    "titolo": "Non è vero che Bill Gates ha lanciato un ultimatum per avvertire la popolazione globale di godersi l’ultimo Natale",
+    "estratto": "È una notizia falsa diffusa da un noto sito di disinformazione",
+    "link": "https://www.facta.news/antibufale/bill-gates-ultimatum-sullultimo-natale",
+    "pubblicato": "2026-12-24T14:08:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "534bdfbbb210070e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bill Gates Natale popolazione ultimatum | Bill Gates Natale popolazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:50:07Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }

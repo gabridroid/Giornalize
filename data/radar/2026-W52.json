@@ -1342,7 +1342,15 @@
    },
    "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Teleborsa",
+     "titolo": "FEAMPA 2026, Lollobrigida: l'Italia supera il target di spesa di 18,6 milioni di euro per sostenere pesca e acquacoltura",
+     "link": "https://www.teleborsa.it/DettaglioNews/49_2026-12-24_TLB/FEAMPA-2026-Lollobrigida-lItalia-supera-il-target-di-spesa-di-186-milioni-di-euro-per-sostenere-pesca-e-acquacoltura.html",
+     "data": "2026-12-24T10:56:09Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "0d4a2ad9a72b986c": {
@@ -1894,11 +1902,22 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/aversa_oltre_mezzo_chilo_di_cocaina_e_crack_nascosto_in_cucina_arrestato_un_21enne-425819940/",
      "pubblicato": "2026-12-22T17:55:00Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "2ce5f53e39eff310",
+     "fonte": "ilmattino",
+     "titolo": "Droga a Fuorigrotta, spaccio tra universita? e oratorio: l?allarme del gip nel firmare due arresti",
+     "estratto": "Hanno continuato a spacciare fumo e cocaina, anche nei pressi del locale che era stato sequestrato alcuni mesi fa grazie a un blitz dei carabinieri. Via Orazio Coclite, siamo nella zona di...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/droga_a_fuorigrotta_spaccio_tra_universita_e_oratorio_l_allarme_del_gip_nel_firmare_due_arresti-9968844.html",
+     "pubblicato": "2026-12-23T13:13:36Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "21d262687ba2637a",
-    "7f80f89927e55821"
+    "7f80f89927e55821",
+    "7d2065ba9dc9f9aa",
+    "2ce5f53e39eff310"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T10:12:52Z",
@@ -1915,7 +1934,15 @@
    "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Oltre 700 km di gittata e una testata da 480 chili: Germania e Svezia preparano il nuovo super missile Taurus",
+     "link": "https://www.ilgiornale.it/news/difesa/oltre-700-km-di-gittata-e-una-testata-da-480-chili-germania-e-svezia-preparano-il-nuovo-super-missile-taurus/",
+     "data": "2026-12-24T14:10:51Z",
+     "da": "feed"
+    }
+   ]
   },
   "e228fade896a0e1f": {
    "id": "e228fade896a0e1f",
@@ -2792,7 +2819,8 @@
    ],
    "membri": [
     "c51a0e8a318d3e91",
-    "604eec513e964bff"
+    "604eec513e964bff",
+    "caa2a5b2f218cbdd"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -3154,6 +3182,312 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "f0a1ad9209952a1a": {
+   "id": "f0a1ad9209952a1a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f0a1ad9209952a1a",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Taranto, pistola con matricola abrasa nascosta in camera da letto: arrestato un 44enne",
+    "estratto": "I Carabinieri trovano anche un giubbotto in Kevlar e 65 cartucce in un garage. L'arma sequestrata sarà sottoposta ad accertamenti per verificare un eventuale utilizzo in precedenti episodi criminali",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2261688/taranto-pistola-con-matricola-abrasa-nascosta-in-camera-da-letto-arrestato-un-44enne.html",
+    "pubblicato": "2026-12-23T17:48:05Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ee64e3e1a7a6190f",
+     "fonte": "lacnews24",
+     "titolo": "Siderno, armi nascoste nel barbecue e in un tubo dell'acqua: arrestato un uomo",
+     "estratto": "I Carabinieri hanno scoperto una pistola con matricola abrasa e un fucile artigianale durante una perquisizione domiciliare, con il supporto dei Cacciatori di Calabria",
+     "link": "https://www.lacnews24.it/cronaca/siderno-armi-nascoste-nel-barbecue-e-in-un-tubo-dellacqua-arrestato-un-uomo-lq1o45dj",
+     "pubblicato": "2026-12-24T11:54:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f0a1ad9209952a1a",
+    "ee64e3e1a7a6190f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:23Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a9a56d6b7792a806": {
+   "id": "a9a56d6b7792a806",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a9a56d6b7792a806",
+    "fonte": "lacnews24",
+    "titolo": "Cenone della Vigilia, che prezzi! Per quattro a tavola si sfiorano i 193 euro",
+    "estratto": "Il menu di pesce del 24 dicembre costa il 4% in più rispetto al Natale scorso. Per un chilo di vongole servono quasi 31 euro e per una bottiglia di spumante o prosecco ne occorrono in media nove…",
+    "link": "https://www.lacnews24.it/economia-e-lavoro/cenone-della-vigilia-che-prezzi-per-quattro-a-tavola-si-sfiorano-i-193-euro-rbmk9qdx",
+    "pubblicato": "2026-12-24T05:30:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "284cf9a4f7e9055b",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli da sogno, cenoni a 5 stelle e vista sul Golfo",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/napoli_da_sogno_cenoni_a_5_stelle_e_vista_sul_golfo-425823675/",
+     "pubblicato": "2026-12-24T09:22:05Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "a9a56d6b7792a806",
+    "284cf9a4f7e9055b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vigilia 193 sfiorano quattro Cenone | Vigilia 193 sfiorano quattro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:31Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il cenone largo",
+     "link": "https://www.ilgiornale.it/news/giu-la-maschera/il-cenone-largo/",
+     "data": "2026-12-24T11:00:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il cenone meno caro in due mosse",
+     "link": "https://www.ilgiornale.it/news/cittadini/il-cenone-meno-caro-in-due-mosse/",
+     "data": "2026-12-22T11:20:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "4fe8a1cf2b24b162": {
+   "id": "4fe8a1cf2b24b162",
+   "sezione": "territori",
+   "notizia": {
+    "id": "4fe8a1cf2b24b162",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, si torna a sparare ai Quartieri Spagnoli: trovati decine di bossoli in piazza Montecalvario",
+    "estratto": "Si torna a sparare a Montesanto, anche alla vigilia di Natale. I carabinieri del Nucleo Radiomobile sono intervenuti in Piazza Montecalvario per l?esplosione di colpi d?arma da...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_spari_quartieri_spagnoli_bossoli_in_piazza_montecalvario_ultime_notizie-9970566.html",
+    "pubblicato": "2026-12-24T07:05:09Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "007379884af60fb6",
+     "fonte": "repubblicasud",
+     "titolo": "Spari in piazza Montecalvario nella notte, decine di bossoli su asfalto",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/spari_in_piazza_montecalvario_nella_notte_decine_di_bossoli_su_asfalto-425823652/",
+     "pubblicato": "2026-12-24T09:12:56Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "4fe8a1cf2b24b162",
+    "007379884af60fb6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Quartieri Spagnoli Montecalvario sparare | Napoli Quartieri Spagnoli Montecalvario",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
+      "data": "2026-12-24T07:12:04Z"
+     }
+    ],
+    "controllato": "2026-12-24T18:49:39Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
+     "data": "2026-12-24T07:12:04Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "ba9c6acf09f4e7f6": {
+   "id": "ba9c6acf09f4e7f6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ba9c6acf09f4e7f6",
+    "fonte": "quotidianodelsud",
+    "titolo": "Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia",
+    "estratto": "Il Quotidiano del Sud Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia Il decreto del ministro dell’Interno del 16 dicembre non inserisce il Commissariato di Polizia di Serra…",
+    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/pubblica-amministrazione/2026/12/24/ufficiale-serra-san-bruno-esclusa-dalle-sedi-disagiate-della-polizia",
+    "pubblicato": "2026-12-24T16:15:44Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "a56b4a5121e43f22",
+     "fonte": "lacnews24",
+     "titolo": "Il commissariato di Serra San Bruno perde lo status di sede disagiata, il Siulp torna alla carica dopo la polemica con Barillari",
+     "estratto": "Il decreto ministeriale conferma i timori del sindacato degli agenti di polizia. Addio al pasto gratuito e tempi raddoppiati per chiedere il trasferimento. A novembre il sindaco aveva respinto le…",
+     "link": "https://www.lacnews24.it/cronaca/il-commissariato-di-serra-san-bruno-perde-lo-status-di-sede-disagiata-il-siulp-torna-alla-carica-dopo-la-polemica-con-barillari-qx03jh0x",
+     "pubblicato": "2026-12-24T16:35:08Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ba9c6acf09f4e7f6",
+    "a56b4a5121e43f22"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:47Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "48092671c557877b": {
+   "id": "48092671c557877b",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "48092671c557877b",
+    "fonte": "valigiablu",
+    "titolo": "Le mani di Trump sull’Africa",
+    "estratto": "Salute in cambio di minerali, visti negati ed espulsioni verso paesi terzi: l'analisi della politica di Trump in Africa dopo lo smantellamento di USAID.",
+    "link": "https://www.valigiablu.it/trump-africa-g20-affari-cina-russia/",
+    "pubblicato": "2026-12-24T10:44:44Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "48092671c557877b"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Trump Africa mani",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 1,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:55Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0ee200551939f6da": {
+   "id": "0ee200551939f6da",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "0ee200551939f6da",
+    "fonte": "facta",
+    "titolo": "Questi non sono “jihadisti” che danno fuoco agli addobbi natalizi in Francia",
+    "estratto": "Sono manifestanti albanesi che protestano contro il governo di Edi Rama",
+    "link": "https://www.facta.news/antibufale/jihadisti-danno-fuoco-addobbi-natalizi-francia",
+    "pubblicato": "2026-12-24T14:04:55Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "0ee200551939f6da"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Francia jihadisti natalizi addobbi danno | Francia jihadisti natalizi addobbi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:49:59Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "534bdfbbb210070e": {
+   "id": "534bdfbbb210070e",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "534bdfbbb210070e",
+    "fonte": "facta",
+    "titolo": "Non è vero che Bill Gates ha lanciato un ultimatum per avvertire la popolazione globale di godersi l’ultimo Natale",
+    "estratto": "È una notizia falsa diffusa da un noto sito di disinformazione",
+    "link": "https://www.facta.news/antibufale/bill-gates-ultimatum-sullultimo-natale",
+    "pubblicato": "2026-12-24T14:08:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "534bdfbbb210070e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T18:49:01Z",
+   "in_pagina_dal": "2026-12-24T18:49:01Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bill Gates Natale popolazione ultimatum | Bill Gates Natale popolazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-24T18:50:07Z"
+   },
+   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
