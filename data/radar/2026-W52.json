@@ -1130,11 +1130,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/per_le_forti_piogge_infiltrazioni_d_acqua_all_ospedale_di_pozzuoli-425814912/",
      "pubblicato": "2026-12-21T11:07:26Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "517b05362ebbde3d",
+     "fonte": "ilmattino",
+     "titolo": "Pozzuoli, ospedale allagato: sgomberati due reparti. Chiuse le sale operatorie, nubifragio e infiltrazioni dal tetto",
+     "estratto": "L'acqua si è infiltrata dall'ultimo piano dell'ospedale raggiungendo perfino i depositi situati al piano terra. In mezzo, sale operatorie e reparti allagati e la direzione...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/pozzuoli_ospedale_allagato_sgomberati_reparti_chiuse_sale_operatorie-9965239.html",
+     "pubblicato": "2026-12-21T23:15:03Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "b8859803086301d2",
-    "9c729dc62cb0c16a"
+    "9c729dc62cb0c16a",
+    "517b05362ebbde3d"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T19:23:13Z",
@@ -1770,11 +1780,19 @@
     "domanda": "Aspromonte carabinieri sequestrano munizioni Arsenale | Aspromonte carabinieri sequestrano munizioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-23T10:13:14Z"
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "Arsenale nascosto sull’Aspromonte, sequestrate bombe a mano e armi",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUNENXhfSGRIdkxTbzlRaWNZYVR5dU9rVXF1UjhVdk42MVJyazFhZVhxaVRWb3JmeEVDUGM1QkpTbkxVTlUyRFYtanhzbkhOa1oxXzV1amo3RVhXc2tSemozWDVtSGgzNDNXTDVCbEg0OE1KejlBUlpJVnpJTzNOag?oc=5",
+      "data": "2026-12-23T15:05:44Z"
+     }
+    ],
+    "controllato": "2026-12-24T10:35:13Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1783,6 +1801,13 @@
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
      "data": "2026-12-23T07:01:24Z",
      "da": "feed"
+    },
+    {
+     "testata": "La Verità",
+     "titolo": "Arsenale nascosto sull’Aspromonte, sequestrate bombe a mano e armi",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUNENXhfSGRIdkxTbzlRaWNZYVR5dU9rVXF1UjhVdk42MVJyazFhZVhxaVRWb3JmeEVDUGM1QkpTbkxVTlUyRFYtanhzbkhOa1oxXzV1amo3RVhXc2tSemozWDVtSGgzNDNXTDVCbEg0OE1KejlBUlpJVnpJTzNOag?oc=5",
+     "data": "2026-12-23T15:05:44Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -1833,9 +1858,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:18Z"
+    "controllato": "2026-12-24T10:35:21Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1885,9 +1910,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:26Z"
+    "controllato": "2026-12-24T10:35:29Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1927,11 +1952,11 @@
     "domanda": "Manca Commissioni opposizioni Consiglio regionale | Manca Commissioni opposizioni Consiglio",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:34Z"
+    "controllato": "2026-12-24T10:35:37Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1971,11 +1996,11 @@
     "domanda": "Processo Maestrale Cesare Pasqua assoluzione | Processo Maestrale Cesare Pasqua",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:42Z"
+    "controllato": "2026-12-24T10:35:45Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2017,9 +2042,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:50Z"
+    "controllato": "2026-12-24T10:35:53Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2059,11 +2084,11 @@
     "domanda": "Taormina Luca dimissioni sindaco pronto | Taormina Luca dimissioni sindaco",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-23T10:13:58Z"
+    "controllato": "2026-12-24T10:36:10Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2105,9 +2130,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T10:14:06Z"
+    "controllato": "2026-12-24T10:36:18Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -2155,11 +2180,11 @@
     "domanda": "Copertino attraversa binari cuffie urtato | Copertino attraversa binari cuffie",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-23T10:14:14Z"
+    "controllato": "2026-12-24T10:36:26Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2199,11 +2224,11 @@
     "domanda": "Santa Maria Cedro Vetere amministrazione | Santa Maria Cedro Vetere",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 40,
     "grandi": [],
-    "controllato": "2026-12-23T10:14:22Z"
+    "controllato": "2026-12-24T10:36:34Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2234,9 +2259,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-23T10:14:30Z"
+    "controllato": "2026-12-24T10:36:42Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2265,7 +2290,7 @@
     "domanda": "Rete Pace Disarmo Ucraina proposta | Rete Pace Disarmo Ucraina",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "il manifesto",
@@ -2275,9 +2300,9 @@
       "data": "2026-12-22T10:26:30Z"
      }
     ],
-    "controllato": "2026-12-23T10:14:38Z"
+    "controllato": "2026-12-24T10:36:50Z"
    },
-   "ultimo_controllo": "2026-12-23T10:12:52Z",
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3008,7 +3033,15 @@
    },
    "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Ponte di Messina, De Gennaro voleva Arcuri",
+     "link": "https://www.ilgiornale.it/news/magistratura/ponte-di-messina-de-gennaro-voleva-arcuri/",
+     "data": "2026-12-23T11:10:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
@@ -3061,6 +3094,66 @@
    "ultimo_controllo": "2026-12-24T01:30:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "438cac8b2119471b": {
+   "id": "438cac8b2119471b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "438cac8b2119471b",
+    "fonte": "lacnews24",
+    "titolo": "Il centrosinistra calabrese tentato dalle primarie per scegliere i candidati sindaco (e non spaccare la coalizione)",
+    "estratto": "Oltre ai sindaci uscenti, a Cosenza e Catanzaro si sono fatte avanti altre candidature dell’area progressista. L’unico modo per evitare la frantumazione sono le consultazioni che potrebbero essere…",
+    "link": "https://www.lacnews24.it/politica/il-centrosinistra-calabrese-tentato-dalle-primarie-per-scegliere-i-candidati-sindaco-e-non-spaccare-la-coalizione-dnk1lwtf",
+    "pubblicato": "2026-12-23T05:15:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "a25a350d5161da23",
+     "fonte": "giornaledisicilia",
+     "titolo": "Le primarie del centrosinistra: una poltrona per due?",
+     "estratto": "",
+     "link": "https://gds.it/articoli/politica/2026/12/23/2222227-f94ff555-a202-47ae-a686-547e35da1e36/",
+     "pubblicato": "2026-12-23T20:15:22Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "438cac8b2119471b",
+    "a25a350d5161da23"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-24T10:30:03Z",
+   "in_pagina_dal": "2026-12-24T10:30:03Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "centrosinistra coalizione calabrese scegliere candidati | centrosinistra coalizione calabrese scegliere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 23,
+    "grandi": [
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFphX1dDQXlTU3U4TEZESGhFdl90Mkd4ZmlrbWw4cmFNRlQ2bDVOZTVIUzVaZjd5VEtvVjVDRnpRdGwya2o1djdsLUUwV2tncDE3OXpDNnhNZVBESG1TWGx6WEIzMmRCN1lxVWt1ZGlGRTUxQ1Q3TjJQS0hNdjVZX29SRTRkZXdKNU4xUUtWbG8?oc=5",
+      "data": "2026-12-23T23:07:05Z"
+     }
+    ],
+    "controllato": "2026-12-24T10:30:21Z"
+   },
+   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Adnkronos",
+     "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFphX1dDQXlTU3U4TEZESGhFdl90Mkd4ZmlrbWw4cmFNRlQ2bDVOZTVIUzVaZjd5VEtvVjVDRnpRdGwya2o1djdsLUUwV2tncDE3OXpDNnhNZVBESG1TWGx6WEIzMmRCN1lxVWt1ZGlGRTUxQ1Q3TjJQS0hNdjVZX29SRTRkZXdKNU4xUUtWbG8?oc=5",
+     "data": "2026-12-23T23:07:05Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
