@@ -5105,10 +5105,10 @@
    "in_pagina_dal": "2026-12-18T17:43:57Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "David Lisnard Pen Mélenchon ultraliberista | David Lisnard Pen Mélenchon",
+    "domanda": "David Lisnard Pen Mélenchon ultraliberista",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 10,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -5118,16 +5118,16 @@
       "data": "2026-12-15T08:00:00Z"
      },
      {
-      "testata": "la Repubblica",
-      "dominio": "repubblica.it",
-      "titolo": "Lisnard prova a scardinare il duello Le Pen-Mélenchon",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOWZmajVpZDU4MENaQWVySHBvc09ib1VoTERoQms3S1ZPYjcxYjB1RWs2dU9MS0VrdU9BMkpQWmItV1BjOGMwVEpRR1JTWDAxTmlOMVAyY0JUb1hOOGpxdWpHdUxCOW1hLU5KYjlNVnM5YUQ1a2VzcjJuMUhtdGxqbXFKWXhYX2MtM01QcVI2VkN0QXV2eTJqeXNJelkzUkV3VTRIZnZ2QWNiV0NjV3lDV2tmWEdiRThUTy1yX0R3ZmhqczhMTDd3dmx1VHhITEZGTFp3?oc=5",
-      "data": "2026-12-15T23:00:00Z"
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Lisnard è la scossa che serve a Giorgia Meloni. Lezioni dalla Francia",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcXAxdjJHNnI2ak1jRUxLRndiRmFtSnhkV3lTWXZNRGVyVjI2QWd3NXlGODAtZFlYbjJiMDc5VFZONXQyRHhYTG94Vlp2b09ZMFNpSmRQMzBsbWZSeFVvRlQtT1Nad19QZDBLcTVCb2lFcWx4THQ3UGNHc2Q0aVV2V25jeXRHalRMb0MzUEpmTml2Z0UxaDE3dmF4WnJmekx2X01ySnZXTW05ZHJlZVdxbml6VUJXMFRadWlkNWlnOV8?oc=5",
+      "data": "2026-12-22T05:00:00Z"
      }
     ],
-    "controllato": "2026-12-24T10:33:25Z"
+    "controllato": "2026-12-25T18:46:11Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5196,11 +5196,11 @@
     "domanda": "Bilancio incendiarie finiscono pompiere nascono | Bilancio incendiarie finiscono pompiere",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-24T10:33:33Z"
+    "controllato": "2026-12-25T18:46:15Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5731,9 +5731,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-24T10:33:41Z"
+    "controllato": "2026-12-25T18:46:23Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5820,9 +5820,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-24T10:33:49Z"
+    "controllato": "2026-12-25T18:46:31Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5874,9 +5874,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T10:33:57Z"
+    "controllato": "2026-12-25T18:46:39Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5905,7 +5905,7 @@
     "domanda": "Valditara festeggia governo scuola deciso | Valditara festeggia governo scuola",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 3,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5915,9 +5915,9 @@
       "data": "2026-12-15T19:35:00Z"
      }
     ],
-    "controllato": "2026-12-24T10:34:05Z"
+    "controllato": "2026-12-25T18:46:47Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5976,7 +5976,7 @@
     "domanda": "Giugliano Aggredisce carabinieri incendiare materiali | Giugliano Aggredisce carabinieri incendiare",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5986,9 +5986,9 @@
       "data": "2026-12-19T08:08:00Z"
      }
     ],
-    "controllato": "2026-12-24T10:34:13Z"
+    "controllato": "2026-12-25T18:46:55Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6053,9 +6053,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-24T10:34:21Z"
+    "controllato": "2026-12-25T18:47:03Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6105,11 +6105,11 @@
     "domanda": "Casal Principe precedenza scoppia quattro | Casal Principe precedenza scoppia",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T10:34:25Z"
+    "controllato": "2026-12-25T18:47:07Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6164,7 +6164,7 @@
     "domanda": "Napoli Bagnoli carbonizzati parcheggio coinvolti | Napoli Bagnoli carbonizzati parcheggio",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "ANSA",
@@ -6174,9 +6174,9 @@
       "data": "2026-12-19T09:10:00Z"
      }
     ],
-    "controllato": "2026-12-24T10:34:33Z"
+    "controllato": "2026-12-25T18:47:15Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6224,11 +6224,11 @@
     "domanda": "Nittis Barletta impressionista eccellenza assessora | Nittis Barletta impressionista eccellenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-24T10:34:41Z"
+    "controllato": "2026-12-25T18:47:23Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6268,11 +6268,11 @@
     "domanda": "Travaglio disinformazione propaganda falsità scusa | Travaglio disinformazione propaganda falsità",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-24T10:34:49Z"
+    "controllato": "2026-12-25T18:47:31Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -7061,11 +7061,11 @@
     "domanda": "Castellaneta Marina Consiglio Comune assegnazione | Castellaneta Marina Consiglio Comune",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-24T10:34:57Z"
+    "controllato": "2026-12-25T18:47:39Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7115,7 +7115,7 @@
     "domanda": "Morte Serafino Congi Procura Cosenza | Morte Serafino Congi Procura",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7125,9 +7125,9 @@
       "data": "2026-12-19T15:13:00Z"
      }
     ],
-    "controllato": "2026-12-24T10:35:05Z"
+    "controllato": "2026-12-25T18:47:47Z"
    },
-   "ultimo_controllo": "2026-12-24T10:30:03Z",
+   "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
