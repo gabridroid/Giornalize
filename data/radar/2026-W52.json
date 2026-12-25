@@ -733,11 +733,11 @@
     "domanda": "Bari Giusta Emiliano Boccia Centrosinistra | Bari Giusta Emiliano Boccia",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-23T19:09:08Z"
+    "controllato": "2026-12-25T01:27:08Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -813,11 +813,11 @@
     "domanda": "Gela Reggina tifoserie bottiglie spranghe | Gela Reggina tifoserie bottiglie",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-23T19:09:16Z"
+    "controllato": "2026-12-25T01:27:16Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -873,11 +873,11 @@
     "domanda": "Santobono Napoli pediatrico ospedale donati | Santobono Napoli pediatrico ospedale",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-23T19:09:24Z"
+    "controllato": "2026-12-25T01:27:24Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -918,11 +918,11 @@
     "domanda": "Fuorigrotta Bagnoli scattano camorra arresti | Fuorigrotta Bagnoli scattano camorra",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-23T19:09:32Z"
+    "controllato": "2026-12-25T01:27:32Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -964,9 +964,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-23T19:09:40Z"
+    "controllato": "2026-12-25T01:27:40Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1870,7 +1870,15 @@
    },
    "ultimo_controllo": "2026-12-24T10:30:03Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
+     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
+     "data": "2026-12-22T19:55:04Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -2388,7 +2396,7 @@
     "domanda": "Casertano Sequestrate tonnellate illegali denunce | Casertano Sequestrate tonnellate illegali",
     "riuscito": true,
     "errore": "",
-    "risultati": 37,
+    "risultati": 35,
     "grandi": [
      {
       "testata": "Rai News",
@@ -2398,9 +2406,9 @@
       "data": "2026-12-21T07:48:00Z"
      }
     ],
-    "controllato": "2026-12-23T19:03:19Z"
+    "controllato": "2026-12-25T01:27:48Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2474,9 +2482,9 @@
       "data": "2026-12-23T11:53:00Z"
      }
     ],
-    "controllato": "2026-12-23T19:03:24Z"
+    "controllato": "2026-12-25T01:27:56Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2526,9 +2534,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-23T19:03:32Z"
+    "controllato": "2026-12-25T01:28:04Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2568,19 +2576,11 @@
     "domanda": "Bari Policlinico interventi trapianto macchina | Bari Policlinico interventi trapianto",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Trapianti, al Policlinico la macchina che testa il fegato prima dell'intervento",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOcUl4VWQ3ZWJES190SUZzcWpSU1BsZFdxcFZvMFY4MXAwcndzYnFwNmdfekxNdDZ6VkItZ2xsWFllYklNSkIyTHI0MjRfeXZxb2xyYUdhVk92MVBaMEFPTS1WUEJseElKeFZlSjF3Z19wUlVoYzhtVmxhX29qLXRiQXlORXd0WHdwMEs0ci1RZ3dxS2dUOHRPMW9pbWxUSDd5M0tMWW1iZ0s0aENDRnF0eGFmZGtmbzBQd3pLM1VSWmU0aG8ya2tLZ1M1RHMxWTlQVDN4ZGdGSnBjY2UzUTBaUUVkOC1wVVVCOVdwemRveGNlMkNFOER2d09LcFlrU0hpV0QxUWFVRUlValM2NmZj?oc=5",
-      "data": "2026-12-21T11:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T19:03:44Z"
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-25T01:28:12Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2637,7 +2637,7 @@
     "domanda": "Polistena Incidente mortale scontro camion | Polistena Incidente mortale scontro",
     "riuscito": true,
     "errore": "",
-    "risultati": 67,
+    "risultati": 58,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2647,9 +2647,9 @@
       "data": "2026-12-21T13:42:00Z"
      }
     ],
-    "controllato": "2026-12-23T19:03:52Z"
+    "controllato": "2026-12-25T01:28:20Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2699,9 +2699,9 @@
     "errore": "",
     "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-23T19:04:08Z"
+    "controllato": "2026-12-25T01:28:29Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2741,11 +2741,11 @@
     "domanda": "Prefetture Reggio Falco Crotone Minutoli | Prefetture Reggio Falco Crotone",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-23T19:04:16Z"
+    "controllato": "2026-12-25T01:28:36Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2785,13 +2785,29 @@
     "domanda": "Comunali Fico Manfredi mettete sindaco | Comunali Fico Manfredi mettete",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [],
-    "controllato": "2026-12-23T19:04:24Z"
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Il bilancio della Regione Campania è diventato un anticipo di campagna elettorale tra Fico e Sangiuliano",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlNDb2tkUGlrUnF2c0ExbzZLeDk2YnlFWjlWd2RZSEJkamdUaHAtQ1B1UGcxX1BDZjhoTEo5Y1NlMlJnaFozTGIta0xVUm9nUHBuTm5CejY4Z2VKMXp3MjdWbVFKQU1NSFhMRi1CYkRKUTJhekg3MFJZZXY2THBXZzBhOUlLUzFGZ0k1dWFJZk9iYjlT?oc=5",
+      "data": "2026-12-24T06:38:52Z"
+     }
+    ],
+    "controllato": "2026-12-25T01:28:44Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Il bilancio della Regione Campania è diventato un anticipo di campagna elettorale tra Fico e Sangiuliano",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWlNDb2tkUGlrUnF2c0ExbzZLeDk2YnlFWjlWd2RZSEJkamdUaHAtQ1B1UGcxX1BDZjhoTEo5Y1NlMlJnaFozTGIta0xVUm9nUHBuTm5CejY4Z2VKMXp3MjdWbVFKQU1NSFhMRi1CYkRKUTJhekg3MFJZZXY2THBXZzBhOUlLUzFGZ0k1dWFJZk9iYjlT?oc=5",
+     "data": "2026-12-24T06:38:52Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "c51a0e8a318d3e91": {
@@ -2840,9 +2856,9 @@
       "data": "2026-12-23T11:59:00Z"
      }
     ],
-    "controllato": "2026-12-23T19:04:32Z"
+    "controllato": "2026-12-25T01:28:52Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2890,11 +2906,11 @@
     "domanda": "Palermo ortofrutticolo sequestrati carrettelle guardia | Palermo ortofrutticolo sequestrati carrettelle",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 24,
     "grandi": [],
-    "controllato": "2026-12-23T19:04:40Z"
+    "controllato": "2026-12-25T01:29:00Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2923,11 +2939,11 @@
     "domanda": "Natale potreste regalato scritto libro | Natale potreste regalato scritto",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-23T19:04:48Z"
+    "controllato": "2026-12-25T01:29:08Z"
    },
-   "ultimo_controllo": "2026-12-23T19:03:00Z",
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3269,7 +3285,15 @@
    },
    "ultimo_controllo": "2026-12-24T18:49:01Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Il cenone largo",
+     "link": "https://www.ilgiornale.it/news/giu-la-maschera/il-cenone-largo/",
+     "data": "2026-12-24T11:00:00Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Il Giornale",
@@ -3486,6 +3510,39 @@
     "controllato": "2026-12-24T18:50:07Z"
    },
    "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "81c33004e5ba2eec": {
+   "id": "81c33004e5ba2eec",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "81c33004e5ba2eec",
+    "fonte": "pagellapolitica",
+    "titolo": "Meloni ha moltiplicato i fondi per le “mancette” dei parlamentari",
+    "estratto": "Il governo ha aumentato da dieci a 60 i milioni che deputati e senatori possono destinare ogni anno ai loro territori di elezione, tra parcheggi, auto della polizia e associazioni",
+    "link": "https://pagellapolitica.it/articoli/governo-meloni-mancette-legge-di-bilancio",
+    "pubblicato": "2026-12-23T13:43:56Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "81c33004e5ba2eec"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-25T01:22:44Z",
+   "in_pagina_dal": "2026-12-25T01:22:44Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "moltiplicato parlamentari mancette Meloni fondi | moltiplicato parlamentari mancette Meloni",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-25T01:23:00Z"
+   },
+   "ultimo_controllo": "2026-12-25T01:22:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
