@@ -36,7 +36,7 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 90,
+    "risultati": 77,
     "grandi": [
      {
       "testata": "ANSA",
@@ -46,9 +46,9 @@
       "data": "2026-12-21T11:44:00Z"
      }
     ],
-    "controllato": "2026-12-24T01:32:03Z"
+    "controllato": "2026-12-25T10:43:17Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -87,9 +87,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-24T01:32:11Z"
+    "controllato": "2026-12-25T10:43:25Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -120,9 +120,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-24T01:32:19Z"
+    "controllato": "2026-12-25T10:43:33Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -172,11 +172,11 @@
     "domanda": "Puglia agricole gasolio milioni imprese | Puglia agricole gasolio milioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-24T01:36:27Z"
+    "controllato": "2026-12-25T10:43:41Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -234,13 +234,29 @@
     "domanda": "Pontedera Casagiove TikTok carabiniere arrestato | Pontedera Casagiove TikTok carabiniere",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [],
-    "controllato": "2026-12-24T01:36:35Z"
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Il truffatore di anziani si recluta su TikTok: l’offerta prometteva il 30% dei guadagni",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdFRfLXlCU0x1QTFVN1gwRjBCN2V2ajhVZlZuYUo5c2doZm1vU2o4SWRHSHNveVcyVWMza3VIVUIwalJfS013X0Y2ajRyY2RYQ1hOZE5LdWlGRE5yekk2SkhvcTRKTjE1QTJjSzhZMGdfZVZSLXY5T2YwRi1WS21ISnlvTVJGMXBnZEg3WXBBTFV3c18yTGJyQkRNdHhCOVFzYWN5S1U0UnJrcmtQbDFqN2ZLNUdBQQ?oc=5",
+      "data": "2026-12-19T11:01:02Z"
+     }
+    ],
+    "controllato": "2026-12-25T10:43:49Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Il truffatore di anziani si recluta su TikTok: l’offerta prometteva il 30% dei guadagni",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdFRfLXlCU0x1QTFVN1gwRjBCN2V2ajhVZlZuYUo5c2doZm1vU2o4SWRHSHNveVcyVWMza3VIVUIwalJfS013X0Y2ajRyY2RYQ1hOZE5LdWlGRE5yekk2SkhvcTRKTjE1QTJjSzhZMGdfZVZSLXY5T2YwRi1WS21ISnlvTVJGMXBnZEg3WXBBTFV3c18yTGJyQkRNdHhCOVFzYWN5S1U0UnJrcmtQbDFqN2ZLNUdBQQ?oc=5",
+     "data": "2026-12-19T11:01:02Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "99b4adc68d80ef5b": {
@@ -278,11 +294,11 @@
     "domanda": "Foggia 104 sequestrati rivendute business | Foggia 104 sequestrati rivendute",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-24T01:36:43Z"
+    "controllato": "2026-12-25T10:43:57Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -341,9 +357,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:36:51Z"
+    "controllato": "2026-12-25T10:44:05Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -383,11 +399,11 @@
     "domanda": "Vibo Mercati incendiato escavatore impegnata | Vibo Mercati incendiato escavatore",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-24T01:36:59Z"
+    "controllato": "2026-12-25T10:44:13Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -429,9 +445,9 @@
     "errore": "",
     "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:07Z"
+    "controllato": "2026-12-25T10:44:21Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -471,11 +487,11 @@
     "domanda": "Bari Leccese Anas sospendere statale | Bari Leccese Anas sospendere",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:15Z"
+    "controllato": "2026-12-25T10:44:29Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -523,11 +539,11 @@
     "domanda": "Veglie Rianimazione travolto titolare pesanti | Veglie Rianimazione travolto titolare",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:23Z"
+    "controllato": "2026-12-25T10:44:37Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -566,9 +582,9 @@
       "data": "2026-12-21T06:00:48Z"
      }
     ],
-    "controllato": "2026-12-24T01:37:31Z"
+    "controllato": "2026-12-25T10:44:45Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -606,7 +622,7 @@
     "domanda": "NATO Macron Ucraina segretario combattere | NATO Macron Ucraina segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "HuffPost Italia",
@@ -616,9 +632,9 @@
       "data": "2026-12-19T15:39:00Z"
      }
     ],
-    "controllato": "2026-12-24T01:37:39Z"
+    "controllato": "2026-12-25T10:44:53Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -656,11 +672,11 @@
     "domanda": "Ucraina finanziariamente britannico sostenere invasione | Ucraina finanziariamente britannico sostenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:47Z"
+    "controllato": "2026-12-25T10:45:09Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -689,11 +705,11 @@
     "domanda": "Big Tech davvero",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:55Z"
+    "controllato": "2026-12-25T10:45:17Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -797,13 +813,24 @@
      "link": "https://gds.it/articoli/cronaca/2026/12/23/scontri-dopo-gela-reggina-divieto-di-dimora-per-sette-ultras-bb4de418-920d-4c19-bd95-cc049e358431/",
      "pubblicato": "2026-12-23T15:49:13Z",
      "canale": "rss"
+    },
+    {
+     "id": "4596b8e88e3e15ad",
+     "fonte": "repubblicasud",
+     "titolo": "Scontri dopo Gela-Reggina, scarcerati i sette ultras ma dovranno lasciare la città",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/23/news/scontri_dopo_gela-reggina_scarcerati_i_sette_ultras_ma_dovranno_lasciare_la_citta-425821838/",
+     "pubblicato": "2026-12-23T15:16:41Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "e082aa8efb4c4de5",
     "d979a847160246b6",
     "11f5395378746d6a",
-    "0dcaea859c7749cc"
+    "0dcaea859c7749cc",
+    "aba7acd5923e5421",
+    "4596b8e88e3e15ad"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T10:21:10Z",
@@ -1006,19 +1033,19 @@
     "domanda": "Sanità Venere Bari direttamente impiantato | Sanità Venere Bari direttamente",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Al Di Venere di Bari impiantato per la prima volta un pacemaker atriale senza fili",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObFZseWJkaHhjWVNlYjJHaGZrT2lQUm9POERteDA2T00wWDdiWWZhTkdCYXg3VDlFN0h5YVAxWGRzMUhPMDlfbVg5cnlDX1lGcnhxTkkza0Q1NTJoRGFJUTUzb1l0enZ1QnhHTVZmMXRGbFUzR2F4SnVIUWpOU0Zkcy1DRmxJOEhmaW5KZjNZZmFsSV9kX1JyTmNYRzBicnFSR0w0cTFpakNMTllYc0lDYl9SWWNKVXRtdzhQX0d4OS1wVHk2OEhaWGtETDRLWWRaYm5fVHh4cklfY2lvWjExZ2lLOHZPTEw1WkZQSk9HdjZCUG9NV0V6STRQR2hja3PSAYQCQVVfeXFMT1NOS2otQV9aLWlCeWVXNVNMbXVNOWNhc3pXaXBzYV9DUkxabVJxQXFNVVI3RG91V1BncXZRdmxCME1HTkNPS05CeG1pTFNUSnI1NnZ4QW56MUY1RWFxU3l2aUt5SFNFQi1CRDd3UFhDTmNQMUpnZGhsdTZwQWpSQzBReUxGRVZkWWJxdWxOOHZfdlUybDJhUi1rQVROM21yV3pqaVJ2cEV4ajdma1JGRWVGV0RtVU13UmdmOXV1aXJHQTUxbWRsdWFsaldLX1MwQ0NlU3VFcHBLaGRHaThnZ0szMlNVT0JtTEIyUkFZbTBILWV2QV9RRDZTWURZQ0NNOFBUYm0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMmNwS0tpRkNIamRJYmdZSkxLWms3U3BsbmJVc3A0MWJtT2YtdVMzS0laQWsyTGplaXFadWNqT3dHQVUzUzE1X2hPdHFueGRlWk5aZnh3cm1lT1ZwQnJwUXh4YUhRSnlscTkwYjJJU09fT2xCVFhMUXNMLVpaTlVCVXR4Ty1ZY2JZMXU0anpSRGNNZlY3anB5RERDV1lCR3FiU2swbHBqZHkxWHdoc1lMa2N5SmNlQ21EeDQ3bzk4Z2syOC1UOTkzQWlmc2h4ZTJwc2d1NU5IY2sxM2hPTTl1NUhKYW1jUE9QNzQ4OVFvRkszVm9JcF9CcDdmU2dPU1VROWFiN3l4THRkWk1kelF3eDM4X1hnUdIBmwJBVV95cUxOcExRUlk2Nk5zYVNrLXdaUFhveFFkaTRsUC1oRkgwb3FXX2c4SjNnTmhveGNxcW41ajFwbU16eW4xR1BUUVR3anROSkJxbUtzQzg4OS1VeEstQ0RTVm4yWF9oOFdfRXYydHRkM0FnOGRLcUYtNG1EZHBtUVZ3Q20tME9EMi1DT1lMc3RxRTI5cUp0OWZfWGZuNFFVWE04SW5fVWVzWTNMOXN1Rm00UVEwZ2d6dU41cUxiR3VDdUVhT2VXOTg0RVM1WDI2azR1cVo5Tno1ZHRpSEtCazhPTklUTzlYbHZHc3hhaml0YVJhVy1GbDU1U2hrRVNYWkFsSjIwV0RJcktVOWRoUy01TUdrdzQ1Sl9jOUdyemhv?oc=5",
       "data": "2026-12-22T10:19:00Z"
      }
     ],
-    "controllato": "2026-12-24T01:32:27Z"
+    "controllato": "2026-12-25T10:45:21Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1086,9 +1113,9 @@
       "data": "2026-12-22T16:56:00Z"
      }
     ],
-    "controllato": "2026-12-24T01:32:35Z"
+    "controllato": "2026-12-25T10:45:29Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1156,9 +1183,9 @@
     "errore": "",
     "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-24T01:32:43Z"
+    "controllato": "2026-12-25T10:45:37Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1189,9 +1216,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:32:51Z"
+    "controllato": "2026-12-25T10:45:45Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1248,11 +1275,11 @@
     "domanda": "Tar Favorita Fiola associazione presidente | Tar Favorita Fiola associazione",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-24T01:32:55Z"
+    "controllato": "2026-12-25T10:45:49Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1294,9 +1321,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:03Z"
+    "controllato": "2026-12-25T10:45:57Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1336,11 +1363,11 @@
     "domanda": "Troina indagine eseguiti indagati procura | Troina indagine eseguiti indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:11Z"
+    "controllato": "2026-12-25T10:46:14Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1383,12 +1410,22 @@
      "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/giudiziaria/2026/12/23/usura-ai-danni-di-farmacisti-leccesi-sequestro-da-570mila-euro-a-un-imprenditore-materano",
      "pubblicato": "2026-12-23T09:19:18Z",
      "canale": "rss"
+    },
+    {
+     "id": "0e643083d98eb81c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Lecce, una coppia di farmacisti nella trappola dell’usura: sequestrati 570mila euro a un imprenditore di Matera",
+     "estratto": "Quello che avrebbe dovuto essere un sostegno finanziario si sarebbe trasformato, secondo l’ipotesi investigativa, in un meccanismo di spoliazione patrimoniale",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2261575/lecce-una-coppia-di-farmacisti-nella-trappola-dellusura-sequestrati-570mila-euro-a-un-imprenditore-di-matera.html",
+     "pubblicato": "2026-12-23T16:18:29Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "0d4a2ad9a72b986c",
     "3f2ac7cddd5a3c4b",
-    "4cbe4540d24506a7"
+    "4cbe4540d24506a7",
+    "0e643083d98eb81c"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-22T19:23:13Z",
@@ -1408,9 +1445,9 @@
       "data": "2026-12-22T09:13:00Z"
      }
     ],
-    "controllato": "2026-12-24T01:33:19Z"
+    "controllato": "2026-12-25T10:46:21Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1475,9 +1512,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:27Z"
+    "controllato": "2026-12-25T10:46:29Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1519,9 +1556,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:35Z"
+    "controllato": "2026-12-25T10:46:38Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1550,11 +1587,11 @@
     "domanda": "assunzioni mantenere pubblica governo ricerca | assunzioni mantenere pubblica governo",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:43Z"
+    "controllato": "2026-12-25T10:46:45Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1585,9 +1622,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:51Z"
+    "controllato": "2026-12-25T10:46:54Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1618,12 +1655,27 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T01:33:59Z"
+    "controllato": "2026-12-25T10:47:02Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "La Stampa",
+     "titolo": "Il Natale nella mia Gaza ferita",
+     "link": "https://www.lastampa.it/esteri/2026/12/24/news/gaza_striscia_natale-15835874/",
+     "data": "2026-12-24T03:00:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Negare la tragedia di Gaza non ci aiuta",
+     "link": "https://www.lastampa.it/esteri/2026/12/23/news/israele_italia_diplomazia_libano_pace_ambasciatore-15835156/",
+     "data": "2026-12-23T03:09:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "17f510dad728a363": {
    "id": "17f510dad728a363",
@@ -1660,11 +1712,11 @@
     "domanda": "Capodanno Bari ordinanza artificio vietati | Capodanno Bari ordinanza artificio",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-24T01:37:59Z"
+    "controllato": "2026-12-25T10:47:09Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1738,9 +1790,9 @@
       "data": "2026-12-21T12:39:43Z"
      }
     ],
-    "controllato": "2026-12-24T01:38:07Z"
+    "controllato": "2026-12-25T10:47:18Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2149,11 +2201,22 @@
      "link": "https://www.quotidianodelsud.it/puglia/economia/economia/industria/2026/12/23/natuzzi-il-nuovo-piano-industriale-punta-a-zero-esuberi",
      "pubblicato": "2026-12-23T09:37:58Z",
      "canale": "rss"
+    },
+    {
+     "id": "23d2b0056d72e2c7",
+     "fonte": "giornaledisicilia",
+     "titolo": "Trasporti, la protesta dei sindacati: «Il governo sta trascinando l'Ast verso il fallimento»",
+     "estratto": "",
+     "link": "https://gds.it/articoli/politica/2026/12/23/trasporti-la-protesta-dei-sindacati-il-governo-sta-trascinando-last-verso-il-fallimento-ec699848-d5b1-4b4e-b22c-c8e2a2c3027d/",
+     "pubblicato": "2026-12-23T19:04:27Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "a79ad740b6a80eb5",
-    "8a54d2d355f2fb01"
+    "8a54d2d355f2fb01",
+    "0f0d526445f4396a",
+    "23d2b0056d72e2c7"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T10:12:52Z",
@@ -2176,6 +2239,13 @@
      "titolo": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
      "link": "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-AJ5gHDtC",
      "data": "2026-12-21T18:13:36Z",
+     "da": "feed"
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "Leonardo, produzione civile a rischio: sindacati in allarme",
+     "link": "https://ilmanifesto.it/leonardo-produzione-civile-a-rischio-sindacati-in-allarme",
+     "data": "2026-12-22T23:01:29Z",
      "da": "feed"
     }
    ]
@@ -2462,7 +2532,8 @@
    ],
    "membri": [
     "6a8960179021be89",
-    "9e457b725d9f05e9"
+    "9e457b725d9f05e9",
+    "c043410bf98fa194"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -2983,11 +3054,11 @@
     "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-24T01:30:46Z"
+    "controllato": "2026-12-25T10:47:26Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3029,9 +3100,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-24T01:30:51Z"
+    "controllato": "2026-12-25T10:47:34Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3073,9 +3144,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-24T01:30:59Z"
+    "controllato": "2026-12-25T10:47:41Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3131,13 +3202,29 @@
     "domanda": "Gratteri Giustizia ministro avessi bianca | Gratteri Giustizia ministro avessi",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-24T01:31:07Z"
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Gratteri: “Io Guardasigilli? Solo se avessi carta bianca”",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxZQmhtSVRtZFVlanpjLWZFdXNvNjgxS3lGRmQtcHQxU0paelpHREFoc0xuMUN1SkpmV0VrLUl5ejBiZ2ZKZzhVeWV1QXJVb002NFJja0MyX0k4bFVqdmJVeDByWWItYm9wamtLX1BCNVVtQS0wSzR0dDJNRDBSU1NtYmI3a1NWTk5nN24yVVE5R3Z4UWdYUXljY1YzU2pr?oc=5",
+      "data": "2026-12-24T13:01:00Z"
+     }
+    ],
+    "controllato": "2026-12-25T10:47:50Z"
    },
-   "ultimo_controllo": "2026-12-24T01:30:24Z",
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "La Stampa",
+     "titolo": "Gratteri: “Io Guardasigilli? Solo se avessi carta bianca”",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxZQmhtSVRtZFVlanpjLWZFdXNvNjgxS3lGRmQtcHQxU0paelpHREFoc0xuMUN1SkpmV0VrLUl5ejBiZ2ZKZzhVeWV1QXJVb002NFJja0MyX0k4bFVqdmJVeDByWWItYm9wamtLX1BCNVVtQS0wSzR0dDJNRDBSU1NtYmI3a1NWTk5nN24yVVE5R3Z4UWdYUXljY1YzU2pr?oc=5",
+     "data": "2026-12-24T13:01:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "438cac8b2119471b": {
@@ -3332,11 +3419,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/spari_in_piazza_montecalvario_nella_notte_decine_di_bossoli_su_asfalto-425823652/",
      "pubblicato": "2026-12-24T09:12:56Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "a2933fe011712e5d",
+     "fonte": "giornaledisicilia",
+     "titolo": "Spari a Napoli nella notte di Natale vicino a un locale",
+     "estratto": "Non risultano feriti, ma sono state danneggiate almeno due auto parcheggiate",
+     "link": "https://gds.it/articoli/cronaca/2026/12/25/spari-a-napoli-nella-notte-di-natale-vicino-a-un-locale-4f7c8ae4-fff2-4ddd-b6ee-42804d85915f/",
+     "pubblicato": "2026-12-25T07:39:35Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "4fe8a1cf2b24b162",
-    "007379884af60fb6"
+    "007379884af60fb6",
+    "a2933fe011712e5d"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-24T18:49:01Z",
@@ -3367,9 +3464,24 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
      "data": "2026-12-24T07:12:04Z",
      "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html",
+     "data": "2026-12-25T10:31:28Z",
+     "da": "feed"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html",
+     "data": "2026-12-25T10:31:28Z",
+     "da": "feed"
+    }
+   ]
   },
   "ba9c6acf09f4e7f6": {
    "id": "ba9c6acf09f4e7f6",
@@ -3543,6 +3655,121 @@
     "controllato": "2026-12-25T01:23:00Z"
    },
    "ultimo_controllo": "2026-12-25T01:22:44Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "1d5f27e6553759ce": {
+   "id": "1d5f27e6553759ce",
+   "sezione": "territori",
+   "notizia": {
+    "id": "1d5f27e6553759ce",
+    "fonte": "ilmattino",
+    "titolo": "Napoli ricorda le vittime della strage del Rapido 904: alla Stazione Centrale la commemorazione della tragedia",
+    "estratto": "42 anni dopo la strage del Rapido 904, Napoli ha reso omaggio alle vittime dell'attentato terroristico che il 23 dicembre 1984 colpì il treno diretto a Milano dal capoluogo...",
+    "link": "https://www.ilmattino.it/napoli/citta/napoli_ricorda_vittime_strage_rapido_904_stazione_centrale_commemorazione_tragedia-9968907.html",
+    "pubblicato": "2026-12-23T14:19:01Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "370e1e7b6006ed58",
+     "fonte": "repubblicasud",
+     "titolo": "Strage Rapido 904, parenti vittime: “Memoria non si cancella, verità non si prescrive”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/strage_rapido_904_parenti_vittime_memoria_non_si_cancella_verita_non_si_prescrive-425822153/",
+     "pubblicato": "2026-12-23T16:58:16Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "1d5f27e6553759ce",
+    "370e1e7b6006ed58"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-25T10:40:47Z",
+   "in_pagina_dal": "2026-12-25T10:40:47Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Rapido Stazione Centrale 904 commemorazione | Rapido Stazione Centrale 904",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Strage Rapido 904: parenti vittime 'memoria non si cancella, verità non si prescrive'",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcXF0enZLQjdlVC1mMVlaVUU2QjY4LTl6aVFtZVJrRTFNQlVpTEhURWQya21qRkRNZTl1cnc3WFF5RW05UXpQWHJpOXVQa2hwX1NSMkRhNzFuN2haMjdOYk92MVVnbjU1OWNhaXMtX3lDdDVuc3JEWEVuR2tBTU0zSnN5VjhGNGpZWkd5a3oxNTRTOXRycUZSaVB6WnBJaEV5XzVCOHBoTlJQeExjS1phNmc4bHdGVE0yYUpKNGtZSHF1OUR3UTNoUmVqcWk2Z1N5bEo0THEtVE9ERjZoV0Z0cEgzbGM5M1hfTmFfUlJiY9IB9AFBVV95cUxPT1BTeHJiRDFlYS0tRVRBZmh6U1NYblhWZFczNHV5bHVvb3dJV280ZEd2eE5iZms5dk9OMDBPUXV5bGpxZDZXMXQxSFMtYkNCZExPMVBwdTZaQTVHOTZrNllEOXROZGpXdl9pMklyLVNaVzVXRkRhRWtVcFJhMlBZdENneTFlRVlTNjJ5WnlPRGt2RXRVZnNQTlRtdzBVa2hEaGVQODR6MUhvOWh4YUN6Q3hYeklVQUEtUHFRbHVpSEg0aGN6REd1NXNBUTM5UXQ2UkNHd3FocXBLYjdkcWdjemZpYzFFRGpVSWNEcjNmdk9BUlY3?oc=5",
+      "data": "2026-12-23T12:26:00Z"
+     }
+    ],
+    "controllato": "2026-12-25T10:41:36Z"
+   },
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Strage Rapido 904: parenti vittime 'memoria non si cancella, verità non si prescrive'",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcXF0enZLQjdlVC1mMVlaVUU2QjY4LTl6aVFtZVJrRTFNQlVpTEhURWQya21qRkRNZTl1cnc3WFF5RW05UXpQWHJpOXVQa2hwX1NSMkRhNzFuN2haMjdOYk92MVVnbjU1OWNhaXMtX3lDdDVuc3JEWEVuR2tBTU0zSnN5VjhGNGpZWkd5a3oxNTRTOXRycUZSaVB6WnBJaEV5XzVCOHBoTlJQeExjS1phNmc4bHdGVE0yYUpKNGtZSHF1OUR3UTNoUmVqcWk2Z1N5bEo0THEtVE9ERjZoV0Z0cEgzbGM5M1hfTmFfUlJiY9IB9AFBVV95cUxPT1BTeHJiRDFlYS0tRVRBZmh6U1NYblhWZFczNHV5bHVvb3dJV280ZEd2eE5iZms5dk9OMDBPUXV5bGpxZDZXMXQxSFMtYkNCZExPMVBwdTZaQTVHOTZrNllEOXROZGpXdl9pMklyLVNaVzVXRkRhRWtVcFJhMlBZdENneTFlRVlTNjJ5WnlPRGt2RXRVZnNQTlRtdzBVa2hEaGVQODR6MUhvOWh4YUN6Q3hYeklVQUEtUHFRbHVpSEg0aGN6REd1NXNBUTM5UXQ2UkNHd3FocXBLYjdkcWdjemZpYzFFRGpVSWNEcjNmdk9BUlY3?oc=5",
+     "data": "2026-12-23T12:26:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "f53a98eb6990dfd6": {
+   "id": "f53a98eb6990dfd6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f53a98eb6990dfd6",
+    "fonte": "repubblicasud",
+    "titolo": "Napoli, 40enne muore in scooter: impatto frontale con auto in corsia opposta, moglie in codice rosso",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_incidente_capodimonte_morto-425817725/",
+    "pubblicato": "2026-12-22T11:00:20Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "6ee79fd55b60f6d8",
+     "fonte": "ilmattino",
+     "titolo": "Incidente sul raccordo ASI a Castello di Cisterna: 36enne muore in scooter alla vigilia di Natale",
+     "estratto": "Tragedia la sera della vigilia di Natale a Castello di Cisterna. Un 36enne in sella a un Piaggio Beverly avrebbe perso il controllo del mezzo, finendo fuori strada. È successo sul...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/incidente_vigilia_natale_castello_cisterna_raccordo_asi-9971091.html",
+     "pubblicato": "2026-12-25T08:24:01Z",
+     "canale": "rss"
+    },
+    {
+     "id": "773c8bf2341a17be",
+     "fonte": "giornaledisicilia",
+     "titolo": "Perde il controllo dello scooter, cade e muore a Castello di Cisterna",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/25/perde-il-controllo-dello-scooter-cade-e-muore-a-castello-di-cisterna-71b01147-7960-4a42-a9b6-4009985370ed/",
+     "pubblicato": "2026-12-25T09:32:29Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f53a98eb6990dfd6",
+    "6ee79fd55b60f6d8",
+    "773c8bf2341a17be"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-25T10:40:47Z",
+   "in_pagina_dal": "2026-12-25T10:40:47Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli frontale scooter impatto opposta | Napoli frontale scooter impatto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-25T10:41:41Z"
+   },
+   "ultimo_controllo": "2026-12-25T10:40:47Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
