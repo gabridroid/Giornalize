@@ -1379,3 +1379,10 @@
 2026-12-26 01:15:02 WARNING giornalize.raccolta: ilgiornale: trovato in automatico il sitemap https://www.ilgiornale.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml (conviene scriverlo in sources.yaml)
 2026-12-26 01:15:04 WARNING giornalize.raccolta: libero: trovato in automatico il sitemap https://www.liberoquotidiano.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml (conviene scriverlo in sources.yaml)
 2026-12-26 01:15:07 WARNING giornalize: Fonti non raggiungibili in questo giro: scomodo, ispi
+2026-12-26 10:08:34 WARNING giornalize.raccolta: fanpage: errore con https://www.fanpage.it/feed/: errore HTTP 403
+2026-12-26 10:08:34 WARNING giornalize.raccolta: libero: errore con https://www.liberoquotidiano.it/rss.xml: errore HTTP 404
+2026-12-26 10:08:35 WARNING giornalize.raccolta: scomodo: errore con https://scomodo.org/feed/: non è un feed leggibile (<unknown>:2:119: not well-formed (invalid token))
+2026-12-26 10:08:35 WARNING giornalize.raccolta: ispi: errore con https://www.ispionline.it/it/feed: feed fermo: l'ultima notizia è del 2024-11-29
+2026-12-26 10:08:39 WARNING giornalize.raccolta: libero: trovato in automatico il sitemap https://www.liberoquotidiano.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml (conviene scriverlo in sources.yaml)
+2026-12-26 10:09:14 WARNING giornalize.raccolta: irpimedia: errore con https://irpimedia.irpi.eu/feed/: irraggiungibile
+2026-12-26 10:09:55 WARNING giornalize: Fonti non raggiungibili in questo giro: irpimedia, scomodo, ispi
