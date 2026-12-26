@@ -2528,12 +2528,22 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/caivano_il_sottosegretario_mantovano_al_parco_verde_per_l_inizio_dei_lavori_nelle_case_popolari-425821817/",
      "pubblicato": "2026-12-23T15:06:56Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "7386f9ff67ad298b",
+     "fonte": "ilmattino",
+     "titolo": "Caivano: «Rinascita delle periferie, Parco Verde un modello». Inaugurate le opere per 17 milioni",
+     "estratto": "Un cantiere aperto in appena ventiquattro ore dalla consegna della documentazione per cambiare il volto alle palazzine del Parco Verde e restituire decoro a un quartiere per decenni simbolo di...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/caivano_rinascita_periferie_parco_verde_17_milioni-9969244.html",
+     "pubblicato": "2026-12-23T22:55:03Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "6a8960179021be89",
     "9e457b725d9f05e9",
-    "c043410bf98fa194"
+    "c043410bf98fa194",
+    "7386f9ff67ad298b"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -3044,7 +3054,8 @@
    ],
    "membri": [
     "f9129362abd55b89",
-    "f8e0324ae09fb7e8"
+    "f8e0324ae09fb7e8",
+    "4df9e130a6c3c985"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-24T01:30:24Z",
@@ -3322,11 +3333,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:23Z"
+    "controllato": "2026-12-26T01:15:17Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3378,9 +3389,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:31Z"
+    "controllato": "2026-12-26T01:15:26Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3470,9 +3481,9 @@
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-24T18:49:39Z"
+    "controllato": "2026-12-26T01:15:34Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3535,11 +3546,11 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:47Z"
+    "controllato": "2026-12-26T01:15:42Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3568,11 +3579,11 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 1,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:55Z"
+    "controllato": "2026-12-26T01:15:50Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3603,9 +3614,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:59Z"
+    "controllato": "2026-12-26T01:15:54Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3636,9 +3647,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:50:07Z"
+    "controllato": "2026-12-26T01:16:10Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3852,7 +3863,15 @@
    },
    "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Venti di burrasca e allerta gialla in tutta la Puglia. La Protezione civile: prudenza nel mettersi alla guida",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_25/venti-di-burrasca-dalla-sera-di-natale-allerta-gialla-fino-alle-14-di-santo-stefano-la-protezione-civile-prudenza-nel-mettersi-5664405e-f8b4-4d97-a602-8f9933de9xlk.shtml",
+     "data": "2026-12-25T17:17:59Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -3888,7 +3907,8 @@
    ],
    "membri": [
     "6a40282ace9969bf",
-    "1fb07f704f6e7fd5"
+    "1fb07f704f6e7fd5",
+    "de1e8b14b5124f1f"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-25T18:45:22Z",
@@ -4027,6 +4047,39 @@
     "controllato": "2026-12-25T18:46:03Z"
    },
    "ultimo_controllo": "2026-12-25T18:45:22Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7e4215405d5405d7": {
+   "id": "7e4215405d5405d7",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "7e4215405d5405d7",
+    "fonte": "facta",
+    "titolo": "Questo servizio della BBC in cui l’ex ministro della difesa ucraino accusa Zelensky di corruzione è falso",
+    "estratto": "È un video generato con l’intelligenza artificiale e rilanciato dalla propaganda russa",
+    "link": "https://www.facta.news/antibufale/bbc-fedorov-accusa-zelensky-di-corruzione",
+    "pubblicato": "2026-12-23T12:27:25Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "7e4215405d5405d7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T01:14:54Z",
+   "in_pagina_dal": "2026-12-26T01:14:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "BBC Zelensky corruzione servizio ministro | BBC Zelensky corruzione servizio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-26T01:15:10Z"
+   },
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-25T18:45:22Z",
+ "aggiornato": "2026-12-26T01:14:54Z",
  "termometro": {
-  "ultimo_successo": "2026-12-25T18:45:22Z",
+  "ultimo_successo": "2026-12-26T01:14:54Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,592 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "cf4b4249d03dc402": {
-   "id": "cf4b4249d03dc402",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "cf4b4249d03dc402",
-    "fonte": "valigiablu",
-    "titolo": "Perché ora l’Europa e l’Italia vogliono riaprire le raffinerie di petrolio",
-    "estratto": "Se in Europa ci siamo scoperti frastornati dal fallimento della COP31 in Turchia, saltata anche per via della mancata citazione dei combustibili fossili nel documento finale, nel resto del mondo (e…",
-    "link": "https://www.valigiablu.it/ritorno-raffinerie-petrolio-europa-italia/",
-    "pubblicato": "2026-12-18T11:00:00Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "cf4b4249d03dc402"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T17:43:57Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Europa Italia raffinerie vogliono riaprire | Europa Italia raffinerie vogliono",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-25T01:23:48Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 1,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "7ec50678aa33e305": {
-   "id": "7ec50678aa33e305",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7ec50678aa33e305",
-    "fonte": "repubblicasud",
-    "titolo": "L’ex la cosparge di benzina e tenta di darle fuoco, donna salvata dal figlio. Ma il ragazzo è ferito",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/16/news/l_ex_la_cosparge_di_benzina_e_tenta_di_darle_fuoco_donna_salvata_dal_figlio_il_ragazzo_e_ferito-425799387/",
-    "pubblicato": "2026-12-16T09:52:18Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "7b36de7c997c9e56",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "San Severo, difende la madre dall'ex che tenta di darle fuoco: ferito un 24enne",
-     "estratto": "Il figlio accoltellato ad un fianco, non è grave. L’uomo fermato per tentato omicidio",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2252398/san-severo-difende-la-madre-dall-ex-che-tenta-di-darle-fuoco-ferito-un-24enne.html",
-     "pubblicato": "2026-12-16T10:46:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7ec50678aa33e305",
-    "7b36de7c997c9e56"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "cosparge benzina salvata ragazzo figlio | cosparge benzina salvata ragazzo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 0,
-    "grandi": [],
-    "controllato": "2026-12-25T01:23:56Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Difende la madre dall'ex che tenta di darle fuoco, ferito 24enne",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/difende-la-madre-dallex-che-tenta-di-darle-fuoco-ferito-24enne_9d2d139a-4a1c-4093-9665-994160b19a3f.html",
-     "data": "2026-12-16T09:44:43Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Difende la madre dall'ex che tenta di darle fuoco, ferito 24enne",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/difende-la-madre-dallex-che-tenta-di-darle-fuoco-ferito-24enne_9d2d139a-4a1c-4093-9665-994160b19a3f.html",
-     "data": "2026-12-16T09:44:43Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "2f1cd33b03fe3b0d": {
-   "id": "2f1cd33b03fe3b0d",
-   "sezione": "territori",
-   "notizia": {
-    "id": "2f1cd33b03fe3b0d",
-    "fonte": "giornaledisicilia",
-    "titolo": "L'omicidio di Scicli, Bledar Hoxhaj è stato catturato grazie alla collaborazione del fratello",
-    "estratto": "",
-    "link": "https://gds.it/articoli/cronaca/2026/12/16/lomicidio-di-scicli-bledar-hoxhaj-e-stato-catturato-grazie-alla-collaborazione-del-fratello-a33e777d-2a54-4717-92d0-1fff145094ae/",
-    "pubblicato": "2026-12-16T17:55:14Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ef784732eb227e4d",
-     "fonte": "repubblicasud",
-     "titolo": "Resta in carcere Bledar Hoxhaj, il femminicida di Floriana. Il legale: “Era ubriaco”",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/resta_in_carcere_hoxhaj_il_femminicida_di_floriana_il_legale_era_ubriaco-425808380/",
-     "pubblicato": "2026-12-18T18:13:18Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "2f1cd33b03fe3b0d",
-    "ef784732eb227e4d"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Scicli Bledar Hoxhaj collaborazione catturato",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [
-     {
-      "testata": "AGI",
-      "dominio": "agi.it",
-      "titolo": "Femminicidio a Ragusa, fermato ex fidanzato: il 28enne confessa",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQREx3WWZxSjFuTFNLRHJITkotbjVXQUY3Vy05Q0llSkFFS3FDZUotdlFWWGJrclo0dnFkUl82cGtOcy1rYkxzTGxyV3NOMEFnb1pzR1VkVWtKTkd4RmZGSXpaYnRQWEhIS3ZSRTFBNGI5NEphdFFreHRfQjJLZXJ1eTRuMTFQeE5rXzJGSw?oc=5",
-      "data": "2026-12-16T14:29:28Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Femminicidio di Floriana Gurrieri, si cerca il cellulare della 28enne",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1I5aWpINjZHbEJtVlVMeEdUSVRicW9HLS02TVowZHc2NW5aeV9GM2s0YU9JalhNSjMxSUw3V2JLMGt4Qm9CR3JCZkJzNmRiMnJjQzZrQ0c1QVQtbXRoWVBVN2hfZjJOby1ta0I1Q1dYOHdySGphdEF0R21VNUxWYk5MMFM?oc=5",
-      "data": "2026-12-16T19:19:08Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:04:19Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "AGI",
-     "titolo": "Femminicidio a Ragusa, fermato ex fidanzato: il 28enne confessa",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQREx3WWZxSjFuTFNLRHJITkotbjVXQUY3Vy05Q0llSkFFS3FDZUotdlFWWGJrclo0dnFkUl82cGtOcy1rYkxzTGxyV3NOMEFnb1pzR1VkVWtKTkd4RmZGSXpaYnRQWEhIS3ZSRTFBNGI5NEphdFFreHRfQjJLZXJ1eTRuMTFQeE5rXzJGSw?oc=5",
-     "data": "2026-12-16T14:29:28Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Femminicidio di Floriana Gurrieri, si cerca il cellulare della 28enne",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1I5aWpINjZHbEJtVlVMeEdUSVRicW9HLS02TVowZHc2NW5aeV9GM2s0YU9JalhNSjMxSUw3V2JLMGt4Qm9CR3JCZkJzNmRiMnJjQzZrQ0c1QVQtbXRoWVBVN2hfZjJOby1ta0I1Q1dYOHdySGphdEF0R21VNUxWYk5MMFM?oc=5",
-     "data": "2026-12-16T19:19:08Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Femminicidio di Floriana Gurrieri, si cerca il cellulare: dubbi sugli ultimi messaggi",
-     "link": "https://tg24.sky.it/cronaca/2026/12/16/femminicidio-ragusano-floriana-gurrieri",
-     "data": "2026-12-16T19:38:55Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "bf2b4f52b5061f98": {
-   "id": "bf2b4f52b5061f98",
-   "sezione": "territori",
-   "notizia": {
-    "id": "bf2b4f52b5061f98",
-    "fonte": "ilmattino",
-    "titolo": "Pomigliano piange Maria Rosaria Toscano, assessora e dirigente scolastica: aveva 59 anni",
-    "estratto": "Pomigliano piange la scomparsa di Maria Rosaria Toscano, assessora comunale all'Ambiente e dirigente scolastica dell'Istituto comprensivo 4 Sulmona-Catullo-Salesiane. A darne notizia, oggi...",
-    "link": "https://www.ilmattino.it/napoli/area_metropolitana/pomigliano_piange_maria_rosaria_toscano_assessora_dirigente_scolastica_aveva_59_anni-9957699.html",
-    "pubblicato": "2026-12-17T17:01:50Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "6339cd9658f906ba",
-     "fonte": "repubblicasud",
-     "titolo": "Pomigliano, muore l’assessora Maria Rosaria toscano, lutto cittadino e bandiere a mezz’asta",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/pomigliano_muore_l_assessora_maria_rosaria_toscano_lutto_cittadino_e_bandiere_a_mezz_asta-425809082/",
-     "pubblicato": "2026-12-18T20:31:47Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "bf2b4f52b5061f98",
-    "6339cd9658f906ba"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Maria Rosaria Toscano Pomigliano scolastica | Maria Rosaria Toscano Pomigliano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 32,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Pomigliano piange scomparsa assessora all'Ambiente Maria Rosaria Toscano",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVB6Zi1hVHkwUkJXY05DQmZ1N1F4QjlYV2VQSldDU3pKUjdRZ3lIR3VBblhBNFBBcmgwT3NLY3NZT3NaT2czRmZGZjIzQ1hCcUJDckwtU29DRUltUEZvd0pPb3ZPUEluSGV1dVlTTjNwNDRXRGEyQjg2TFNQTEw1eXk3WFZjdjBDVDFXMjN5a1FRRHk4ejZWd3RzT3hiTWdLXzR2MFlzOTA4YjZWenJVUUlIZzJSaVNueV9pN2R1RDBuQTRJMlVHOGFqanNQYlF1VDhIN19rRk84ZUhhM3A3Y2h4aVlwaTVUbVN2LWNObmVFbk3SAfgBQVVfeXFMTTRmMEV2MVVNUFdJb0hpRHZvVldqSjdlMmN3dkhkWHczdVFZMEh6QmdnTGtQQjNfY1R2RklJWl9lS2pNNmo5cGlLT0ItcldjSXdlWkNyLTR0Wi1USjMzdXN2VUpMTmhRZ2lsb0ZiOUtSYjRlM2gweWpMQnB0UlVIMUJERHduRnhPYWxFVmNDSGNsWHlwbVdfWmY2V3NqZ0VOSXRveW9WUlhhZXRjbHR5RzVPRTg1dV9Gc0dtOHlhSFR6RWJUaWQtQTNPVHF5ejFlNXhsUTZPd0ZjYVl5VExKelFVQ1I3RkJmMHVNYk9WYU9CZnVVZlIwNFI?oc=5",
-      "data": "2026-12-18T07:35:00Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Lutto cittadino a Pomigliano, morta l'assessora Maria Rosaria Toscano: aveva 59 anni. Sospesi gli eventi di Natale",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmppeXJPZmNqa2ROQzhBYkxuaGlxakc3N0VGc1ppOWNuNDdrVndZelg1X0p1MzVfZU1MWHd3TTE4SW9JdjYwT3dfRTA4ckNKM3FfaW54a1Y1b1BmVEZYN3ozaG05VU5paEMySldkeGpmNUg3UnZZZVozbmhlekpVbHh5d2tjLU83NVVSQTRxbjRtMFFqQmlSUm1tMjhiUFlHcy1OaDJFWHZuUkdodUZUMkExdWhVM0J1a05wRHVTalNaaEl5UEUzN0luMWI2UzBPYkZKSXRtVkU?oc=5",
-      "data": "2026-12-18T08:26:03Z"
-     }
-    ],
-    "controllato": "2026-12-18T22:04:23Z"
-   },
-   "ultimo_controllo": "2026-12-18T22:03:41Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Pomigliano piange scomparsa assessora all'Ambiente Maria Rosaria Toscano",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdVB6Zi1hVHkwUkJXY05DQmZ1N1F4QjlYV2VQSldDU3pKUjdRZ3lIR3VBblhBNFBBcmgwT3NLY3NZT3NaT2czRmZGZjIzQ1hCcUJDckwtU29DRUltUEZvd0pPb3ZPUEluSGV1dVlTTjNwNDRXRGEyQjg2TFNQTEw1eXk3WFZjdjBDVDFXMjN5a1FRRHk4ejZWd3RzT3hiTWdLXzR2MFlzOTA4YjZWenJVUUlIZzJSaVNueV9pN2R1RDBuQTRJMlVHOGFqanNQYlF1VDhIN19rRk84ZUhhM3A3Y2h4aVlwaTVUbVN2LWNObmVFbk3SAfgBQVVfeXFMTTRmMEV2MVVNUFdJb0hpRHZvVldqSjdlMmN3dkhkWHczdVFZMEh6QmdnTGtQQjNfY1R2RklJWl9lS2pNNmo5cGlLT0ItcldjSXdlWkNyLTR0Wi1USjMzdXN2VUpMTmhRZ2lsb0ZiOUtSYjRlM2gweWpMQnB0UlVIMUJERHduRnhPYWxFVmNDSGNsWHlwbVdfWmY2V3NqZ0VOSXRveW9WUlhhZXRjbHR5RzVPRTg1dV9Gc0dtOHlhSFR6RWJUaWQtQTNPVHF5ejFlNXhsUTZPd0ZjYVl5VExKelFVQ1I3RkJmMHVNYk9WYU9CZnVVZlIwNFI?oc=5",
-     "data": "2026-12-18T07:35:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Lutto cittadino a Pomigliano, morta l'assessora Maria Rosaria Toscano: aveva 59 anni. Sospesi gli eventi di Natale",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmppeXJPZmNqa2ROQzhBYkxuaGlxakc3N0VGc1ppOWNuNDdrVndZelg1X0p1MzVfZU1MWHd3TTE4SW9JdjYwT3dfRTA4ckNKM3FfaW54a1Y1b1BmVEZYN3ozaG05VU5paEMySldkeGpmNUg3UnZZZVozbmhlekpVbHh5d2tjLU83NVVSQTRxbjRtMFFqQmlSUm1tMjhiUFlHcy1OaDJFWHZuUkdodUZUMkExdWhVM0J1a05wRHVTalNaaEl5UEUzN0luMWI2UzBPYkZKSXRtVkU?oc=5",
-     "data": "2026-12-18T08:26:03Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "cdd2fc96f7410d8b": {
-   "id": "cdd2fc96f7410d8b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "cdd2fc96f7410d8b",
-    "fonte": "ilmattino",
-    "titolo": "Follia ultras dopo Puteolana-Portici, scattano altri tre arresti per l'agguato in via Domitiana: svolta grazie ai nuovi video",
-    "estratto": "I primi tafferugli, poi la quiete apparente per la preparazione della nuova imboscata, infine l?agguato scattato a due passi dall?ingresso della tangenziale. L?inchiesta chiamata...",
-    "link": "https://www.ilmattino.it/napoli/area_metropolitana/puteolana_portici_tre_arresti_tentato_omicidio_spedaliere-9959346.html",
-    "pubblicato": "2026-12-18T09:30:02Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "da1909fa78926922",
-     "fonte": "repubblicasud",
-     "titolo": "Scontri tra ultras dopo Puteolana-Portici, altri tre arresti",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/18/news/scontri_tra_ultras_dopo_puteolana-portici_altri_tre_arresti-425807090/",
-     "pubblicato": "2026-12-18T12:28:46Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "cdd2fc96f7410d8b",
-    "da1909fa78926922"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Puteolana Portici Domitiana scattano arresti | Puteolana Portici Domitiana scattano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-25T01:24:04Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "941b6bf984ee071c": {
-   "id": "941b6bf984ee071c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "941b6bf984ee071c",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Natale in Puglia, arrivano 13 treni straordinari in più per le festività",
-    "estratto": "Previsto il Frecciarossa straordinario Torino-Lecce con fermate intermedie a Barletta, Bari e Brindisi. Occasioni anche per chi viaggia verso il Nord Italia e per chi è diretto a Taranto",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2255021/natale-in-puglia-arrivano-13-treni-straordinari-in-piu-per-le-festivita.html",
-    "pubblicato": "2026-12-18T09:39:16Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ce54d5cf6961ce71",
-     "fonte": "repubblicasud",
-     "titolo": "Natale in treno verso la Puglia: 13 Frecciarossa straordinari tra Torino e Lecce. Si parte già oggi",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/natale_in_treno_verso_la_puglia_13_frecciarossa_straordinari_tra_torino_e_lecce_si_parte_gia_oggi-425806751/",
-     "pubblicato": "2026-12-18T11:14:25Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "941b6bf984ee071c",
-    "ce54d5cf6961ce71"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Puglia straordinari festività arrivano Natale | Puglia straordinari festività arrivano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 23,
-    "grandi": [],
-    "controllato": "2026-12-25T01:24:12Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "6eddd57e24e055ad": {
-   "id": "6eddd57e24e055ad",
-   "sezione": "territori",
-   "notizia": {
-    "id": "6eddd57e24e055ad",
-    "fonte": "ilmattino",
-    "titolo": "Salerno, Placido Domingo nuovo direttore artistico del Teatro Verdi: l'annuncio del sindaco De Luca",
-    "estratto": "L'unica volta che Placido Domingo è stato al teatro Verdi di Salerno era l'agosto del 2020. In piena pandemia, il celebre artista aveva ?usato? il massimo...",
-    "link": "https://www.ilmattino.it/salerno/salerno_teatro_verdi_placido_domingo_vincenzo_de_luca_placido_domingo-9959649.html",
-    "pubblicato": "2026-12-18T14:25:59Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "87d5c9422eab80b2",
-     "fonte": "quotidianodelsud",
-     "titolo": "Teatro Verdi Salerno, Placido Domingo direttore artistico",
-     "estratto": "Il Quotidiano del Sud Teatro Verdi Salerno, Placido Domingo direttore artistico Sarà Placido Domingo il prossimo direttore del teatro Verdi di Salerno. Lo ha annunciato il sindaco Vincenzo De Luca…",
-     "link": "https://www.quotidianodelsud.it/campania/salerno/societa-e-cultura/teatro/2026/12/18/teatro-verdi-salerno-placido-domingo-direttore-artistico",
-     "pubblicato": "2026-12-18T18:04:19Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "6eddd57e24e055ad",
-    "87d5c9422eab80b2"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Salerno Placido Domingo Teatro Verdi | Salerno Placido Domingo Teatro",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 33,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Placido Domingo, 'onorato per nomina a direttore artistico Teatro Verdi'",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRmxXVjE2OW5sa2Y4bk5NeTRSTmdhVlRtdEFnUmdtV05sdEs4VnZoOUNGSm8yemNTNExDWklTSmxPUE5vZ2NYRGFhakZhOHdHekxiMUtkYXBnbkRROGdfdERhRW5VcjkwV1pmZUNTWDk5Mk9ZYlZsY1lhSl9XQzdVSXAtWnFvY0ZjME9CNjg0dFozS0VmbTlGU3pnd1Y5eGMxOXFjNFFoRTYzOWd6cEd1blpLVWR5czJ6SmtKR3RDVnNBaldFam5pLTFiRFpRVU9iaG4wSU9HX2w0SlR5cTVlTS15clkzak9Zc250RldoelQ0OXFBUzFQVHFLbXFzUTjSAYQCQVVfeXFMTzV6TEdSYjBSbHh5MHJuVGJuSlJXc3N3TDUtZEE3aHVJaWYyZTZTck50M3ZETDNIS0N2Mm52cEcwSWh0MmJWdGZqN1RGSzNadEhsUnVSMVotUGktU0pXZmszUERweXc3ci16dmtLWjZ0NUJUWHBEUkVaMXo3Q3g2UnFnTklyOTlqajJaQlFfOWxLemlOMl9GMTQtNkxJZXc5N1BTR0pFRmt4LUt3NmFSWW5SRWxXQUt5X1FHUE5HSDB5aDZvM29xSUlrVllMYW1waU9pNE5fTUxtQ1d4NFdxUkNSZjY2WVZvNXp5Qi0tNWI3M3hOeEp2Z2hMc2FDX0pkSGlCeVc?oc=5",
-      "data": "2026-12-19T15:57:00Z"
-     }
-    ],
-    "controllato": "2026-12-25T01:24:20Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "De Luca, 'Plácido Domingo alla direzione artistica del teatro Verdi di Salerno'",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQV2Jza1FKWmV2d0lEbEtXbllnZ0pyX2s2QXRTcG9kcEdFRXBnYzQxcUgzZEkxRWRDMUswLUU5RnU2QmhVNF9aUWh0a3JuT29vZ1Z5NEZmV1FhQ2lUUXVQcnVUUWlQcVgwOWVKZGZ6MXYyNnRlMHl3UEFTZzc2WTFtZ1NnaHpQeW9lb0UzR0VHRkRxSTRYTjZxWFRNSUZZUGVYc3Mwc2F1Vks5UFZZZ1F3U1VnMjgwTFItWXV6WXJuOFhYdGZuMzdCeE9FQWMzaEN6QzlDR25sY2NsQmw1OS1Yal9US29qUEZvbjBCV2I5MU5MOVBmUEl6cy130gH_AUFVX3lxTE5HZ0NNVTRDWUNFTXFZX3ZRTkV4Q3hFR3lMMUQyckdkTXRoczV4THRtdjNlVHd5THRRS3lBNFo0Sjdnc0wxWHNUNWZZVlFjRUlaZTFIZl8zaEZYRnA4cFpyNE1RbXhNcjhtd1NiaF9WRV90VEJQOHhaQ1EtZXlyS2d1cmM0ZHRWSWlmNC1rQU9rWmw0d0dIQTlGR0U5X1RUdUVZd2Z2bzF3bjhzYmMxQXA5WEZzVmJ2LTZodjE3bEVremQ2OUJSUnRkQlY2ZGd1RnN0OTRWOTBkMW5WYWI1M2xyazFnRThuTXp6ZFA1Q0JIU3h2a2VhUy0wMlR1NERNQQ?oc=5",
-     "data": "2026-12-18T14:35:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "77c3723993a4f56e": {
-   "id": "77c3723993a4f56e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "77c3723993a4f56e",
-    "fonte": "repubblicasud",
-    "titolo": "Bari, il monito del vescovo: “Non restiamo indifferenti davanti alle tragedie di chi muore in mare”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/bari_monito_vescovo_non_restiamo_indifferenti_tragedie_morti_in_mare-425808234/",
-    "pubblicato": "2026-12-18T17:40:48Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "2389ae3a4f06f5f3",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Naufragio a Lampedusa, mons. Satriano: «Il Natale perde verità se restiamo indifferenti alla morte dei bambini in mare»",
-     "estratto": "Dopo la morte di 14 persone, tra cui diversi bambini, l'arcivescovo di Bari e Bitonto richiama politica, istituzioni e comunità cristiane alle proprie responsabilità",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2255521/naufragio-a-lampedusa-mons-satriano-il-natale-perde-verita-se-restiamo-indifferenti-alla-morte-dei-bambini-in-mare.html",
-     "pubblicato": "2026-12-18T18:46:22Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "77c3723993a4f56e",
-    "2389ae3a4f06f5f3"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari indifferenti restiamo tragedie vescovo | Bari indifferenti restiamo tragedie",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-25T01:24:28Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "e31270c43545995b": {
-   "id": "e31270c43545995b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "e31270c43545995b",
-    "fonte": "repubblicasud",
-    "titolo": "Terremoto politico a Gallipoli, 9 consiglieri si dimettono: cade il sindaco di centrodestra Fasano",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/18/news/gallipoli_nove_consiglieri_si_dimettono_cade_sindaco_centrodestra_flavio_fasano-425809113/",
-    "pubblicato": "2026-12-18T20:46:17Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "a03f62e52796a92c",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Gallipoli, blitz in Consiglio: si dimettono in nove, Fasano non è più sindaco",
-     "estratto": "Tre consiglieri di centrodestra firmano davanti al notaio insieme a sei della minoranza: il primo cittadino cade dopo sette mesi per decisione di FdI",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2255609/gallipoli-blitz-in-consiglio-si-dimettono-in-nove-fasano-non-e-piu-sindaco.html",
-     "pubblicato": "2026-12-18T20:58:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "e31270c43545995b",
-    "a03f62e52796a92c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gallipoli Fasano centrodestra consiglieri Terremoto | Gallipoli Fasano centrodestra consiglieri",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Gallipoli, si dimettono in 9, consiglio comunale verso lo scioglimento",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnJ5VERXemFjRXJJZzhYSUJJaE1QUjNScThIZlBlRlRTOHdESGdabjVWR1RwbzlrT2w4YkdGVjVIZk4tM1BZT2tfd3h3UmZIQ1h4T2JSTXR4eF9Ta0tCaVlxVHlzWXk3Wk13YVB6V043ZS1zUFUyUXBoaG9EdzBndzU3R0c0cF96Nko2SkZuZnNKbWtxbExOZXB3bDl5YVo2T1Q1aEFaT2JsWDVlajJ4UGR4LUbSAboBQVVfeXFMUGRlRHBsXzRPa29PLWxtcUJqb28taXhCQm83dXJJclhBNmtEMFhEdkFRSlQwc3g4aWFZY2tSaDRfREZqNHhCeDBUZ0ZhU3d1dTAxV0ZDWFNOVzd4cTh5V19aOTNybF9tMFJmYUZOamZDTGdGTHNvMFJXR0kyUDZydTlHRXE1OE16YnNuZzZwRGtVMUJFNXE5S1dBdk80ZXBOYk5vOXFsRnl1dE1pMFYyX2d3R1NxZWRaMkRR?oc=5",
-      "data": "2026-12-19T05:47:05Z"
-     }
-    ],
-    "controllato": "2026-12-25T01:24:36Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Si dimettono 9 consiglieri, cade la giunta del sindaco di Gallipoli",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQU0MtN25vSXhUYnVHREpocXQtaVRVVGVsTHVXNlpkdGdRMXdyQ1VFWVZwTTFuYk5vSzVIZFhPTW4tNHZFbGtpZVczcV92WlZvSWxNUHN5SzRoazNkdEpmaHFkV1F2YlA3eWJyQ3BiVUYxbHl2d2hjanphTjZrVXN1ZmlHV04zTTA4N3FKcDRrSEpZcllmSTJPaU9SdXFXeWQweXRaaHZ0aGs5c2w2VWRnQTBiMlZXSmRmSlktRGtXTmFyS1pwUFpaSjRmTUwwVVZyc2tlcGZrV1Y0ejNBQTJkbnhLcDFja3F5NVHSAe8BQVVfeXFMUG45c0VXU2FmUWVJSWxHWGFyVV9IQ1BJTTItX1pyaGdfX2xiQ0J3SHMtSFBhaW5icmEyQTFqcnhic1lwZ3pLWjl0ajcwa3lYdlF0cDkyT2s1SU45SUluNGhlazVlUjROVVBsY1lzN21RQzA1ZTJNNVlUZVVnUTNHWDdvcUhoQUxtb2dLSXllWVBCM0xacTdub0RBRGk0ZWRSNkstZ1JTTGl2MUE5WmpHQ3pobEhiQ0x2WF9oRlJfS25hTG5aREFwcmZwUDlIWF9rNEdXMGpEZkJLUjhzcmtJT2hmckVoTHdpbXNHOUhOeG8?oc=5",
-     "data": "2026-12-18T21:05:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Gallipoli, si dimettono in 9, consiglio comunale verso lo scioglimento",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnJ5VERXemFjRXJJZzhYSUJJaE1QUjNScThIZlBlRlRTOHdESGdabjVWR1RwbzlrT2w4YkdGVjVIZk4tM1BZT2tfd3h3UmZIQ1h4T2JSTXR4eF9Ta0tCaVlxVHlzWXk3Wk13YVB6V043ZS1zUFUyUXBoaG9EdzBndzU3R0c0cF96Nko2SkZuZnNKbWtxbExOZXB3bDl5YVo2T1Q1aEFaT2JsWDVlajJ4UGR4LUbSAboBQVVfeXFMUGRlRHBsXzRPa29PLWxtcUJqb28taXhCQm83dXJJclhBNmtEMFhEdkFRSlQwc3g4aWFZY2tSaDRfREZqNHhCeDBUZ0ZhU3d1dTAxV0ZDWFNOVzd4cTh5V19aOTNybF9tMFJmYUZOamZDTGdGTHNvMFJXR0kyUDZydTlHRXE1OE16YnNuZzZwRGtVMUJFNXE5S1dBdk80ZXBOYk5vOXFsRnl1dE1pMFYyX2d3R1NxZWRaMkRR?oc=5",
-     "data": "2026-12-19T05:02:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "5aab8323188dfc7f": {
-   "id": "5aab8323188dfc7f",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "5aab8323188dfc7f",
-    "fonte": "valigiablu",
-    "titolo": "Ucraina, perché la pace non arriverà cedendo territori a Putin",
-    "estratto": "Nel suo intervento al G20 Putin non solo ha negato, contro ogni evidenza, che la Russia abbia invaso l’Ucraina. Ha negato la sovranità stessa ucraina.",
-    "link": "https://www.valigiablu.it/putin-g20-russia-sovranita-ucraina-pace-guerra/",
-    "pubblicato": "2026-12-16T08:10:17Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "5aab8323188dfc7f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-18T22:03:41Z",
-   "in_pagina_dal": "2026-12-18T22:03:41Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ucraina Putin territori arriverà cedendo | Ucraina Putin territori arriverà",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "Domani",
-      "dominio": "editorialedomani.it",
-      "titolo": "Mosca: «Colpito il ponte Vantovy a Zaporizhzhia»",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGhfdWRmc3Fqb21iUHdYOFF6VzN4bDN3cFFZMWpWekxXVXlMX1RrcmxUNUVOOGFwLTR4T3V6enRMaEZlVUFnUm9OaDlFMXFERUV4VkNaeTdzbFNQdWs4UUQ0dWdnX2VqSFcwWlh6UVl2clhuRm8xVXk4TGtmMjZOUkEyTmthVUZ4S2pHZERLRHAyNVVvZ0lXSk1oUG1YUk9JVXAzSThadzhKZVQzQTlaR0Jacm9oNXNJNUNYMHdDOFUtYjl4RUItbUhtVDdLS2xFaFd1bXlkQW1fa2xZVXJ6d3JRVno1eFU?oc=5",
-      "data": "2026-12-21T07:17:00Z"
-     },
-     {
-      "testata": "Corriere della Sera",
-      "dominio": "corriere.it",
-      "titolo": "Putin, lo zar delle mappe immaginarie: la strategia di fingere una potenza che la Russia non ha più",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTElfQ01wSGlORVB6S2FPaFFoQmV1T1BHMkkxM1dkWEh6QXIzdXVLWnpNTEpfbWpvRS10R0xycUlXUm5tNEJWOEVjZ204YTlmVmxWcWdkdlZaNUtqS3p6Um9QaG9SZHR1bmFXejlJQkxhT2xGOGJfazdoNTdtZ25aRDVmQVI4Zi1HUmtUM0xGQ21IWDhYRUlOcVpFMkZFTDlqZHJnanpwWFpoZFJGZUlreldrdEYxYnUyVUMxcGJsZ3MwU0lvVHY4MHVRZXhjajZGalVyQlRlQnAtclZS0gHiAUFVX3lxTE1aVmJTUkRiLUU4UkwtamNIaUJxS1BXdEVNQVJhSjg5VVpRR016X1MtTEFkdWREa0NkWDVpbUZUYnlxZlNKZ2FTLVhsTkVnRUdMbFMyQjRWTGhJdjk2ZlRoSDZhaW9SOTF6aFQtcmhfRW1rSERyaFp3d0dkTFhZNTAxWmdVZW9tR0V3bzl5bUcwNU1wSjVvTUhYVjA5bTIxV3V2bXFPNjFxZ0YyVktwcjUwVl83UHdKc0R0d2N2aGlZYndyMWRiR0x0S2tvT1ZJRHZkaGZmSGRoWTZibjZBdXpacmc?oc=5",
-      "data": "2026-12-21T07:26:21Z"
-     },
-     {
-      "testata": "Il Foglio",
-      "dominio": "ilfoglio.it",
-      "titolo": "L’operazione ucraina contro il Ponte di Crimea è nata da un documento trafugato a Mosca",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUlZVZEg3aFpLc2IwejRhWlBBMFo5YUtQUXNiTDhkZE1aRzZ2LWtkYndFWUdKUTJ1LUFLaVlGUWpZWVRrbzF4eFVnNnpjSG1TeVZUTE5nSmlaN2JMYWpnV3l3ai1FZnAzaXJoQVlkQ2FFVnR6cmZoNHJJR2F5RVlnd2hwLUdZbmp6UGVuNXdUWnFYY3lVY0N6WGlDYjJrU21PWkdvbWFoNV80aFpMa1Q5dmh1YnJqTUJGb0lPMTdLSWQ2OVZlQXBhV2VoR00tTVVWNmFvWTNpX3Q?oc=5",
-      "data": "2026-12-22T05:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-25T01:24:44Z"
-   },
-   "ultimo_controllo": "2026-12-25T01:22:44Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "G20, Trump: «Putin vuole l'accordo, Zelensky no perché ha tanti soldi dall'Europa. Per la pace bastano 10 minuti». E nella dichiarazione finale l'Ucraina non viene menzionata",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTFBrR19Yemx1SHM4Zm9zZlRzVkJ0V3ZTQXNOdGhjdmhUaS03anBnRlI3Q25QZ19HYmtiYmJhcjdpYVJVVm5XOWxpZUFCWHlLZ3RXaU55V01jcUpDbktMbkNPQjRsQXlnRmxyTnJaYy04UUxPdFBRMWNrNGZWSUF6RjVTRGVPRVRIOGpMRUVFWkhHZEZqSjVyUnpSNXkwa2FWcUtXNE9jV0dtUTVLVlpWdlhWVko1LUw1RkdnYkltbi1zOEwtT1lEM3J3ajBxZVhWZ1V1NWtwV3RwamlxRUpnckZ3ZzFDWEdFaGVEeUlKRXo2RzI2aHBWVGdB0gH_AUFVX3lxTE54bGVTdkp6T2RiMUlCZW81Q2NiOGIwNDEtbi12RXVMa1pvZ0JVVE5zbENKS2Z1Y3ZaQ2Y2MjU5MGpsMFFHLVJ0QTJBODRPYnZ2d0R4bXBvWWhNWTFwclotTThWSmlHWUZ6aGtHbHg4aXV1by00MllTdHM0ZnBOTlVMUFpKQldlUThkQ2xXRVFnSUJFYTNTWmxpRzVadXBVbDJfYmcyZ2ozejB6YU51YmlCdHNoQjlXQ2pnMjVSWVZPVHd1dDR3VUJNdE1jdExhYmFXUXZEbkVScVloQ1JIbXVOMDhHYWZKUmlSVTdGTWdsNFRfSERSeGJvdHUzckJwVQ?oc=5",
-     "data": "2026-12-17T06:58:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Domani",
-     "titolo": "Mosca: «Colpito il ponte Vantovy a Zaporizhzhia»",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMGhfdWRmc3Fqb21iUHdYOFF6VzN4bDN3cFFZMWpWekxXVXlMX1RrcmxUNUVOOGFwLTR4T3V6enRMaEZlVUFnUm9OaDlFMXFERUV4VkNaeTdzbFNQdWs4UUQ0dWdnX2VqSFcwWlh6UVl2clhuRm8xVXk4TGtmMjZOUkEyTmthVUZ4S2pHZERLRHAyNVVvZ0lXSk1oUG1YUk9JVXAzSThadzhKZVQzQTlaR0Jacm9oNXNJNUNYMHdDOFUtYjl4RUItbUhtVDdLS2xFaFd1bXlkQW1fa2xZVXJ6d3JRVno1eFU?oc=5",
-     "data": "2026-12-21T07:17:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Il Foglio",
-     "titolo": "L’operazione ucraina contro il Ponte di Crimea è nata da un documento trafugato a Mosca",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUlZVZEg3aFpLc2IwejRhWlBBMFo5YUtQUXNiTDhkZE1aRzZ2LWtkYndFWUdKUTJ1LUFLaVlGUWpZWVRrbzF4eFVnNnpjSG1TeVZUTE5nSmlaN2JMYWpnV3l3ai1FZnAzaXJoQVlkQ2FFVnR6cmZoNHJJR2F5RVlnd2hwLUdZbmp6UGVuNXdUWnFYY3lVY0N6WGlDYjJrU21PWkdvbWFoNV80aFpMa1Q5dmh1YnJqTUJGb0lPMTdLSWQ2OVZlQXBhV2VoR00tTVVWNmFvWTNpX3Q?oc=5",
-     "data": "2026-12-22T05:00:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "8de035d8642e0bbf": {
    "id": "8de035d8642e0bbf",
    "sezione": "territori",
@@ -6208,12 +5622,22 @@
      "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/caivano_il_sottosegretario_mantovano_al_parco_verde_per_l_inizio_dei_lavori_nelle_case_popolari-425821817/",
      "pubblicato": "2026-12-23T15:06:56Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "7386f9ff67ad298b",
+     "fonte": "ilmattino",
+     "titolo": "Caivano: «Rinascita delle periferie, Parco Verde un modello». Inaugurate le opere per 17 milioni",
+     "estratto": "Un cantiere aperto in appena ventiquattro ore dalla consegna della documentazione per cambiare il volto alle palazzine del Parco Verde e restituire decoro a un quartiere per decenni simbolo di...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/caivano_rinascita_periferie_parco_verde_17_milioni-9969244.html",
+     "pubblicato": "2026-12-23T22:55:03Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "6a8960179021be89",
     "9e457b725d9f05e9",
-    "c043410bf98fa194"
+    "c043410bf98fa194",
+    "7386f9ff67ad298b"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-23T19:03:00Z",
@@ -6880,7 +6304,8 @@
    ],
    "membri": [
     "f9129362abd55b89",
-    "f8e0324ae09fb7e8"
+    "f8e0324ae09fb7e8",
+    "4df9e130a6c3c985"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-24T01:30:24Z",
@@ -7250,11 +6675,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:23Z"
+    "controllato": "2026-12-26T01:15:17Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7306,9 +6731,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:31Z"
+    "controllato": "2026-12-26T01:15:26Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7398,9 +6823,9 @@
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-24T18:49:39Z"
+    "controllato": "2026-12-26T01:15:34Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7463,11 +6888,11 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:47Z"
+    "controllato": "2026-12-26T01:15:42Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7496,11 +6921,11 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 1,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:55Z"
+    "controllato": "2026-12-26T01:15:50Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7531,9 +6956,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:49:59Z"
+    "controllato": "2026-12-26T01:15:54Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7564,9 +6989,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-24T18:50:07Z"
+    "controllato": "2026-12-26T01:16:10Z"
    },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7950,7 +7375,15 @@
    },
    "ultimo_controllo": "2026-12-25T18:45:22Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Venti di burrasca e allerta gialla in tutta la Puglia. La Protezione civile: prudenza nel mettersi alla guida",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_25/venti-di-burrasca-dalla-sera-di-natale-allerta-gialla-fino-alle-14-di-santo-stefano-la-protezione-civile-prudenza-nel-mettersi-5664405e-f8b4-4d97-a602-8f9933de9xlk.shtml",
+     "data": "2026-12-25T17:17:59Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -7986,7 +7419,8 @@
    ],
    "membri": [
     "6a40282ace9969bf",
-    "1fb07f704f6e7fd5"
+    "1fb07f704f6e7fd5",
+    "de1e8b14b5124f1f"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-25T18:45:22Z",
@@ -8125,6 +7559,237 @@
     "controllato": "2026-12-25T18:46:03Z"
    },
    "ultimo_controllo": "2026-12-25T18:45:22Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "b4519ff16f962b0c": {
+   "id": "b4519ff16f962b0c",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "b4519ff16f962b0c",
+    "fonte": "valigiablu",
+    "titolo": "Israele, il nuovo governo Eisenkot: fine dell’era Netanyahu o continuità?",
+    "estratto": "Nonostante il cambio di tono diplomatico, le linee guida su Gaza, insediamenti e partiti arabi sembrano confermare una continuità con il paradigma di Netanyahu.",
+    "link": "https://www.valigiablu.it/governo-eisenkot-israele-gaza-netanyahu/",
+    "pubblicato": "2026-12-23T08:23:04Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "b4519ff16f962b0c"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-26T01:14:54Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Israele Eisenkot Netanyahu continuità governo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 46,
+    "grandi": [
+     {
+      "testata": "Il Post",
+      "dominio": "ilpost.it",
+      "titolo": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MaUwycVdmWHoxbVQ0dFhPSjBKcDk1eTVfajVqUmJKZS1ETVY0Q1gxRU4xZGJfT3N3VEd6YjNSRXVmajU1MXd1Mlp2dmtUX3ZiMkliUjMyY3JzdWZrakgtWG8xRk4yNUZWWXRlUEpJNzZPOGt1?oc=5",
+      "data": "2026-12-21T09:06:52Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc1Z3UkRabUthN0hwY1Y4XzJfeWIzcEFvdW0xVFRJZ3N3eHRXWV8waVg5cm9aOW5WeEhqUWItYnQySUhMMnZsLWJwX2trMFA5V3A5NjlFdWFIQzFCdlhKaUc5SFVZZ0wwLS1rX3JnUU1mYmxibDMwYnNubmRHWDdnSXFyZFp4a2RnazhGbk4wTXp1dEI1TjFteG4xa2cxRGxBYmc1ak42MG1hSEpoNVJkVW42OXFfaDU3REtsSW5WNDg2S0pUYWREaDJ3UUZubXNlSzl2VURxVHRaQXFYckZBOGwyMUVlMUp0YlB3ZmFtOU9WUC1HS1VSb1Z2Um93T0N6S2fSAYcCQVVfeXFMUF92LUszUjFqRHJLRlAzdUFEdWgyRVd2bFRILXlESDJ6REc4Y0RHR2NGMTVvTUdYcG9jUDBnX0tSWlBQRUtLVFVUTnZ1QXB3LUFISV9tbzF2Njl0V1MyVFZsS0ZQa0dueG9tZV9SaG1icGF5SDF3YXRXdFVCOE9tVEdoMm9rTHF3NWUzWEk0UE8xZ21yamVVc2FSTmdpSmoySFU3a2VialB6Nms2YjcyaU5BY3k0enBvc0EtLV9OYlBHVUtzQnd2RHBzb0pQRTlVcmtuTGpVVE9OekRXNlQwbTNpb2dINmw2Q0pkbzhyVzVuZUtlaVVxYkt1cXk0TXlUaDBTTzVUZnc?oc=5",
+      "data": "2026-12-21T09:17:00Z"
+     },
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Minacce di morte a Yair Golan: ora Israele teme «l'Intifada di Netanyahu». E Eisenkot vola da Trump - I video",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTYtdkU1ZWNiNVRXM3VtdkxxUE5kaGxLSUVuQ19rN1ZyMDVyRFNqRHBqTG9ITkJXc3RqTm5lYnJEZi1OOTlJMWlWVFhjeW5sb2NFVVR6ZHpqRWhCQjhFeEViVGEtU3F0TW1vQkpYVWRsWDJDUEZzT2RheXFvTnhEbTFhNWpXSXdMUmhNbDlXTWZ2bjBjZzVoRzBtQ1lsTUdQ?oc=5",
+      "data": "2026-12-21T11:37:29Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQk5RZ0I4eldtNVlPZ3dFLTRCRmtPR2NhZV9WMGdxY0ViTEFDQ0QzVEVuT2xXSS1aWVBEZkhzNl85U0o2SmZXVkZWUTNLOUh6Y1g3c29TaWtqS2prQ1dFX2hQZmdRUW0zU0xOcHpDMHByU0V3WWdKZHJSb2piMlBJMkJxa1dmc0ViZWVtVllwU2kwUmt5b3BUaGRVYmdHd2dxWm9zTS1Db2lvQlA4R0M4SjRn?oc=5",
+      "data": "2026-12-21T23:10:00Z"
+     },
+     {
+      "testata": "Domani",
+      "dominio": "editorialedomani.it",
+      "titolo": "Eisenkot vola negli Usa: «Trump è il più grande amico di Israele»",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOUJ5OUVjSjM0U0pfR2ZVYjZ4d0FNUWVXX3hIOWJIT2N4dVZmdlpNYlpIUkpRbjRxRTdWUDk4N09XdHMwQXQ1LVF3b2tqNzVkZXVDZ2pJVmVjM091QkMwVndlWGc1MnZ2YlRER2ZZWjBGby1PWnBRbEtERjluTXdRVk8wQXdDRnRzYzNSM2Z4MjVzeEpzdl94aGtOYW9mU205S2FWRkxOamhQQVU5Q3pLVDlxb3ZGa2NvTU8xV3RyVkhjYVB0T1AyRmZVYlhkOFpSUVNuOGVTOXRCTmRNUFFQNUh6RmZYb3lj?oc=5",
+      "data": "2026-12-22T07:08:00Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Trump abbraccia Eisenkot e accusa Netanyahu: “Vuole sabotare il summit e il governo”",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbThTWXVuX3JYSDJtNE9iUTZ5QjQ3cHdvOTRWUWZrTUhSdWxNOThlanJLRXVGTThiMTZLcnNFQnpCNGVmU3lnOEMyS3ItcmNEUEVpLTAxa0oxMGd6WEZUM0dQZDVrVl94MkRYYncxejBFbTFFYkp3NjZlei1KOEMyajdqZ2M0dmJjTmktbXlhU3ZsbDh0Q3BOTk9YVFZrYnJRSjZORFctSWQ4dmJ6czIxM0RMN1g2Uk53M2o4SWhVUE5NQjZvS3NwMjdlekZWSDdUZnJteEpmdG1PV2c?oc=5",
+      "data": "2026-12-22T19:21:00Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Israele, Eisenkot vola da Trump. Che attacca l’ex amico Netanyahu: “Vuole sabotare il nuovo governo”",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGdxU3Zxb3pLc3k3dmtmbDVHUnhCNjVtcUlvVUQ4TEo4dzFPREgwSDlYNHdVbG1UMmlyNlc1QTdrakd6NE5GRFJEMjd3Y1hza1pfZmxFUUg0ak1Ga0JJdG1WWmdrNmpCRG1maXVZam83YVVYTGVYRG5aRjNxTE56bmJrRHhfQ2x3Zi1UU0pfZzExOWwyTmtoTzhn?oc=5",
+      "data": "2026-12-22T20:20:39Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Trump scarica Netanyahu: \"Cerca di sabotare il governo di Eisenkot\". Domani l'incontro con il nuovo primo ministro",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVYRkc3czBqTnBxNXVSajRBYzI1ZmkzbEg5T2lpYkdFdGxHaklxNXVtZGVFUmZ4cWVtQ0owdGhXSnUtQjdaYmtZbjJLdGNyRGU1RDB3WFlFaE94djV0eFBKbG9HTV9KR0NQR3NEUnlwcFJKSllrUmJuS3VTRjE0LWN3VXFkSHdGOXRMd3lCOEZCd0REM3ExQ0dHV0hLeXVmZVZGZjk4aUtCTXI4cDV2RUtZazhWbnBhTUVjSDJJbGZGMEx0ZXJfa1hnSGtYTGVqWnFxTERRQQ?oc=5",
+      "data": "2026-12-22T21:54:31Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "L'editoriale/ Gaza e il nuovo (fragile) corso di Israele",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkt1ekZTY3pmc1N0b2VRWkhUTlRvbzlVRFcxTUF3bjRXaE9KMkVybUF5TU9zWHBscWNCbkRvbFFKV3Ffb1Vsb3ZmVV91aFk4VnZ2UkxnX1BJUmRsaXBSaU01bFg3UkNVT3U5UXJuTVpWUERWUUdKbU9YOHY2bk82MS1Yamw5RnFlcndRQVNHcEh0VDFnOHBtc21IYUVxV2J4ZlhKNlV4bmhkbFpYU2dudG94WDDSAa4BQVVfeXFMUFpmRnNCU2V4cjA0eGJ1dy1IUjd1Y0NITWhFNzFfZ1pNdUtsYkVJUDVwellRd3RIQmZLRWMyaEtLUDlZeTZ6eFhpMldVLWVvOTM3a3BkUE44RElIUGhNRHJNSHUzcy0xNU5oSWpZTWJ4V2lkWER1SVNXVFRBdk1VeXZaLXRuWTJMbDl5c0pYektTWnlpa0l5eGI3OVpYSGkzTzFEbmRocDR5WklROWVB?oc=5",
+      "data": "2026-12-23T00:11:06Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Pasdaran: sei petroliere in fiamme nello Stretto di Hormuz. Beirut paralizzata dalle proteste",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNjdlcFdvRzQwVjlRRGVuZGRTZ2lZNVZFZEVfTWpyeGFXM3F3a2NieFIyZW1qV2tBOEZDd0FVM3owYWoyNFl5U1A3X0xXT2VZaDJKRldtbXhuRXVmM195Q2xGNm9rUkhDbU8tQVRWR3A1eE5hYTNYODA3WHVaTUNMTTJPNnlPcGRDcTgwcm00SU01UDc1NmVqNGU5cnBCbzktdkJkSTB0Wm4xSld6Snh2MGdfQWxwcnFKOU90LWJMM0c3QlM3YWtuMHNNSTUtLXQyWG8tWXRqRENFSk42SFVCYVJDNVV5NV9mTTNpU1FwYTTSAfYBQVVfeXFMUEQ0UzRFVHpWSm1QR1hNbUZ1d2tqNmRhMzJWQmV6bTRqNi11Tzg5Z0RCWjBLZFUxdjBCNlFsSmdHaDdJZlRpV0xhMlA0ZWQycUJYSndBVjJzMW51UXZ5Q3hnQ21YandWT2dNV21jU0t3WTdIeUF6Z2VMY1BqaGRSUlhtNlZ0Q2pxal9MUFpQcWRZNlREWEptQUduVE9zLVpFUlRLcGxiTk5VM2ZMZGpYc1dKZTlveWhsUEFWOUhObXlGX3FWZmZIYzlsb0lVeXl5TUhmODVpRFhGV2tSanVoTndnZ2cxWHJVQXR6QVVDVVZhQnZWbFV3?oc=5",
+      "data": "2026-12-23T22:25:00Z"
+     },
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "Israele, Eisenkot: «No a violenze e razzismo». Con Trump prepara la strategia di guerra",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fNU40UHJWaW4taW5zcmJUbU1VMFRnX3BkR1RpSGRtRlR3LW1COVJRVlR4ejQ2UElpeXBYdHZOYzVPS3JmYy1vSWlSYzNGekE0QUNyb1N5c1dsSG1Vc3gtWFQweV9YOTZXaW4ya29R?oc=5",
+      "data": "2026-12-25T15:56:25Z"
+     }
+    ],
+    "controllato": "2026-12-26T01:15:09Z"
+   },
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Post",
+     "titolo": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MaUwycVdmWHoxbVQ0dFhPSjBKcDk1eTVfajVqUmJKZS1ETVY0Q1gxRU4xZGJfT3N3VEd6YjNSRXVmajU1MXd1Mlp2dmtUX3ZiMkliUjMyY3JzdWZrakgtWG8xRk4yNUZWWXRlUEpJNzZPOGt1?oc=5",
+     "data": "2026-12-21T09:06:52Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc1Z3UkRabUthN0hwY1Y4XzJfeWIzcEFvdW0xVFRJZ3N3eHRXWV8waVg5cm9aOW5WeEhqUWItYnQySUhMMnZsLWJwX2trMFA5V3A5NjlFdWFIQzFCdlhKaUc5SFVZZ0wwLS1rX3JnUU1mYmxibDMwYnNubmRHWDdnSXFyZFp4a2RnazhGbk4wTXp1dEI1TjFteG4xa2cxRGxBYmc1ak42MG1hSEpoNVJkVW42OXFfaDU3REtsSW5WNDg2S0pUYWREaDJ3UUZubXNlSzl2VURxVHRaQXFYckZBOGwyMUVlMUp0YlB3ZmFtOU9WUC1HS1VSb1Z2Um93T0N6S2fSAYcCQVVfeXFMUF92LUszUjFqRHJLRlAzdUFEdWgyRVd2bFRILXlESDJ6REc4Y0RHR2NGMTVvTUdYcG9jUDBnX0tSWlBQRUtLVFVUTnZ1QXB3LUFISV9tbzF2Njl0V1MyVFZsS0ZQa0dueG9tZV9SaG1icGF5SDF3YXRXdFVCOE9tVEdoMm9rTHF3NWUzWEk0UE8xZ21yamVVc2FSTmdpSmoySFU3a2VialB6Nms2YjcyaU5BY3k0enBvc0EtLV9OYlBHVUtzQnd2RHBzb0pQRTlVcmtuTGpVVE9OekRXNlQwbTNpb2dINmw2Q0pkbzhyVzVuZUtlaVVxYkt1cXk0TXlUaDBTTzVUZnc?oc=5",
+     "data": "2026-12-21T09:17:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Open",
+     "titolo": "Minacce di morte a Yair Golan: ora Israele teme «l'Intifada di Netanyahu». E Eisenkot vola da Trump - I video",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTYtdkU1ZWNiNVRXM3VtdkxxUE5kaGxLSUVuQ19rN1ZyMDVyRFNqRHBqTG9ITkJXc3RqTm5lYnJEZi1OOTlJMWlWVFhjeW5sb2NFVVR6ZHpqRWhCQjhFeEViVGEtU3F0TW1vQkpYVWRsWDJDUEZzT2RheXFvTnhEbTFhNWpXSXdMUmhNbDlXTWZ2bjBjZzVoRzBtQ1lsTUdQ?oc=5",
+     "data": "2026-12-21T11:37:29Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQk5RZ0I4eldtNVlPZ3dFLTRCRmtPR2NhZV9WMGdxY0ViTEFDQ0QzVEVuT2xXSS1aWVBEZkhzNl85U0o2SmZXVkZWUTNLOUh6Y1g3c29TaWtqS2prQ1dFX2hQZmdRUW0zU0xOcHpDMHByU0V3WWdKZHJSb2piMlBJMkJxa1dmc0ViZWVtVllwU2kwUmt5b3BUaGRVYmdHd2dxWm9zTS1Db2lvQlA4R0M4SjRn?oc=5",
+     "data": "2026-12-21T23:10:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Domani",
+     "titolo": "Eisenkot vola negli Usa: «Trump è il più grande amico di Israele»",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOUJ5OUVjSjM0U0pfR2ZVYjZ4d0FNUWVXX3hIOWJIT2N4dVZmdlpNYlpIUkpRbjRxRTdWUDk4N09XdHMwQXQ1LVF3b2tqNzVkZXVDZ2pJVmVjM091QkMwVndlWGc1MnZ2YlRER2ZZWjBGby1PWnBRbEtERjluTXdRVk8wQXdDRnRzYzNSM2Z4MjVzeEpzdl94aGtOYW9mU205S2FWRkxOamhQQVU5Q3pLVDlxb3ZGa2NvTU8xV3RyVkhjYVB0T1AyRmZVYlhkOFpSUVNuOGVTOXRCTmRNUFFQNUh6RmZYb3lj?oc=5",
+     "data": "2026-12-22T07:08:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Trump abbraccia Eisenkot e accusa Netanyahu: “Vuole sabotare il summit e il governo”",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbThTWXVuX3JYSDJtNE9iUTZ5QjQ3cHdvOTRWUWZrTUhSdWxNOThlanJLRXVGTThiMTZLcnNFQnpCNGVmU3lnOEMyS3ItcmNEUEVpLTAxa0oxMGd6WEZUM0dQZDVrVl94MkRYYncxejBFbTFFYkp3NjZlei1KOEMyajdqZ2M0dmJjTmktbXlhU3ZsbDh0Q3BOTk9YVFZrYnJRSjZORFctSWQ4dmJ6czIxM0RMN1g2Uk53M2o4SWhVUE5NQjZvS3NwMjdlekZWSDdUZnJteEpmdG1PV2c?oc=5",
+     "data": "2026-12-22T19:21:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Israele, Eisenkot vola da Trump. Che attacca l’ex amico Netanyahu: “Vuole sabotare il nuovo governo”",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGdxU3Zxb3pLc3k3dmtmbDVHUnhCNjVtcUlvVUQ4TEo4dzFPREgwSDlYNHdVbG1UMmlyNlc1QTdrakd6NE5GRFJEMjd3Y1hza1pfZmxFUUg0ak1Ga0JJdG1WWmdrNmpCRG1maXVZam83YVVYTGVYRG5aRjNxTE56bmJrRHhfQ2x3Zi1UU0pfZzExOWwyTmtoTzhn?oc=5",
+     "data": "2026-12-22T20:20:39Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Trump scarica Netanyahu: \"Cerca di sabotare il governo di Eisenkot\". Domani l'incontro con il nuovo primo ministro",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVYRkc3czBqTnBxNXVSajRBYzI1ZmkzbEg5T2lpYkdFdGxHaklxNXVtZGVFUmZ4cWVtQ0owdGhXSnUtQjdaYmtZbjJLdGNyRGU1RDB3WFlFaE94djV0eFBKbG9HTV9KR0NQR3NEUnlwcFJKSllrUmJuS3VTRjE0LWN3VXFkSHdGOXRMd3lCOEZCd0REM3ExQ0dHV0hLeXVmZVZGZjk4aUtCTXI4cDV2RUtZazhWbnBhTUVjSDJJbGZGMEx0ZXJfa1hnSGtYTGVqWnFxTERRQQ?oc=5",
+     "data": "2026-12-22T21:54:31Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "L'editoriale/ Gaza e il nuovo (fragile) corso di Israele",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkt1ekZTY3pmc1N0b2VRWkhUTlRvbzlVRFcxTUF3bjRXaE9KMkVybUF5TU9zWHBscWNCbkRvbFFKV3Ffb1Vsb3ZmVV91aFk4VnZ2UkxnX1BJUmRsaXBSaU01bFg3UkNVT3U5UXJuTVpWUERWUUdKbU9YOHY2bk82MS1Yamw5RnFlcndRQVNHcEh0VDFnOHBtc21IYUVxV2J4ZlhKNlV4bmhkbFpYU2dudG94WDDSAa4BQVVfeXFMUFpmRnNCU2V4cjA0eGJ1dy1IUjd1Y0NITWhFNzFfZ1pNdUtsYkVJUDVwellRd3RIQmZLRWMyaEtLUDlZeTZ6eFhpMldVLWVvOTM3a3BkUE44RElIUGhNRHJNSHUzcy0xNU5oSWpZTWJ4V2lkWER1SVNXVFRBdk1VeXZaLXRuWTJMbDl5c0pYektTWnlpa0l5eGI3OVpYSGkzTzFEbmRocDR5WklROWVB?oc=5",
+     "data": "2026-12-23T00:11:06Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Pasdaran: sei petroliere in fiamme nello Stretto di Hormuz. Beirut paralizzata dalle proteste",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNjdlcFdvRzQwVjlRRGVuZGRTZ2lZNVZFZEVfTWpyeGFXM3F3a2NieFIyZW1qV2tBOEZDd0FVM3owYWoyNFl5U1A3X0xXT2VZaDJKRldtbXhuRXVmM195Q2xGNm9rUkhDbU8tQVRWR3A1eE5hYTNYODA3WHVaTUNMTTJPNnlPcGRDcTgwcm00SU01UDc1NmVqNGU5cnBCbzktdkJkSTB0Wm4xSld6Snh2MGdfQWxwcnFKOU90LWJMM0c3QlM3YWtuMHNNSTUtLXQyWG8tWXRqRENFSk42SFVCYVJDNVV5NV9mTTNpU1FwYTTSAfYBQVVfeXFMUEQ0UzRFVHpWSm1QR1hNbUZ1d2tqNmRhMzJWQmV6bTRqNi11Tzg5Z0RCWjBLZFUxdjBCNlFsSmdHaDdJZlRpV0xhMlA0ZWQycUJYSndBVjJzMW51UXZ5Q3hnQ21YandWT2dNV21jU0t3WTdIeUF6Z2VMY1BqaGRSUlhtNlZ0Q2pxal9MUFpQcWRZNlREWEptQUduVE9zLVpFUlRLcGxiTk5VM2ZMZGpYc1dKZTlveWhsUEFWOUhObXlGX3FWZmZIYzlsb0lVeXl5TUhmODVpRFhGV2tSanVoTndnZ2cxWHJVQXR6QVVDVVZhQnZWbFV3?oc=5",
+     "data": "2026-12-23T22:25:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "La Verità",
+     "titolo": "Israele, Eisenkot: «No a violenze e razzismo». Con Trump prepara la strategia di guerra",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fNU40UHJWaW4taW5zcmJUbU1VMFRnX3BkR1RpSGRtRlR3LW1COVJRVlR4ejQ2UElpeXBYdHZOYzVPS3JmYy1vSWlSYzNGekE0QUNyb1N5c1dsSG1Vc3gtWFQweV9YOTZXaW4ya29R?oc=5",
+     "data": "2026-12-25T15:56:25Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "7e4215405d5405d7": {
+   "id": "7e4215405d5405d7",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "7e4215405d5405d7",
+    "fonte": "facta",
+    "titolo": "Questo servizio della BBC in cui l’ex ministro della difesa ucraino accusa Zelensky di corruzione è falso",
+    "estratto": "È un video generato con l’intelligenza artificiale e rilanciato dalla propaganda russa",
+    "link": "https://www.facta.news/antibufale/bbc-fedorov-accusa-zelensky-di-corruzione",
+    "pubblicato": "2026-12-23T12:27:25Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "7e4215405d5405d7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T01:14:54Z",
+   "in_pagina_dal": "2026-12-26T01:14:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "BBC Zelensky corruzione servizio ministro | BBC Zelensky corruzione servizio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 5,
+    "grandi": [],
+    "controllato": "2026-12-26T01:15:10Z"
+   },
+   "ultimo_controllo": "2026-12-26T01:14:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
