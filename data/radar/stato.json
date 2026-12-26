@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-26T10:08:33Z",
+ "aggiornato": "2026-12-26T17:42:20Z",
  "termometro": {
-  "ultimo_successo": "2026-12-26T10:08:33Z",
+  "ultimo_successo": "2026-12-26T17:42:20Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,318 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "e57303a1bc17cfae": {
-   "id": "e57303a1bc17cfae",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "e57303a1bc17cfae",
-    "fonte": "valigiablu",
-    "titolo": "“Legoland”: come sei paesi europei stanno sabotando la macchina da guerra russa",
-    "estratto": "Secondo De Volkskrant, la rete segreta europea Legoland condivide intelligence con l’Ucraina e conduce sabotaggi informatici contro la Russia.",
-    "link": "https://www.valigiablu.it/legoland-rete-segreta-intelligence-europea-russia/",
-    "pubblicato": "2026-12-19T10:27:25Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "501878e18d32921e",
-     "fonte": "linkiesta",
-     "titolo": "Sei Paesi europei stanno sabotando la macchina da guerra russa",
-     "estratto": "Un’inchiesta del Volkskrant rivela l’esistenza di una rete clandestina di intelligence nata da un’intesa militare guidata da Londra. Hacker e forze speciali lavorano a sostegno di Kyjiv, con…",
-     "link": "https://www.linkiesta.it/2026/12/sei-paesi-europei-stanno-sabotando-la-macchina-da-guerra-russa/",
-     "pubblicato": "2026-12-17T03:45:44Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "e57303a1bc17cfae",
-    "501878e18d32921e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T12:18:40Z",
-   "in_pagina_dal": "2026-12-19T12:18:40Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "sabotando Legoland macchina europei stanno | sabotando Legoland macchina europei",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-25T18:46:23Z"
-   },
-   "ultimo_controllo": "2026-12-25T18:45:22Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "la Repubblica",
-     "titolo": "Operazione Legoland, così i Paesi nordici vogliono rispondere ai cyberattacchi e sabotaggi russi",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/operazione_legoland_paesi_nordici_vogliono_rispondere_a_cyberattacchi_e_sabotaggi_russi-425803766/",
-     "data": "2026-12-17T14:35:39Z",
-     "da": "feed",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Nome in codice “Legoland”: la rete segreta degli 007 europei che sabota la macchina da guerra di Putin",
-     "link": "https://www.ilgiornale.it/news/politica-estera/nome-in-codice-legoland-la-rete-segreta-degli-007-europei-che-sabota-la-macchina-da-guerra-di-putin/",
-     "data": "2026-12-16T12:27:10Z",
-     "da": "feed"
-    },
-    {
-     "testata": "la Repubblica",
-     "titolo": "Operazione Legoland, così i Paesi nordici vogliono rispondere ai cyberattacchi e sabotaggi russi",
-     "link": "https://www.repubblica.it/esteri/2026/12/17/news/operazione_legoland_paesi_nordici_vogliono_rispondere_a_cyberattacchi_e_sabotaggi_russi-425803766/",
-     "data": "2026-12-17T14:35:39Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "24a5a91a54f36a2e": {
-   "id": "24a5a91a54f36a2e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "24a5a91a54f36a2e",
-    "fonte": "repubblicasud",
-    "titolo": "Nascondevano 130 chili di hashish e un chilo di cocaina, due arresti a Modica",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/cronaca/2026/12/17/news/130_chili_hashish_un_chilo_cocaina_due_arresti_modica-425802256/",
-    "pubblicato": "2026-12-17T08:21:45Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "ab9d68e74a4f5dc0",
-     "fonte": "lacnews24",
-     "titolo": "Droga e pistole nascoste nella cucina del ristorante, cuoco calabrese arrestato a Roma",
-     "estratto": "Sequestrati oltre tre chili di hashish, 457 grammi di cocaina, marijuana e due pistole, una con la matricola abrasa. In manette due dipendenti dello stesso locale: un 57enne del posto e 41 anni…",
-     "link": "https://www.lacnews24.it/cronaca/droga-e-pistole-nascoste-nella-cucina-del-ristorante-cuoco-calabrese-arrestato-a-roma-aimippbs",
-     "pubblicato": "2026-12-17T08:26:25Z",
-     "canale": "rss"
-    },
-    {
-     "id": "eefeac4751577e7f",
-     "fonte": "quotidianodelsud",
-     "titolo": "Arrestato con un chilo di cocaina l’ex autista del boss di Potenza",
-     "estratto": "Il Quotidiano del Sud Arrestato con un chilo di cocaina l’ex autista del boss di Potenza In manette il 58enne Salvatore Santoro, ex autista dell’ultimo boss del clan egemone a Potenza. Altre due…",
-     "link": "https://www.quotidianodelsud.it/basilicata/cronache/cronaca/2026/12/19/arrestato-con-un-chilo-di-cocaina-lex-autista-del-boss-di-potenza",
-     "pubblicato": "2026-12-19T10:50:00Z",
-     "canale": "rss"
-    },
-    {
-     "id": "804f6d7575911caf",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Palagianello, operazione antidroga: arrestato un 33enne in possesso di cocaina",
-     "estratto": "Sequestrati circa trenta grammi di sostanze stupefacenti e materiali per il confezionamento delle dosi",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2255334/palagianello-operazione-antidroga-arrestato-un-33enne-in-possesso-di-cocaina.html",
-     "pubblicato": "2026-12-18T14:49:13Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "24a5a91a54f36a2e",
-    "ab9d68e74a4f5dc0",
-    "eefeac4751577e7f",
-    "804f6d7575911caf",
-    "dd84439925475281"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T12:18:40Z",
-   "in_pagina_dal": "2026-12-19T12:18:40Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Modica 130 Nascondevano hashish cocaina | Modica 130 Nascondevano hashish",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-25T18:46:31Z"
-   },
-   "ultimo_controllo": "2026-12-25T18:45:22Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "5c3abb747368b2fd": {
-   "id": "5c3abb747368b2fd",
-   "sezione": "territori",
-   "notizia": {
-    "id": "5c3abb747368b2fd",
-    "fonte": "repubblicasud",
-    "titolo": "Elfi e Babbo Natale al Comune per la consegna del “giocattolo sospeso” ai bimbi di Napoli",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/elfi_e_babbo_natale_al_comune_per_la_consegna_del_giocattolo_sospeso_ai_bimbi_di_napoli-425804389/",
-    "pubblicato": "2026-12-17T16:34:59Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "6f8a8e681b4219df",
-     "fonte": "ilmattino",
-     "titolo": "Napoli, a Palazzo San Giacomo torna il ?Giocattolo Sospeso?: ospite a sorpresa il cantante Andrea Sannino",
-     "estratto": "Elfi, trampolieri, giocolieri, zampognari, pupazzi animati e, naturalmente, Babbo Natale: un variegato mondo di personaggi ha animato l?androne di Palazzo San Giacomo sotto un cielo...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_a_palazzo_san_giacomo_torna_il_giocattolo_sospeso_ospite_a_sorpresa_il_cantante_andrea_sannino-9957757.html",
-     "pubblicato": "2026-12-17T16:44:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "5c3abb747368b2fd",
-    "6f8a8e681b4219df"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-19T12:18:40Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Babbo Natale Comune Napoli giocattolo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 21,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Elfi e Babbo Natale al Comune per la consegna dei doni ai bimbi di Napoli",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUM1S2Z4RGJxcThOSjBoQmtfMnFfRXJTU05wdUI3Nzh2emd4S0J2MnRqUWxSMTZSZ00zWWtvbFVaeW1VMmRUd1U1WWw3YWtZSTdJNTBwS1liVnhnSEhCYklHbkZmUmNPRmVvZEZoSkF1TEhoek5xdVUyMXNUMFlKZGVlNWVPUTZINnBuRGtWM0pzUDdJNWc1SjRhYkEwX2RTUnBKeHlEY3llMC1lbG1KRkg3V0pfeU8tNUUyUTJYZk1UMU5lTHd5c2dYZTF5VHVrNFQzWm1TS3NZLV9RckdDa2tBd2tncXRYT05YWWI0bjJTREl6ZkHSAfsBQVVfeXFMTXpzcjVwODhYb1poT3FLOEJrTUhTZTAyd0EwWGhlTmpBNl9JTHVUYkE3aUpJdjd3UVdJUTVqV1dhcXFfMnlnOEVMOEpZeFNrcnZSUW5TdXJ4WE1BZlFRWm9WNElTZmtqRnZObVNSSEV6NnpOYzUyWUlETUJqQ3VGWTVGRlZpWm9nXzB3S3d4aVp0YnNScmJpQmhpNlpxLVJqbGVOZ3ZWclFZZE5XaG1qSmc5ZU1IUHUyODMyS1p4Z3V1RTQtUVVEYVhjaGdnV0huUjE1S1M4MFoybFdKUlVIUGExd3VoODVSZjRFOUlUTVBhcTNuVmRFWm9rZWM?oc=5",
-      "data": "2026-12-17T15:09:00Z"
-     },
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "Giocattolo sospeso per i bimbi bisognosi a Napoli: esibizione di Andrea Sannino in Comune",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWdJNkFsdS1CUloxcHdHT3dERkhpeVNiREl2UUNhYldSWFBqcW1RbUR6bUFmQktBSHJfdjlpenh2TmYzcHA2dEI4eHBwcEhURnB1b2RtZWlacGdLVFdfQmw2ZHVFN0NrV3lpRWFxQ3pVVFdfNDJLRHhZb1BQeDd6SXFySTNZS3hzd1VJZFJ5ZTBpdG55UHc0c25jeDcydUJTcUNLbU1kTnI4NGFzWXhLdVBfRTg4NHBnazVsemVsRmJKdDJ4VHFDNDVmRDQwU0gyLXfSAcwBQVVfeXFMTXFlNmI0V2ZkUFdOY1NvdkJEZUc2ZkJQZjBOd0FEd08zV0V6ZUZLbHlHNWhZMzFSMXpCQ2ZGV3JBeF85QVF2M1dMQU5TWk1zMmRaRlZFa2dsVkYxSHl3RDZOcmZ3d0Z4ZHllbV93N0lya0Y2NGVmY0tIZG9qamNkWG1Ra0xfa0Jtc1RyVzFlMkVUZDMwVlZOaGJ0clVDY0dmVmdzLWhaTXZtSEdnX1hsY09rYkJzZWxrUTNlTlZlR0JqTjRYVXRRLUN1bkZU?oc=5",
-      "data": "2026-12-17T18:39:03Z"
-     }
-    ],
-    "controllato": "2026-12-19T12:19:11Z"
-   },
-   "ultimo_controllo": "2026-12-19T12:18:40Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Elfi e Babbo Natale al Comune per la consegna dei doni ai bimbi di Napoli",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUM1S2Z4RGJxcThOSjBoQmtfMnFfRXJTU05wdUI3Nzh2emd4S0J2MnRqUWxSMTZSZ00zWWtvbFVaeW1VMmRUd1U1WWw3YWtZSTdJNTBwS1liVnhnSEhCYklHbkZmUmNPRmVvZEZoSkF1TEhoek5xdVUyMXNUMFlKZGVlNWVPUTZINnBuRGtWM0pzUDdJNWc1SjRhYkEwX2RTUnBKeHlEY3llMC1lbG1KRkg3V0pfeU8tNUUyUTJYZk1UMU5lTHd5c2dYZTF5VHVrNFQzWm1TS3NZLV9RckdDa2tBd2tncXRYT05YWWI0bjJTREl6ZkHSAfsBQVVfeXFMTXpzcjVwODhYb1poT3FLOEJrTUhTZTAyd0EwWGhlTmpBNl9JTHVUYkE3aUpJdjd3UVdJUTVqV1dhcXFfMnlnOEVMOEpZeFNrcnZSUW5TdXJ4WE1BZlFRWm9WNElTZmtqRnZObVNSSEV6NnpOYzUyWUlETUJqQ3VGWTVGRlZpWm9nXzB3S3d4aVp0YnNScmJpQmhpNlpxLVJqbGVOZ3ZWclFZZE5XaG1qSmc5ZU1IUHUyODMyS1p4Z3V1RTQtUVVEYVhjaGdnV0huUjE1S1M4MFoybFdKUlVIUGExd3VoODVSZjRFOUlUTVBhcTNuVmRFWm9rZWM?oc=5",
-     "data": "2026-12-17T15:09:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Giocattolo sospeso per i bimbi bisognosi a Napoli: esibizione di Andrea Sannino in Comune",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWdJNkFsdS1CUloxcHdHT3dERkhpeVNiREl2UUNhYldSWFBqcW1RbUR6bUFmQktBSHJfdjlpenh2TmYzcHA2dEI4eHBwcEhURnB1b2RtZWlacGdLVFdfQmw2ZHVFN0NrV3lpRWFxQ3pVVFdfNDJLRHhZb1BQeDd6SXFySTNZS3hzd1VJZFJ5ZTBpdG55UHc0c25jeDcydUJTcUNLbU1kTnI4NGFzWXhLdVBfRTg4NHBnazVsemVsRmJKdDJ4VHFDNDVmRDQwU0gyLXfSAcwBQVVfeXFMTXFlNmI0V2ZkUFdOY1NvdkJEZUc2ZkJQZjBOd0FEd08zV0V6ZUZLbHlHNWhZMzFSMXpCQ2ZGV3JBeF85QVF2M1dMQU5TWk1zMmRaRlZFa2dsVkYxSHl3RDZOcmZ3d0Z4ZHllbV93N0lya0Y2NGVmY0tIZG9qamNkWG1Ra0xfa0Jtc1RyVzFlMkVUZDMwVlZOaGJ0clVDY0dmVmdzLWhaTXZtSEdnX1hsY09rYkJzZWxrUTNlTlZlR0JqTjRYVXRRLUN1bkZU?oc=5",
-     "data": "2026-12-17T18:39:03Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "8f810bcf54c60b52": {
-   "id": "8f810bcf54c60b52",
-   "sezione": "territori",
-   "notizia": {
-    "id": "8f810bcf54c60b52",
-    "fonte": "repubblicasud",
-    "titolo": "Piazza Plebiscito, aprile 2020, durante il covid: flash mob degli operatori del 118",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/piazza_plebiscito_aprile_2020_durante_il_covid_flash_mob_degli_operatori_del_118-425801829/",
-    "pubblicato": "2026-12-17T07:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "9200c27ee900b443",
-     "fonte": "ilmattino",
-     "titolo": "Napoli, Piazza del Plebiscito cambia volto: via libera al piano da 7,5 milioni per la nuova luce",
-     "estratto": "Nuova veste luminosa per il cuore monumentale di Napoli. Nella seduta del 16 dicembre la Giunta comunale, su proposta dell?assessore alle Infrastrutture, mobilità e protezione civile...",
-     "link": "https://www.ilmattino.it/napoli/citta/napoli_piazza_del_plebiscito_approvato_progetto_per_nuova_illuminazione-9961445.html",
-     "pubblicato": "2026-12-19T11:42:46Z",
-     "canale": "rss"
-    },
-    {
-     "id": "7d16f7b29bd38816",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli: nuova illuminazione in piazza Plebiscito, sì a un progetto da oltre sette milioni",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/napoli_nuova_illuminazione_in_piazza_plebiscito_si_a_un_progetto_da_oltre_sette_milioni-425810023/",
-     "pubblicato": "2026-12-19T12:05:25Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "8f810bcf54c60b52",
-    "9200c27ee900b443",
-    "7d16f7b29bd38816"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T12:18:40Z",
-   "in_pagina_dal": "2026-12-19T12:18:40Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Piazza Plebiscito 2020 118 operatori | Piazza Plebiscito 2020 118",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-25T18:46:39Z"
-   },
-   "ultimo_controllo": "2026-12-25T18:45:22Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "543d096b3ba17792": {
-   "id": "543d096b3ba17792",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "543d096b3ba17792",
-    "fonte": "pagellapolitica",
-    "titolo": "Valditara festeggia lo stop dei tagli alla scuola che aveva deciso il suo stesso governo",
-    "estratto": "Il ministro dell’Istruzione ha celebrato la cancellazione del taglio di quasi 7 mila posti del personale scolastico, inizialmente previsti nella manovra",
-    "link": "https://pagellapolitica.it/articoli/valditara-tagli-personale-scuola",
-    "pubblicato": "2026-12-17T13:21:47Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "543d096b3ba17792"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T12:18:40Z",
-   "in_pagina_dal": "2026-12-19T12:18:40Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Valditara festeggia governo scuola deciso | Valditara festeggia governo scuola",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Valditara, soppresso il taglio di docenti e personale Ata della scuola, come promesso",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd3RxNjNjd1BkbnVRbjlNTmtySVFxRnlfSGJTNHh3bjJOWFJSdEMzU0tXMnZ3bXkwck1CVDNkUHV2Nkh1by1ieDZlZm5fY1l0YzlueXk1Q0RrZzBqYTZLTThFaEt3TEhZRnpQaDMzdVhMcmMyN29RZm1jZmQwRk9ySGZTSm1KRWFqOUstaks4eFlOTWNPZE1JR2J6ZEdwTnRhdlZzZXRRTTVUUFprdGljSFpxQVZ1UTM5WHU3Wl9uWXNmcjFDVGlGX1FGZmhGLVlRV1huaE1FVnJBMEpOWEJYRExwVmlaNUZqcnFOSF9mRDJISlF5dnZxWUdfZGhHczd1X3RpWkpEVjc?oc=5",
-      "data": "2026-12-15T19:35:00Z"
-     }
-    ],
-    "controllato": "2026-12-25T18:46:47Z"
-   },
-   "ultimo_controllo": "2026-12-25T18:45:22Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Valditara, soppresso il taglio di docenti e personale Ata della scuola, come promesso",
-     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQd3RxNjNjd1BkbnVRbjlNTmtySVFxRnlfSGJTNHh3bjJOWFJSdEMzU0tXMnZ3bXkwck1CVDNkUHV2Nkh1by1ieDZlZm5fY1l0YzlueXk1Q0RrZzBqYTZLTThFaEt3TEhZRnpQaDMzdVhMcmMyN29RZm1jZmQwRk9ySGZTSm1KRWFqOUstaks4eFlOTWNPZE1JR2J6ZEdwTnRhdlZzZXRRTTVUUFprdGljSFpxQVZ1UTM5WHU3Wl9uWXNmcjFDVGlGX1FGZmhGLVlRV1huaE1FVnJBMEpOWEJYRExwVmlaNUZqcnFOSF9mRDJISlF5dnZxWUdfZGhHczd1X3RpWkpEVjc?oc=5",
-     "data": "2026-12-15T19:35:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "ef020041b32bf56d": {
    "id": "ef020041b32bf56d",
    "sezione": "territori",
@@ -1001,7 +689,7 @@
     "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "Il Fatto Quotidiano",
@@ -1011,9 +699,9 @@
       "data": "2026-12-19T17:32:06Z"
      }
     ],
-    "controllato": "2026-12-25T10:42:13Z"
+    "controllato": "2026-12-26T17:43:07Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1085,9 +773,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-25T10:42:21Z"
+    "controllato": "2026-12-26T17:43:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1146,9 +834,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-25T10:42:29Z"
+    "controllato": "2026-12-26T17:43:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1177,11 +865,11 @@
     "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-25T10:42:37Z"
+    "controllato": "2026-12-26T17:43:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1233,9 +921,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:42:45Z"
+    "controllato": "2026-12-26T17:43:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1294,9 +982,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-25T10:42:53Z"
+    "controllato": "2026-12-26T17:43:47Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1457,11 +1145,11 @@
     "domanda": "Caso Paolo Giorgi inesistenza difensiva | Caso Paolo Giorgi inesistenza",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:01Z"
+    "controllato": "2026-12-26T17:43:55Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1514,9 +1202,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:09Z"
+    "controllato": "2026-12-26T17:44:03Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -2603,7 +2291,7 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 77,
+    "risultati": 67,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2613,9 +2301,9 @@
       "data": "2026-12-21T11:44:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:43:17Z"
+    "controllato": "2026-12-26T17:44:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2775,11 +2463,11 @@
     "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:25Z"
+    "controllato": "2026-12-26T17:44:19Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2808,13 +2496,29 @@
     "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-25T10:43:33Z"
+    "risultati": 5,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
+      "data": "2026-12-25T01:50:23Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:44:27Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
+     "data": "2026-12-25T01:50:23Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "b79ceecb8b5b6705": {
@@ -2862,11 +2566,11 @@
     "domanda": "Puglia agricole gasolio milioni imprese | Puglia agricole gasolio milioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:41Z"
+    "controllato": "2026-12-26T17:44:35Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -2924,7 +2628,7 @@
     "domanda": "Pontedera Casagiove TikTok carabiniere arrestato | Pontedera Casagiove TikTok carabiniere",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -2934,9 +2638,9 @@
       "data": "2026-12-19T11:01:02Z"
      }
     ],
-    "controllato": "2026-12-25T10:43:49Z"
+    "controllato": "2026-12-26T17:44:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2984,11 +2688,11 @@
     "domanda": "Foggia 104 sequestrati rivendute business | Foggia 104 sequestrati rivendute",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:57Z"
+    "controllato": "2026-12-26T17:44:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3045,11 +2749,11 @@
     "domanda": "Treni Brindisi Taranto modificate regionali | Treni Brindisi Taranto modificate",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:05Z"
+    "controllato": "2026-12-26T17:44:59Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3089,11 +2793,11 @@
     "domanda": "Vibo Mercati incendiato escavatore impegnata | Vibo Mercati incendiato escavatore",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:13Z"
+    "controllato": "2026-12-26T17:45:07Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3133,11 +2837,11 @@
     "domanda": "Salento Torre San Giovanni Felline | Salento Torre San Giovanni",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:21Z"
+    "controllato": "2026-12-26T17:45:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3179,9 +2883,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:29Z"
+    "controllato": "2026-12-26T17:45:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -3229,11 +2933,11 @@
     "domanda": "Veglie Rianimazione travolto titolare pesanti | Veglie Rianimazione travolto titolare",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:37Z"
+    "controllato": "2026-12-26T17:45:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3272,9 +2976,9 @@
       "data": "2026-12-21T06:00:48Z"
      }
     ],
-    "controllato": "2026-12-25T10:44:45Z"
+    "controllato": "2026-12-26T17:45:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3312,7 +3016,7 @@
     "domanda": "NATO Macron Ucraina segretario combattere | NATO Macron Ucraina segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "HuffPost Italia",
@@ -3322,9 +3026,9 @@
       "data": "2026-12-19T15:39:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:44:53Z"
+    "controllato": "2026-12-26T17:45:47Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3362,11 +3066,11 @@
     "domanda": "Ucraina finanziariamente britannico sostenere invasione | Ucraina finanziariamente britannico sostenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:09Z"
+    "controllato": "2026-12-26T17:46:03Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3395,11 +3099,11 @@
     "domanda": "Big Tech davvero",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:17Z"
+    "controllato": "2026-12-26T17:46:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3909,9 +3613,9 @@
       "data": "2026-12-22T10:19:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:45:21Z"
+    "controllato": "2026-12-26T17:46:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3969,7 +3673,7 @@
     "domanda": "Savina Barbera depistaggio riservati Processo | Savina Barbera depistaggio riservati",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3979,9 +3683,9 @@
       "data": "2026-12-22T16:56:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:45:29Z"
+    "controllato": "2026-12-26T17:46:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4047,11 +3751,11 @@
     "domanda": "Pozzuoli Allagato ospedale diversi reparti | Pozzuoli Allagato ospedale diversi",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:37Z"
+    "controllato": "2026-12-26T17:46:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4082,9 +3786,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:45Z"
+    "controllato": "2026-12-26T17:46:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4141,11 +3845,11 @@
     "domanda": "Tar Favorita Fiola associazione presidente | Tar Favorita Fiola associazione",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:49Z"
+    "controllato": "2026-12-26T17:46:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4187,9 +3891,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:57Z"
+    "controllato": "2026-12-26T17:46:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4229,11 +3933,11 @@
     "domanda": "Troina indagine eseguiti indagati procura | Troina indagine eseguiti indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:14Z"
+    "controllato": "2026-12-26T17:46:59Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4311,9 +4015,9 @@
       "data": "2026-12-22T09:13:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:46:21Z"
+    "controllato": "2026-12-26T17:47:07Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4378,9 +4082,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:29Z"
+    "controllato": "2026-12-26T17:47:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4422,9 +4126,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:38Z"
+    "controllato": "2026-12-26T17:47:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4455,9 +4159,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:45Z"
+    "controllato": "2026-12-26T17:47:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4488,9 +4192,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:54Z"
+    "controllato": "2026-12-26T17:47:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4519,11 +4223,11 @@
     "domanda": "Gaza messinscena palestinese falso fame | Gaza messinscena palestinese falso",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:02Z"
+    "controllato": "2026-12-26T17:47:47Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4660,11 +4364,11 @@
     "domanda": "Capodanno Bari ordinanza artificio vietati | Capodanno Bari ordinanza artificio",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:09Z"
+    "controllato": "2026-12-26T17:47:55Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4817,7 +4521,7 @@
     "domanda": "Napoli Cesare Bernardini Metropolitana presidente | Napoli Cesare Bernardini Metropolitana",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -4827,9 +4531,9 @@
       "data": "2026-12-21T12:39:43Z"
      }
     ],
-    "controllato": "2026-12-25T10:47:18Z"
+    "controllato": "2026-12-26T17:48:03Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6242,11 +5946,11 @@
     "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:26Z"
+    "controllato": "2026-12-26T17:48:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6288,9 +5992,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:34Z"
+    "controllato": "2026-12-26T17:48:19Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6332,9 +6036,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:41Z"
+    "controllato": "2026-12-26T17:48:27Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6400,9 +6104,9 @@
       "data": "2026-12-24T13:01:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:47:50Z"
+    "controllato": "2026-12-26T17:48:35Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6691,6 +6395,13 @@
      "titolo": "Menu Natale e Capodanno, il 32,5% delle famiglie riduce di almeno una portata il cenone",
      "link": "https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio",
      "data": "2026-12-25T06:30:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Petrolio in lieve calo intorno ai 90 dollari al barile: nuovi attacchi tra Hormuz e Arabia Saudita",
+     "link": "https://www.teleborsa.it/DettaglioNews/37_2026-12-24_TLB/Petrolio-in-lieve-calo-intorno-ai-90-dollari-al-barile-nuovi-attacchi-tra-Hormuz-e-Arabia-Saudita.html",
+     "data": "2026-12-24T10:04:32Z",
      "da": "feed"
     }
    ]
@@ -7001,9 +6712,9 @@
       "data": "2026-12-23T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:41:36Z"
+    "controllato": "2026-12-26T17:48:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7072,11 +6783,11 @@
     "domanda": "Napoli frontale scooter impatto opposta | Napoli frontale scooter impatto",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-25T10:41:41Z"
+    "controllato": "2026-12-26T17:48:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7281,12 +6992,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2264011/allerta-gialla-in-puglia-da-stasera-vento-forte-da-nord-e-burrasca-sulle-coste.html",
      "pubblicato": "2026-12-25T17:39:33Z",
      "canale": "rss"
+    },
+    {
+     "id": "973b8ca48e7bf193",
+     "fonte": "repubblicasud",
+     "titolo": "Vento e mare agitato, allerta meteo in Campania fino alle 20 ma niente pioggia",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/vento_e_mare_agitato_allerta_meteo_in_campania_a_partire_dalle_20-425825506/",
+     "pubblicato": "2026-12-25T13:03:39Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "890feb9824c50077",
     "2067c6bb6edeaa04",
-    "4def8622d3340134"
+    "4def8622d3340134",
+    "973b8ca48e7bf193"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-25T18:45:22Z",
@@ -7845,7 +7566,16 @@
    },
    "ultimo_controllo": "2026-12-26T10:08:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Capodanno 2027, cosa fare a Bari: gli eventi in programma",
+     "link": "https://tg24.sky.it/cronaca/2026/12/24/capodanno-2027-bari-cosa-fare",
+     "data": "2026-12-24T05:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -7959,7 +7689,16 @@
    },
    "ultimo_controllo": "2026-12-26T10:08:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Avvenire",
+     "titolo": "Dei doni e del Natale",
+     "link": "https://www.avvenire.it/rubriche/i-soldi-e-la-vita/dei-doni-e-del-natale_116933",
+     "data": "2026-12-24T06:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Avvenire",
@@ -8255,6 +7994,230 @@
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
+  },
+  "58b00ff32393972e": {
+   "id": "58b00ff32393972e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "58b00ff32393972e",
+    "fonte": "repubblicasud",
+    "titolo": "Uomo denudato e filmato con i telefonini, commerciante di 59 anni denunciato per tortura",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/uomo_denudato_e_filmato_con_i_telefonini_commerciante_di_59_anni_denunciato_per_tortura-425823623/",
+    "pubblicato": "2026-12-24T09:01:05Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "cf2d4c9cddac2ae2",
+     "fonte": "ilmattino",
+     "titolo": "Circondato, denudato e ripreso con i telefonini: commerciante di 59 anni denunciato per tortura",
+     "estratto": "È stato identificato e denunciato a piede libero per il reato di tortura, un 59enne di Castellammare di Stabia (Napoli) accusato di aver partecipato - insieme ad almeno altri tre giovani in...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/castellammare_stabia_59enne_denunciato_tortura-9971189.html",
+     "pubblicato": "2026-12-25T11:33:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "58b00ff32393972e",
+    "cf2d4c9cddac2ae2"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "commerciante telefonini denunciato denudato filmato | commerciante telefonini denunciato denudato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Circondato, denudato e filmato con i telefonini: aggressione choc a Napoli, 59enne denunciato per tortura",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUFFTVVvd3VEcThLT0dyV3lCSXE1cnVmd2pKMU02SGpnUzdGZURnUjFmei0yQzZteVJORWI5VENFUnZzYWFuLVY0dWNYbE1xeTZPVjZ0U1h0czFlUDRBOUdVMk5SaXlwYW5RbUROY3ZENmhSNGJkMVlydFlzWE9nSVRob2JISEkyal8zRWppdjRURUhG?oc=5",
+      "data": "2026-12-24T09:06:55Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:42:39Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Adnkronos",
+     "titolo": "Circondato, denudato e filmato con i telefonini: aggressione choc a Napoli, 59enne denunciato per tortura",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUFFTVVvd3VEcThLT0dyV3lCSXE1cnVmd2pKMU02SGpnUzdGZURnUjFmei0yQzZteVJORWI5VENFUnZzYWFuLVY0dWNYbE1xeTZPVjZ0U1h0czFlUDRBOUdVMk5SaXlwYW5RbUROY3ZENmhSNGJkMVlydFlzWE9nSVRob2JISEkyal8zRWppdjRURUhG?oc=5",
+     "data": "2026-12-24T09:06:55Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "45a8bc8541c837cc": {
+   "id": "45a8bc8541c837cc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "45a8bc8541c837cc",
+    "fonte": "repubblicasud",
+    "titolo": "Ragusa, il Comune compra 14 Ipad per gli assessori ed è polemica",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/24/news/ragusa_ipad_assessori_polemica_social-425824311/",
+    "pubblicato": "2026-12-24T14:09:04Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "85deaa8808e76dd0",
+     "fonte": "giornaledisicilia",
+     "titolo": "Dopo l'iPhone di Dagnino, i tablet della giunta: nuova polemica alla Regione",
+     "estratto": "Il deputato e leader di Controcorrente accusa sprechi per le forniture di apparacchiature informatiche, Schifani minaccia querele: «Non ho mai autorizzato questa spesa per gli assessori»",
+     "link": "https://gds.it/articoli/politica/2026/12/26/dopo-liphone-di-dagnino-i-tablet-della-giunta-nuova-polemica-alla-regione-12b93fdf-3af4-485f-bbc1-b8047f31fd4d/",
+     "pubblicato": "2026-12-26T15:07:16Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "45a8bc8541c837cc",
+    "85deaa8808e76dd0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ragusa Comune Ipad assessori polemica | Ragusa Comune Ipad assessori",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-26T17:42:43Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "76ba64fe8af9710b": {
+   "id": "76ba64fe8af9710b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "76ba64fe8af9710b",
+    "fonte": "repubblicasud",
+    "titolo": "Campania, “Io donna bullizzata da Forza Italia”. Denuncia di consigliera regionale passata alla Lega",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/campania_io_donna_bullizzata_da_forza_italia_denuncia_di_consigliera_regionale_passata_alla_lega-425824104/",
+    "pubblicato": "2026-12-24T12:32:46Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "e11645a139c9d17a",
+     "fonte": "ilmattino",
+     "titolo": "«Io donna bullizzata da FI», consigliera Lega Campania contro gli ex colleghi",
+     "estratto": "Diventa un caso politico - indicativo del clima di tensione che da settimane si respira in Campania tra gli alleati di Governo Lega e Forza Italia - il video in cui il vice coordinatore regionale...",
+     "link": "https://www.ilmattino.it/napoli/politica/bullizzata_forza_italia_consigliera_lega_campania_contro_ex_colleghi-9970873.html",
+     "pubblicato": "2026-12-24T14:53:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "76ba64fe8af9710b",
+    "e11645a139c9d17a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campania Forza Italia Denuncia Lega | Campania Forza Italia Denuncia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l'addio di Susy Panico: «Traditrice». «Bulli sessisti» - Il video",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzBHTGhDREp1VGFVLUVZLTNYOXR3c3BlbTA0aU1NSUNJQkN3eFotcjg5WHAzbjM2MTRSdlBFTmJqVlF1bm1KNkZ0LTl1VzJGS1JEMlBuR0tBUzNoTGFxbGR5cUVPSmZYMVdmN1hzWTFuQjBnb0stZ2ktbzFmVzEwcWpTU3AxWHRPMVltV1lIZlYxOVR6SUJxemt2UXh0WVdtX1E?oc=5",
+      "data": "2026-12-24T15:47:47Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:42:51Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l'addio di Susy Panico: «Traditrice». «Bulli sessisti» - Il video",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzBHTGhDREp1VGFVLUVZLTNYOXR3c3BlbTA0aU1NSUNJQkN3eFotcjg5WHAzbjM2MTRSdlBFTmJqVlF1bm1KNkZ0LTl1VzJGS1JEMlBuR0tBUzNoTGFxbGR5cUVPSmZYMVdmN1hzWTFuQjBnb0stZ2ktbzFmVzEwcWpTU3AxWHRPMVltV1lIZlYxOVR6SUJxemt2UXh0WVdtX1E?oc=5",
+     "data": "2026-12-24T15:47:47Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Open",
+     "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l’addio di Susy Panico: «Traditrice». «Bulli sessisti» – Il video",
+     "link": "https://www.open.online/2026/12/24/forza-italia-lega-campania-susy-panico-traditrice-sessismo-video/",
+     "data": "2026-12-24T15:47:47Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "ca5ffac71d3af34d": {
+   "id": "ca5ffac71d3af34d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ca5ffac71d3af34d",
+    "fonte": "repubblicasud",
+    "titolo": "Il Bari fa ricorso contro affidamento del San Nicola a Vaughn. DeLa jr indagato da Procura federale",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/24/news/il_bari_fa_ricorso_contro_affidamento_del_san_nicola_a_vaughn_dela_jr_indagato_da_procura_federale-425824345/",
+    "pubblicato": "2026-12-24T14:31:46Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "881c8ae28304f7bf",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari calcio, i DeLa fanno ricorso al Tar contro l'affidamento del San Nicola a Vaughn",
+     "estratto": "La società ha impugnato la delibera della giunta comunale barese del 25 novembre scorso che ha dichiarato «il pubblico interesse della proposta di partenariato pubblico-privato formulata» dalla…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2262912/bari-calcio-i-dela-fanno-ricorso-al-tar-contro-l-affidamento-del-san-nicola-all-americano-vaughn.html",
+     "pubblicato": "2026-12-24T16:52:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ca5ffac71d3af34d",
+    "881c8ae28304f7bf"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari San Nicola Vaughn DeLa | Bari San Nicola Vaughn",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-26T17:42:59Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Addio a Roberto Nori: è morto a 62 anni il bodyguard e steward del San Nicola",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/addio-a-roberto-nori-il-bodyguard-e-steward-del-san-nicola-e-morto-a-62-anni-era-anche-un-grande-tifoso-del-bari-1a5f5f38-eade-46f5-b2a6-253d22eedxlk.shtml",
+     "data": "2026-12-26T10:41:47Z",
+     "da": "feed"
+    }
+   ]
   }
  }
 }

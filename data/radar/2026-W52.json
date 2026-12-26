@@ -36,7 +36,7 @@
     "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
     "riuscito": true,
     "errore": "",
-    "risultati": 77,
+    "risultati": 67,
     "grandi": [
      {
       "testata": "ANSA",
@@ -46,9 +46,9 @@
       "data": "2026-12-21T11:44:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:43:17Z"
+    "controllato": "2026-12-26T17:44:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -85,11 +85,11 @@
     "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:25Z"
+    "controllato": "2026-12-26T17:44:19Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -118,13 +118,29 @@
     "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-25T10:43:33Z"
+    "risultati": 5,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
+      "data": "2026-12-25T01:50:23Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:44:27Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
+     "data": "2026-12-25T01:50:23Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "b79ceecb8b5b6705": {
@@ -172,11 +188,11 @@
     "domanda": "Puglia agricole gasolio milioni imprese | Puglia agricole gasolio milioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:41Z"
+    "controllato": "2026-12-26T17:44:35Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -234,7 +250,7 @@
     "domanda": "Pontedera Casagiove TikTok carabiniere arrestato | Pontedera Casagiove TikTok carabiniere",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -244,9 +260,9 @@
       "data": "2026-12-19T11:01:02Z"
      }
     ],
-    "controllato": "2026-12-25T10:43:49Z"
+    "controllato": "2026-12-26T17:44:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -294,11 +310,11 @@
     "domanda": "Foggia 104 sequestrati rivendute business | Foggia 104 sequestrati rivendute",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-25T10:43:57Z"
+    "controllato": "2026-12-26T17:44:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -355,11 +371,11 @@
     "domanda": "Treni Brindisi Taranto modificate regionali | Treni Brindisi Taranto modificate",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:05Z"
+    "controllato": "2026-12-26T17:44:59Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -399,11 +415,11 @@
     "domanda": "Vibo Mercati incendiato escavatore impegnata | Vibo Mercati incendiato escavatore",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:13Z"
+    "controllato": "2026-12-26T17:45:07Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -443,11 +459,11 @@
     "domanda": "Salento Torre San Giovanni Felline | Salento Torre San Giovanni",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:21Z"
+    "controllato": "2026-12-26T17:45:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -489,9 +505,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:29Z"
+    "controllato": "2026-12-26T17:45:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -539,11 +555,11 @@
     "domanda": "Veglie Rianimazione travolto titolare pesanti | Veglie Rianimazione travolto titolare",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-25T10:44:37Z"
+    "controllato": "2026-12-26T17:45:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -582,9 +598,9 @@
       "data": "2026-12-21T06:00:48Z"
      }
     ],
-    "controllato": "2026-12-25T10:44:45Z"
+    "controllato": "2026-12-26T17:45:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -622,7 +638,7 @@
     "domanda": "NATO Macron Ucraina segretario combattere | NATO Macron Ucraina segretario",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "HuffPost Italia",
@@ -632,9 +648,9 @@
       "data": "2026-12-19T15:39:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:44:53Z"
+    "controllato": "2026-12-26T17:45:47Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -672,11 +688,11 @@
     "domanda": "Ucraina finanziariamente britannico sostenere invasione | Ucraina finanziariamente britannico sostenere",
     "riuscito": true,
     "errore": "",
-    "risultati": 0,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:09Z"
+    "controllato": "2026-12-26T17:46:03Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -705,11 +721,11 @@
     "domanda": "Big Tech davvero",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:17Z"
+    "controllato": "2026-12-26T17:46:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1053,9 +1069,9 @@
       "data": "2026-12-22T10:19:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:45:21Z"
+    "controllato": "2026-12-26T17:46:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1113,7 +1129,7 @@
     "domanda": "Savina Barbera depistaggio riservati Processo | Savina Barbera depistaggio riservati",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "ANSA",
@@ -1123,9 +1139,9 @@
       "data": "2026-12-22T16:56:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:45:29Z"
+    "controllato": "2026-12-26T17:46:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1191,11 +1207,11 @@
     "domanda": "Pozzuoli Allagato ospedale diversi reparti | Pozzuoli Allagato ospedale diversi",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:37Z"
+    "controllato": "2026-12-26T17:46:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1226,9 +1242,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:45Z"
+    "controllato": "2026-12-26T17:46:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1285,11 +1301,11 @@
     "domanda": "Tar Favorita Fiola associazione presidente | Tar Favorita Fiola associazione",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:49Z"
+    "controllato": "2026-12-26T17:46:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1331,9 +1347,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-25T10:45:57Z"
+    "controllato": "2026-12-26T17:46:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1373,11 +1389,11 @@
     "domanda": "Troina indagine eseguiti indagati procura | Troina indagine eseguiti indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:14Z"
+    "controllato": "2026-12-26T17:46:59Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1455,9 +1471,9 @@
       "data": "2026-12-22T09:13:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:46:21Z"
+    "controllato": "2026-12-26T17:47:07Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1522,9 +1538,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:29Z"
+    "controllato": "2026-12-26T17:47:15Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1566,9 +1582,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:38Z"
+    "controllato": "2026-12-26T17:47:23Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1599,9 +1615,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:45Z"
+    "controllato": "2026-12-26T17:47:31Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1632,9 +1648,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-25T10:46:54Z"
+    "controllato": "2026-12-26T17:47:39Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1663,11 +1679,11 @@
     "domanda": "Gaza messinscena palestinese falso fame | Gaza messinscena palestinese falso",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 0,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:02Z"
+    "controllato": "2026-12-26T17:47:47Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -1722,11 +1738,11 @@
     "domanda": "Capodanno Bari ordinanza artificio vietati | Capodanno Bari ordinanza artificio",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:09Z"
+    "controllato": "2026-12-26T17:47:55Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1790,7 +1806,7 @@
     "domanda": "Napoli Cesare Bernardini Metropolitana presidente | Napoli Cesare Bernardini Metropolitana",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -1800,9 +1816,9 @@
       "data": "2026-12-21T12:39:43Z"
      }
     ],
-    "controllato": "2026-12-25T10:47:18Z"
+    "controllato": "2026-12-26T17:48:03Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3059,11 +3075,11 @@
     "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:26Z"
+    "controllato": "2026-12-26T17:48:11Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3105,9 +3121,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:34Z"
+    "controllato": "2026-12-26T17:48:19Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3149,9 +3165,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-25T10:47:41Z"
+    "controllato": "2026-12-26T17:48:27Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3217,9 +3233,9 @@
       "data": "2026-12-24T13:01:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:47:50Z"
+    "controllato": "2026-12-26T17:48:35Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3416,6 +3432,13 @@
      "titolo": "Menu Natale e Capodanno, il 32,5% delle famiglie riduce di almeno una portata il cenone",
      "link": "https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio",
      "data": "2026-12-25T06:30:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Petrolio in lieve calo intorno ai 90 dollari al barile: nuovi attacchi tra Hormuz e Arabia Saudita",
+     "link": "https://www.teleborsa.it/DettaglioNews/37_2026-12-24_TLB/Petrolio-in-lieve-calo-intorno-ai-90-dollari-al-barile-nuovi-attacchi-tra-Hormuz-e-Arabia-Saudita.html",
+     "data": "2026-12-24T10:04:32Z",
      "da": "feed"
     }
    ]
@@ -3726,9 +3749,9 @@
       "data": "2026-12-23T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-25T10:41:36Z"
+    "controllato": "2026-12-26T17:48:43Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3797,11 +3820,11 @@
     "domanda": "Napoli frontale scooter impatto opposta | Napoli frontale scooter impatto",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-25T10:41:41Z"
+    "controllato": "2026-12-26T17:48:51Z"
    },
-   "ultimo_controllo": "2026-12-25T10:40:47Z",
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3836,12 +3859,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2264011/allerta-gialla-in-puglia-da-stasera-vento-forte-da-nord-e-burrasca-sulle-coste.html",
      "pubblicato": "2026-12-25T17:39:33Z",
      "canale": "rss"
+    },
+    {
+     "id": "973b8ca48e7bf193",
+     "fonte": "repubblicasud",
+     "titolo": "Vento e mare agitato, allerta meteo in Campania fino alle 20 ma niente pioggia",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/vento_e_mare_agitato_allerta_meteo_in_campania_a_partire_dalle_20-425825506/",
+     "pubblicato": "2026-12-25T13:03:39Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "890feb9824c50077",
     "2067c6bb6edeaa04",
-    "4def8622d3340134"
+    "4def8622d3340134",
+    "973b8ca48e7bf193"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-25T18:45:22Z",
@@ -4119,7 +4152,16 @@
    },
    "ultimo_controllo": "2026-12-26T10:08:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Capodanno 2027, cosa fare a Bari: gli eventi in programma",
+     "link": "https://tg24.sky.it/cronaca/2026/12/24/capodanno-2027-bari-cosa-fare",
+     "data": "2026-12-24T05:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Sky TG24",
@@ -4233,7 +4275,16 @@
    },
    "ultimo_controllo": "2026-12-26T10:08:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Avvenire",
+     "titolo": "Dei doni e del Natale",
+     "link": "https://www.avvenire.it/rubriche/i-soldi-e-la-vita/dei-doni-e-del-natale_116933",
+     "data": "2026-12-24T06:00:00Z",
+     "da": "feed",
+     "prima": true
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Avvenire",
@@ -4408,6 +4459,230 @@
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
+  },
+  "58b00ff32393972e": {
+   "id": "58b00ff32393972e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "58b00ff32393972e",
+    "fonte": "repubblicasud",
+    "titolo": "Uomo denudato e filmato con i telefonini, commerciante di 59 anni denunciato per tortura",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/uomo_denudato_e_filmato_con_i_telefonini_commerciante_di_59_anni_denunciato_per_tortura-425823623/",
+    "pubblicato": "2026-12-24T09:01:05Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "cf2d4c9cddac2ae2",
+     "fonte": "ilmattino",
+     "titolo": "Circondato, denudato e ripreso con i telefonini: commerciante di 59 anni denunciato per tortura",
+     "estratto": "È stato identificato e denunciato a piede libero per il reato di tortura, un 59enne di Castellammare di Stabia (Napoli) accusato di aver partecipato - insieme ad almeno altri tre giovani in...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/castellammare_stabia_59enne_denunciato_tortura-9971189.html",
+     "pubblicato": "2026-12-25T11:33:01Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "58b00ff32393972e",
+    "cf2d4c9cddac2ae2"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "commerciante telefonini denunciato denudato filmato | commerciante telefonini denunciato denudato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Circondato, denudato e filmato con i telefonini: aggressione choc a Napoli, 59enne denunciato per tortura",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUFFTVVvd3VEcThLT0dyV3lCSXE1cnVmd2pKMU02SGpnUzdGZURnUjFmei0yQzZteVJORWI5VENFUnZzYWFuLVY0dWNYbE1xeTZPVjZ0U1h0czFlUDRBOUdVMk5SaXlwYW5RbUROY3ZENmhSNGJkMVlydFlzWE9nSVRob2JISEkyal8zRWppdjRURUhG?oc=5",
+      "data": "2026-12-24T09:06:55Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:42:39Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Adnkronos",
+     "titolo": "Circondato, denudato e filmato con i telefonini: aggressione choc a Napoli, 59enne denunciato per tortura",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaUFFTVVvd3VEcThLT0dyV3lCSXE1cnVmd2pKMU02SGpnUzdGZURnUjFmei0yQzZteVJORWI5VENFUnZzYWFuLVY0dWNYbE1xeTZPVjZ0U1h0czFlUDRBOUdVMk5SaXlwYW5RbUROY3ZENmhSNGJkMVlydFlzWE9nSVRob2JISEkyal8zRWppdjRURUhG?oc=5",
+     "data": "2026-12-24T09:06:55Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "45a8bc8541c837cc": {
+   "id": "45a8bc8541c837cc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "45a8bc8541c837cc",
+    "fonte": "repubblicasud",
+    "titolo": "Ragusa, il Comune compra 14 Ipad per gli assessori ed è polemica",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/24/news/ragusa_ipad_assessori_polemica_social-425824311/",
+    "pubblicato": "2026-12-24T14:09:04Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "85deaa8808e76dd0",
+     "fonte": "giornaledisicilia",
+     "titolo": "Dopo l'iPhone di Dagnino, i tablet della giunta: nuova polemica alla Regione",
+     "estratto": "Il deputato e leader di Controcorrente accusa sprechi per le forniture di apparacchiature informatiche, Schifani minaccia querele: «Non ho mai autorizzato questa spesa per gli assessori»",
+     "link": "https://gds.it/articoli/politica/2026/12/26/dopo-liphone-di-dagnino-i-tablet-della-giunta-nuova-polemica-alla-regione-12b93fdf-3af4-485f-bbc1-b8047f31fd4d/",
+     "pubblicato": "2026-12-26T15:07:16Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "45a8bc8541c837cc",
+    "85deaa8808e76dd0"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Ragusa Comune Ipad assessori polemica | Ragusa Comune Ipad assessori",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-26T17:42:43Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "76ba64fe8af9710b": {
+   "id": "76ba64fe8af9710b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "76ba64fe8af9710b",
+    "fonte": "repubblicasud",
+    "titolo": "Campania, “Io donna bullizzata da Forza Italia”. Denuncia di consigliera regionale passata alla Lega",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/campania_io_donna_bullizzata_da_forza_italia_denuncia_di_consigliera_regionale_passata_alla_lega-425824104/",
+    "pubblicato": "2026-12-24T12:32:46Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "e11645a139c9d17a",
+     "fonte": "ilmattino",
+     "titolo": "«Io donna bullizzata da FI», consigliera Lega Campania contro gli ex colleghi",
+     "estratto": "Diventa un caso politico - indicativo del clima di tensione che da settimane si respira in Campania tra gli alleati di Governo Lega e Forza Italia - il video in cui il vice coordinatore regionale...",
+     "link": "https://www.ilmattino.it/napoli/politica/bullizzata_forza_italia_consigliera_lega_campania_contro_ex_colleghi-9970873.html",
+     "pubblicato": "2026-12-24T14:53:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "76ba64fe8af9710b",
+    "e11645a139c9d17a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Campania Forza Italia Denuncia Lega | Campania Forza Italia Denuncia",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l'addio di Susy Panico: «Traditrice». «Bulli sessisti» - Il video",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzBHTGhDREp1VGFVLUVZLTNYOXR3c3BlbTA0aU1NSUNJQkN3eFotcjg5WHAzbjM2MTRSdlBFTmJqVlF1bm1KNkZ0LTl1VzJGS1JEMlBuR0tBUzNoTGFxbGR5cUVPSmZYMVdmN1hzWTFuQjBnb0stZ2ktbzFmVzEwcWpTU3AxWHRPMVltV1lIZlYxOVR6SUJxemt2UXh0WVdtX1E?oc=5",
+      "data": "2026-12-24T15:47:47Z"
+     }
+    ],
+    "controllato": "2026-12-26T17:42:51Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Open",
+     "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l'addio di Susy Panico: «Traditrice». «Bulli sessisti» - Il video",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzBHTGhDREp1VGFVLUVZLTNYOXR3c3BlbTA0aU1NSUNJQkN3eFotcjg5WHAzbjM2MTRSdlBFTmJqVlF1bm1KNkZ0LTl1VzJGS1JEMlBuR0tBUzNoTGFxbGR5cUVPSmZYMVdmN1hzWTFuQjBnb0stZ2ktbzFmVzEwcWpTU3AxWHRPMVltV1lIZlYxOVR6SUJxemt2UXh0WVdtX1E?oc=5",
+     "data": "2026-12-24T15:47:47Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Open",
+     "titolo": "Forza Italia-Lega, guerra aperta in Campania dopo l’addio di Susy Panico: «Traditrice». «Bulli sessisti» – Il video",
+     "link": "https://www.open.online/2026/12/24/forza-italia-lega-campania-susy-panico-traditrice-sessismo-video/",
+     "data": "2026-12-24T15:47:47Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "ca5ffac71d3af34d": {
+   "id": "ca5ffac71d3af34d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ca5ffac71d3af34d",
+    "fonte": "repubblicasud",
+    "titolo": "Il Bari fa ricorso contro affidamento del San Nicola a Vaughn. DeLa jr indagato da Procura federale",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/24/news/il_bari_fa_ricorso_contro_affidamento_del_san_nicola_a_vaughn_dela_jr_indagato_da_procura_federale-425824345/",
+    "pubblicato": "2026-12-24T14:31:46Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "881c8ae28304f7bf",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari calcio, i DeLa fanno ricorso al Tar contro l'affidamento del San Nicola a Vaughn",
+     "estratto": "La società ha impugnato la delibera della giunta comunale barese del 25 novembre scorso che ha dichiarato «il pubblico interesse della proposta di partenariato pubblico-privato formulata» dalla…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2262912/bari-calcio-i-dela-fanno-ricorso-al-tar-contro-l-affidamento-del-san-nicola-all-americano-vaughn.html",
+     "pubblicato": "2026-12-24T16:52:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ca5ffac71d3af34d",
+    "881c8ae28304f7bf"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-26T17:42:20Z",
+   "in_pagina_dal": "2026-12-26T17:42:20Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari San Nicola Vaughn DeLa | Bari San Nicola Vaughn",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-26T17:42:59Z"
+   },
+   "ultimo_controllo": "2026-12-26T17:42:20Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Addio a Roberto Nori: è morto a 62 anni il bodyguard e steward del San Nicola",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/addio-a-roberto-nori-il-bodyguard-e-steward-del-san-nicola-e-morto-a-62-anni-era-anche-un-grande-tifoso-del-bari-1a5f5f38-eade-46f5-b2a6-253d22eedxlk.shtml",
+     "data": "2026-12-26T10:41:47Z",
+     "da": "feed"
+    }
+   ]
   }
  }
 }
