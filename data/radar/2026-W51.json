@@ -7175,11 +7175,11 @@
     "domanda": "Scilla motociclista incidente direzioni entrambe | Scilla motociclista incidente direzioni",
     "riuscito": true,
     "errore": "",
-    "risultati": 25,
+    "risultati": 23,
     "grandi": [],
-    "controllato": "2026-12-26T10:11:50Z"
+    "controllato": "2026-12-27T13:27:45Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7221,9 +7221,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T10:11:58Z"
+    "controllato": "2026-12-27T13:27:53Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7300,7 +7300,7 @@
     "domanda": "Cosenza Cicco candidato sindaco tradito | Cosenza Cicco candidato sindaco",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 26,
     "grandi": [
      {
       "testata": "ANSA",
@@ -7310,9 +7310,9 @@
       "data": "2026-12-21T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-26T10:12:06Z"
+    "controllato": "2026-12-27T13:28:01Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7352,23 +7352,23 @@
     "risultati": 5,
     "grandi": [
      {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Trump: \"La Groenlandia è nostra per sempre\". Meloni: \"Se Mosca vuole la pace lo dimostri\"",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZG51NGRKajdTVEtreXVHYUpxVnRpTlowbVhVZl9rQ29PbnJrWGRBam1ESTRwX0h5ZWFaa3ZvR2YzRDhFTzlEZXM1Q1dRVTlVY3VkQnczQmhSWjYzWk1vV25yMzhyZkVTcW1zd2FQNjA5QVktTlhaTUFvWHVyMnFVVmE2cl9RTk5VRVpHQ0xsbGtkTlhUcG9oVXlwWVdCMkRsc3lhcXpPSXJlRDhFRS10SXdlZEx0WVB2N3pPZFV3T3hZV0w2bFpNcjhESnZsWUYtR2ZLbWZrNWNpN3o5V1YzYWR1TlctVUE3eFBfT0NCMURST1A4LVFxX0RyNXVuR1JQM09VaWZnZ1pwb3dwUnY4edIBlgJBVV95cUxOdE1NRWpyOGU2aVNpV0FLQ1N2aVFCUERrQ3BDMktSa19MSWtSNUZNRkdfVGwxaXc4a2ZzUTRYbU5ydFlSbHMxQUFsUHQ1UXVIeVJ4bW9mNDA4bURJa1RvWlJSVkVGZXlMYjVweWFWZWFjTWJqaktORFFrZ2ljWkwxbUV3VmZzckdtLUI1OFA5N3JQSGpGLW5kY0RQOURyUk50Z2VxaC1jZUxOeVZydlltV1BoZFliQ0ZKMkNFM1VVX0lkcDlITFhPbWZhR2loejVkRHMwdjB1Zy1TQXlmdnpvNDBUcU9hT2hTWjlVblBnZXJLR1dYa191M1Q2TEZrUi1vdGpzQW1VRGRtb3lwLVFIYTdDMmRfdw?oc=5",
-      "data": "2026-12-16T08:00:00Z"
-     },
-     {
       "testata": "HuffPost Italia",
       "dominio": "huffingtonpost.it",
       "titolo": "La prossima mossa di Putin. Cresce il rischio di un attacco russo all'Europa",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQazVDTzE2cS1RNklheDVzQ2pTenM2ODZ1aGhHRVRYRlhmU082Mlg0d05mUTJqaDA4cE9EU0FfaVhsVGhtOURLR0oxaXJHbUczU1RiZWNGYjRaSmJ6VHYyQmdWSFpRMnE2bG9VNUNjZ1lKNi1fSllxVk80VTJvNll5MGw3WmMzbnlaamNuQ0xCeDdUTlMxMTJlSExwQ2toYWRLWU5ydENDYVFQX0x0?oc=5",
       "data": "2026-12-19T17:15:00Z"
+     },
+     {
+      "testata": "Il Foglio",
+      "dominio": "ilfoglio.it",
+      "titolo": "Putin pensa l’impensabile, di nuovo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnRFMm4xX0ZQV2MxanZtcnp4YnRQYXRsR1MwQV8wUHdhOV9XYndCcUtxeDY0R0dvemVqTXloZFBfUTdSUGhKa08wLS1Hc3BoTWlfS1NNeFBGU1RjbUNDdlQweXdfQ1U5cEtRVWswQkw0emFPRVlONGhEVi05VmgzWFhFcVFuY1g5dXpYRGluNWphdw?oc=5",
+      "data": "2026-12-21T07:00:00Z"
      }
     ],
-    "controllato": "2026-12-26T10:12:14Z"
+    "controllato": "2026-12-27T13:28:09Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7431,7 +7431,7 @@
     "domanda": "Gioia Tauro 120 sequestrate tonnellate | Gioia Tauro 120 sequestrate",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7441,9 +7441,9 @@
       "data": "2026-12-19T12:44:00Z"
      }
     ],
-    "controllato": "2026-12-26T10:12:30Z"
+    "controllato": "2026-12-27T13:28:17Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7513,11 +7513,19 @@
     "domanda": "denunciano supplente schiaffi sostegno genitori | denunciano supplente schiaffi sostegno",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
-    "grandi": [],
-    "controllato": "2026-12-26T10:12:38Z"
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "'Schiaffi da maestra a mio figlio autistico', lo denuncia una mamma a Foggia",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdnpyUndwZ0k5THVkS0lnY0liaWdjYlZkcGFTZFZwcnF4RENjMHB6cTVLd0pHV0Z3M28ydVdTVkJkQkZ2bldCd0ZmVFZRSGExbS0wNXU2MTJ3S2s0QmppaU50TEROV0NDbUE0QlRyM3RuZjYwOEc0X1ZmQ1Q4RkRVeTFrUktEbmJUaFVsVWZfQWlTNTVzS3kzamtDN29lb1Z3RzNCOWRyUVhUcDF6dTItc08wTWVwc2NjajN4My1NNVdfYTFjUFQxTU1yLVVlMjFYbTNBZzA3TDR0TVNwbWlmRV9Ma3RzVnJFYS1mUGd0bWk0MjTSAfgBQVVfeXFMTkxaOTFMYnUtM0FqMkxLUS1Kc3BUMHlGR2RmWXRDZ01vdW55TlM4NEhyNk43MTBQSnM2cHFUZV93UUN2cEZKMnJtNEJteklhdVg2SFJNTkxQSW1JNWNobjNXLWo2ZV9lVkpVZ2lvX0xVZm9Ya01VRHZmSzJWbjE3M3ppV2ZPaGNHaEt4a0xpX09CMzFvc3dTZDRzalZydWw0ajh1SDdKOE53clo3ZTlRNGJmb1R1YzItQmdZN1FLYU9DMzBuQm1sc21aZWJ5bUpmYUctamJQODBLZHVKa0lDM0d3SW5CV1ozejNIQktLNWNkYkhHQVFlcGY?oc=5",
+      "data": "2026-12-19T11:21:00Z"
+     }
+    ],
+    "controllato": "2026-12-27T13:28:25Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7527,6 +7535,13 @@
      "data": "2026-12-19T11:00:46Z",
      "da": "feed",
      "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "'Schiaffi da maestra a mio figlio autistico', lo denuncia una mamma a Foggia",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdnpyUndwZ0k5THVkS0lnY0liaWdjYlZkcGFTZFZwcnF4RENjMHB6cTVLd0pHV0Z3M28ydVdTVkJkQkZ2bldCd0ZmVFZRSGExbS0wNXU2MTJ3S2s0QmppaU50TEROV0NDbUE0QlRyM3RuZjYwOEc0X1ZmQ1Q4RkRVeTFrUktEbmJUaFVsVWZfQWlTNTVzS3kzamtDN29lb1Z3RzNCOWRyUVhUcDF6dTItc08wTWVwc2NjajN4My1NNVdfYTFjUFQxTU1yLVVlMjFYbTNBZzA3TDR0TVNwbWlmRV9Ma3RzVnJFYS1mUGd0bWk0MjTSAfgBQVVfeXFMTkxaOTFMYnUtM0FqMkxLUS1Kc3BUMHlGR2RmWXRDZ01vdW55TlM4NEhyNk43MTBQSnM2cHFUZV93UUN2cEZKMnJtNEJteklhdVg2SFJNTkxQSW1JNWNobjNXLWo2ZV9lVkpVZ2lvX0xVZm9Ya01VRHZmSzJWbjE3M3ppV2ZPaGNHaEt4a0xpX09CMzFvc3dTZDRzalZydWw0ajh1SDdKOE53clo3ZTlRNGJmb1R1YzItQmdZN1FLYU9DMzBuQm1sc21aZWJ5bUpmYUctamJQODBLZHVKa0lDM0d3SW5CV1ozejNIQktLNWNkYkhHQVFlcGY?oc=5",
+     "data": "2026-12-19T11:21:00Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -7595,11 +7610,11 @@
     "domanda": "Napoli Marina tentata rapina feriti | Napoli Marina tentata rapina",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-26T10:12:46Z"
+    "controllato": "2026-12-27T13:28:33Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -7657,11 +7672,11 @@
     "domanda": "Lecce Poli Bortone Regione Amarezza | Lecce Poli Bortone Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-26T10:12:54Z"
+    "controllato": "2026-12-27T13:28:41Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7711,9 +7726,9 @@
       "data": "2026-12-20T08:12:33Z"
      }
     ],
-    "controllato": "2026-12-26T10:13:02Z"
+    "controllato": "2026-12-27T13:28:49Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7763,9 +7778,9 @@
     "errore": "",
     "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-26T10:13:10Z"
+    "controllato": "2026-12-27T13:28:57Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7813,7 +7828,7 @@
     "domanda": "Taurianova esplosione feriti fuga casa | Taurianova esplosione feriti fuga",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Rai News",
@@ -7823,9 +7838,9 @@
       "data": "2026-12-21T08:38:00Z"
      }
     ],
-    "controllato": "2026-12-26T10:13:18Z"
+    "controllato": "2026-12-27T13:29:05Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -7862,11 +7877,11 @@
     "domanda": "Lecce Mykolaiv Ucraina solidarietà concreta | Lecce Mykolaiv Ucraina solidarietà",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-26T10:13:34Z"
+    "controllato": "2026-12-27T13:29:13Z"
    },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
+   "ultimo_controllo": "2026-12-27T13:26:41Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
