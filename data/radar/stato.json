@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-26T21:55:36Z",
+ "aggiornato": "2026-12-27T05:51:59Z",
  "termometro": {
-  "ultimo_successo": "2026-12-26T21:55:36Z",
+  "ultimo_successo": "2026-12-27T05:51:59Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-21T00:25:56Z",
@@ -9,517 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "51bd69e95f1200a0": {
-   "id": "51bd69e95f1200a0",
-   "sezione": "territori",
-   "notizia": {
-    "id": "51bd69e95f1200a0",
-    "fonte": "ilmattino",
-    "titolo": "Napoli, al via la riapertura parziale della preferenziale: si torna a viaggiare tra San Pasquale e Piazza Vittoria",
-    "estratto": "Piccola boccata d?ossigeno per la viabilità a Napoli, nell'area della Riviera di Chiaia, anche se il ritorno alla normalità resta ancora parziale. È in fase di...",
-    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_al_via_la_riapertura_parziale_preferenziale_si_torna_viaggiare_san_pasquale_piazza_vittoria-9959590.html",
-    "pubblicato": "2026-12-18T14:01:42Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "2dfaf915682efa58",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli, riaperta la preferenziale alla Riviera di Chiaia",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/19/news/napoli_riaperta_la_preferenziale_alla_riviera_di_chiaia-425809661/",
-     "pubblicato": "2026-12-19T09:36:59Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "51bd69e95f1200a0",
-    "2dfaf915682efa58",
-    "068f83d6ab7677e7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T23:54:01Z",
-   "in_pagina_dal": "2026-12-19T23:54:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli San Pasquale Piazza Vittoria | Napoli San Pasquale Piazza",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 31,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Non si è sciolto il Sangue di San Gennaro: il prodigio non è avvenuto, come nel 2020",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVncxdzUybjY4T1dPQzRDNHhqYTBzWTIxX0xPci1hXzVFU3ZaOGIzZ0lnd0hxVFFPUEJkeGZKNnRMczROS195Rnd2bkQ0NUtvdmdFZzE0aXgzeWNtWUNuT3hHNklnRjZjRE1YR29pa0piZXM0ODV0cjU2NWdFNkp4MFZ4LU9MUEZiREpGcHhzQmhqcWxCTFFqSEt6NWdJZ2xCTVNnUTJuYXJCeEhPaEFpdjZGYw?oc=5",
-      "data": "2026-12-16T08:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-26T10:11:01Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Fanpage",
-     "titolo": "Lavori abusivi nel ristorante di prossima apertura alla Riviera di Chiaia: scatta il sequestro",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQekRtVkNwazVBclkxOFpZTmdQeFZGWGpSNldtRWlJZ3BPZVg3d09SOGtSTEM5bTZNX0hYQnR5czBjeW9PcVRIVzhBY2ZOSXc4MHYza0s2bmhOdzFfNl9yLXc3aXF0NWc0Yjk5eWo1cFIzdTZOQU1sYk9HS0JWcDJEU09sOGdpMEhRMm1jMTRBcmhmLXVmaHdVaUdoaFYzZk92UUJuLU9YaDlUdDl5VmFJYk1ucnprVW90MjRzNkR5NF81dw?oc=5",
-     "data": "2026-12-17T11:22:54Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "b5f47c4f37a81fcf": {
-   "id": "b5f47c4f37a81fcf",
-   "sezione": "territori",
-   "notizia": {
-    "id": "b5f47c4f37a81fcf",
-    "fonte": "repubblicasud",
-    "titolo": "Campi Flegrei, sei mesi senza treni, l’ira dei sindaci: “Salvini venga qui...”",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/campi_flegrei_sei_mesi_senza_treni_l_ira_dei_sindaci_salvini_venga_qui-425801799/",
-    "pubblicato": "2026-12-17T05:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "54a4d0bb00555b9f",
-     "fonte": "ilmattino",
-     "titolo": "Campi flegrei, il sindaco Manzoni: «Bocciatura emendamenti vuol dire non ascoltare cittadini»",
-     "estratto": "«La bocciatura degli emendamenti al Decreto Campi Flegrei da parte della Camera significa una cosa sola, scegliere di non ascoltare le necessità dei cittadini. Quelle proposte...",
-     "link": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_sindaco_manzoni_bocciatura_emendamenti_vuol_dire_non_ascoltare_cittadini-9957132.html",
-     "pubblicato": "2026-12-17T07:24:14Z",
-     "canale": "rss"
-    },
-    {
-     "id": "70697179cf561839",
-     "fonte": "repubblicasud",
-     "titolo": "Milo J a Napoli, l'Arena Flegrea ospita l'unica data al Sud",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/17/news/milo_j_a_napoli_l_arena_flegrea_ospita_l_unica_data_al_sud-425803943/",
-     "pubblicato": "2026-12-17T15:03:13Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "b5f47c4f37a81fcf",
-    "54a4d0bb00555b9f",
-    "70697179cf561839"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T23:54:01Z",
-   "in_pagina_dal": "2026-12-19T23:54:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Campi Flegrei Salvini sindaci treni | Campi Flegrei Salvini sindaci",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-26T10:11:09Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Post",
-     "titolo": "Come sta cambiando il piano straordinario per i Campi Flegrei",
-     "link": "https://www.ilpost.it/2026/12/17/decreto-legge-campi-flegrei-piano-aiuti-voto-camera/",
-     "data": "2026-12-17T09:10:59Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "093aae19f9cbdbec": {
-   "id": "093aae19f9cbdbec",
-   "sezione": "territori",
-   "notizia": {
-    "id": "093aae19f9cbdbec",
-    "fonte": "repubblicasud",
-    "titolo": "Incidente mortale nell’Agrigentino, perde la vita un uomo di 64 anni",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/cronaca/2026/12/18/news/incidente_mortale_nell_agrigentino_perde_la_vita_un_uomo_di_64_anni-425806758/",
-    "pubblicato": "2026-12-18T11:15:16Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "0b3e5b0f09715f16",
-     "fonte": "lacnews24",
-     "titolo": "Acri, incidente durante il lavoro: perde la vita un uomo",
-     "estratto": "La tragedia nel primo pomeriggio mentre era impegnato nella potatura di alcuni alberi. Accertamenti in corso da parte delle forze dell'ordine",
-     "link": "https://www.lacnews24.it/cronaca/acri-incidente-durante-il-lavoro-perde-la-vita-un-uomo-qv5wj8jw",
-     "pubblicato": "2026-12-19T15:16:58Z",
-     "canale": "rss"
-    },
-    {
-     "id": "5c5be8b0cdaefe8c",
-     "fonte": "quotidianodelsud",
-     "titolo": "Acri, incidente sul lavoro, colpito da un ramo mentre lavora: morto 46enne",
-     "estratto": "Il Quotidiano del Sud Acri, incidente sul lavoro, colpito da un ramo mentre lavora: morto 46enne Acri, 49enne Giovanni Servino, titolare di ditta boschiva, è morto dopo esser stato colpito da un…",
-     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/nera/2026/12/19/acri-incidente-sul-lavoro-colpito-da-un-ramo-mentre-lavora-morto-46enne",
-     "pubblicato": "2026-12-19T19:16:22Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "093aae19f9cbdbec",
-    "0b3e5b0f09715f16",
-    "5c5be8b0cdaefe8c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T23:54:01Z",
-   "in_pagina_dal": "2026-12-19T23:54:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Agrigentino Incidente mortale perde vita | Agrigentino Incidente mortale perde",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [],
-    "controllato": "2026-12-26T10:11:17Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "ea033e33b0482134": {
-   "id": "ea033e33b0482134",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ea033e33b0482134",
-    "fonte": "repubblicasud",
-    "titolo": "Incendiata auto dell’assessore all’Ambiente a San Giorgio Ionico: “Non ci faremo condizionare”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/incendiata_auto_assessore_ambiente_san_giorgio_ionico-425811656/",
-    "pubblicato": "2026-12-19T19:46:55Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "4f7ccf12a4fc0f5d",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "San Giorgio Ionico, data alle fiamme l'auto dell’assessore Grimaldi: si indaga",
-     "estratto": "Non si esclude l’ipotesi intimidatoria, solidarietà dalla giunta",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2256755/san-giorgio-ionico-data-alle-fiamme-l-auto-dellassessore-grimaldi-si-indaga.html",
-     "pubblicato": "2026-12-19T20:37:25Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "ea033e33b0482134",
-    "4f7ccf12a4fc0f5d"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T23:54:01Z",
-   "in_pagina_dal": "2026-12-19T23:54:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ambiente San Giorgio Ionico condizionare | Ambiente San Giorgio Ionico",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 17,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "San Giorgio Ionico, a fuoco l'auto dell'assessore Giorgio Grimaldi",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDhCNjQzYTJJVkVtejYxT2ZjWEQwcG9rVlhqeC1tS0ZJUzUxRFlKbFBGdkk5UE1Hb0FsSHBleHJuYWZDZWV6QkxfMVV2N0hPNEctT1gwVmRhcm9hb0RaWTk5cXdlOTdsX2NOeFNMRGZrNGh1SXRpMEFwS0RGTWFMMjQycjBCWVVMNmZVQXZNM0NBQk1FcGpGNmtXUHBlT0F6eWxRaC1qRVVOdEJIeHB5NXB3b1NyaV9HWTBCM2dobFhQZEM2X3k3OGI4UTh0MHl5SGx6Tk5RSk1yYTluOGdRWWFtd0hqUEtFZXY5Q9IB8gFBVV95cUxNeHk3cTltekdkTmxETWNvdFAzNnQtQTRiMUdhZVpBclJQT18wcHBLb01jOGwya3BzVVZFUm94eXFFb2FwWEVDdTQxNzF3WFdfYXVmNndYdnQ1WVh2R2V4eThiNWlKeWYxTEZHUmtKVHl0Smw4T1BKeWFBeHQ3Tlc2UHpaLW9pOEt0V18xTzNHOE5BckUtSWFGMXFuem5UZzk3R1ZZTG15ZkJCNFhxM21jWHBJUHprd05EVXg0ZlZJaUtSc3pzOXJKdEhJRndCWS1rdXZMSWs0TU9nTmxOcklFdlFvRlFjck5uU1pzUW9hMElIdw?oc=5",
-      "data": "2026-12-19T21:21:00Z"
-     }
-    ],
-    "controllato": "2026-12-26T10:11:34Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "San Giorgio Ionico, a fuoco l'auto dell'assessore Giorgio Grimaldi",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbDhCNjQzYTJJVkVtejYxT2ZjWEQwcG9rVlhqeC1tS0ZJUzUxRFlKbFBGdkk5UE1Hb0FsSHBleHJuYWZDZWV6QkxfMVV2N0hPNEctT1gwVmRhcm9hb0RaWTk5cXdlOTdsX2NOeFNMRGZrNGh1SXRpMEFwS0RGTWFMMjQycjBCWVVMNmZVQXZNM0NBQk1FcGpGNmtXUHBlT0F6eWxRaC1qRVVOdEJIeHB5NXB3b1NyaV9HWTBCM2dobFhQZEM2X3k3OGI4UTh0MHl5SGx6Tk5RSk1yYTluOGdRWWFtd0hqUEtFZXY5Q9IB8gFBVV95cUxNeHk3cTltekdkTmxETWNvdFAzNnQtQTRiMUdhZVpBclJQT18wcHBLb01jOGwya3BzVVZFUm94eXFFb2FwWEVDdTQxNzF3WFdfYXVmNndYdnQ1WVh2R2V4eThiNWlKeWYxTEZHUmtKVHl0Smw4T1BKeWFBeHQ3Tlc2UHpaLW9pOEt0V18xTzNHOE5BckUtSWFGMXFuem5UZzk3R1ZZTG15ZkJCNFhxM21jWHBJUHprd05EVXg0ZlZJaUtSc3pzOXJKdEhJRndCWS1rdXZMSWs0TU9nTmxOcklFdlFvRlFjck5uU1pzUW9hMElIdw?oc=5",
-     "data": "2026-12-19T21:21:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "49ba53783b85cbb7": {
-   "id": "49ba53783b85cbb7",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "49ba53783b85cbb7",
-    "fonte": "facta",
-    "titolo": "Non è vero che il segretario generale della NATO ha detto a Zelensky di dimettersi",
-    "estratto": "Il video usato come prova è un deepfake",
-    "link": "https://www.facta.news/antibufale/segretario-nato-chiede-dimissioni-zelensky",
-    "pubblicato": "2026-12-18T08:30:37Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "49ba53783b85cbb7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-19T23:54:01Z",
-   "in_pagina_dal": "2026-12-19T23:54:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "NATO Zelensky segretario dimettersi generale | NATO Zelensky segretario dimettersi",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-26T10:11:42Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "705dec0da734fc7d": {
-   "id": "705dec0da734fc7d",
-   "sezione": "territori",
-   "notizia": {
-    "id": "705dec0da734fc7d",
-    "fonte": "repubblicasud",
-    "titolo": "Passa emendamento per rifare strada del consigliere Pd, l’ira del segretario: “Stop o mi dimetto”",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/mi_dimetto_da_segretario_pd_se_passa_emendamento_ad_personam_per_la_strada_del_consigliere-425810323/",
-    "pubblicato": "2026-12-19T14:35:59Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "bedaa0fe49018971",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Pd Puglia, scontro sull’emendamento per la strada dello studio di Vurchio: De Santis minaccia le dimissioni",
-     "estratto": "Il segretario regionale dei dem chiede a Decaro di bloccare il finanziamento da 95mila euro per la riqualificazione di via Canal ad Andria: «È inopportuno e moralmente discutibile. Se non sarà…",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2256501/pd-puglia-scontro-sullemendamento-per-la-strada-dello-studio-di-vurchio-de-santis-minaccia-le-dimissioni.html",
-     "pubblicato": "2026-12-19T16:08:25Z",
-     "canale": "rss"
-    },
-    {
-     "id": "84f6a0071f266a81",
-     "fonte": "nicolaporro",
-     "titolo": "Il consigliere fa rifare la strada del suo studio. Rissa nel Pd: “Decaro lo fermi o mi dimetto”",
-     "estratto": "Il segretario dem in Puglia: \"Decaro fermi l'emendamento ad personam del collega oppure lascio\". Ed è caos nel partito",
-     "link": "https://www.nicolaporro.it/politicoquotidiano/il-consigliere-fa-rifare-la-strada-del-suo-studio-rissa-nel-pd-lo-ritiri-o-mi-dimetto/",
-     "pubblicato": "2026-12-19T16:23:24Z",
-     "canale": "rss"
-    },
-    {
-     "id": "3903291794c17437",
-     "fonte": "repubblicasud",
-     "titolo": "Lite con Vurchio, De Santis si scusa con Decaro: “Lui non c’entra, ho esagerato tirandolo in ballo”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/20/news/lite_con_vurchio_de_santis_si_scusa_con_decaro_lui_non_c_entra_ho_esagerato_tirandolo_in_ballo-425813520/",
-     "pubblicato": "2026-12-20T18:57:26Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "705dec0da734fc7d",
-    "bedaa0fe49018971",
-    "84f6a0071f266a81",
-    "3903291794c17437"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-20T05:09:06Z",
-   "in_pagina_dal": "2026-12-20T05:09:06Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Stop emendamento consigliere segretario dimetto | Stop emendamento consigliere segretario",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "Puglia, il segretario del Pd contro norma \"ad personam\" di un collega di partito",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnY1clpUU1hMWHVKRVQtVzF0UndvbENfWjdhb1dNRDJvR2tqSGFkWFFjNVM0Y2JXZmxkQjdtMldHYnZ1RXNQdVA4a2lZbGNiaG1IT2ZtdkxCc3ZoNzBQdXdKRnB0NnpMSVJESjc1b1NtbUktQVMzR0pyOUY0ZmZJcEtEdVh3NXBJbnNRMEF5LTBOVHBQWkxOU0VsT2Nzc3k4R0ltbFYya1Q4M1ZYS2ZEMk1GaldpZFpKSWRla0dhRlMtT2h6cTJJ?oc=5",
-      "data": "2026-12-19T17:32:06Z"
-     }
-    ],
-    "controllato": "2026-12-26T17:43:07Z"
-   },
-   "ultimo_controllo": "2026-12-26T17:42:20Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Segretario Pd Puglia contro 'emendamento ad personam' di collega partito, si blocchi",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORTlvNFBPc0xiYWU1RlFSS0gtYVhqZVg2eTZUc1o2X1dCRE9hZkJob2ttME9MSUdfenl2U181UGdQY2F5bUtadHBUWVBuVHR5Tnk2QnZoZlg2ZFNfN0Z1QXNHcWtWOEZJdlBxbXVGLVlKRXdMVUs2YjEyM0cxMFR4MUk4cDk0UkZyY3BRLXkyN2JUVTFtVTZFZHFIUTFsV0dBSnotTDd0am9FZkJFMVlyLWdubC1XS1Z5dVlGbXR0REZmTU53QV9WVy1hLUhPMTdiZDAzbjViLWVYVGJTSElfRGdQamRDNFcteGJ4Z0RVYlhSSG9BZ0o5Y3o1clZjQdIBgwJBVV95cUxNbDNOQVRNYWZDS2RzaTlSdXZCaWc4b3VuQmpkMDVaaUo2LThpUmpXeGRpeDZLMVZlY1RDWGVFWW1jN2tOSEM0TFVwRnQ3V2NDNG9FUmlacFJ1NWF1b2taTmlfd1JvV2x1dDBhQzVfUUZvcVQ2eHZBZnVZQ1VhYlBjZVZ0ZjNDUTZ6cERielAtVzV1R2V5VWNLTWpwc0lkTEM2Slg2Tkh5NlRLMXQzOGxSNkdmcklZTkVzc3Bad2lWb256NEQ0aThMVjZYRnVKUWlXY3dGWHZMLWpRM2s3aFljUmdWTWtLbzdOQkJ6OEdFYVZhQmJrV2k5dFlVZU1SSW5oRThn?oc=5",
-     "data": "2026-12-19T19:15:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Consigliere Pd fa approvare norma per rifare la strada dove ha lo studio. Il segretario regionale minaccia le dimissioni",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/pd-puglia-segretario-minaccia-dimissioni-norma-ad-personam-giovanni-vurchio/8608143/",
-     "data": "2026-12-19T17:32:06Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Libero",
-     "titolo": "Legge per rifare la strada al politico del Pd",
-     "link": "https://www.liberoquotidiano.it/news/politica/legge-per-rifare-la-strada-al-politico-del-pd/",
-     "data": "2026-12-21T01:53:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Consigliere Pd fa approvare norma per rifare la strada dove ha lo studio. Il segretario regionale minaccia le dimissioni",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/19/pd-puglia-segretario-minaccia-dimissioni-norma-ad-personam-giovanni-vurchio/8608143/",
-     "data": "2026-12-19T17:32:06Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "bf0ce1627b1a2a80": {
-   "id": "bf0ce1627b1a2a80",
-   "sezione": "territori",
-   "notizia": {
-    "id": "bf0ce1627b1a2a80",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Medici di base, accordo con Decaro dopo la protesta: «Nuovo contratto entro gennaio»",
-    "estratto": "Intesa siglata oggi tra il governatore Antonio Decaro e le rappresentanze sindacali dei medici, immediatamente dopo la manifestazione di protesta che ha portato un migliaio di persone a sfilare sul…",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2256500/medici-di-base-accordo-con-decaro-dopo-la-protesta-nuovo-contratto-entro-gennaio.html",
-    "pubblicato": "2026-12-19T15:58:20Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "51d65686480c6f0f",
-     "fonte": "repubblicasud",
-     "titolo": "Sanità Puglia, schiarita con i medici di base dopo la protesta a Bari: confermati fondi per il 2027",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/19/news/sanita_schiarita_medici_base_protesta_bari_confermati_fondi_2027-425810602/",
-     "pubblicato": "2026-12-19T16:27:58Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "bf0ce1627b1a2a80",
-    "51d65686480c6f0f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-20T05:09:06Z",
-   "in_pagina_dal": "2026-12-20T05:09:06Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Decaro contratto protesta accordo gennaio | Decaro contratto protesta accordo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 12,
-    "grandi": [],
-    "controllato": "2026-12-26T17:43:15Z"
-   },
-   "ultimo_controllo": "2026-12-26T17:42:20Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
-     "data": "2026-12-18T07:14:05Z",
-     "da": "feed",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Sanità in Puglia, doppia schiarita: passa il lodo Decaro. Più fondi e risorse per i medici",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_18/sanita-in-puglia-doppia-schiarita-passa-il-lodo-decaro-piu-fondi-e-risorse-per-i-medici-di-base-f1fdbc6d-454a-492a-9e35-c3147bc7cxlk.shtml",
-     "data": "2026-12-18T07:14:05Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "b9a5e971fcf1940c": {
-   "id": "b9a5e971fcf1940c",
-   "sezione": "territori",
-   "notizia": {
-    "id": "b9a5e971fcf1940c",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Medici di base, la lite con la Regione è sulle indennità. Ma c'è chi guadagna 10mila euro netti al mese",
-    "estratto": "Nulla di fatto nella riunione di ieri con Decaro: domani manifestazione sindacale. Il nodo delle indennità di «Aft»",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2254334/medici-di-base-la-lite-con-la-regione-e-sulle-indennita-ma-c-e-chi-guadagna-10mila-euro-netti-al-mese.html",
-    "pubblicato": "2026-12-18T08:31:43Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "746587520c5de584",
-     "fonte": "repubblicasud",
-     "titolo": "Regione Sicilia, indennità di 2700 euro al mese ai medici delle isole minori",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/19/news/regione_sicilia_indennita_di_2700_euro_al_mese_ai_medici_delle_isole_minori-425811271/",
-     "pubblicato": "2026-12-19T18:39:32Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "b9a5e971fcf1940c",
-    "746587520c5de584"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-20T05:09:06Z",
-   "in_pagina_dal": "2026-12-20T05:09:06Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Regione indennità guadagna Medici netti | Regione indennità guadagna Medici",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-26T17:43:23Z"
-   },
-   "ultimo_controllo": "2026-12-26T17:42:20Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "4c2b0eec88e508a4": {
-   "id": "4c2b0eec88e508a4",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "4c2b0eec88e508a4",
-    "fonte": "facta",
-    "titolo": "No, Trump non ha detto a Zelensky che se non mette fine alla guerra si schiererà con Putin per liberarsi di lui",
-    "estratto": "La notizia falsa è stata diffusa da un account satirico su X",
-    "link": "https://www.facta.news/antibufale/trump-zelensky-fine-guerra-putin",
-    "pubblicato": "2026-12-18T08:36:32Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "4c2b0eec88e508a4"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-20T05:09:06Z",
-   "in_pagina_dal": "2026-12-20T05:09:06Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Trump Zelensky Putin schiererà liberarsi | Trump Zelensky Putin schiererà",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 1,
-    "grandi": [],
-    "controllato": "2026-12-26T17:43:31Z"
-   },
-   "ultimo_controllo": "2026-12-26T17:42:20Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "9348047153efdc09": {
    "id": "9348047153efdc09",
    "sezione": "territori",
@@ -5966,11 +5455,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:17Z"
+    "controllato": "2026-12-27T05:52:26Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6022,9 +5511,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:26Z"
+    "controllato": "2026-12-27T05:52:34Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6116,14 +5605,14 @@
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
-      "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+      "titolo": "Stesa ai Quartieri Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-26T01:15:34Z"
+    "controllato": "2026-12-27T05:52:42Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6186,11 +5675,11 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 37,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:42Z"
+    "controllato": "2026-12-27T05:52:50Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6219,11 +5708,11 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:50Z"
+    "controllato": "2026-12-27T05:52:58Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6254,9 +5743,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:54Z"
+    "controllato": "2026-12-27T05:53:02Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6287,9 +5776,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:16:10Z"
+    "controllato": "2026-12-27T05:53:10Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7095,9 +6584,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:10Z"
+    "controllato": "2026-12-27T05:53:18Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -8014,6 +7503,167 @@
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQnJBbU81SWpGY2JvU0lLT1N6dDRSVXlRWnhDQW1BMkwyWm9QRkkwLTdjTjI2aE1aRDM5UzJpdThiWW1aejFvcDlLTEt0eWNQMnZZeTdjZU54d29XN1hfRmd1SklxbW1lTVNXOGttMkxob1JpUDNRSUp4WnJnUDFqUHo4OUxHa1VqcUs4WVlRazFnYUEwQ3Z0TlEzaEI1NkY3N0h4UlprSHU0RllaNUHSAbMBQVVfeXFMTWl2NHU2dEkzLTNfTi1JMk5mQTFpM3I1MjlwQXdLRkM0YVBZY0l5c3JYenVZanZPRHN3aVlnMTJaR1lkczdpTDJRMjFVMnVTMV9sWmdra3d6M3dmUHl3a3dvc0lPMHRXd1N1MXhXV182REhXU21iRlRUQmVsZG9GVFJiUFd5YlRSR0NZYm1IYm9LbnVPRVdmRm9kOHFsQ0FHMG9pVEl3aFg1ZDBtOXhLZ1pEMk0?oc=5",
      "data": "2026-12-26T17:32:51Z",
      "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "a0be2fe22cac4f94": {
+   "id": "a0be2fe22cac4f94",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a0be2fe22cac4f94",
+    "fonte": "repubblicasud",
+    "titolo": "Crocifisso vandalizzato, a Bari individuato il responsabile grazie alle immagini delle telecamere",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/24/news/crocifisso_vandalizzato_a_bari_individuato_il_responsabile_grazie_alle_immagini_delle_telecamere-425823733/",
+    "pubblicato": "2026-12-24T10:10:21Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "98dc8376df593c89",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, preso l'uomo che ha danneggiato il crocifisso delle Carmelitane: era già in carcere",
+     "estratto": "Si tratta di un 39enne dell’Est Europa, già in carcere per tentata rapina. Decisive le immagini delle telecamere e le segnalazioni di alcuni cittadini",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2262641/bari-individuato-e-denunciato-il-presunto-autore-del-danneggiamento-del-crocifisso-alle-carmelitane.html",
+     "pubblicato": "2026-12-24T11:40:00Z",
+     "canale": "rss"
+    },
+    {
+     "id": "0e68c53cf43c3485",
+     "fonte": "nicolaporro",
+     "titolo": "Cosa ci chiede il crocifisso sfregiato a Bari",
+     "estratto": "Le gambe spezzate di Cristo sono il simbolo di un’umanità ferita. Ma il bene deve avere ancora l’ultima parola",
+     "link": "https://www.nicolaporro.it/cosa-ci-chiede-il-crocifisso-sfregiato-a-bari/",
+     "pubblicato": "2026-12-26T19:00:14Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a0be2fe22cac4f94",
+    "98dc8376df593c89",
+    "0e68c53cf43c3485"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-27T05:51:59Z",
+   "in_pagina_dal": "2026-12-27T05:51:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari vandalizzato responsabile individuato Crocifisso | Bari vandalizzato responsabile individuato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
+      "data": "2026-12-24T10:02:00Z"
+     }
+    ],
+    "controllato": "2026-12-27T05:52:17Z"
+   },
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
+     "data": "2026-12-24T10:02:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Crocifisso sfregiato davanti al monastero: due imprenditori si offrono di sostituirlo",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/crocifisso-sfregiato-davanti-al-monastero-delle-carmelitane-due-imprenditori-si-offrono-di-sostituirlo-gesto-terribile-dovevamo-597fc0f4-6c70-4a3f-95c9-cd5d25a6dxlk.shtml",
+     "data": "2026-12-26T13:13:17Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Crocifisso vandalizzato a Bari, denunciato un 39enne. Decisive le immagini della videosorveglianza",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_24/crocifisso-vandalizzato-a-bari-denunciato-un-39enne-decisive-le-immagini-della-videosorveglianza-611cda4f-5e9e-42f3-ba00-1400eb75bxlk.shtml",
+     "data": "2026-12-24T12:01:18Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "869d67d14d98724f": {
+   "id": "869d67d14d98724f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "869d67d14d98724f",
+    "fonte": "repubblicasud",
+    "titolo": "Torre Annunziata, esplode ordigno davanti pizzeria, danni al locale",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/torre_annunziata_esplode_ordigno_davanti_pizzeria_danni_al_locale-425825433/",
+    "pubblicato": "2026-12-25T11:56:41Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "7cdaef6fa6aed4ef",
+     "fonte": "ilmattino",
+     "titolo": "Torre Annunziata. Bomba carta contro pizzeria in città torna l?incubo racket",
+     "estratto": "Torna pressante l?incubo racket in città dopo che una bomba carta è stata fatta esplodere nel cuore della notte di Natale, tra il 24 e il 25 dicembre, deformando una...",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/bomba_carta_contro_pizzeria_citta_torna_incubo_racket-9971999.html",
+     "pubblicato": "2026-12-27T00:50:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "869d67d14d98724f",
+    "7cdaef6fa6aed4ef"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-27T05:51:59Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Torre Annunziata pizzeria esplode ordigno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Esplode ordigno davanti pizzeria nel Napoletano, danni al locale",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3FLVVN0VGxNdmtiVllYendNUjU2ZUtBOGQwTmRUTEV4Y0c3WjhEdGdQbWZYX0pOakMxaENoUW02N2gwUU42RV8yZFpxX0YwZzFiOFBUWXR1UVFSd1pXdXp0eGM4Z01XTXUzUnZqVUNjN1d5NUIzV2FPVXRjbWJlT1pHT18yTVhxRjVYN1otekZGcW9tTHlxdktIVWhYaUJuWXpUMWVrSEg2cHNCYldZNEVtSjV2aDB5d2dLSkxHYUljN3lNTmo0anFPdHpWdWt1Z3ZDSW5Nb0ZkaGFnbUh4cU1wOTJkS2Zj0gHuAUFVX3lxTE9FVjFrV25NYno1QXRlSTMtR1Nyc19BaDFGc0NlVFVydjdBLU95NUlYUU1xYzhDOVJWWXhoWTFVUEFhUHlJSzZBdFN4SGplSjE2cVhNSkktZmd5dERocDd2WUZPSlJEbTBmbG5JS2Y0OXJCYmh5ZklzRDF5a0VwVkVOOU4wWUg4TkpsMXhlMHQ2R1lqalJBRmZWR2lQRkJySGNZVU4tUnRnMlA4TzNKeG1TSmtVYTZoYV9va2pETmRYdjdfc3hSeWtXSkhMWUVJQ2hpd3FvNHNTOHdXd0JEQ0gzUDNFQ1lzZzQzLUl4amc?oc=5",
+      "data": "2026-12-25T10:09:00Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Bomba esplode all'esterno di una pizzeria a Torre Annunziata: distrutte saracinesca e vetrina",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObEp3Z3NUU0pOMmhMcVQwNlJwWFJ4VUZVQmNOMDgxMHJDOWFsU0tOSE1FUlhHUUF5eDg3dWF2MU1ic1ZMR21nZTlJaGFLMHU5cUNULXR5ZllId0FiOW9Cb0JJb0Zja1ZjRS05UkhULVcycUc3a1REMTJvLXFhS2dBSWtTVlBJMUdHOXJZLThKeHNzdHFPYXpBaVQ5UVNDMVhyTzgtZXVPYVVGeFlDdXNiZFRiT0dqeHpDN0FaWlZqaw?oc=5",
+      "data": "2026-12-25T10:53:52Z"
+     }
+    ],
+    "controllato": "2026-12-27T05:52:22Z"
+   },
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Esplode ordigno davanti pizzeria nel Napoletano, danni al locale",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON3FLVVN0VGxNdmtiVllYendNUjU2ZUtBOGQwTmRUTEV4Y0c3WjhEdGdQbWZYX0pOakMxaENoUW02N2gwUU42RV8yZFpxX0YwZzFiOFBUWXR1UVFSd1pXdXp0eGM4Z01XTXUzUnZqVUNjN1d5NUIzV2FPVXRjbWJlT1pHT18yTVhxRjVYN1otekZGcW9tTHlxdktIVWhYaUJuWXpUMWVrSEg2cHNCYldZNEVtSjV2aDB5d2dLSkxHYUljN3lNTmo0anFPdHpWdWt1Z3ZDSW5Nb0ZkaGFnbUh4cU1wOTJkS2Zj0gHuAUFVX3lxTE9FVjFrV25NYno1QXRlSTMtR1Nyc19BaDFGc0NlVFVydjdBLU95NUlYUU1xYzhDOVJWWXhoWTFVUEFhUHlJSzZBdFN4SGplSjE2cVhNSkktZmd5dERocDd2WUZPSlJEbTBmbG5JS2Y0OXJCYmh5ZklzRDF5a0VwVkVOOU4wWUg4TkpsMXhlMHQ2R1lqalJBRmZWR2lQRkJySGNZVU4tUnRnMlA4TzNKeG1TSmtVYTZoYV9va2pETmRYdjdfc3hSeWtXSkhMWUVJQ2hpd3FvNHNTOHdXd0JEQ0gzUDNFQ1lzZzQzLUl4amc?oc=5",
+     "data": "2026-12-25T10:09:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Bomba esplode all'esterno di una pizzeria a Torre Annunziata: distrutte saracinesca e vetrina",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObEp3Z3NUU0pOMmhMcVQwNlJwWFJ4VUZVQmNOMDgxMHJDOWFsU0tOSE1FUlhHUUF5eDg3dWF2MU1ic1ZMR21nZTlJaGFLMHU5cUNULXR5ZllId0FiOW9Cb0JJb0Zja1ZjRS05UkhULVcycUc3a1REMTJvLXFhS2dBSWtTVlBJMUdHOXJZLThKeHNzdHFPYXpBaVQ5UVNDMVhyTzgtZXVPYVVGeFlDdXNiZFRiT0dqeHpDN0FaWlZqaw?oc=5",
+     "data": "2026-12-25T10:53:52Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []

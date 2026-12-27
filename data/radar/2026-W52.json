@@ -3357,11 +3357,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:17Z"
+    "controllato": "2026-12-27T05:52:26Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3413,9 +3413,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:26Z"
+    "controllato": "2026-12-27T05:52:34Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3507,14 +3507,14 @@
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
-      "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
+      "titolo": "Stesa ai Quartieri Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-26T01:15:34Z"
+    "controllato": "2026-12-27T05:52:42Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3577,11 +3577,11 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 37,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:42Z"
+    "controllato": "2026-12-27T05:52:50Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3610,11 +3610,11 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:50Z"
+    "controllato": "2026-12-27T05:52:58Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3645,9 +3645,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:54Z"
+    "controllato": "2026-12-27T05:53:02Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3678,9 +3678,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-26T01:16:10Z"
+    "controllato": "2026-12-27T05:53:10Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4118,9 +4118,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-26T01:15:10Z"
+    "controllato": "2026-12-27T05:53:18Z"
    },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4748,6 +4748,91 @@
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
+  },
+  "a0be2fe22cac4f94": {
+   "id": "a0be2fe22cac4f94",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a0be2fe22cac4f94",
+    "fonte": "repubblicasud",
+    "titolo": "Crocifisso vandalizzato, a Bari individuato il responsabile grazie alle immagini delle telecamere",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/24/news/crocifisso_vandalizzato_a_bari_individuato_il_responsabile_grazie_alle_immagini_delle_telecamere-425823733/",
+    "pubblicato": "2026-12-24T10:10:21Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "98dc8376df593c89",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, preso l'uomo che ha danneggiato il crocifisso delle Carmelitane: era già in carcere",
+     "estratto": "Si tratta di un 39enne dell’Est Europa, già in carcere per tentata rapina. Decisive le immagini delle telecamere e le segnalazioni di alcuni cittadini",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2262641/bari-individuato-e-denunciato-il-presunto-autore-del-danneggiamento-del-crocifisso-alle-carmelitane.html",
+     "pubblicato": "2026-12-24T11:40:00Z",
+     "canale": "rss"
+    },
+    {
+     "id": "0e68c53cf43c3485",
+     "fonte": "nicolaporro",
+     "titolo": "Cosa ci chiede il crocifisso sfregiato a Bari",
+     "estratto": "Le gambe spezzate di Cristo sono il simbolo di un’umanità ferita. Ma il bene deve avere ancora l’ultima parola",
+     "link": "https://www.nicolaporro.it/cosa-ci-chiede-il-crocifisso-sfregiato-a-bari/",
+     "pubblicato": "2026-12-26T19:00:14Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a0be2fe22cac4f94",
+    "98dc8376df593c89",
+    "0e68c53cf43c3485"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-27T05:51:59Z",
+   "in_pagina_dal": "2026-12-27T05:51:59Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari vandalizzato responsabile individuato Crocifisso | Bari vandalizzato responsabile individuato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
+      "data": "2026-12-24T10:02:00Z"
+     }
+    ],
+    "controllato": "2026-12-27T05:52:17Z"
+   },
+   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
+     "data": "2026-12-24T10:02:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Crocifisso sfregiato davanti al monastero: due imprenditori si offrono di sostituirlo",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/crocifisso-sfregiato-davanti-al-monastero-delle-carmelitane-due-imprenditori-si-offrono-di-sostituirlo-gesto-terribile-dovevamo-597fc0f4-6c70-4a3f-95c9-cd5d25a6dxlk.shtml",
+     "data": "2026-12-26T13:13:17Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Crocifisso vandalizzato a Bari, denunciato un 39enne. Decisive le immagini della videosorveglianza",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_24/crocifisso-vandalizzato-a-bari-denunciato-un-39enne-decisive-le-immagini-della-videosorveglianza-611cda4f-5e9e-42f3-ba00-1400eb75bxlk.shtml",
+     "data": "2026-12-24T12:01:18Z",
+     "da": "feed"
+    }
+   ]
   }
  }
 }
