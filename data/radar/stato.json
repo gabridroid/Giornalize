@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-28T01:13:50Z",
+ "aggiornato": "2026-12-28T11:39:54Z",
  "termometro": {
-  "ultimo_successo": "2026-12-28T01:13:50Z",
+  "ultimo_successo": "2026-12-28T11:39:54Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,271 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "ec814fe0a5673717": {
-   "id": "ec814fe0a5673717",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ec814fe0a5673717",
-    "fonte": "ilmattino",
-    "titolo": "Aversa, monsignor Rocco Pennacchio è il nuovo vescovo della diocesi",
-    "estratto": "Monsignor Rocco Pennacchio, attuale arcivescovo di Fermo, è il nuovo pastore della diocesi di Aversa. L'annuncio ufficiale sarà comunicato questa mattina, in contemporanea al...",
-    "link": "https://www.ilmattino.it/caserta/aversa_nuovo_vescovo-9964621.html",
-    "pubblicato": "2026-12-21T08:27:47Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "33a1be69ad82303c",
-     "fonte": "repubblicasud",
-     "titolo": "Monsignor Rocco Pennacchio è il nuovo vescovo della Diocesi di Aversa",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/rocco_pennacchio_e_il_nuovo_vescovo_della_diocesi_di_aversa-425814688/",
-     "pubblicato": "2026-12-21T10:02:15Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "ec814fe0a5673717",
-    "33a1be69ad82303c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-21T10:42:30Z",
-   "in_pagina_dal": "2026-12-21T10:42:30Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Aversa Rocco Pennacchio monsignor vescovo | Aversa Rocco Pennacchio monsignor",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 58,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX28?oc=5",
-      "data": "2026-12-21T11:44:00Z"
-     }
-    ],
-    "controllato": "2026-12-27T19:52:11Z"
-   },
-   "ultimo_controllo": "2026-12-27T19:50:23Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Mons. Pennacchio ad Aversa, 'nessuno deve sentirsi escluso o ai margini'",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSlh6U1ZXb2xvMVJNUUZiWmZNdFhlUFhyY01BeXhtT0NhSmNSNjlFSzZZVTdtQ2JTQTNON2tTX21VY3R4LS03b29xR29JVnBCMjQtWS1fazhKeWlmRURvU1FOamZZS1Y1ai1NaU9YTFV0dEhiQkVHRXcwbXlKRjdzenpmZ2dVQnJQNmN4LU5kRUVJYndMMk5yY2xCdGRsVGpoemVSOEgxQjRvcmlQXzNIa1ZtTTZUd3ozdGprcHFONkl6Qjl5RVVfQVZXMGRnTXNnQks2RjM4OFpaekJFX1B1Y2ZGRDlqbndIaFl4VDBZX2_SAfYBQVVfeXFMTlJIREVIYkxoX0VEZkwwaHlqQWJPNWE5OE9mc1ZkZ3cwR1hXU25OVDRfMWdic1hDcUQ2U3czS0wxdG1sSWIxNWFMYmU3Vld3d29KWnJRcjVMN2RCSTFLcWpjUFBCU3RRQVZZNmhsRXhEYTRQOEp2elUxQW8wckt6M05OME1tQVdBU0tOS3hPSnJVeXVqTUpFLTROOVN1d0RTcF9QbjFMQzZmelFJT2hTeDFFNF9hUXNjQS00TDRSWE5Ycmw2d0Z1bWJYdFVFeFZXME9Ha2p0d1pZYlMxYVd0bFU1MTBtYTI0YzNuYUhCMjFjdEYybEN3?oc=5",
-     "data": "2026-12-21T11:44:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "edd4811aa4810930": {
-   "id": "edd4811aa4810930",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "edd4811aa4810930",
-    "fonte": "pagellapolitica",
-    "titolo": "Il governo Meloni ha esteso più di tutti i congedi parentali",
-    "estratto": "La presidente del Consiglio ha vantato i risultati delle ultime leggi di Bilancio, anche se ancora non bastano a incentivare la natalità",
-    "link": "https://pagellapolitica.it/articoli/governo-meloni-congedo-parentale",
-    "pubblicato": "2026-12-18T10:58:50Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "edd4811aa4810930"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-21T10:42:30Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Meloni parentali governo congedi esteso | Meloni parentali governo congedi",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 38,
-    "grandi": [
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Meloni: \"Siamo al fianco dell'Ucraina, nessuno è al sicuro. Congedo parentale all'80% per quattro mesi\"",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGZqVGVuVWdzTWtiRk9YSGJHWjd0UVpUelpMcWRTejlOS0IxM3Z0UW9oV213eXV2Tl9mSTBLSTcxZGFEZ3lrSjl5WjVOZzZmdUItZnpYdmxISHhVN19LbndnVjIxbU9MdUNXN3VSZ09IZkowaXhjb1diTVhXVzNuN2J4QWdRLXNUWVh4TUlEX2M3NllWdVc0Ri1XQ3VIXzBpYjlwYWQ1Y0pWUFp0RVE?oc=5",
-      "data": "2026-12-17T16:13:16Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Manovra, Meloni: “Quattro mesi di congedo parentale all'80%”. Le novità e come funziona",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzdfTzZBV2swaXpKRDZiVWphZ1RqU0xsZlNVLTJnZlk2Rk10SUVyN09qLU54RVR6ekFZTmVjSEtIWVJpQkFHY2dMZE5IMlBIT1hSR0pYd3g2eG1pUWZMYVpsWkxweXdRRkdTRnBEVkFJSmFmQmxqQWZxaUNzWm1GVzlGSWUyb2dVUlhBb0hwRTUzaDI4ZGJOZTM2SU5LU3l4MkpVNDNIb2hZeEt2WVE?oc=5",
-      "data": "2026-12-18T05:47:00Z"
-     },
-     {
-      "testata": "QuiFinanza",
-      "dominio": "quifinanza.it",
-      "titolo": "Congedo parentale in Manovra 2027, dura fino a 6 mesi pagati all’80%: chi può chiederlo",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEFHS3hUeTRUZzd3SjRmRGlSNWZpTUNjVUhZUVhnN19USlo3WjBia3dUdk5RRk9yX213M2EzeXQ1eW90X0h5LU93d0xHV0EzVkxOUzVlcEhrRVZxNWU2YWMxaXdMN095aEJ4Mk82N29xRDZtVmgxdm16UXJ5dGhTa1VwaE1pSXBySGfSAY8BQVVfeXFMTlRzNUE2Mm5FQXNnbGUxYzBiSy1HdC1EaFZrVnVFQk40eFVBZnZHRXJ3M3Y3MkVVR3JtaVpub1RLVldBRU5vV0k4QzEwbWxFMjg2cVQyc25vNFFSMXBKUGs1Sjl4WlR3QjB0SEQzSFVlUXpfZmR3cWlzNkJrZ0ZZV2ZfaVhuZ2YzYWdRTzMyZEU?oc=5",
-      "data": "2026-12-18T07:02:46Z"
-     },
-     {
-      "testata": "Today",
-      "dominio": "today.it",
-      "titolo": "Quattro mesi di congedo parentale pagati all'80% dello stipendio. Meloni: \"Non si rinuncia ai primi mesi di un figlio per far quadrare i conti\"",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFNDTmxjY3lqWHdnRGRNb1ZVSDlLbU0xSDQ4LWlnU3RQWFkyWUJ3dFR2T1kwR3BqNTZqT1ZlajFiTExaQ21tZktGeExUbk04a0RZZXF0VHllQk1mVDZKMjV5TFIwY0wyTVNOZ1EwQ3NJWHQzaXBwRHNFazRtR0ZvNjZQSENPYWNKaVdyazdfQUN2Q2laQkNVQU1QMNIBmwFBVV95cUxQelVVQllCS3lnUHI5TzB4cTFhMzJaempnU3Z6UnZZZGJWcmxhVTlKSUllbldZS1ZQbV9VamJzV1diMm5hbjJPa0FBOG05UGFUek5OMUdlTkxfV3hEM21FTnpVYWNKWE0tcFdZQUNEa1Znc1hwekc5MURIRlFVZDJhNTRuMFk0LVN2S1ZqeFQyenBQUF9qQmhrTmdHTQ?oc=5",
-      "data": "2026-12-18T07:14:48Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Congedo parentale, nuove regole dal 2027 con le novità in Manovra: la durata e quanto vale",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0phcmhiNDlNcFBzQmx0bXI2OGo2M2psUzZMMFUwcVpjYmpnQXRVWFV4Nnh5VlR4R2F5Unc0RGpVLWxlMnZFTWZ6Y3Flb2NveWlUVW94bUxLSkJrSzBHQU5vZVVHMWtiQm5xSEcxaUZPalNUNVBZVUY3REVMLTBLNkZKUmJ6NzdTOGFSTXJSMG55MzY3bVpFcU9ic3gxdGtwZ2JZa19pV3g2ZEdTUml4OVdfRzhWTk5URkY4T09n?oc=5",
-      "data": "2026-12-19T16:28:36Z"
-     },
-     {
-      "testata": "Open",
-      "dominio": "open.online",
-      "titolo": "Cosa c'è nella Manovra su giovani, genitori e sconti sulle liti col fisco. Stretta sulla violenza economica e più congedo parentale - Le schede",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnQ4TFBGMFpqRXRuODVkSkJHR1lTUDN2SF9ld2tVc2RzY3hkRExPMmVTd2ZnVXZqenQ1VzVLY2FqM1hmZ0JtQ3NxV2lPN2xBWFBXaTFQLUVfeGNLX21HVHJkZUh5ak1OQ3ktWGk5aXZLclIzQkx6YXpPS0ZfTW1nbmRlbDdPZkVzOEJ6U0RRRUo5QmE3TEMxUjRlYw?oc=5",
-      "data": "2026-12-20T06:34:36Z"
-     }
-    ],
-    "controllato": "2026-12-21T10:42:54Z"
-   },
-   "ultimo_controllo": "2026-12-21T10:42:30Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Adnkronos",
-     "titolo": "Meloni: \"Siamo al fianco dell'Ucraina, nessuno è al sicuro. Congedo parentale all'80% per quattro mesi\"",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWGZqVGVuVWdzTWtiRk9YSGJHWjd0UVpUelpMcWRTejlOS0IxM3Z0UW9oV213eXV2Tl9mSTBLSTcxZGFEZ3lrSjl5WjVOZzZmdUItZnpYdmxISHhVN19LbndnVjIxbU9MdUNXN3VSZ09IZkowaXhjb1diTVhXVzNuN2J4QWdRLXNUWVh4TUlEX2M3NllWdVc0Ri1XQ3VIXzBpYjlwYWQ1Y0pWUFp0RVE?oc=5",
-     "data": "2026-12-17T16:13:16Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Manovra, Meloni: “Quattro mesi di congedo parentale all'80%”. Le novità e come funziona",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzdfTzZBV2swaXpKRDZiVWphZ1RqU0xsZlNVLTJnZlk2Rk10SUVyN09qLU54RVR6ekFZTmVjSEtIWVJpQkFHY2dMZE5IMlBIT1hSR0pYd3g2eG1pUWZMYVpsWkxweXdRRkdTRnBEVkFJSmFmQmxqQWZxaUNzWm1GVzlGSWUyb2dVUlhBb0hwRTUzaDI4ZGJOZTM2SU5LU3l4MkpVNDNIb2hZeEt2WVE?oc=5",
-     "data": "2026-12-18T05:47:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "QuiFinanza",
-     "titolo": "Congedo parentale in Manovra 2027, dura fino a 6 mesi pagati all’80%: chi può chiederlo",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTEFHS3hUeTRUZzd3SjRmRGlSNWZpTUNjVUhZUVhnN19USlo3WjBia3dUdk5RRk9yX213M2EzeXQ1eW90X0h5LU93d0xHV0EzVkxOUzVlcEhrRVZxNWU2YWMxaXdMN095aEJ4Mk82N29xRDZtVmgxdm16UXJ5dGhTa1VwaE1pSXBySGfSAY8BQVVfeXFMTlRzNUE2Mm5FQXNnbGUxYzBiSy1HdC1EaFZrVnVFQk40eFVBZnZHRXJ3M3Y3MkVVR3JtaVpub1RLVldBRU5vV0k4QzEwbWxFMjg2cVQyc25vNFFSMXBKUGs1Sjl4WlR3QjB0SEQzSFVlUXpfZmR3cWlzNkJrZ0ZZV2ZfaVhuZ2YzYWdRTzMyZEU?oc=5",
-     "data": "2026-12-18T07:02:46Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Today",
-     "titolo": "Quattro mesi di congedo parentale pagati all'80% dello stipendio. Meloni: \"Non si rinuncia ai primi mesi di un figlio per far quadrare i conti\"",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSFNDTmxjY3lqWHdnRGRNb1ZVSDlLbU0xSDQ4LWlnU3RQWFkyWUJ3dFR2T1kwR3BqNTZqT1ZlajFiTExaQ21tZktGeExUbk04a0RZZXF0VHllQk1mVDZKMjV5TFIwY0wyTVNOZ1EwQ3NJWHQzaXBwRHNFazRtR0ZvNjZQSENPYWNKaVdyazdfQUN2Q2laQkNVQU1QMNIBmwFBVV95cUxQelVVQllCS3lnUHI5TzB4cTFhMzJaempnU3Z6UnZZZGJWcmxhVTlKSUllbldZS1ZQbV9VamJzV1diMm5hbjJPa0FBOG05UGFUek5OMUdlTkxfV3hEM21FTnpVYWNKWE0tcFdZQUNEa1Znc1hwekc5MURIRlFVZDJhNTRuMFk0LVN2S1ZqeFQyenBQUF9qQmhrTmdHTQ?oc=5",
-     "data": "2026-12-18T07:14:48Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Congedo parentale, nuove regole dal 2027 con le novità in Manovra: la durata e quanto vale",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0phcmhiNDlNcFBzQmx0bXI2OGo2M2psUzZMMFUwcVpjYmpnQXRVWFV4Nnh5VlR4R2F5Unc0RGpVLWxlMnZFTWZ6Y3Flb2NveWlUVW94bUxLSkJrSzBHQU5vZVVHMWtiQm5xSEcxaUZPalNUNVBZVUY3REVMLTBLNkZKUmJ6NzdTOGFSTXJSMG55MzY3bVpFcU9ic3gxdGtwZ2JZa19pV3g2ZEdTUml4OVdfRzhWTk5URkY4T09n?oc=5",
-     "data": "2026-12-19T16:28:36Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Open",
-     "titolo": "Cosa c'è nella Manovra su giovani, genitori e sconti sulle liti col fisco. Stretta sulla violenza economica e più congedo parentale - Le schede",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORnQ4TFBGMFpqRXRuODVkSkJHR1lTUDN2SF9ld2tVc2RzY3hkRExPMmVTd2ZnVXZqenQ1VzVLY2FqM1hmZ0JtQ3NxV2lPN2xBWFBXaTFQLUVfeGNLX21HVHJkZUh5ak1OQ3ktWGk5aXZLclIzQkx6YXpPS0ZfTW1nbmRlbDdPZkVzOEJ6U0RRRUo5QmE3TEMxUjRlYw?oc=5",
-     "data": "2026-12-20T06:34:36Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "d07dd6afa4430fee": {
-   "id": "d07dd6afa4430fee",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "d07dd6afa4430fee",
-    "fonte": "valigiablu",
-    "titolo": "L’imbarazzante dibattito della sinistra italiana sull’Ucraina",
-    "estratto": "Il Campo largo discute se aiutare l'Ucraina e chiede condizioni solo a Kyiv. Le proposte su tregua, armi e aiuti lasciano a Putin l'ultima parola.",
-    "link": "https://www.valigiablu.it/campo-largo-ucraina-sinistra-armi/",
-    "pubblicato": "2026-12-20T10:31:11Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "d07dd6afa4430fee"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-21T10:42:30Z",
-   "in_pagina_dal": "2026-12-21T10:42:30Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ucraina imbarazzante dibattito sinistra italiana | Ucraina imbarazzante dibattito sinistra",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 10,
-    "grandi": [],
-    "controllato": "2026-12-27T19:52:19Z"
-   },
-   "ultimo_controllo": "2026-12-27T19:50:23Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "ceb32184435f5ccf": {
-   "id": "ceb32184435f5ccf",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "ceb32184435f5ccf",
-    "fonte": "pagellapolitica",
-    "titolo": "No, la ricchezza in Italia non è concentrata come nella Francia dell’Ancien Régime",
-    "estratto": "Lo sostiene Sinistra Italiana, ma alla vigilia della Rivoluzione francese la quota di ricchezza in mano ai più ricchi era molto più alta",
-    "link": "https://pagellapolitica.it/articoli/ricchezza-italia-ancien-regime",
-    "pubblicato": "2026-12-21T08:37:24Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "ceb32184435f5ccf"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-21T10:42:30Z",
-   "in_pagina_dal": "2026-12-21T10:42:30Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Italia Francia Ancien Régime concentrata | Italia Francia Ancien Régime",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
-      "data": "2026-12-25T01:50:23Z"
-     }
-    ],
-    "controllato": "2026-12-27T19:52:27Z"
-   },
-   "ultimo_controllo": "2026-12-27T19:50:23Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Napoleone Bonaparte: «Gli uomini di genio? Meteore che bruciano per illuminare il loro secolo»",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV3BWOE52bU5vaHJMNVdNVzRVZV9XTHdfbTdmQXJmQXo1ZDVyWHc4dlNDSElSSFBBSVJfVHBnZ0NSTC1uMHRyU1RXTDdHMC1JQjZOQ3ZqWlhFVUExS0NoRTJ0X0FLODI4bmhDeVlYSW1UOC03TC1xZ3VsTGhCNHllT1hFcE55akNfR09PZTBvOTRjR3RXdWc2Z0tXTGs1cC1WOF94MktrZ0lxWkZPNTE1ZHZCdVLSAbABQVVfeXFMTWR2VXVrYmpvcjRaaGNoQ0pTZWFyZFVpN09SR2dKaGtGUVRTVVl3RnNWN0JjUUs3NWpKN19WY2l5dldabWw5UTdVY3djQ2hTaWpxR3RDQUhIekZqQkxzaXpaZ2lyOTlQU3hvZHhkcVBjcVI2bTZIdjVyWXVlTGVnU08xVnJfM3VnaG9BVmRQTjdyQ1p3bEkwbFF1Ml9ScXkxUmNCOGxFcEdRWmgxbG9mMFU?oc=5",
-     "data": "2026-12-25T01:50:23Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "b79ceecb8b5b6705": {
    "id": "b79ceecb8b5b6705",
    "sezione": "territori",
@@ -4103,11 +3838,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:26Z"
+    "controllato": "2026-12-28T11:40:35Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4159,9 +3894,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:34Z"
+    "controllato": "2026-12-28T11:40:43Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4258,9 +3993,9 @@
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-27T05:52:42Z"
+    "controllato": "2026-12-28T11:40:51Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4323,13 +4058,29 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 37,
-    "grandi": [],
-    "controllato": "2026-12-27T05:52:50Z"
+    "risultati": 47,
+    "grandi": [
+     {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
+      "data": "2026-12-27T08:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-28T11:40:59Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
+     "data": "2026-12-27T08:44:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "48092671c557877b": {
@@ -4358,9 +4109,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:58Z"
+    "controllato": "2026-12-28T11:41:07Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4391,9 +4142,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:02Z"
+    "controllato": "2026-12-28T11:41:11Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4424,9 +4175,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:10Z"
+    "controllato": "2026-12-28T11:41:19Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5264,9 +5015,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:18Z"
+    "controllato": "2026-12-28T11:41:27Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5375,11 +5126,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2263933/natale-a-bari-gli-auguri-del-sindaco-leccese-e-la-citta-si-prepara-gia-per-il-concerto-di-capodanno.html",
      "pubblicato": "2026-12-25T14:29:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "799b8fc8d51e25a8",
+     "fonte": "lacnews24",
+     "titolo": "Capodanno a Cosenza, ordinanza anti-alcol per il concerto in piazza: scoppia la polemica sui divieti",
+     "estratto": "Il provvedimento firmato dal sindaco Franz Caruso introduce restrizioni differenziate in due aree del centro, dalle 8 del 31 dicembre alle 8 del primo gennaio. I Democratici Progressisti…",
+     "link": "https://www.lacnews24.it/politica/capodanno-a-cosenza-ordinanza-anti-alcol-per-il-concerto-in-piazza-scoppia-la-polemica-sui-divieti-ikkv03h6",
+     "pubblicato": "2026-12-28T10:02:41Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "cbc798274913514b",
-    "a03413456928cce1"
+    "a03413456928cce1",
+    "799b8fc8d51e25a8"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-26T10:08:33Z",
@@ -6316,10 +6077,10 @@
    "in_pagina_dal": "2026-12-27T05:51:59Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Bari vandalizzato responsabile individuato Crocifisso | Bari vandalizzato responsabile individuato",
+    "domanda": "Bari vandalizzato responsabile individuato Crocifisso",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "ANSA",
@@ -6327,11 +6088,18 @@
       "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
       "data": "2026-12-24T10:02:00Z"
+     },
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "Crocifisso sfregiato a Bari, preso uno straniero con precedenti: era già stato in carcere",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2E0NklrMmtkQThaVVd4QWg3R1BIeUtka2tuUDZMSkFTdHEyY0tGYmRIRVpJUmU1c0pTZ2hXbVNXR2Z3Z1Rzb0R1U0hUelpCN09VU2lmN01odTkyaHNGNTJhbmVLcGIyMElHQ2VfenA5SmlZdWNuNi1hcV9DcWVFMm1sY2xtWDBGSTVWU1J3?oc=5",
+      "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2026-12-27T05:52:17Z"
+    "controllato": "2026-12-28T11:41:35Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6470,11 +6238,21 @@
      "link": "https://gds.it/articoli/economia/2026/12/25/natale-un-regalo-su-tre-viene-riciclato-ecco-i-meno-graditi-7dc68a75-37dd-4c5c-8464-f3bec80ad2bb/",
      "pubblicato": "2026-12-25T14:24:36Z",
      "canale": "rss"
+    },
+    {
+     "id": "6f38d8c94e82632e",
+     "fonte": "lacnews24",
+     "titolo": "Natale, l’arte di riciclare i regali: dai doni indesiderati alla cultura delle piattaforme della seconda mano",
+     "estratto": "Oltre 48 milioni di doni poco graditi in Italia, mentre cresce il mercato della seconda mano. Dai cofanetti di bellezza alle carte Pokémon, il riciclo dei regali natalizi diventa un fenomeno di…",
+     "link": "https://www.lacnews24.it/economia-e-lavoro/natale-larte-di-riciclare-i-regali-dai-doni-indesiderati-alla-cultura-delle-piattaforme-della-seconda-mano-h39y48aq",
+     "pubblicato": "2026-12-26T13:00:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "546618886a8d82b2",
-    "34235c929d1e4c54"
+    "34235c929d1e4c54",
+    "6f38d8c94e82632e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-27T13:26:41Z",
@@ -7286,8 +7064,24 @@
    },
    "ultimo_controllo": "2026-12-27T19:50:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Registrò la prof anti-Meloni: sospesa. Fdi appoggia il ricorso",
+     "link": "https://www.ilgiornale.it/news/interni/registro-la-prof-anti-meloni-sospesa-fdi-appoggia-il-ricorso/",
+     "data": "2026-12-28T11:10:00Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Registrò la prof anti-Meloni: sospesa. Fdi appoggia il ricorso",
+     "link": "https://www.ilgiornale.it/news/interni/registro-la-prof-anti-meloni-sospesa-fdi-appoggia-il-ricorso/",
+     "data": "2026-12-28T11:10:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "9b5361c0a85a9bcd": {
    "id": "9b5361c0a85a9bcd",
@@ -7374,7 +7168,8 @@
    ],
    "membri": [
     "f050bfe1afdc710d",
-    "624f2785e1280521"
+    "624f2785e1280521",
+    "6c5831c3fd33831d"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-28T01:13:50Z",
@@ -7389,6 +7184,214 @@
     "controllato": "2026-12-28T01:14:06Z"
    },
    "ultimo_controllo": "2026-12-28T01:13:50Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "9a2846146b3fc9dc": {
+   "id": "9a2846146b3fc9dc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9a2846146b3fc9dc",
+    "fonte": "repubblicasud",
+    "titolo": "Torre del Greco, spari in strada nella notte, due feriti. Il prefetto: “Faremo luce su tutto”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/torre_del_greco_spari_in_strada_nella_notte_due_feriti-425825429/",
+    "pubblicato": "2026-12-25T11:52:13Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4ec83a7f6435e509",
+     "fonte": "ilmattino",
+     "titolo": "Vittima degli spari la notte della Vigilia di Natale a Torre del Greco: «Ho salvato mia zia»",
+     "estratto": "«Mia zia dopo il cenone mi ha chiesto di accompagnarla a casa, scendiamo e per strada vedo una macchina con due ragazzi che parlavano con altri che erano nell?abitacolo....",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/vittima_degli_spari_la_notte_della_vigilia_di_natale_a_torre_del_greco_ho_salvato_mia_zia-9971986.html",
+     "pubblicato": "2026-12-26T22:49:17Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9a2846146b3fc9dc",
+    "4ec83a7f6435e509"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Greco Faremo prefetto strada feriti | Greco Faremo prefetto strada",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-28T11:40:11Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Rai News",
+     "titolo": "Torre del Greco, spari nella notte di Natale: feriti uno studente e un'anziana",
+     "link": "https://www.rainews.it/articoli/2026/12/torre-del-greco-spari-nella-notte-di-natale-feriti-uno-studente-e-unanziana-8b370f6c-e20e-4c64-8758-49a1dbed5bc4.html",
+     "data": "2026-12-25T13:00:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "72d50530c75cab75": {
+   "id": "72d50530c75cab75",
+   "sezione": "territori",
+   "notizia": {
+    "id": "72d50530c75cab75",
+    "fonte": "lacnews24",
+    "titolo": "Praia a Mare, colpi d’arma da fuoco contro un’auto della Polizia locale e della Protezione civile",
+    "estratto": "I mezzi erano parcheggiati nel piazzale del comando della Polizia locale. Sul posto sono intervenuti i carabinieri della Compagnia di Scalea per i rilievi tecnici e per avviare le indagini",
+    "link": "https://www.lacnews24.it/cronaca/praia-a-mare-colpi-darma-da-fuoco-contro-unauto-della-polizia-locale-e-della-protezione-civile-rljpuxvj",
+    "pubblicato": "2026-12-26T11:09:04Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "483b93d6e39d2b80",
+     "fonte": "quotidianodelsud",
+     "titolo": "Praia a Mare, spari contro auto della Polizia locale e della Protezione civile",
+     "estratto": "Il Quotidiano del Sud Praia a Mare, spari contro auto della Polizia locale e della Protezione civile Cinque colpi di arma da fuoco hanno raggiunto due veicoli parcheggiati davanti al comando della…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/criminalita/2026/12/26/praia-a-mare-spari-contro-auto-della-polizia-locale-e-della-protezione-civile",
+     "pubblicato": "2026-12-26T11:31:58Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "72d50530c75cab75",
+    "483b93d6e39d2b80"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Mare Polizia Protezione locale civile",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 39,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Spari contro le auto della polizia locale e della protezione civile",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkIzNjQ1RElqY2NUM19YRm1JZG5RRGJWellhek5LVHFjdXVzV3h0WW5EOFBjVDhDSWNLNkgxSlQyOS1Bc1BVRDFlX3FCbWhRYmYxdDhXNEZBUDdLSVJDY2ZLVkdxWE9jdVUwRmk1Qi1OMzBhVkR6VndNbUIwT1pOdjlxY3NlYmJOS3ZUSF9ubHE2LU9FVUdWRjZKUWxFaW1wQmdFOHVpbUNLcG9VMlVTTUxUM0dQSWx2QThWQ0Eyb0ZSLTJvSDI3M2pfeUVfb0kxZExmQjNFWHp3aTc2TEw0eng3b3RYN01iZzV5TU5JcU3SAfYBQVVfeXFMTUFxWUFHNUdRU1pRYm81Y0praVZHa1d3Yi1CeWJDanFWU0RBbDFpcnY3cWRaWnd3aEJwNXdZV0tlMXVwRDVNQUhsNk1nd3BnMktRODJuUEZubjF4VmprQkRQUlpRajhYekFVX2lDeU9BdmRUbFVzTE10LWxqMWVKVDlkblZCQVliaW9PUGR6cGZ2SWJRckY3SEw4T0V4bXR6Q1MzejFIOUlWLWNSeTZSN1BBOUxlMG8wNWhiYkJPU2I3VkwtS0F2bVhlaUdEcVpjM2tjcWNCd0hWclZQaTdjbjI1cEE2NW9UZ0xVM3lab0lONG5xcFRn?oc=5",
+      "data": "2026-12-26T13:59:00Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Spari a Praia a Mare, Brutto 'piena solidarietà e Polizia locale e Protezione civile'",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRGhXdXVwRUFUU1RfOFkyZVRGUGpNQjRNSlF6Vkt3OEUwNUU0WTlKb0VTZ2lxOTFvbk9vS2p0NE16UU1SU2lrcVY5ZHdLY1R3ZFM4SHR3NUd0SnFuclYtM25ZbTdhR25EQlZDejJkSnJVdkpHR3pFWmdmVWFQeC1xWTVKTC02SE5qVlRXY09LUDRQU05xYnZqMDBXeXBKVUluMVY3TFZBTDQ1RnRnVjBHQkl1YjJyemdVcFRxUDlSbUtfZ1NSTU1JRzNLdWtIMUxBVnQwczl5aExXdjJpNU1nNVVuXzRoYTF0UUh6WGxKWXFvbExzVThzZU9xbEVYaDBhMmfSAYcCQVVfeXFMTks4ZXZTeDh1TzlnaF9yWTIwQ1FiNUl3VHJqc0dfYVo5WXpOUkVMMzVta2VNYXFSN2RtRG9fY1NCX2FNd1NFRHZPYzAzckRaeEdFcDA2Zmw5OFVCOHhuNE9BSTZoZVVDaFlJekVnV0ZYb3M0ZnlkQnlUcUZ2YTh5ZC1XMVA2VFZuSlZ4ZXVQdTNpODN2ajl2UUFjVWdodi1MMldCc0lob0NIUVYxaW9xaWJFMzliRVpfUnozcVpmeEFnQktWaHpZT0VOUHBvQUFtRHpfYnE0bnY2NVhQeWUzWUE3enNkRC1yUDI3SGs4TG1ncUkxUTdjMjVsOUMyUldVOEN5d3lRbWM?oc=5",
+      "data": "2026-12-27T14:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-28T11:40:15Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Spari contro le auto della polizia locale e della protezione civile",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYkIzNjQ1RElqY2NUM19YRm1JZG5RRGJWellhek5LVHFjdXVzV3h0WW5EOFBjVDhDSWNLNkgxSlQyOS1Bc1BVRDFlX3FCbWhRYmYxdDhXNEZBUDdLSVJDY2ZLVkdxWE9jdVUwRmk1Qi1OMzBhVkR6VndNbUIwT1pOdjlxY3NlYmJOS3ZUSF9ubHE2LU9FVUdWRjZKUWxFaW1wQmdFOHVpbUNLcG9VMlVTTUxUM0dQSWx2QThWQ0Eyb0ZSLTJvSDI3M2pfeUVfb0kxZExmQjNFWHp3aTc2TEw0eng3b3RYN01iZzV5TU5JcU3SAfYBQVVfeXFMTUFxWUFHNUdRU1pRYm81Y0praVZHa1d3Yi1CeWJDanFWU0RBbDFpcnY3cWRaWnd3aEJwNXdZV0tlMXVwRDVNQUhsNk1nd3BnMktRODJuUEZubjF4VmprQkRQUlpRajhYekFVX2lDeU9BdmRUbFVzTE10LWxqMWVKVDlkblZCQVliaW9PUGR6cGZ2SWJRckY3SEw4T0V4bXR6Q1MzejFIOUlWLWNSeTZSN1BBOUxlMG8wNWhiYkJPU2I3VkwtS0F2bVhlaUdEcVpjM2tjcWNCd0hWclZQaTdjbjI1cEE2NW9UZ0xVM3lab0lONG5xcFRn?oc=5",
+     "data": "2026-12-26T13:59:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Spari a Praia a Mare, Brutto 'piena solidarietà e Polizia locale e Protezione civile'",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRGhXdXVwRUFUU1RfOFkyZVRGUGpNQjRNSlF6Vkt3OEUwNUU0WTlKb0VTZ2lxOTFvbk9vS2p0NE16UU1SU2lrcVY5ZHdLY1R3ZFM4SHR3NUd0SnFuclYtM25ZbTdhR25EQlZDejJkSnJVdkpHR3pFWmdmVWFQeC1xWTVKTC02SE5qVlRXY09LUDRQU05xYnZqMDBXeXBKVUluMVY3TFZBTDQ1RnRnVjBHQkl1YjJyemdVcFRxUDlSbUtfZ1NSTU1JRzNLdWtIMUxBVnQwczl5aExXdjJpNU1nNVVuXzRoYTF0UUh6WGxKWXFvbExzVThzZU9xbEVYaDBhMmfSAYcCQVVfeXFMTks4ZXZTeDh1TzlnaF9yWTIwQ1FiNUl3VHJqc0dfYVo5WXpOUkVMMzVta2VNYXFSN2RtRG9fY1NCX2FNd1NFRHZPYzAzckRaeEdFcDA2Zmw5OFVCOHhuNE9BSTZoZVVDaFlJekVnV0ZYb3M0ZnlkQnlUcUZ2YTh5ZC1XMVA2VFZuSlZ4ZXVQdTNpODN2ajl2UUFjVWdodi1MMldCc0lob0NIUVYxaW9xaWJFMzliRVpfUnozcVpmeEFnQktWaHpZT0VOUHBvQUFtRHpfYnE0bnY2NVhQeWUzWUE3enNkRC1yUDI3SGs4TG1ncUkxUTdjMjVsOUMyUldVOEN5d3lRbWM?oc=5",
+     "data": "2026-12-27T14:00:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "d55fd3e2ec014e6f": {
+   "id": "d55fd3e2ec014e6f",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d55fd3e2ec014e6f",
+    "fonte": "valigiablu",
+    "titolo": "La Russia attaccherà i paesi baltici? Cosa dicono intelligence e analisti",
+    "estratto": "sul rischio per Estonia, Lettonia e Lituania, sui tempi e sugli scenari.",
+    "link": "https://www.valigiablu.it/russia-attacco-paesi-baltici-nato/",
+    "pubblicato": "2026-12-28T07:46:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d55fd3e2ec014e6f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Russia intelligence attaccherà analisti baltici | Russia intelligence attaccherà analisti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Trump attacca Cuba, la crisi scuote la comunità internazionale: dall’Iran ai Caraibi, il fronte contrario a Washington",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSmh2VjMycHp3aEZQTEpiVHMza2lhR3ZGWE1vejBYYURKQTFGb0MzMFdDdGpWMTRiVmtrTHJ6R3UwUlp4aFgwX3NndW1XbmZjZ2FsUG14REszbmZUTWxjNHVRcDBPekV1RV9tdVFfZm9TanE2cnhkM0tDZjJXT0pjcDgxR3ZLV0ozRG9teHBGbzlOeER2bGpRWkNPV2VsYTk5cDBGOHAxRDA2UXB6SmF6UmdRSF9iNVQwNldhelQxakV5MUFKVTlxVHBhQlhadU84b0szcmJCdExfN2hubm1ZYmtFejJPRFZo?oc=5",
+      "data": "2026-12-28T07:55:27Z"
+     }
+    ],
+    "controllato": "2026-12-28T11:40:19Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Trump attacca Cuba, la crisi scuote la comunità internazionale: dall’Iran ai Caraibi, il fronte contrario a Washington",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSmh2VjMycHp3aEZQTEpiVHMza2lhR3ZGWE1vejBYYURKQTFGb0MzMFdDdGpWMTRiVmtrTHJ6R3UwUlp4aFgwX3NndW1XbmZjZ2FsUG14REszbmZUTWxjNHVRcDBPekV1RV9tdVFfZm9TanE2cnhkM0tDZjJXT0pjcDgxR3ZLV0ozRG9teHBGbzlOeER2bGpRWkNPV2VsYTk5cDBGOHAxRDA2UXB6SmF6UmdRSF9iNVQwNldhelQxakV5MUFKVTlxVHBhQlhadU84b0szcmJCdExfN2hubm1ZYmtFejJPRFZo?oc=5",
+     "data": "2026-12-28T07:55:27Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "a7872482972238fc": {
+   "id": "a7872482972238fc",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a7872482972238fc",
+    "fonte": "pagellapolitica",
+    "titolo": "Flipper, gatti e gentilezza: le proposte più eccentriche fatte quest’anno dai parlamentari",
+    "estratto": "Abbiamo raccolto i progetti di legge più curiosi presentati in Parlamento nel 2026",
+    "link": "https://pagellapolitica.it/articoli/proposte-legge-eccentriche-2026-parlamento",
+    "pubblicato": "2026-12-28T09:18:34Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "a7872482972238fc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Flipper parlamentari eccentriche gentilezza proposte | Flipper parlamentari eccentriche gentilezza",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-28T11:40:27Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

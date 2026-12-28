@@ -3387,11 +3387,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:26Z"
+    "controllato": "2026-12-28T11:40:35Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3443,9 +3443,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:34Z"
+    "controllato": "2026-12-28T11:40:43Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3542,9 +3542,9 @@
       "data": "2026-12-24T07:12:04Z"
      }
     ],
-    "controllato": "2026-12-27T05:52:42Z"
+    "controllato": "2026-12-28T11:40:51Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3607,13 +3607,29 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 37,
-    "grandi": [],
-    "controllato": "2026-12-27T05:52:50Z"
+    "risultati": 47,
+    "grandi": [
+     {
+      "testata": "Corriere della Sera",
+      "dominio": "corriere.it",
+      "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
+      "data": "2026-12-27T08:44:00Z"
+     }
+    ],
+    "controllato": "2026-12-28T11:40:59Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
+     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
+     "data": "2026-12-27T08:44:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "48092671c557877b": {
@@ -3642,9 +3658,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-27T05:52:58Z"
+    "controllato": "2026-12-28T11:41:07Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3675,9 +3691,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:02Z"
+    "controllato": "2026-12-28T11:41:11Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3708,9 +3724,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:10Z"
+    "controllato": "2026-12-28T11:41:19Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4180,9 +4196,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-27T05:53:18Z"
+    "controllato": "2026-12-28T11:41:27Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4208,11 +4224,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2263933/natale-a-bari-gli-auguri-del-sindaco-leccese-e-la-citta-si-prepara-gia-per-il-concerto-di-capodanno.html",
      "pubblicato": "2026-12-25T14:29:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "799b8fc8d51e25a8",
+     "fonte": "lacnews24",
+     "titolo": "Capodanno a Cosenza, ordinanza anti-alcol per il concerto in piazza: scoppia la polemica sui divieti",
+     "estratto": "Il provvedimento firmato dal sindaco Franz Caruso introduce restrizioni differenziate in due aree del centro, dalle 8 del 31 dicembre alle 8 del primo gennaio. I Democratici Progressisti…",
+     "link": "https://www.lacnews24.it/politica/capodanno-a-cosenza-ordinanza-anti-alcol-per-il-concerto-in-piazza-scoppia-la-polemica-sui-divieti-ikkv03h6",
+     "pubblicato": "2026-12-28T10:02:41Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "cbc798274913514b",
-    "a03413456928cce1"
+    "a03413456928cce1",
+    "799b8fc8d51e25a8"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-26T10:08:33Z",
@@ -4940,10 +4966,10 @@
    "in_pagina_dal": "2026-12-27T05:51:59Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Bari vandalizzato responsabile individuato Crocifisso | Bari vandalizzato responsabile individuato",
+    "domanda": "Bari vandalizzato responsabile individuato Crocifisso",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4951,11 +4977,18 @@
       "titolo": "Crocifisso vandalizzato a Bari, denunciato il presunto autore",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLUVxM2lwZ29fVmpscWx4Q3RtOGRhSlpLbW9hTHFKVVBLRllIWkt1dEFqeHVNZUVTMEVrNzYyLXBiUS1BZHBjYm1IUnM3Y25uOHRqMWpObjg1V3RFQ0ZyYWdGUFNDQ1Z5WGlBZk5USkgybjI3MzQtN3FGTnRMbVNBeExER05WbS1kMmFPeVc2SEU5Wk5JQzdjVEpTbU1rMTBlU2tGM0tKYW5ocHhscDhIeFNPSFB4Y0hWUWxNWFpOVnJlYWhrN0ZsR3BIcTd3VUtPc3k3eDhxTS1kbmdROE5yUnJn0gHnAUFVX3lxTE1aZHVHSUIybklteFBfSkxsQUFXWC10ZHI4NUk4SzhldU85SklrZFJ5YjFybkRXMjg4VkV6WjNadE5SQlNlcUd0VFFkMlBKZ192Y0RaYmxsWGlwcGQtekNoTFVzd3hRVEhjRkZZZjczelRFdy1nN1RSZkxjSTJQS3lrSTN1ZDV4Y2VKdzRXb1BiTEhFeExuUmYwZ29qakNoMFdqb2g5LXJXX2VjNEs4eE1sV2FLbUNXZ2d2MnZWX2MwdnJSQU1raHgzWjFDeGF4RjBiRWxKTDlqMWhWZld1VE01SWE3SXhhUQ?oc=5",
       "data": "2026-12-24T10:02:00Z"
+     },
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "Crocifisso sfregiato a Bari, preso uno straniero con precedenti: era già stato in carcere",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2E0NklrMmtkQThaVVd4QWg3R1BIeUtka2tuUDZMSkFTdHEyY0tGYmRIRVpJUmU1c0pTZ2hXbVNXR2Z3Z1Rzb0R1U0hUelpCN09VU2lmN01odTkyaHNGNTJhbmVLcGIyMElHQ2VfenA5SmlZdWNuNi1hcV9DcWVFMm1sY2xtWDBGSTVWU1J3?oc=5",
+      "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2026-12-27T05:52:17Z"
+    "controllato": "2026-12-28T11:41:35Z"
    },
-   "ultimo_controllo": "2026-12-27T05:51:59Z",
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5018,11 +5051,21 @@
      "link": "https://gds.it/articoli/economia/2026/12/25/natale-un-regalo-su-tre-viene-riciclato-ecco-i-meno-graditi-7dc68a75-37dd-4c5c-8464-f3bec80ad2bb/",
      "pubblicato": "2026-12-25T14:24:36Z",
      "canale": "rss"
+    },
+    {
+     "id": "6f38d8c94e82632e",
+     "fonte": "lacnews24",
+     "titolo": "Natale, l’arte di riciclare i regali: dai doni indesiderati alla cultura delle piattaforme della seconda mano",
+     "estratto": "Oltre 48 milioni di doni poco graditi in Italia, mentre cresce il mercato della seconda mano. Dai cofanetti di bellezza alle carte Pokémon, il riciclo dei regali natalizi diventa un fenomeno di…",
+     "link": "https://www.lacnews24.it/economia-e-lavoro/natale-larte-di-riciclare-i-regali-dai-doni-indesiderati-alla-cultura-delle-piattaforme-della-seconda-mano-h39y48aq",
+     "pubblicato": "2026-12-26T13:00:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "546618886a8d82b2",
-    "34235c929d1e4c54"
+    "34235c929d1e4c54",
+    "6f38d8c94e82632e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-27T13:26:41Z",
@@ -5834,8 +5877,24 @@
    },
    "ultimo_controllo": "2026-12-27T19:50:23Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Registrò la prof anti-Meloni: sospesa. Fdi appoggia il ricorso",
+     "link": "https://www.ilgiornale.it/news/interni/registro-la-prof-anti-meloni-sospesa-fdi-appoggia-il-ricorso/",
+     "data": "2026-12-28T11:10:00Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Registrò la prof anti-Meloni: sospesa. Fdi appoggia il ricorso",
+     "link": "https://www.ilgiornale.it/news/interni/registro-la-prof-anti-meloni-sospesa-fdi-appoggia-il-ricorso/",
+     "data": "2026-12-28T11:10:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "9b5361c0a85a9bcd": {
    "id": "9b5361c0a85a9bcd",

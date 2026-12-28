@@ -26,7 +26,8 @@
    ],
    "membri": [
     "f050bfe1afdc710d",
-    "624f2785e1280521"
+    "624f2785e1280521",
+    "6c5831c3fd33831d"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-28T01:13:50Z",
@@ -41,6 +42,140 @@
     "controllato": "2026-12-28T01:14:06Z"
    },
    "ultimo_controllo": "2026-12-28T01:13:50Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "9a2846146b3fc9dc": {
+   "id": "9a2846146b3fc9dc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9a2846146b3fc9dc",
+    "fonte": "repubblicasud",
+    "titolo": "Torre del Greco, spari in strada nella notte, due feriti. Il prefetto: “Faremo luce su tutto”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/torre_del_greco_spari_in_strada_nella_notte_due_feriti-425825429/",
+    "pubblicato": "2026-12-25T11:52:13Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4ec83a7f6435e509",
+     "fonte": "ilmattino",
+     "titolo": "Vittima degli spari la notte della Vigilia di Natale a Torre del Greco: «Ho salvato mia zia»",
+     "estratto": "«Mia zia dopo il cenone mi ha chiesto di accompagnarla a casa, scendiamo e per strada vedo una macchina con due ragazzi che parlavano con altri che erano nell?abitacolo....",
+     "link": "https://www.ilmattino.it/napoli/area_metropolitana/vittima_degli_spari_la_notte_della_vigilia_di_natale_a_torre_del_greco_ho_salvato_mia_zia-9971986.html",
+     "pubblicato": "2026-12-26T22:49:17Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "9a2846146b3fc9dc",
+    "4ec83a7f6435e509"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Greco Faremo prefetto strada feriti | Greco Faremo prefetto strada",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-28T11:40:11Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Rai News",
+     "titolo": "Torre del Greco, spari nella notte di Natale: feriti uno studente e un'anziana",
+     "link": "https://www.rainews.it/articoli/2026/12/torre-del-greco-spari-nella-notte-di-natale-feriti-uno-studente-e-unanziana-8b370f6c-e20e-4c64-8758-49a1dbed5bc4.html",
+     "data": "2026-12-25T13:00:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "d55fd3e2ec014e6f": {
+   "id": "d55fd3e2ec014e6f",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "d55fd3e2ec014e6f",
+    "fonte": "valigiablu",
+    "titolo": "La Russia attaccherà i paesi baltici? Cosa dicono intelligence e analisti",
+    "estratto": "sul rischio per Estonia, Lettonia e Lituania, sui tempi e sugli scenari.",
+    "link": "https://www.valigiablu.it/russia-attacco-paesi-baltici-nato/",
+    "pubblicato": "2026-12-28T07:46:00Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "d55fd3e2ec014e6f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Russia intelligence attaccherà analisti baltici | Russia intelligence attaccherà analisti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Trump attacca Cuba, la crisi scuote la comunità internazionale: dall’Iran ai Caraibi, il fronte contrario a Washington",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSmh2VjMycHp3aEZQTEpiVHMza2lhR3ZGWE1vejBYYURKQTFGb0MzMFdDdGpWMTRiVmtrTHJ6R3UwUlp4aFgwX3NndW1XbmZjZ2FsUG14REszbmZUTWxjNHVRcDBPekV1RV9tdVFfZm9TanE2cnhkM0tDZjJXT0pjcDgxR3ZLV0ozRG9teHBGbzlOeER2bGpRWkNPV2VsYTk5cDBGOHAxRDA2UXB6SmF6UmdRSF9iNVQwNldhelQxakV5MUFKVTlxVHBhQlhadU84b0szcmJCdExfN2hubm1ZYmtFejJPRFZo?oc=5",
+      "data": "2026-12-28T07:55:27Z"
+     }
+    ],
+    "controllato": "2026-12-28T11:40:19Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Giornale",
+     "titolo": "Trump attacca Cuba, la crisi scuote la comunità internazionale: dall’Iran ai Caraibi, il fronte contrario a Washington",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSmh2VjMycHp3aEZQTEpiVHMza2lhR3ZGWE1vejBYYURKQTFGb0MzMFdDdGpWMTRiVmtrTHJ6R3UwUlp4aFgwX3NndW1XbmZjZ2FsUG14REszbmZUTWxjNHVRcDBPekV1RV9tdVFfZm9TanE2cnhkM0tDZjJXT0pjcDgxR3ZLV0ozRG9teHBGbzlOeER2bGpRWkNPV2VsYTk5cDBGOHAxRDA2UXB6SmF6UmdRSF9iNVQwNldhelQxakV5MUFKVTlxVHBhQlhadU84b0szcmJCdExfN2hubm1ZYmtFejJPRFZo?oc=5",
+     "data": "2026-12-28T07:55:27Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "a7872482972238fc": {
+   "id": "a7872482972238fc",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a7872482972238fc",
+    "fonte": "pagellapolitica",
+    "titolo": "Flipper, gatti e gentilezza: le proposte più eccentriche fatte quest’anno dai parlamentari",
+    "estratto": "Abbiamo raccolto i progetti di legge più curiosi presentati in Parlamento nel 2026",
+    "link": "https://pagellapolitica.it/articoli/proposte-legge-eccentriche-2026-parlamento",
+    "pubblicato": "2026-12-28T09:18:34Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "a7872482972238fc"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-28T11:39:54Z",
+   "in_pagina_dal": "2026-12-28T11:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Flipper parlamentari eccentriche gentilezza proposte | Flipper parlamentari eccentriche gentilezza",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-28T11:40:27Z"
+   },
+   "ultimo_controllo": "2026-12-28T11:39:54Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
