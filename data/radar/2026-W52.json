@@ -3409,11 +3409,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-28T11:40:35Z"
+    "controllato": "2026-12-29T17:20:47Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3465,9 +3465,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-28T11:40:43Z"
+    "controllato": "2026-12-29T17:20:55Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3562,11 +3562,18 @@
       "titolo": "Stesa ai Quartieri Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
       "data": "2026-12-24T07:12:04Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Stesa ai Quartieri Spagnoli, a terra decine di bossoli",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2MyMUo0ZHY1Y0lLbGVVc1dMR29QYWpzRVoyX0RxMlZxMDBKcmpwTVlxd3pBa2o4VGh6dldibHduZTdhSnk2S3o1bVJzcTFtQ1FMQkVJT3I0MEYzc0liTno5VWhFQ0syNFZMTFEzU2NfN0tKYV9saGhodVpPUjlsRU1IOFhsNTBCZVBhVG1kWVJ2Si1nUFZ3ZlVkMDRYVVZHa2xpbl9mbVh4YnB0WTNibDlVSmFnakl0MjdRSk9wLW12a1F3QVpDX9IBzgFBVV95cUxQR0hOb1VpV05FWnplN24tRFFnN0VaT1dQc0M5OTI5di1DcTlwU1B4ZWdzSVZ5WnBfRVhqeng5X3VYbEFfS05OTEZCTG03MXozRDVmUHVIWFR4WDlLcHJjYThsaXJtSThMdFBxcTB4ZVlTbC1MeUg0OFR1VmxvQXJSNXEwNXIzbXllSkRzaVhjV21Pb3plMmhhMDg3MVpXcFFydnVCTTJtYW9qbVA0VDlZOV9NSjBYdjM0ekpFMG1XYlJyWmNQOXBLT2dzMWZoZw?oc=5",
+      "data": "2026-12-24T12:20:00Z"
      }
     ],
-    "controllato": "2026-12-28T11:40:51Z"
+    "controllato": "2026-12-29T17:21:03Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3582,6 +3589,13 @@
      "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html",
      "data": "2026-12-25T10:31:28Z",
      "da": "feed"
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Stesa ai Quartieri Spagnoli, a terra decine di bossoli",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2MyMUo0ZHY1Y0lLbGVVc1dMR29QYWpzRVoyX0RxMlZxMDBKcmpwTVlxd3pBa2o4VGh6dldibHduZTdhSnk2S3o1bVJzcTFtQ1FMQkVJT3I0MEYzc0liTno5VWhFQ0syNFZMTFEzU2NfN0tKYV9saGhodVpPUjlsRU1IOFhsNTBCZVBhVG1kWVJ2Si1nUFZ3ZlVkMDRYVVZHa2xpbl9mbVh4YnB0WTNibDlVSmFnakl0MjdRSk9wLW12a1F3QVpDX9IBzgFBVV95cUxQR0hOb1VpV05FWnplN24tRFFnN0VaT1dQc0M5OTI5di1DcTlwU1B4ZWdzSVZ5WnBfRVhqeng5X3VYbEFfS05OTEZCTG03MXozRDVmUHVIWFR4WDlLcHJjYThsaXJtSThMdFBxcTB4ZVlTbC1MeUg0OFR1VmxvQXJSNXEwNXIzbXllSkRzaVhjV21Pb3plMmhhMDg3MVpXcFFydnVCTTJtYW9qbVA0VDlZOV9NSjBYdjM0ekpFMG1XYlJyWmNQOXBLT2dzMWZoZw?oc=5",
+     "data": "2026-12-24T12:20:00Z",
+     "da": "termometro"
     }
    ],
    "grandi_nei_feed": [
@@ -3629,7 +3643,7 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 47,
+    "risultati": 49,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -3639,9 +3653,9 @@
       "data": "2026-12-27T08:44:00Z"
      }
     ],
-    "controllato": "2026-12-28T11:40:59Z"
+    "controllato": "2026-12-29T17:21:11Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3678,11 +3692,11 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-28T11:41:07Z"
+    "controllato": "2026-12-29T17:21:19Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3713,9 +3727,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-28T11:41:11Z"
+    "controllato": "2026-12-29T17:21:23Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3746,9 +3760,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-28T11:41:19Z"
+    "controllato": "2026-12-29T17:21:31Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4238,11 +4252,11 @@
     "domanda": "BBC Zelensky corruzione servizio ministro | BBC Zelensky corruzione servizio",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-28T11:41:27Z"
+    "controllato": "2026-12-29T17:21:39Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4277,12 +4291,22 @@
      "link": "https://www.lacnews24.it/politica/capodanno-a-cosenza-ordinanza-anti-alcol-per-il-concerto-in-piazza-scoppia-la-polemica-sui-divieti-ikkv03h6",
      "pubblicato": "2026-12-28T10:02:41Z",
      "canale": "rss"
+    },
+    {
+     "id": "b31d1b7c6105c376",
+     "fonte": "quotidianodelsud",
+     "titolo": "Capodanno a Cosenza, stretta sulla somministrazione di alcolici",
+     "estratto": "Il Quotidiano del Sud Capodanno a Cosenza, stretta sulla somministrazione di alcolici L’ordinanza comunale pone specifici divieti riguardo alla somministrazione di alcolici a Capodanno a Cosenza…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/locale/2026/12/28/capodanno-a-cosenza-stretta-sulla-somministrazione-di-alcolici",
+     "pubblicato": "2026-12-28T16:34:26Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "cbc798274913514b",
     "a03413456928cce1",
-    "799b8fc8d51e25a8"
+    "799b8fc8d51e25a8",
+    "b31d1b7c6105c376"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-26T10:08:33Z",
@@ -4350,6 +4374,13 @@
      "titolo": "Capodanno, al via il piano della mobilità per il doppio concerto in piazza Libertà. Ecco divieti e informazioni",
      "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/capodanno-a-bari-al-via-i-preparativi-per-il-doppio-concerto-del-31-dicembre-e-dell-1-gennaio-tutti-i-divieti-e-le-informazioni-eb917cf9-41df-4210-a54d-6a6542421xlk.shtml",
      "data": "2026-12-26T09:08:05Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Capodanno 2027, divieti e ordinanze nelle grandi città italiane: da Milano a Roma",
+     "link": "https://tg24.sky.it/cronaca/2026/12/28/capodanno-2027-divieti-ordinanze-grandi-citta",
+     "data": "2026-12-28T12:07:27Z",
      "da": "feed"
     }
    ]
@@ -5063,7 +5094,7 @@
     "domanda": "Bari vandalizzato responsabile individuato Crocifisso",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5080,9 +5111,9 @@
       "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2026-12-28T11:41:35Z"
+    "controllato": "2026-12-29T17:21:47Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5514,7 +5545,8 @@
     "6b5b79293c46dbb1",
     "f2e9c4a77b612e6c",
     "6dfffbf7ad9e6123",
-    "26f952733d16e778"
+    "26f952733d16e778",
+    "eb01d0d9e4958b6e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-27T19:50:23Z",
@@ -5826,11 +5858,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2265174/alluvioni-quasi-un-miliardo-per-la-sicurezza-del-territorio-in-puglia.html",
      "pubblicato": "2026-12-26T18:57:47Z",
      "canale": "rss"
+    },
+    {
+     "id": "6ae3b0eb4338215e",
+     "fonte": "repubblicasud",
+     "titolo": "Puglia, allarme Intelligenza artificiale sui lavoratori: “Già a rischio 66mila in dieci città”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/puglia_allarme_intelligenza_artificiale_sui_lavoratori_gia_a_rischio_66mila_in_dieci_citta-425832134/",
+     "pubblicato": "2026-12-29T06:31:09Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "af956cf4aa9c39b4",
-    "d9529e4cbfd33a6d"
+    "d9529e4cbfd33a6d",
+    "6ae3b0eb4338215e"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-27T19:50:23Z",

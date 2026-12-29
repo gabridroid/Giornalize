@@ -83,9 +83,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-28T11:40:11Z"
+    "controllato": "2026-12-29T17:21:51Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -122,7 +122,7 @@
     "domanda": "Russia intelligence attaccherà analisti baltici | Russia intelligence attaccherà analisti",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Il Giornale",
@@ -132,9 +132,9 @@
       "data": "2026-12-28T07:55:27Z"
      }
     ],
-    "controllato": "2026-12-28T11:40:19Z"
+    "controllato": "2026-12-29T17:21:59Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -171,14 +171,30 @@
     "domanda": "Flipper parlamentari eccentriche gentilezza proposte | Flipper parlamentari eccentriche gentilezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-28T11:40:27Z"
+    "controllato": "2026-12-29T17:22:15Z"
    },
-   "ultimo_controllo": "2026-12-28T11:39:54Z",
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Le proposte di legge più curiose del 2026, dai flipper alla giornata della gentilezza",
+     "link": "https://tg24.sky.it/politica/2026/12/29/parlamento-proposte-legge-piu-curiose-2026",
+     "data": "2026-12-29T15:50:02Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Le proposte di legge più curiose del 2026, dai flipper alla giornata della gentilezza",
+     "link": "https://tg24.sky.it/politica/2026/12/29/parlamento-proposte-legge-piu-curiose-2026",
+     "data": "2026-12-29T15:50:02Z",
+     "da": "feed"
+    }
+   ]
   },
   "3f32b5d3c4d92c24": {
    "id": "3f32b5d3c4d92c24",
@@ -201,11 +217,21 @@
      "link": "https://bari.repubblica.it/cronaca/2026/12/28/news/bari_festa_capodanno_palco_pooh_fred_de_palma_divieti-425830804/",
      "pubblicato": "2026-12-28T15:01:32Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "bae7420ee5eee4ac",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Capodanno a Bari, prende forma il palco per i Pooh e Fred De Palma: due i varchi d'accesso in piazza",
+     "estratto": "Inoltre l’Amtab ha predisposto alcune variazioni di percorso e un piano straordinario della mobilità urbana, con potenziamento del servizio park&ride e attivazione di collegamenti speciali notturni",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2267410/capodanno-a-bari-via-al-montaggio-del-palco-per-i-pooh-e-fred-de-palma-due-i-varchi-d-accesso-in-piazza.html",
+     "pubblicato": "2026-12-28T15:26:45Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "3f32b5d3c4d92c24",
-    "21b0de26160cbef5"
+    "21b0de26160cbef5",
+    "bae7420ee5eee4ac"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-28T22:33:13Z",
@@ -531,7 +557,8 @@
    "membri": [
     "925ba9ef6730b239",
     "5120e471e7887526",
-    "52e2b89bd2abec14"
+    "52e2b89bd2abec14",
+    "35520a062ede14bf"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T07:14:55Z",
@@ -547,7 +574,15 @@
    },
    "ultimo_controllo": "2026-12-29T07:14:55Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_b08d2bbf-bb7a-489c-b88c-d00e97323d0d.html",
+     "data": "2026-12-29T05:46:30Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "ANSA",
@@ -605,6 +640,520 @@
     "controllato": "2026-12-29T07:15:33Z"
    },
    "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "e9689a3f0da5887c": {
+   "id": "e9689a3f0da5887c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "e9689a3f0da5887c",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "«Soldi per il giudice e il commissario»: inchiesta per concussione, perquisiti uno studio legale e una commercialista a Lecce",
+    "estratto": "Due avvisi di garanzia nell’indagine della Procura di Potenza nata dalla denuncia di un farmacista salentino. Indagato anche l’ex giudice Alessandro Silvestrini: l’ipotesi è che siano stati chiesti…",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2267754/soldi-per-il-giudice-e-il-commissario-inchiesta-per-concussione-perquisiti-uno-studio-legale-e-una-commercialista-a-lecce.html",
+    "pubblicato": "2026-12-28T20:31:17Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ef805eabb4f20134",
+     "fonte": "repubblicasud",
+     "titolo": "“Soldi per il buon esito di un concordato”: indagati a Lecce ex giudice, avvocato e commercialista",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/soldi_per_il_buon_esito_di_un_concordato_indagati_a_lecce_ex_giudice_avvocato_e_commercialista-425832639/",
+     "pubblicato": "2026-12-29T09:52:46Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "934650280ed4da80",
+     "fonte": "quotidianodelsud",
+     "titolo": "Lecce, due presunti abusi sessuali su turista spagnola: due indagati",
+     "estratto": "Il Quotidiano del Sud Lecce, due presunti abusi sessuali su turista spagnola: due indagati Salento, due uomini di Lecce indagati per presunti abusi sessuali su turista spagnola 19enne: incidente…",
+     "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/nera/2026/12/29/lecce-due-presunti-abusi-sessuali-su-turista-spagnola-due-indagati",
+     "pubblicato": "2026-12-29T13:09:31Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "e9689a3f0da5887c",
+    "ef805eabb4f20134",
+    "934650280ed4da80"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce commercialista commissario concussione perquisiti | Lecce commercialista commissario concussione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-29T17:19:27Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "da4104af7658c18e": {
+   "id": "da4104af7658c18e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "da4104af7658c18e",
+    "fonte": "repubblicasud",
+    "titolo": "Napoli, neonato di un mese muore al Santobono in seguito ad incidente",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/28/news/neonato_morto_incidente_caserta_napoli-425830514/",
+    "pubblicato": "2026-12-28T12:29:11Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "4a534fca47173c10",
+     "fonte": "ilmattino",
+     "titolo": "Cervino, schianto nella notte di Natale: auto finisce contro un muro, muore neonato di un mese",
+     "estratto": "Una tragedia che ha spezzato le festività e lasciato nello sconforto tre comunità. È morto, nel reparto di Rianimazione neonatale dell?ospedale pediatrico Santobono di...",
+     "link": "https://www.ilmattino.it/caserta/cervino_incidente_notte_natale_auto_contro_muro_morto_neonato-9975245.html",
+     "pubblicato": "2026-12-28T23:20:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "da4104af7658c18e",
+    "4a534fca47173c10"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Santobono incidente neonato seguito | Napoli Santobono incidente neonato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 28,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Neonato di un mese morto al Santobono dopo un incidente a Cervino (Caserta) la notte di Natale",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2JMcWlCLVNQb0hnSzBOcGN3T3kzdFZyalhaQWZwbk5HRU4zM2RVZDFHOFY4ckY2YXZQVmFRb3hYRmk3d1RmZDlIZ2NpZVNia3pHYzJadkVRVS13YkFYUG9HbVhTQk9nbWFRTGE1M0xGNmtMSm16OV9fOFZxNGNqQWVVM2NuQ3A0UzBfY1o2QTRaaWRZZFpDTXJ4S04xYjNRR0ZvNGRHTVNVMjg2YkU3MTRTZlc2aVplVFpveS15bFM?oc=5",
+      "data": "2026-12-28T12:01:35Z"
+     }
+    ],
+    "controllato": "2026-12-29T17:19:31Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Neonato di un mese morto al Santobono dopo un incidente a Cervino (Caserta) la notte di Natale",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2JMcWlCLVNQb0hnSzBOcGN3T3kzdFZyalhaQWZwbk5HRU4zM2RVZDFHOFY4ckY2YXZQVmFRb3hYRmk3d1RmZDlIZ2NpZVNia3pHYzJadkVRVS13YkFYUG9HbVhTQk9nbWFRTGE1M0xGNmtMSm16OV9fOFZxNGNqQWVVM2NuQ3A0UzBfY1o2QTRaaWRZZFpDTXJ4S04xYjNRR0ZvNGRHTVNVMjg2YkU3MTRTZlc2aVplVFpveS15bFM?oc=5",
+     "data": "2026-12-28T12:01:35Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "01e2d31061d2ae1d": {
+   "id": "01e2d31061d2ae1d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "01e2d31061d2ae1d",
+    "fonte": "repubblicasud",
+    "titolo": "Capodanno in piazza a Palermo, solo 40 pass per le persone con disabilità su 17 mila posti",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/26/news/capodanno_in_piazza_a_palermo_solo_40_pass_per_le_persone_con_disabilita_su_17_mila_posti-425827181/",
+    "pubblicato": "2026-12-26T18:24:42Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "73a45f879f178456",
+     "fonte": "giornaledisicilia",
+     "titolo": "Concerto di Capodanno a Palermo, la Regione rinuncia a 40 posti: andranno ai disabili",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/29/concerto-di-capodanno-a-palermo-la-regione-rinuncia-a-40-posti-andranno-ai-disabili-3c421d9a-6d0e-46b8-8919-44fc3902d191/",
+     "pubblicato": "2026-12-29T14:45:51Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "01e2d31061d2ae1d",
+    "73a45f879f178456"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Palermo disabilità Capodanno persone piazza | Palermo disabilità Capodanno persone",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 96,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Capodanno a Palermo, Regione rinuncia a spazi per aumentare posti a disabili",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQb21LNkc2LWhZUFlMUHFnNktXbXFWeHdPYlBpR19fNmJkUHZZNjVoSGNZYWhZRk5NS3YxOTBHcElPaXA5MnRkaXpwWktBa2VJNlN2WE1abThGWXRyOURJYVNBV3RYNXRkbDhNQ1hmQmR0WDFIWGZOQWVncFFmbUJwMFBadGV5enV1T2M4SXJ0NExJc3R4eHhrV3Y3SkYyeDU0UWpZLWlmRldzaFlYUWVkQnNwdEFXZ1JJTnJtUm83UXZ1dUppY3d2VmpNRTFQSzN2N3UwYVZfdEpnSzBWMHVQTXJuMVRRdmI5Q3Nna1FIb29uUk5IMF9PejVIZkIwTlJZZzQ0czNXNXAyNXJVNF9fellEakwzUndwN1QycNIBogJBVV95cUxNYUV1TUYxN2FEdlctRFdUdUNWLUNPOXI5TnAwSjg3bXVEZ29UdTRVOHJHRjJPOGVnT3ZhRUYxMGg5SlZWSXZUTVdsbmhlWGN3ZUhia2U2RG9vODJHQ3pEcjRJOFZGbjRpdDZ1VElBTjR2OFdXbWhJXzI3RmdaRWRaNmJiWlgyTU5OMUNWVkpBVF9EN2ptZHE5VENfalgwYU52MTJtamtEM1ZqaFB2RDZmbGg5dGRmakZwaDlacmRqa3NYN3dQNm05TnZDakxHMVdGajFfV09XRHJDbHprelktSm5ySjZDSmt1UnFJSFZET1EwcU1kZHZpOUkyN1dmaGN1UEJJZXlvYmJvUWlrbFdUekh1dUpfbUNFOHhmd190anB3dw?oc=5",
+      "data": "2026-12-29T14:38:00Z"
+     }
+    ],
+    "controllato": "2026-12-29T17:19:39Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Capodanno a Palermo, Regione rinuncia a spazi per aumentare posti a disabili",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQb21LNkc2LWhZUFlMUHFnNktXbXFWeHdPYlBpR19fNmJkUHZZNjVoSGNZYWhZRk5NS3YxOTBHcElPaXA5MnRkaXpwWktBa2VJNlN2WE1abThGWXRyOURJYVNBV3RYNXRkbDhNQ1hmQmR0WDFIWGZOQWVncFFmbUJwMFBadGV5enV1T2M4SXJ0NExJc3R4eHhrV3Y3SkYyeDU0UWpZLWlmRldzaFlYUWVkQnNwdEFXZ1JJTnJtUm83UXZ1dUppY3d2VmpNRTFQSzN2N3UwYVZfdEpnSzBWMHVQTXJuMVRRdmI5Q3Nna1FIb29uUk5IMF9PejVIZkIwTlJZZzQ0czNXNXAyNXJVNF9fellEakwzUndwN1QycNIBogJBVV95cUxNYUV1TUYxN2FEdlctRFdUdUNWLUNPOXI5TnAwSjg3bXVEZ29UdTRVOHJHRjJPOGVnT3ZhRUYxMGg5SlZWSXZUTVdsbmhlWGN3ZUhia2U2RG9vODJHQ3pEcjRJOFZGbjRpdDZ1VElBTjR2OFdXbWhJXzI3RmdaRWRaNmJiWlgyTU5OMUNWVkpBVF9EN2ptZHE5VENfalgwYU52MTJtamtEM1ZqaFB2RDZmbGg5dGRmakZwaDlacmRqa3NYN3dQNm05TnZDakxHMVdGajFfV09XRHJDbHprelktSm5ySjZDSmt1UnFJSFZET1EwcU1kZHZpOUkyN1dmaGN1UEJJZXlvYmJvUWlrbFdUekh1dUpfbUNFOHhmd190anB3dw?oc=5",
+     "data": "2026-12-29T14:38:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "bc9945316e0ebd50": {
+   "id": "bc9945316e0ebd50",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bc9945316e0ebd50",
+    "fonte": "lacnews24",
+    "titolo": "Inchiesta Teorema, Manica resta ai domiciliari: il Riesame conferma la misura dopo il rinvio della Cassazione",
+    "estratto": "L’ex vicepresidente della Provincia di Crotone è accusato di essere il dominus del sistema di affidamenti illeciti a ditte e professionisti amici. Respinto il ricorso della difesa, tra trenta giorni…",
+    "link": "https://www.lacnews24.it/cronaca/inchiesta-teorema-manica-resta-ai-domiciliari-il-riesame-conferma-la-misura-dopo-il-rinvio-della-cassazione-s6u31fjd",
+    "pubblicato": "2026-12-28T17:18:31Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "85741b33775666aa",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Inchiesta sulle Motorizzazioni, il Riesame conferma i domiciliari per il tarantino Cosimo Cirasino",
+     "estratto": "",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2268616/inchiesta-sulle-motorizzazioni-il-riesame-conferma-i-domiciliari-per-il-51enne-cirasino.html",
+     "pubblicato": "2026-12-29T13:11:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bc9945316e0ebd50",
+    "85741b33775666aa"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Inchiesta Teorema Manica Riesame Cassazione | Inchiesta Teorema Manica Riesame",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [],
+    "controllato": "2026-12-29T17:19:47Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "0b06030a04cf503b": {
+   "id": "0b06030a04cf503b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "0b06030a04cf503b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Tornano le Frecce Tricolori a Bari: il cielo sarà tricolore per San Nicola",
+    "estratto": "L'ultima esibizione acrobatica completa (e non il semplice sorvolo) risale ormai a quattro anni fa",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2267629/tornano-le-frecce-tricolori-a-bari-il-cielo-sara-tricolore-per-san-nicola.html",
+    "pubblicato": "2026-12-28T18:25:45Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c5d27fce013edffa",
+     "fonte": "repubblicasud",
+     "titolo": "Le Frecce Tricolori tornano a Bari per san Nicola: appuntamento l’8 maggio. Nel 2026 solo un sorvolo",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/frecce_tricolori_bari_san_nicola_8_maggio_2026_solo_sorvolo-425832934/",
+     "pubblicato": "2026-12-29T11:32:17Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "0b06030a04cf503b",
+    "c5d27fce013edffa"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Frecce Tricolori Bari San Nicola | Frecce Tricolori Bari San",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 26,
+    "grandi": [],
+    "controllato": "2026-12-29T17:19:55Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "951702ff9909f703": {
+   "id": "951702ff9909f703",
+   "sezione": "territori",
+   "notizia": {
+    "id": "951702ff9909f703",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "La Finanza torna all’Università del Salento: acquisite altre carte sui finanziamenti della Regione a Eka",
+    "estratto": "Nel mirino lo spin-off fondato dall’ex assessore Alessandro Delli Noci e da Maurizio Laforgia, figlio dell'ex rettore. Gli accertamenti sono partiti a gennaio",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2267641/inchiesta-su-delli-noci-blitz-della-finanza-alluniversita-del-salento-acquisite-carte-sui-finanziamenti-a-eka.html",
+    "pubblicato": "2026-12-28T19:28:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "0d4b6ffb68296a81",
+     "fonte": "repubblicasud",
+     "titolo": "La finanza a UniSalento: presi documenti su Eka. È una società spin-off dell’ex assessore Delli Noci",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/lecce_finanza_unisalento_documenti_eka_spin-off_ex_assessore_delli_noci-425832598/",
+     "pubblicato": "2026-12-29T09:38:42Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "951702ff9909f703",
+    "0d4b6ffb68296a81"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Finanza Università Salento Regione Eka | Finanza Università Salento Regione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Fondi pubblici a uno spin-off di Unisalento, la Finanza acquisisce nuovi atti",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXlmcFdLcTkwRV9sNlh3SWRqV0t6c0YtM29JX3hFejRNQ3k2MWx6MjFmaGw1TWI5b2RVekNtVEJ4NVJBWWNmLW5COWdrQjA2R2gwQ3lBYXUyNW5LbHE0c1NJNER5Tkp6RGZVV0xfajdBN1hsTzBvbFhQejhXVUVxMmdrQjlLUkZMcU5TckE4MUFnYkZqbm0zZzdVLV80UmN4QllSUDJGbGtsRjhnb3VydThKZ1o5UG1NNGs4blYtb0EtNzRmYjBIa3AyZUpyOHUwbExCUGdZbHRNOEpJbDV0cEJjYlk2RmJaMXpLdmMzNGQ5QlA5Q0pzSXBuclVWd9IBgwJBVV95cUxNYW1qX2hKdjVncFpUUDdEeVhqcnQwekJmYlREem5HaGlyeEpud0NTV2JIa1JsLUk5UFhWWTJBdjJ0RG1HT0xwTDQwUjV0VC00WXg1SmlJNHZOX3hkaHdxLVlQT193Z2Z4TE4teTAxNDhrd1pqQTU0Y3BIb2RHaVpKVWdiSVFRbDlmenZ5eXJhN3NHRmVQTFdSdHRidkVqNUszSVYzS05LeHdsQmdfTDhxWVJIVkhkN2t2OGRuVXlEYXZLZVNhZDQ4WWlkSURDcGdlMk5XUWxjcXpjOWthcEMtdDRCel9JT201MnQwUFUzazlIZFNMSTMwRzRfM2ZTel9wRTNV?oc=5",
+      "data": "2026-12-28T20:06:00Z"
+     }
+    ],
+    "controllato": "2026-12-29T17:20:03Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Fondi pubblici a uno spin-off di Unisalento, la Finanza acquisisce nuovi atti",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdXlmcFdLcTkwRV9sNlh3SWRqV0t6c0YtM29JX3hFejRNQ3k2MWx6MjFmaGw1TWI5b2RVekNtVEJ4NVJBWWNmLW5COWdrQjA2R2gwQ3lBYXUyNW5LbHE0c1NJNER5Tkp6RGZVV0xfajdBN1hsTzBvbFhQejhXVUVxMmdrQjlLUkZMcU5TckE4MUFnYkZqbm0zZzdVLV80UmN4QllSUDJGbGtsRjhnb3VydThKZ1o5UG1NNGs4blYtb0EtNzRmYjBIa3AyZUpyOHUwbExCUGdZbHRNOEpJbDV0cEJjYlk2RmJaMXpLdmMzNGQ5QlA5Q0pzSXBuclVWd9IBgwJBVV95cUxNYW1qX2hKdjVncFpUUDdEeVhqcnQwekJmYlREem5HaGlyeEpud0NTV2JIa1JsLUk5UFhWWTJBdjJ0RG1HT0xwTDQwUjV0VC00WXg1SmlJNHZOX3hkaHdxLVlQT193Z2Z4TE4teTAxNDhrd1pqQTU0Y3BIb2RHaVpKVWdiSVFRbDlmenZ5eXJhN3NHRmVQTFdSdHRidkVqNUszSVYzS05LeHdsQmdfTDhxWVJIVkhkN2t2OGRuVXlEYXZLZVNhZDQ4WWlkSURDcGdlMk5XUWxjcXpjOWthcEMtdDRCel9JT201MnQwUFUzazlIZFNMSTMwRzRfM2ZTel9wRTNV?oc=5",
+     "data": "2026-12-28T20:06:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "6c5922b9cc07ebde": {
+   "id": "6c5922b9cc07ebde",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6c5922b9cc07ebde",
+    "fonte": "ilmattino",
+    "titolo": "Regione Campania, più assunzioni: è lo stop ai ?comandati?. Si torna al lavoro sulla legge del fine vita",
+    "estratto": "Una quarantina di assunzioni attraverso i concorsi, per dare al Consiglio regionale una struttura stabile e ridurre nel tempo il ricorso ai comandati, i dipendenti presi in prestito da altre...",
+    "link": "https://www.ilmattino.it/napoli/politica/regione_campania_assunzioni_legge_fine_vita_manfredi-9975283.html",
+    "pubblicato": "2026-12-28T23:15:02Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "a182e664cb5d8bcd",
+     "fonte": "repubblicasud",
+     "titolo": "Consiglio regionale, pronto il concorso per 40 assunzioni: freno ai \"comandati\" dei politici",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/29/news/consiglio_regionale_assunzioni_comandati_dei_politici-425831937/",
+     "pubblicato": "2026-12-28T23:35:39Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6c5922b9cc07ebde",
+    "a182e664cb5d8bcd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Regione Campania assunzioni comandati lavoro | Regione Campania assunzioni comandati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Consiglio regionale della Campania, Manfredi annuncia i concorsi: 20 posti a selezione pubblica",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2ZTZUJ0NE41OV9KVmRMVm4ydGZmSWh0SEVfbkhJbDdVRFpzbTJwOWVzMzJwRkdIS1ktR3AyRzNfR0E3cndvdXF4UEh6TTJnd3ktbGZ2TGZPUk5xRU4zUms0Vmo4eEhKcXBaTzdEdWNzYzZIeHJSa0hvRG9reEhUVUIwVG8wb3ZmUXlFMWxsQVp2M1dfd0pOcFJ6a0w3cHZiaFhOWFZGLUxLMjFSMi15cVJvcmotbzVVVldKRFV5NEVNQQ?oc=5",
+      "data": "2026-12-29T05:56:28Z"
+     }
+    ],
+    "controllato": "2026-12-29T17:20:11Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Consiglio regionale della Campania, Manfredi annuncia i concorsi: 20 posti a selezione pubblica",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2ZTZUJ0NE41OV9KVmRMVm4ydGZmSWh0SEVfbkhJbDdVRFpzbTJwOWVzMzJwRkdIS1ktR3AyRzNfR0E3cndvdXF4UEh6TTJnd3ktbGZ2TGZPUk5xRU4zUms0Vmo4eEhKcXBaTzdEdWNzYzZIeHJSa0hvRG9reEhUVUIwVG8wb3ZmUXlFMWxsQVp2M1dfd0pOcFJ6a0w3cHZiaFhOWFZGLUxLMjFSMi15cVJvcmotbzVVVldKRFV5NEVNQQ?oc=5",
+     "data": "2026-12-29T05:56:28Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "81fdd9091bb3bdd7": {
+   "id": "81fdd9091bb3bdd7",
+   "sezione": "territori",
+   "notizia": {
+    "id": "81fdd9091bb3bdd7",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, il tram torna sulla Riviera di Chiaia dopo quasi 17 anni: ecco le prime prove notturne",
+    "estratto": "«Questa notte. Dopo quasi 17 anni? Grazie a tutti quelli che ci hanno lavorato e ci lavoreranno». Con queste parole, accompagnate dall?immagine del tram ANM...",
+    "link": "https://www.ilmattino.it/napoli/citta/napoli_tram_torna_sulla_riviera_di_chiaia_dopo_quasi_17_anni_le_prime_prove_notturne-9976447.html",
+    "pubblicato": "2026-12-29T08:44:50Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "7d6f1291df7f67a4",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, torna il tram in piazza Vittoria: scattano le prove notturne",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/29/news/napoli_tram-425832614/",
+     "pubblicato": "2026-12-29T09:45:11Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "81fdd9091bb3bdd7",
+    "7d6f1291df7f67a4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Riviera Chiaia notturne torna | Napoli Riviera Chiaia notturne",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-29T17:20:19Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "aedf7522e0b2ef68": {
+   "id": "aedf7522e0b2ef68",
+   "sezione": "territori",
+   "notizia": {
+    "id": "aedf7522e0b2ef68",
+    "fonte": "repubblicasud",
+    "titolo": "Francesco Diviesti ucciso e carbonizzato, giudizio immediato per gli imputati",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/francesco_diviesti_ucciso_e_carbonizzato_giudizio_immediato_per_gli_indagati-425833402/",
+    "pubblicato": "2026-12-29T14:54:40Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "0341639e172ed6ce",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Omicidio Diviesti, giudizio immediato per presunti autori e complici. Il 26enne fu ritrovato carbonizzato I NOMI",
+     "estratto": "Tra le accuse contestate a vario titolo: concorso in omicidio volontario premeditato con le aggravanti del metodo mafioso e dei motivi abietti, distruzione e occultamento di cadavere, tentata…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2268725/omicidio-diviesti-giudizio-immediato-per-presunti-autori-e-complici-il-corpo-del-26enne-fu-ritrovato-carbonizzato-i-nomi.html",
+     "pubblicato": "2026-12-29T15:02:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "aedf7522e0b2ef68",
+    "0341639e172ed6ce"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Francesco Diviesti carbonizzato immediato giudizio | Francesco Diviesti carbonizzato immediato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-29T17:20:27Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "39bb9012b486ba5e": {
+   "id": "39bb9012b486ba5e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "39bb9012b486ba5e",
+    "fonte": "repubblicasud",
+    "titolo": "Traffico di droga sull’asse Palermo – Torino, sei arresti e trenta indagati",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/29/news/traffico_di_droga_sull_asse_palermo__torino_sei_arresti_30_indagati-425833450/",
+    "pubblicato": "2026-12-29T15:09:41Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "2187638f840d9e40",
+     "fonte": "giornaledisicilia",
+     "titolo": "Droga sull'asse Palermo-Torino, il blitz della Guardia di Finanza. Il video",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/29/droga-sullasse-palermo-torino-il-blitz-della-guardia-di-finanza-b4afd146-2b74-4da4-9061-f5f78897be03/",
+     "pubblicato": "2026-12-29T16:08:59Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "39bb9012b486ba5e",
+    "2187638f840d9e40"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T17:19:08Z",
+   "in_pagina_dal": "2026-12-29T17:19:08Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Palermo Torino Traffico indagati arresti | Palermo Torino Traffico indagati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-29T17:20:35Z"
+   },
+   "ultimo_controllo": "2026-12-29T17:19:08Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
