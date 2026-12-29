@@ -37,11 +37,11 @@
     "domanda": "Vibo Romeo Brosio Condello Provincia | Vibo Romeo Brosio Condello",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 27,
     "grandi": [],
-    "controllato": "2026-12-28T01:14:06Z"
+    "controllato": "2026-12-29T07:21:50Z"
    },
-   "ultimo_controllo": "2026-12-28T01:13:50Z",
+   "ultimo_controllo": "2026-12-29T07:14:55Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -236,6 +236,13 @@
      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdzJJQ29ENVF4dEFMUGVnVXE0dDFxd3ZZM3I3Mmx6X1l6VlZnVU9ibmxOS3pVTHVONHozemtmRldIN0hfaVc2N0R0OUhNbk9ZNVdjTUFmRzNOREk3RVB5TWFraWFEcXNpbGQ1QVFmMzdYZnlyNDNTZVRXTUV2V3NKUGRmTC0zUUpId3JYZFhDZEdVZHl3RUZjaWdFejJfOFZTSWRMdHRKX0VFMUliWEtUVDN1WU4xVXJ0Z2xPWnppczZxQVVkcGt2REFJX1dlQTRZU2twbDZOSzJVTk1xNVRiOW9tOXhDQWJTMl9YalA1b9IB9AFBVV95cUxPT2lKTE1sMjVkZUJjeF9sb1VpRXA1elRtalRsZFhlZTd5alFiVU1UUmJObzVEWC1ValcyczdEa193YjVlRzMtcEZjeUxtS2wwQmh3TXhVbHF2Rkk3dVBtblB2eTdWT2hTVktrZkJJOEVCaV8yZG9kaVhWYWItQUk0ZmlhcmstZlo0UVEzd2JjU3Y2UVpQUXdRMlE3TlVkOUNpN2NqX01XNW5aWXVhclFFLTdXSEh6X1M2SkFvYy0yVk9tUmVWRklNZ09IWExrRE9JNkZ5eUtELW54YmllczdLR2VmcnVKMERFeUV6ZXlqbUlqVDk1?oc=5",
      "data": "2026-12-28T14:35:00Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Capodanno, al via il piano della mobilità per il doppio concerto in piazza Libertà. Ecco divieti e informazioni",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/capodanno-a-bari-al-via-i-preparativi-per-il-doppio-concerto-del-31-dicembre-e-dell-1-gennaio-tutti-i-divieti-e-le-informazioni-eb917cf9-41df-4210-a54d-6a6542421xlk.shtml",
+     "data": "2026-12-26T09:08:05Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": [
@@ -427,6 +434,179 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "46a161c4f3cd44b8": {
+   "id": "46a161c4f3cd44b8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "46a161c4f3cd44b8",
+    "fonte": "repubblicasud",
+    "titolo": "Lorenzo Spasiano, ucciso sotto casa a Miano. Nuova pista da una bolletta del calcioscommesse",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/28/news/lorenzo_spasiano_ucciso_sotto_casa_a_miano_nuova_pista_da_una_bolletta_del_calcioscommesse-425829639/",
+    "pubblicato": "2026-12-28T07:00:52Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "ffe22e3758f730fd",
+     "fonte": "ilmattino",
+     "titolo": "Miano, omicidio del 21enne Lorenzo Spasiano: la Dda batte la pista del calcioscommesse",
+     "estratto": "Una giocata al calcio scommesse. Aveva puntato cinquanta euro sulla partita Francia-Iraq agli ultimi Mondiali di calcio, aveva ottenuto una vincita di 260 euro. Soldi che avrebbe dovuto incassare...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/miano_omicidio_lorenzo_spasiano_indagini_dda_ipotesi_calcioscommesse-9975098.html",
+     "pubblicato": "2026-12-29T00:20:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "46a161c4f3cd44b8",
+    "ffe22e3758f730fd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T07:14:55Z",
+   "in_pagina_dal": "2026-12-29T07:14:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lorenzo Spasiano Miano calcioscommesse bolletta | Lorenzo Spasiano Miano calcioscommesse",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Omicidio Spasiano, nuova pista dal calcioscommesse",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1VjOFBsWi1sNWU0bmxxYUFseDZscm1HNXV3SURpdTNXUkZmR3l4V0NXRDlPYjNaSDZ2Vnk1OTh6b19ndDVWNDdCclh2SmtLUlJhTlgxRzFkVjAxa1FNYi1vMkhud3FiY2k5cUZMalhMTWJ3SlRSTkhJLWFGeVVQRFhsUXNaQnVIS2tDRERFcEcteFFmcHRLdjAzekdjN2NSekw5XzBRUmtMYUd2QVHSAbMBQVVfeXFMTzRmSUdTQnVqRFo5UERGdkZxaUUwZjhHVE9JWlk3Rnp6VElldWdjZXhpNl9zMGc2U1dCZDRScU5VUmMzNUZuSlRsaElQNVBMQzdjUXdVcE5HdGp2Q3d5Q3lrRkNQY1RJbkdYOHozZ0tNX0xvZlpoU1ViUVVLWWtsa0IyZVdKNU9hYVBzcUtwVXFNQ2JuS3doSVNCWXo2THJYUnJ4SnpDWlVrLUxQU0owMTZlSG8?oc=5",
+      "data": "2026-12-28T11:56:00Z"
+     }
+    ],
+    "controllato": "2026-12-29T07:15:13Z"
+   },
+   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Omicidio Spasiano, nuova pista dal calcioscommesse",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1VjOFBsWi1sNWU0bmxxYUFseDZscm1HNXV3SURpdTNXUkZmR3l4V0NXRDlPYjNaSDZ2Vnk1OTh6b19ndDVWNDdCclh2SmtLUlJhTlgxRzFkVjAxa1FNYi1vMkhud3FiY2k5cUZMalhMTWJ3SlRSTkhJLWFGeVVQRFhsUXNaQnVIS2tDRERFcEcteFFmcHRLdjAzekdjN2NSekw5XzBRUmtMYUd2QVHSAbMBQVVfeXFMTzRmSUdTQnVqRFo5UERGdkZxaUUwZjhHVE9JWlk3Rnp6VElldWdjZXhpNl9zMGc2U1dCZDRScU5VUmMzNUZuSlRsaElQNVBMQzdjUXdVcE5HdGp2Q3d5Q3lrRkNQY1RJbkdYOHozZ0tNX0xvZlpoU1ViUVVLWWtsa0IyZVdKNU9hYVBzcUtwVXFNQ2JuS3doSVNCWXo2THJYUnJ4SnpDWlVrLUxQU0owMTZlSG8?oc=5",
+     "data": "2026-12-28T11:56:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "925ba9ef6730b239": {
+   "id": "925ba9ef6730b239",
+   "sezione": "territori",
+   "notizia": {
+    "id": "925ba9ef6730b239",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Oltre 171mila fuochi d'artificio sequestrati nel Foggiano, più di 50 kg di esplosivo",
+    "estratto": "L'operazione condotta dalla Guardia di Finanza: sono quattro i denunciati",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2267181/oltre-171mila-fuochi-d-artificio-sequestrati-nel-foggiano-piu-di-50-kg-di-esplosivo.html",
+    "pubblicato": "2026-12-28T11:58:46Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5120e471e7887526",
+     "fonte": "lacnews24",
+     "titolo": "Porto di Gioia Tauro, distrutto un ingente quantitativo di materiale esplodente illegale: intervento degli artificieri dell'Esercito",
+     "estratto": "Completate le operazioni di brillamento dei prodotti pirotecnici sequestrati perché privi delle autorizzazioni e delle certificazioni di sicurezza. Attività condotta da Dogane e Guardia di finanza…",
+     "link": "https://www.lacnews24.it/cronaca/porto-di-gioia-tauro-distrutto-un-ingente-quantitativo-di-materiale-esplodente-illegale-intervento-degli-artificieri-dellesercito-chwfk0ch",
+     "pubblicato": "2026-12-29T06:10:45Z",
+     "canale": "rss"
+    },
+    {
+     "id": "52e2b89bd2abec14",
+     "fonte": "giornaledisicilia",
+     "titolo": "Fuochi d'artificio illegali vicino a una stufa accesa, due arresti nel Varesotto",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/29/fuochi-dartificio-illegali-vicino-a-una-stufa-accesa-due-arresti-nel-varesotto-dbcc38e0-11db-4351-838e-d18276de7e7b/",
+     "pubblicato": "2026-12-29T06:57:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "925ba9ef6730b239",
+    "5120e471e7887526",
+    "52e2b89bd2abec14"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T07:14:55Z",
+   "in_pagina_dal": "2026-12-29T07:14:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Foggiano 171 sequestrati artificio esplosivo | Foggiano 171 sequestrati artificio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 11,
+    "grandi": [],
+    "controllato": "2026-12-29T07:15:17Z"
+   },
+   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_b08d2bbf-bb7a-489c-b88c-d00e97323d0d.html",
+     "data": "2026-12-29T05:46:30Z",
+     "da": "feed"
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Oltre 171mila fuochi d'artificio sequestrati nel Foggiano, più di 50 kg di esplosivo",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/oltre-171mila-fuochi-dartificio-sequestrati-nel-foggiano-piu-di-50-kg-di-esplosivo_b7c172d8-0e04-4269-bf45-715c4f5b1e60.html",
+     "data": "2026-12-28T10:21:10Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "c3f4152c42de9289": {
+   "id": "c3f4152c42de9289",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c3f4152c42de9289",
+    "fonte": "ilmattino",
+    "titolo": "Avvocati, buco nelle casse. Gli indagati fanno quadrato: «I sequestri? Inopportuni». Domani riunione nella camera penale",
+    "estratto": "Hanno deciso di fare quadrato, di organizzarsi e di sottolineare a viva voce le condizioni in cui si trovano a vivere e operare i loro assistiti. Domani ore 11.30, camera penale di Napoli, a...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/avvocati_buco_nelle_casse_gli_indagati_fanno_quadrato_i_sequestri_inopportuni_domani_riunione_nella_camera_penale-9971954.html",
+    "pubblicato": "2026-12-27T00:25:02Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ad2321400b8e678f",
+     "fonte": "repubblicasud",
+     "titolo": "Buco nelle casse dell’Ordine degli avvocati. La difesa dei dipendenti: “Sequestro abnorme”",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/29/news/buco_nelle_casse_dell_ordine_degli_avvocati_la_difesa_dei_dipendenti_sequestro_abnorme-425831749/",
+     "pubblicato": "2026-12-29T00:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c3f4152c42de9289",
+    "ad2321400b8e678f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-29T07:14:55Z",
+   "in_pagina_dal": "2026-12-29T07:14:55Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Avvocati Inopportuni sequestri indagati quadrato | Avvocati Inopportuni sequestri indagati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-29T07:15:33Z"
+   },
+   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
