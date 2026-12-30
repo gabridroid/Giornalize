@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-29T23:43:10Z",
+ "aggiornato": "2026-12-30T06:37:44Z",
  "termometro": {
-  "ultimo_successo": "2026-12-29T23:43:10Z",
+  "ultimo_successo": "2026-12-30T06:37:44Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,305 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "11cfb6174932198e": {
-   "id": "11cfb6174932198e",
-   "sezione": "territori",
-   "notizia": {
-    "id": "11cfb6174932198e",
-    "fonte": "repubblicasud",
-    "titolo": "Il Duomo di Napoli apre le porte della sua area archeologica monumentale",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/il_duomo_di_napoli_apre_le_porte_della_sua_area_archeologica_monumentale-425817587/",
-    "pubblicato": "2026-12-22T10:12:44Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "59fc954ba0e285a9",
-     "fonte": "ilmattino",
-     "titolo": "Dal Duomo ai Cristallini, Natale tra fede e misteri in centro a Napoli: «Ecco i nuovi itinerari»",
-     "estratto": "Tutti i santi giorni a Napoli spunta fuori qualcosa. Potrebbe essere il suggerimento del calendario marmoreo custodito dall'area archeologica presentata ieri, un vero e proprio unicum del...",
-     "link": "https://www.ilmattino.it/napoli/citta/natale_napoli_duomo_turismo_cosa_visitare_ultime_notizie-9967207.html",
-     "pubblicato": "2026-12-22T22:45:03Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "11cfb6174932198e",
-    "59fc954ba0e285a9"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-23T01:26:52Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Duomo Napoli archeologica monumentale porte | Duomo Napoli archeologica monumentale",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 49,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Il Duomo di Napoli apre le porte della sua area archeologica monumentale",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeW1vWDJkZmVoNm1xZmhUazRRS0dHV1V3T0tuNzQ3bG56LXlDRU1FVHBoZnRFVjgwdHBOa1c0VFI3LU9MWjVmdTVHOUUtYm1lWTZPVlN5czJxTHdTN090Sm5QTkRhMF9xTmp4YVYyQWJKaGt6TExMbmk2R3Q5UDhaS3prLUJOOHlEYmg5aW1Ocm1ULVRqekJuSTFWbWFtcUpUdXVRbFI4MEpUVzhYNTJqUGxmZ1VieG4zeUhBOE5RMDBQdWNmNlIzZl8taDJtT0treGxJTFg5NloySU9ydl81X1FfV2F3SU94TlI1cF9mUzlxU2UwZVVTX0g5dkxsRUsz0gGGAkFVX3lxTFBVT3g3ci14Umh6Vm8wcGJNWFEyUEhFZl9pYTEya3hGNmRFM1JwQVlqTEJSczRDUFd6NlZZZFhnb1VWU0dFZ2o1M3ljLVllYmtLNmVaTVluWTdQZVZFMXg2NGJsbDN3RHhaYlhoSEVFbmdUNVdrYkFDMHp0S3E2NjR2WFo3ZURIS2Y4ZkxObjYxcklBMXJJX2EybzlNNFpzMEc2QW5UYmxveHY1YkFuNzJROU9lNENJbDVDOUF0aG4xNm1YcXdmV2VMTDJ0RG1waW5WNUJPRWRGLXFORGdaZTlwb0x6Y0FqaDRIOGs5bVotcUtxV1JFam53bmlpcDRiS2lWNDBDeXc?oc=5",
-      "data": "2026-12-22T09:59:00Z"
-     },
-     {
-      "testata": "Avvenire",
-      "dominio": "avvenire.it",
-      "titolo": "Don Mimmo Battaglia per l’area archeologica del duomo di Napoli: «Cercare Dio anche... scendendo»",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWGVNZnJfWkQ1NlI4ZTVOVUd6b3hBazZ3RElfWFdMN2NRNTV3MmJhRzV4TG9haTd4V2ozR0ZmYnhPNmtiSVZOZXV5S0JwY1ZzTWhqYWNyNVdCeUJvWHdKajJJM0NNdGNhRjhJUG01dGM1QVI0RlBTQ3FadjZnT1NwSExEMElUSG16SjlFbE1xSU9mQnpVVzhQZnVpM0VjTk80UlduUnU3b1kzYUxWWFNHcl9HVm5RRnktU09va19UX1h4MjJ5Uk1nMTBEdW5nZGN6?oc=5",
-      "data": "2026-12-22T11:00:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:28:19Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Il Duomo di Napoli apre le porte della sua area archeologica monumentale",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeW1vWDJkZmVoNm1xZmhUazRRS0dHV1V3T0tuNzQ3bG56LXlDRU1FVHBoZnRFVjgwdHBOa1c0VFI3LU9MWjVmdTVHOUUtYm1lWTZPVlN5czJxTHdTN090Sm5QTkRhMF9xTmp4YVYyQWJKaGt6TExMbmk2R3Q5UDhaS3prLUJOOHlEYmg5aW1Ocm1ULVRqekJuSTFWbWFtcUpUdXVRbFI4MEpUVzhYNTJqUGxmZ1VieG4zeUhBOE5RMDBQdWNmNlIzZl8taDJtT0treGxJTFg5NloySU9ydl81X1FfV2F3SU94TlI1cF9mUzlxU2UwZVVTX0g5dkxsRUsz0gGGAkFVX3lxTFBVT3g3ci14Umh6Vm8wcGJNWFEyUEhFZl9pYTEya3hGNmRFM1JwQVlqTEJSczRDUFd6NlZZZFhnb1VWU0dFZ2o1M3ljLVllYmtLNmVaTVluWTdQZVZFMXg2NGJsbDN3RHhaYlhoSEVFbmdUNVdrYkFDMHp0S3E2NjR2WFo3ZURIS2Y4ZkxObjYxcklBMXJJX2EybzlNNFpzMEc2QW5UYmxveHY1YkFuNzJROU9lNENJbDVDOUF0aG4xNm1YcXdmV2VMTDJ0RG1waW5WNUJPRWRGLXFORGdaZTlwb0x6Y0FqaDRIOGs5bVotcUtxV1JFam53bmlpcDRiS2lWNDBDeXc?oc=5",
-     "data": "2026-12-22T09:59:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Avvenire",
-     "titolo": "Don Mimmo Battaglia per l’area archeologica del duomo di Napoli: «Cercare Dio anche... scendendo»",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWGVNZnJfWkQ1NlI4ZTVOVUd6b3hBazZ3RElfWFdMN2NRNTV3MmJhRzV4TG9haTd4V2ozR0ZmYnhPNmtiSVZOZXV5S0JwY1ZzTWhqYWNyNVdCeUJvWHdKajJJM0NNdGNhRjhJUG01dGM1QVI0RlBTQ3FadjZnT1NwSExEMElUSG16SjlFbE1xSU9mQnpVVzhQZnVpM0VjTk80UlduUnU3b1kzYUxWWFNHcl9HVm5RRnktU09va19UX1h4MjJ5Uk1nMTBEdW5nZGN6?oc=5",
-     "data": "2026-12-22T11:00:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Avvenire",
-     "titolo": "Don Mimmo Battaglia per l’area archeologica del duomo di Napoli: «Cercare Dio anche... scendendo»",
-     "link": "https://www.avvenire.it/agora/cultura/don-mimmo-battaglia-per-larea-archeologica-del-duomo-di-napoli-cercare-dio-anche-scendendo_117510",
-     "data": "2026-12-22T11:00:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "17f510dad728a363": {
-   "id": "17f510dad728a363",
-   "sezione": "territori",
-   "notizia": {
-    "id": "17f510dad728a363",
-    "fonte": "repubblicasud",
-    "titolo": "Natale e Capodanno a Bari, c’è l’ordinanza: vietati dj set, bevande in vetro e fuochi d’artificio",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/21/news/natale_capodanno_bari_ordinanza_vietati_dj_set_bevande_vetro_fuochi_artificio-425816088/",
-    "pubblicato": "2026-12-21T18:21:52Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "64c7b6019a604b36",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Bari, ecco l'ordinanza sulle vigilie di Natale e Capodanno: stretta su eventi non autorizzati, alcolici e botti",
-     "estratto": "Confermate le disposizioni degli scorsi anni. Il sindaco Leccese: «Vivete questi momenti all'insegna di un divertimento responsabile»",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2259115/bari-ecco-l-ordinanza-sulle-vigilie-di-natale-e-capodanno-stretta-su-eventi-non-autorizzati-alcolici-e-botti.html",
-     "pubblicato": "2026-12-21T18:46:06Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "17f510dad728a363",
-    "64c7b6019a604b36"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T01:26:52Z",
-   "in_pagina_dal": "2026-12-23T01:26:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Capodanno Bari ordinanza artificio vietati | Capodanno Bari ordinanza artificio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 22,
-    "grandi": [],
-    "controllato": "2026-12-29T07:15:45Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Il fallimento (col botto) delle ordinanze anti-botti",
-     "link": "https://www.ilgiornale.it/news/attualita/il-fallimento-col-botto-delle-ordinanze-anti-botti/",
-     "data": "2026-12-20T11:00:00Z",
-     "da": "feed",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Fuochi d’artificio e botti in condominio: norme, divieti e precauzioni",
-     "link": "https://www.ilgiornale.it/news/cittadini/fuochi-dartificio-e-botti-in-condominio-norme-divieti-e-precauzioni/",
-     "data": "2026-12-21T05:55:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Giornale",
-     "titolo": "Il fallimento (col botto) delle ordinanze anti-botti",
-     "link": "https://www.ilgiornale.it/news/attualita/il-fallimento-col-botto-delle-ordinanze-anti-botti/",
-     "data": "2026-12-20T11:00:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "85efb55b7f4e6c45": {
-   "id": "85efb55b7f4e6c45",
-   "sezione": "territori",
-   "notizia": {
-    "id": "85efb55b7f4e6c45",
-    "fonte": "lacnews24",
-    "titolo": "Gioia Tauro, il Cdm dispone lo scioglimento del Comune per 18 mesi: arriva la commissione straordinaria",
-    "estratto": "Lo ha deciso il Consiglio dei ministri nella seduta di oggi. Alla guida dell’amministrazione era stata eletta Simona Scarcella. Disposto inoltre un riassetto degli incarichi prefettizi",
-    "link": "https://www.lacnews24.it/cronaca/gioia-tauro-il-cdm-dispone-lo-scioglimento-del-comune-per-18-mesi-arriva-la-commissione-straordinaria-lrfy0w32",
-    "pubblicato": "2026-12-22T21:37:16Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "b0c25e2ed9b3cce1",
-     "fonte": "quotidianodelsud",
-     "titolo": "Sciolto per infiltrazioni mafiose il consiglio comunale di Gioia Tauro",
-     "estratto": "Il Quotidiano del Sud Sciolto per infiltrazioni mafiose il consiglio comunale di Gioia Tauro Il Consiglio dei Ministri ha sciolto, su proposta del ministro Piantedosi, per sospette infiltrazioni…",
-     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/pubblica-amministrazione/2026/12/22/sciolto-per-infiltrazioni-mafiose-il-consiglio-comunale-di-gioia-tauro",
-     "pubblicato": "2026-12-22T22:25:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "85efb55b7f4e6c45",
-    "b0c25e2ed9b3cce1"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-23T01:26:52Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gioia Tauro Cdm Comune straordinaria",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 7,
-    "grandi": [
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "’Ndrangheta, il Cdm scioglie il Comune di Gioia Tauro per infiltrazioni mafiose: è la quarta volta dal 1993",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTV9Vc3h5bWxmUUFDMFlaSzZBbXNNUEk4N05DOC1EQWE4YTlucVBrVXFHeEVBcEluMHU2QTRVX2RfMjFGV2RQNFczYVM1bXlIb041Tzc3clBKTTBCa21YNTlOaHFsOVZ0VHJuZUp3SjNSREN1T2VLRXZwbDZCYXdVYk1lalZ1VEx6bldRd3pKbkFkRncxLTR1LVFZM3NNeUQyRFdBTw?oc=5",
-      "data": "2026-12-22T21:48:36Z"
-     },
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Cdm approva scioglimento del Comune di Gioia Tauro, commissariato per 18 mesi",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPY3Jmem5MSVpJa2NKOVhHU3FSWnB3dnlfNHVJdFFvdUJSSWV0ZElzZm5hc1U0UnNOQUg4ZVdOWWR3MUludDRILXhodUJsWGNqd0h5eHVMLVp3WjE3bHlNS2t3cjZNa2JNWjB4Q1lQb3FrUHNrRWk2ZGhheEQwY3R3Y2x1ejFIT2xZZEdseWRjVFlFN2tzUDZEa0x2VDFsRmZIaVlCTnRScGxqSi1JUlJsaWVBTUJ1WUU3SnVGVHlSRWM5S055R0drSml1S2VKN3B4M2xBc3pMdW1fb2h5MkFVOGMtT0ttbElhU0p1aS1qUEQyN3JacG1UZVJB0gH_AUFVX3lxTFBtQ0g3Q1pGLWdxZ1F0V2RHdkJGN3hESEdIbmV4dHNpQjlhSE1IWnBhdENLWnZzUlVqVlROX01sd3BKODBoRkNOekt3Rk5rUjdnVHVhc2RrNHNfRkJZa2wxU1FPSGxIZVVJVmhyeFljcmk1bnBuNDEyN0haMlBHWkw4ckpkQ1djeXE5cFVCemtVR2NMUklkQ3FrZktqY01QMXZzQkEyT3BGVXdscEMwQVhmWDBrT1BiVGtpdHlubjhILXJuaTNfbTdaUDNpOHZiOG41XzExMXlYeERPTGF6ZEVxZ1REV1V3S196NTFoSk5ZUUtBR2JGUTdPQjJyOEJXNA?oc=5",
-      "data": "2026-12-22T22:14:00Z"
-     }
-    ],
-    "controllato": "2026-12-23T01:28:31Z"
-   },
-   "ultimo_controllo": "2026-12-23T01:26:52Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "’Ndrangheta, il Cdm scioglie il Comune di Gioia Tauro per infiltrazioni mafiose: è la quarta volta dal 1993",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTV9Vc3h5bWxmUUFDMFlaSzZBbXNNUEk4N05DOC1EQWE4YTlucVBrVXFHeEVBcEluMHU2QTRVX2RfMjFGV2RQNFczYVM1bXlIb041Tzc3clBKTTBCa21YNTlOaHFsOVZ0VHJuZUp3SjNSREN1T2VLRXZwbDZCYXdVYk1lalZ1VEx6bldRd3pKbkFkRncxLTR1LVFZM3NNeUQyRFdBTw?oc=5",
-     "data": "2026-12-22T21:48:36Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Cdm approva scioglimento del Comune di Gioia Tauro, commissariato per 18 mesi",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPY3Jmem5MSVpJa2NKOVhHU3FSWnB3dnlfNHVJdFFvdUJSSWV0ZElzZm5hc1U0UnNOQUg4ZVdOWWR3MUludDRILXhodUJsWGNqd0h5eHVMLVp3WjE3bHlNS2t3cjZNa2JNWjB4Q1lQb3FrUHNrRWk2ZGhheEQwY3R3Y2x1ejFIT2xZZEdseWRjVFlFN2tzUDZEa0x2VDFsRmZIaVlCTnRScGxqSi1JUlJsaWVBTUJ1WUU3SnVGVHlSRWM5S055R0drSml1S2VKN3B4M2xBc3pMdW1fb2h5MkFVOGMtT0ttbElhU0p1aS1qUEQyN3JacG1UZVJB0gH_AUFVX3lxTFBtQ0g3Q1pGLWdxZ1F0V2RHdkJGN3hESEdIbmV4dHNpQjlhSE1IWnBhdENLWnZzUlVqVlROX01sd3BKODBoRkNOekt3Rk5rUjdnVHVhc2RrNHNfRkJZa2wxU1FPSGxIZVVJVmhyeFljcmk1bnBuNDEyN0haMlBHWkw4ckpkQ1djeXE5cFVCemtVR2NMUklkQ3FrZktqY01QMXZzQkEyT3BGVXdscEMwQVhmWDBrT1BiVGtpdHlubjhILXJuaTNfbTdaUDNpOHZiOG41XzExMXlYeERPTGF6ZEVxZ1REV1V3S196NTFoSk5ZUUtBR2JGUTdPQjJyOEJXNA?oc=5",
-     "data": "2026-12-22T22:14:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "’Ndrangheta, il Cdm scioglie il Comune di Gioia Tauro per infiltrazioni mafiose: è la quarta volta dal 1993",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/22/scioglimento-gioia-tauro-mafia-ndrangheta-notizie/8611210/",
-     "data": "2026-12-22T21:48:36Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Gioia Tauro sciolta per ’ndrangheta, la sindaca attacca prefettura, opposizione e “comunisti”. Ma la decisione è del governo di destra",
-     "link": "https://www.ilfattoquotidiano.it/2026/12/23/scioglimento-gioia-tauro-ndrangheta-scarcella-notizie/8611922/",
-     "data": "2026-12-23T16:52:31Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "4ef41adc1e5093ee": {
-   "id": "4ef41adc1e5093ee",
-   "sezione": "territori",
-   "notizia": {
-    "id": "4ef41adc1e5093ee",
-    "fonte": "repubblicasud",
-    "titolo": "Metropolitana di Napoli, Cesare Bernardini è il nuovo presidente",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/21/news/metropolitana_di_napoli_cesare_bernardini_e_il_nuovo_presidente-425814841/",
-    "pubblicato": "2026-12-21T10:45:53Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "5e4b016ec0bbc357",
-     "fonte": "ilmattino",
-     "titolo": "Metropolitana di Napoli, intervista a Cesare Bernardini: «Tribunale, stazione pronta: sprint per le altre opere»",
-     "estratto": "Oltre 40 anni di esperienza, in Italia e all?estero, nelle opere infrastrutturali, Cesare Bernardini, romano, è il nuovo presidente di Metropolitana di Napoli s.p.a. Che...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/metropolitana_di_napoli_intervista_a_cesare_bernardini_tribunale_stazione_pronta_sprint_per_le_altre_opere-9967263.html",
-     "pubblicato": "2026-12-22T22:40:02Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "4ef41adc1e5093ee",
-    "5e4b016ec0bbc357"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T01:26:52Z",
-   "in_pagina_dal": "2026-12-23T01:26:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Cesare Bernardini Metropolitana presidente | Napoli Cesare Bernardini Metropolitana",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 10,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Cesare Bernardini nuovo presidente di Metropolitana di Napoli: la società che sta costruendo le stazioni Linea 1",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjBHQXUyRnU3V3pXWk9ZLWVYbDlSMm10RUU1NXZ1SnBQajdDbUN5NGdlV2ozUHJzZ21zbDhnMl9kTTU5Q1htUlRsSU5Ya1E4Y0VNcXdKRnN3dXFza2ViU2lYSDB5WWNJblpHeXl1b2xiOVNqWEpLaFdUUzY5NjJqeUszUXYxRm1YbS1USUc3bjItTTNaUktoRDVmYV9fT2VpZFN6SnRkRk9kb01KU3hzRTJrTEY1VXM0UzZhREk1VERmcXBiMzhBUTNtdm9XNmtOLTFPRWxSRFcyUQ?oc=5",
-      "data": "2026-12-21T12:39:43Z"
-     }
-    ],
-    "controllato": "2026-12-29T07:15:53Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Fanpage",
-     "titolo": "Cesare Bernardini nuovo presidente di Metropolitana di Napoli: la società che sta costruendo le stazioni Linea 1",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjBHQXUyRnU3V3pXWk9ZLWVYbDlSMm10RUU1NXZ1SnBQajdDbUN5NGdlV2ozUHJzZ21zbDhnMl9kTTU5Q1htUlRsSU5Ya1E4Y0VNcXdKRnN3dXFza2ViU2lYSDB5WWNJblpHeXl1b2xiOVNqWEpLaFdUUzY5NjJqeUszUXYxRm1YbS1USUc3bjItTTNaUktoRDVmYV9fT2VpZFN6SnRkRk9kb01KU3hzRTJrTEY1VXM0UzZhREk1VERmcXBiMzhBUTNtdm9XNmtOLTFPRWxSRFcyUQ?oc=5",
-     "data": "2026-12-21T12:39:43Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "fc5bf0c766dab43d": {
    "id": "fc5bf0c766dab43d",
    "sezione": "territori",
@@ -5422,12 +5123,32 @@
      "link": "https://gds.it/articoli/politica/2026/12/29/la-sicilia-dei-comuni-in-rosso-106-amministrazioni-in-crisi-finanziaria-9ef773c1-ec6e-452d-8f78-87c0404126d9/",
      "pubblicato": "2026-12-29T18:04:18Z",
      "canale": "rss"
+    },
+    {
+     "id": "392ccaa4857f9c30",
+     "fonte": "repubblicasud",
+     "titolo": "Sicilia, 25 miliardi non bastano: per la Cgil l’isola è ferma tra precariato e crisi della sanità",
+     "estratto": "",
+     "link": "https://palermo.repubblica.it/cronaca/2026/12/29/news/sicilia_25_miliardi_non_bastano_per_la_cgil_l_isola_e_ferma_tra_precariato_e_crisi_della_sanita-425833002/",
+     "pubblicato": "2026-12-29T11:56:42Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "e2d440590b513cac",
+     "fonte": "linkiesta",
+     "titolo": "La paura di una crisi economica può essere sufficiente a provocarla",
+     "estratto": "In “Tutto si trasforma”, Leo Ferraris e Giovanna Iannantuoni spiegano che le crisi economiche non sono necessariamente il prodotto del conflitto tra capitale e lavoro teorizzato da Marx, ma possono…",
+     "link": "https://www.linkiesta.it/2026/12/capitalismo-crisi-economiche-aspettative-razionalita/",
+     "pubblicato": "2026-12-30T03:45:27Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "42073aa5b374b09c",
     "11ecdb79d07e72a0",
-    "892450a359603013"
+    "892450a359603013",
+    "392ccaa4857f9c30",
+    "e2d440590b513cac"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-27T19:50:23Z",
@@ -7414,6 +7135,152 @@
     "controllato": "2026-12-29T23:43:43Z"
    },
    "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "39986a81805db4f1": {
+   "id": "39986a81805db4f1",
+   "sezione": "territori",
+   "notizia": {
+    "id": "39986a81805db4f1",
+    "fonte": "repubblicasud",
+    "titolo": "Affitti brevi, corsa a ostacoli per l’abitabilità: a Bari già 2mila richieste in attesa",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/27/news/affitti_brevi_corsa_a_ostacoli_per_l_abitabilita_a_bari_gia_2mila_richieste_in_attesa-425828017/",
+    "pubblicato": "2026-12-27T08:36:19Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "684c413a00bde13e",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Affitti brevi, a Bari il mercato in bilico: lo scontro Stato-Regione e il rischio freno al Comune",
+     "estratto": "A creare ulteriori incertezze è la proroga al 31 dicembre 2027, votata nei giorni scorsi dal Consiglio regionale, per presentare la Cia o la Scia relativa alle locazioni turistiche già avviate al 30…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2265823/affitti-brevi-a-bari-il-mercato-in-bilico-lo-scontro-stato-regione-e-il-rischio-freno-al-comune.html",
+     "pubblicato": "2026-12-27T09:22:35Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "39986a81805db4f1",
+    "684c413a00bde13e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T06:37:44Z",
+   "in_pagina_dal": "2026-12-30T06:37:44Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari abitabilità richieste ostacoli Affitti | Bari abitabilità richieste ostacoli",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T06:38:07Z"
+   },
+   "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Avvenire",
+     "titolo": "I portali degli affitti brevi corrono ai ripari per Capodanno: in Italia misure anti-festini",
+     "link": "https://www.avvenire.it/attualita/i-portali-degli-affitti-brevi-corrono-ai-ripari-a-capodanno-arrivano-in-italia-le-misure-anti-festini_117742",
+     "data": "2026-12-30T04:58:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "91736aa81c18d8e3": {
+   "id": "91736aa81c18d8e3",
+   "sezione": "territori",
+   "notizia": {
+    "id": "91736aa81c18d8e3",
+    "fonte": "repubblicasud",
+    "titolo": "Ordine degli avvocati di Napoli, il presidente Foreste: “Il bilancio è stato già risanato”",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/30/news/ordine_avvocati_napoli_presidente_foreste_bilancio_gia_risanato-425834336/",
+    "pubblicato": "2026-12-30T00:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "27ac848c0cd76c26",
+     "fonte": "ilmattino",
+     "titolo": "Avvocati, parla il presidente: «Conti sani: svolta virtuosa». Foreste: «Ora basta polemiche»",
+     "estratto": "A piazza Cenni il conto alla rovescia verso le urne è iniziato. Prima che il duello elettorale si trasformi in una resa dei conti, Carmine Foreste prova però a tracciare la linea del...",
+     "link": "https://www.ilmattino.it/napoli/cronaca/avvocati_parla_il_presidente_conti_sani_svolta_virtuosa_foreste_ora_basta_polemiche-9977049.html",
+     "pubblicato": "2026-12-30T01:30:03Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "91736aa81c18d8e3",
+    "27ac848c0cd76c26"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T06:37:44Z",
+   "in_pagina_dal": "2026-12-30T06:37:44Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Foreste presidente avvocati bilancio | Napoli Foreste presidente avvocati",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Presidente Ordine Avvocati Napoli, 'l'ente è solido e trasparente'",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcklwanpZcF9lM0VJY3RDUXFLaDU1emJVNHJiVjF6TlAyT1IzYUQ2a2RyUm04ZGVsSHF5WlhzTUhCVWJNNl8wUTRTUnM3YlliWElOZXdocFc2X2EyT2dGQVdvUmJxUGRSRkhtQlIzS0NVb2hvLUdSZ0ItQmVKV2cyb29JaWFrUFBwbWZWYTY2LUQ0Sml4TWJtajBYbG9heDl2UG9lUWd4S3FfeUkzZXoxRU8yTDR4NUt4ZjNycTgwN2VBaHQxODBqVV9PeVE0MzhMMG5HVlhod0dnT1JkbnpsY1Nkc0tkX1HSAewBQVVfeXFMT0ZEdnJmdmwyYXVsOFZMUnNjNWFBcFV5Q1lVLUtyZkVLUHpQSG5aUE5fQWNPaEViMVRvdTJES2RwdGoxcHNlREhKd2dTTHpfaHlWSlo1NVZkMW5OcXlzd2JTekJ2c2d6STBHaVo4VzRGNHJGSEl5MFF3S1ZqMzNwUHY3ZVVUbHdGUllpeDRyaUxEZzktbW5sMC1BUTYyZ2RjRnNZZWVQTTMyZmZ2VThIeGluMlpDZGs3aUNiWmR3aVJyV1lqTTVzeEN5VS1DSWZWb0FhaUR6YlhqR191Y2JsNjBPRi1WeExCV2pZVS0?oc=5",
+      "data": "2026-12-29T15:49:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T06:38:11Z"
+   },
+   "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Presidente Ordine Avvocati Napoli, 'l'ente è solido e trasparente'",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcklwanpZcF9lM0VJY3RDUXFLaDU1emJVNHJiVjF6TlAyT1IzYUQ2a2RyUm04ZGVsSHF5WlhzTUhCVWJNNl8wUTRTUnM3YlliWElOZXdocFc2X2EyT2dGQVdvUmJxUGRSRkhtQlIzS0NVb2hvLUdSZ0ItQmVKV2cyb29JaWFrUFBwbWZWYTY2LUQ0Sml4TWJtajBYbG9heDl2UG9lUWd4S3FfeUkzZXoxRU8yTDR4NUt4ZjNycTgwN2VBaHQxODBqVV9PeVE0MzhMMG5HVlhod0dnT1JkbnpsY1Nkc0tkX1HSAewBQVVfeXFMT0ZEdnJmdmwyYXVsOFZMUnNjNWFBcFV5Q1lVLUtyZkVLUHpQSG5aUE5fQWNPaEViMVRvdTJES2RwdGoxcHNlREhKd2dTTHpfaHlWSlo1NVZkMW5OcXlzd2JTekJ2c2d6STBHaVo4VzRGNHJGSEl5MFF3S1ZqMzNwUHY3ZVVUbHdGUllpeDRyaUxEZzktbW5sMC1BUTYyZ2RjRnNZZWVQTTMyZmZ2VThIeGluMlpDZGs3aUNiWmR3aVJyV1lqTTVzeEN5VS1DSWZWb0FhaUR6YlhqR191Y2JsNjBPRi1WeExCV2pZVS0?oc=5",
+     "data": "2026-12-29T15:49:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "540ffd36727335dd": {
+   "id": "540ffd36727335dd",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "540ffd36727335dd",
+    "fonte": "valigiablu",
+    "titolo": "Dazi, algoritmi, fondi all’estrema destra: come l’Europa può rispondere a Trump senza farsi bloccare dai veti",
+    "estratto": "Dagli attacchi al DSA ai bandi USA per l'estrema destra: cosa può fare l'Europa senza unanimità e senza cambiare i Trattati per rispondere alle pressioni di Trump.",
+    "link": "https://www.valigiablu.it/trump-musk-fondi-destre-pressioni-europa-no-veto/",
+    "pubblicato": "2026-12-29T10:45:53Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "540ffd36727335dd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T06:37:44Z",
+   "in_pagina_dal": "2026-12-30T06:37:44Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Dazi Europa Trump rispondere algoritmi | Dazi Europa Trump rispondere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T06:38:19Z"
+   },
+   "ultimo_controllo": "2026-12-30T06:37:44Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
