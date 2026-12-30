@@ -27,7 +27,8 @@
    "membri": [
     "f050bfe1afdc710d",
     "624f2785e1280521",
-    "6c5831c3fd33831d"
+    "6c5831c3fd33831d",
+    "7523ff6be26796db"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-28T01:13:50Z",
@@ -37,11 +38,11 @@
     "domanda": "Vibo Romeo Brosio Condello Provincia | Vibo Romeo Brosio Condello",
     "riuscito": true,
     "errore": "",
-    "risultati": 27,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-29T07:21:50Z"
+    "controllato": "2026-12-30T17:10:48Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -511,7 +512,7 @@
     "domanda": "Lorenzo Spasiano Miano calcioscommesse bolletta | Lorenzo Spasiano Miano calcioscommesse",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -521,9 +522,9 @@
       "data": "2026-12-28T11:56:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:15:13Z"
+    "controllato": "2026-12-30T17:10:56Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -572,7 +573,8 @@
     "925ba9ef6730b239",
     "5120e471e7887526",
     "52e2b89bd2abec14",
-    "35520a062ede14bf"
+    "35520a062ede14bf",
+    "f713cc958fa0ec94"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T07:14:55Z",
@@ -584,9 +586,9 @@
     "errore": "",
     "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-29T07:15:17Z"
+    "controllato": "2026-12-30T17:11:04Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -649,11 +651,11 @@
     "domanda": "Avvocati Inopportuni sequestri indagati quadrato | Avvocati Inopportuni sequestri indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-29T07:15:33Z"
+    "controllato": "2026-12-30T17:11:12Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1506,6 +1508,416 @@
     "controllato": "2026-12-30T06:38:19Z"
    },
    "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "52980a5c39c487bf": {
+   "id": "52980a5c39c487bf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "52980a5c39c487bf",
+    "fonte": "quotidianodelsud",
+    "titolo": "Eventi meteo estremi nel 2026, Catanzaro e Cosenza tra le province più colpite d’Italia",
+    "estratto": "Il Quotidiano del Sud Eventi meteo estremi nel 2026, Catanzaro e Cosenza tra le province più colpite d’Italia Nel 2026 in Italia 350 eventi meteo estremi. Catanzaro terza tra i capoluoghi, 9 episodi…",
+    "link": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/territorio-e-ambiente/2026/12/30/eventi-meteo-estremi-nel-2026-catanzaro-e-cosenza-tra-le-province-piu-colpite-ditalia",
+    "pubblicato": "2026-12-30T11:18:59Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "1fe40c8416d7254c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Il bilancio di Legambiente: «In Puglia 26 eventi estremi nel 2026, Lecce la più colpita»",
+     "estratto": "",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2270108/il-bilancio-di-legambiente-in-puglia-26-eventi-estremi-nel-2026-lecce-la-piu-colpita.html",
+     "pubblicato": "2026-12-30T16:56:08Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "52980a5c39c487bf",
+    "1fe40c8416d7254c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Cosenza Italia 2026 province | Catanzaro Cosenza Italia 2026",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 77,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Il Natale a Catanzaro si tinge di stupore, spettacolo e magia",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbE94NzRVQ1VEQVptemRmZERPLTVQVE5YeF9BR21RcTM4SjNBTjZoQkpPamJ2OEl1ek43M2tvTEl4OWJ3c2xJUkhtRUs0VDZTZUhDOGNHMTlGQUswVUtMMnpXRVk1YzZSQ1ZIRHk1WFNhQWg5TVc1R0FGa0FqSVVHaGF3ZGpjLWh2cWZFZFVJd1p3THFad3NUclZlQWlWV091aERkNFVza0FHMTFvaUxNNUp2R3ozOHNwSU1CaUtMdUdaSWd5STNFU25CS3ZzNnROZW8xdXo3M2VQVEl3TkJHY1NZRjhUbTJWaG1z0gHwAUFVX3lxTE1pRG5vdzR1WGplQUNMVElrbTFQUV9lUXB2TEJFcTBzcTBLOVF4RG5jbHEwWS1JTGNHWEtDZVhwUUhQMVlBa2RpRnB3ZmZjdWlwNHpVcEFLNkk0Tm5VbWI2TUgwSGlUT1JEZmtoYmRBcFFqTXVWVThZaHZPQ1pDN3RhMWM3TzI2SWVha2N5b3dqQ2JJX1RyTzhuYzlKd1Y1eXFpLWxsZ3lyTGU1OWhUQmxZaEpXanRCWXJ5VDFjY2czTUJuV1p6M3lsM3VId0RValdDQ1NaVjhadjI5VjN4Tlh4TFhBREJ3bzVyVUh6b3F2Sw?oc=5",
+      "data": "2026-12-28T12:34:07Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:03:59Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Il Natale a Catanzaro si tinge di stupore, spettacolo e magia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbE94NzRVQ1VEQVptemRmZERPLTVQVE5YeF9BR21RcTM4SjNBTjZoQkpPamJ2OEl1ek43M2tvTEl4OWJ3c2xJUkhtRUs0VDZTZUhDOGNHMTlGQUswVUtMMnpXRVk1YzZSQ1ZIRHk1WFNhQWg5TVc1R0FGa0FqSVVHaGF3ZGpjLWh2cWZFZFVJd1p3THFad3NUclZlQWlWV091aERkNFVza0FHMTFvaUxNNUp2R3ozOHNwSU1CaUtMdUdaSWd5STNFU25CS3ZzNnROZW8xdXo3M2VQVEl3TkJHY1NZRjhUbTJWaG1z0gHwAUFVX3lxTE1pRG5vdzR1WGplQUNMVElrbTFQUV9lUXB2TEJFcTBzcTBLOVF4RG5jbHEwWS1JTGNHWEtDZVhwUUhQMVlBa2RpRnB3ZmZjdWlwNHpVcEFLNkk0Tm5VbWI2TUgwSGlUT1JEZmtoYmRBcFFqTXVWVThZaHZPQ1pDN3RhMWM3TzI2SWVha2N5b3dqQ2JJX1RyTzhuYzlKd1Y1eXFpLWxsZ3lyTGU1OWhUQmxZaEpXanRCWXJ5VDFjY2czTUJuV1p6M3lsM3VId0RValdDQ1NaVjhadjI5VjN4Tlh4TFhBREJ3bzVyVUh6b3F2Sw?oc=5",
+     "data": "2026-12-28T12:34:07Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Nel 2026 in Italia 350 eventi meteo estremi, quasi uno al giorno",
+     "link": "https://www.ilsole24ore.com/art/nel-2026-italia-350-eventi-meteo-estremi-quasi-al-giorno-AJET1A0C",
+     "data": "2026-12-30T08:32:01Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "b113348b97df1a80": {
+   "id": "b113348b97df1a80",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b113348b97df1a80",
+    "fonte": "repubblicasud",
+    "titolo": "“Firma falsa per fondi destinati a quattro ragazzini”, indagato l’assessore allo sport di Monopoli",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/firma_falsa_per_fondi_destinati_a_quattro_ragazzini_indagato_l_assessore_allo_sport_di_monopoli-425835120/",
+    "pubblicato": "2026-12-30T09:26:44Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "5f44bb321ddd92c5",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Monopoli, indagato un assessore per presunte irregolarità sui fondi allo sport",
+     "estratto": "Avviso di conclusione delle indagini preliminari a un socio di un’associazione sportiva dilettantistica. Le accuse riguardano presunte irregolarità sui contributi pubblici e l’appropriazione di…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2269681/monopoli-indagato-un-assessore-per-presunte-irregolarita-sui-fondi-allo-sport.html",
+     "pubblicato": "2026-12-30T10:09:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b113348b97df1a80",
+    "5f44bb321ddd92c5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Monopoli destinati ragazzini assessore indagato | Monopoli destinati ragazzini assessore",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:07Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Monopoli, firme false per ottenere i fondi regionali destinati allo sport. Assessore indagato",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_30/monopoli-firme-false-per-ottenere-i-fondi-regionali-per-lo-sport-destinati-ai-minori-assessore-indagato-per-truffa-e-5ccf3170-0900-40f3-b375-5a5da1256xlk.shtml",
+     "data": "2026-12-30T10:56:23Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6a6c8a3c5518e75b": {
+   "id": "6a6c8a3c5518e75b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6a6c8a3c5518e75b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Capodanno solidale a Bari, tornano la cena e il pranzo «degli abbracci»",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2269092/capodanno-solidale-a-bari-tornano-la-cena-e-il-pranzo-degli-abbracci.html",
+    "pubblicato": "2026-12-29T19:58:13Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "802cbf9b999aafc6",
+     "fonte": "repubblicasud",
+     "titolo": "Capodanno e Befana con gli ultimi, a Bari l’appuntamento con “La cena e il pranzo degli abbracci”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/capodanno_befana_bari_solidarieta_cena_pranzo_abbracci_incontra_area_51-425833563/",
+     "pubblicato": "2026-12-30T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6a6c8a3c5518e75b",
+    "802cbf9b999aafc6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Capodanno solidale abbracci tornano | Bari Capodanno solidale abbracci",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:15Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6082bdf102b06afc": {
+   "id": "6082bdf102b06afc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6082bdf102b06afc",
+    "fonte": "repubblicasud",
+    "titolo": "Affitti brevi, in Puglia i sindaci si diano da fare: la Consulta non demolirà la legge",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/affitti_brevi_legge_regione_puglia_governo_consulta_non_demolira_legge-425831248/",
+    "pubblicato": "2026-12-29T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f35caaf114a2509c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Il «no» di Palazzo Chigi alla legge pugliese sugli affitti brevi: «Troppi poteri ai Comuni, lo stop è irragionevole»",
+     "estratto": "Le motivazioni dell'impugnazione davanti alla Corte costituzionale: «Per limitare le locazioni turistiche serve uno studio puntuale che dimostri le alterazioni del mercato»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2268994/il-no-di-palazzo-chigi-alla-legge-pugliese-sugli-affitti-brevi-troppi-poteri-ai-comuni-lo-stop-e-irragionevole.html",
+     "pubblicato": "2026-12-30T05:23:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6082bdf102b06afc",
+    "f35caaf114a2509c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Puglia Consulta demolirà Affitti sindaci | Puglia Consulta demolirà Affitti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:23Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bea49ddcc341a122": {
+   "id": "bea49ddcc341a122",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bea49ddcc341a122",
+    "fonte": "lacnews24",
+    "titolo": "Dialisi notturna a Reggio Calabria: altri tre mesi di proroga",
+    "estratto": "Fintred: «I pazienti sono allo stremo, non possono essere condannati ad altri mesi di sacrifici»",
+    "link": "https://www.lacnews24.it/sanita/dialisi-notturna-a-reggio-calabria-altri-tre-mesi-di-proroga-nm6698zf",
+    "pubblicato": "2026-12-29T16:38:48Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c66306fb0e3521f3",
+     "fonte": "quotidianodelsud",
+     "titolo": "Reggio Calabria, dialisi in notturna verso la proroga",
+     "estratto": "Il Quotidiano del Sud Reggio Calabria, dialisi in notturna verso la proroga Reggio Calabria, dialisi in notturna verso la proroga la proroga di tre mesi: «La pazienza è agli sgoccioli». L’amarezza…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/salute-e-assistenza/2026/12/30/reggio-calabria-dialisi-in-notturna-verso-la-proroga",
+     "pubblicato": "2026-12-30T14:59:31Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bea49ddcc341a122",
+    "c66306fb0e3521f3"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Reggio Calabria notturna Dialisi proroga | Reggio Calabria notturna Dialisi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 49,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:31Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6f46cd8a14862a42": {
+   "id": "6f46cd8a14862a42",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6f46cd8a14862a42",
+    "fonte": "pagellapolitica",
+    "titolo": "Che cosa deve decidere l’Unione europea nel 2027",
+    "estratto": "Dal bilancio alle regole sulle auto, i governi hanno rimandato diverse decisioni importanti. E all’inizio del 2028 toccherà all’Italia guidare il Consiglio dell’UE",
+    "link": "https://pagellapolitica.it/articoli/decisioni-unione-europea-2027",
+    "pubblicato": "2026-12-30T12:07:51Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d3b20f8afa3ec962",
+     "fonte": "giornaledisicilia",
+     "titolo": "L'Unione Europea alle prese con il bilancio e una crisi d'identità",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/29/lunione-europea-alle-prese-con-il-bilancio-e-una-crisi-didentita-010f4a89-2c5f-4642-9f0f-1e96d4d86c5a/",
+     "pubblicato": "2026-12-29T20:41:08Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6f46cd8a14862a42",
+    "d3b20f8afa3ec962"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Unione 2027 decidere europea",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 23,
+    "grandi": [
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFBkN0dQLWVuOVJrbHNjTUR3dWhmdTMtRVp6LUEyQ3ZSRkpNOXVZQnJwdTVDOFNLSjJwcFl0Y1Z3Ylp6N05jSzQ5WFZRam9oX2VPQ1lCbUx4NGEwZ2d4d2ZIWXZJanNEaHVzUDNkcnlHalFjU1gwM1RodGMwRVZyZlp5bXNZNFRHdnNGSDdtVFVLVnU4M1lYTElac1psR29yUDhkdWJtdWs?oc=5",
+      "data": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:04:39Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFBkN0dQLWVuOVJrbHNjTUR3dWhmdTMtRVp6LUEyQ3ZSRkpNOXVZQnJwdTVDOFNLSjJwcFl0Y1Z3Ylp6N05jSzQ5WFZRam9oX2VPQ1lCbUx4NGEwZ2d4d2ZIWXZJanNEaHVzUDNkcnlHalFjU1gwM1RodGMwRVZyZlp5bXNZNFRHdnNGSDdtVFVLVnU4M1lYTElac1psR29yUDhkdWJtdWs?oc=5",
+     "data": "2026-12-29T00:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "L’Unione Europea vuole più metalli rari, ma meno miniere",
+     "link": "https://www.ilpost.it/2026/12/28/metalli-rari-unione-europea-cina-opposizione-miniere/",
+     "data": "2026-12-28T16:07:58Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6feb707338edbd93": {
+   "id": "6feb707338edbd93",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6feb707338edbd93",
+    "fonte": "repubblicasud",
+    "titolo": "Catania: con l’auto contro un palo di un distributore. Muore un 19enne, feriti quattro giovani",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/28/news/catania_con_l_auto_contro_un_palo_di_un_distributore_muore_un_19enne_feriti_quattro_giovani-425830082/",
+    "pubblicato": "2026-12-28T09:40:33Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "e89a8fd3b646abb4",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Incidente sulla Sp Monteroni–Copertino: auto abbatte un muro e un palo della luce, 26enne in codice rosso",
+     "estratto": "La conducente della Fiat Punto soccorsa e trasportata al Trauma Center dell'ospedale Vito Fazzi di Lecce. Sul posto i Vigili del Fuoco per la messa in sicurezza dell'area e le verifiche sulle…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2269678/incidente-sulla-sp-monteronicopertino-auto-abbatte-un-muro-e-un-palo-della-luce-26enne-in-codice-rosso.html",
+     "pubblicato": "2026-12-30T09:39:42Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6feb707338edbd93",
+    "e89a8fd3b646abb4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catania Muore distributore quattro giovani | Catania Muore distributore quattro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:43Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "62745d88648aad6a": {
+   "id": "62745d88648aad6a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "62745d88648aad6a",
+    "fonte": "ilmattino",
+    "titolo": "Napoletani al telefono mentre guidano, sospese 2937 patenti nel 2026: il report di fine anno",
+    "estratto": "In provincia di Napoli, negli ultimi 12 mesi, la Prefettura ha sospeso 5640 patenti di guida. La contestazione ha riguardato per 2937 casi automobilisti sorpresi alla guida mentre parlavano al...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_patenti_sospese_telefono-9978643.html",
+    "pubblicato": "2026-12-30T15:32:37Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f1f31fe7e48a312c",
+     "fonte": "repubblicasud",
+     "titolo": "Napoletani al telefono mentre guidano, sospese 2937 patenti",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/30/news/napoletani_al_telefono_mentre_guidano_sospese_2937_patenti-425836141/",
+     "pubblicato": "2026-12-30T15:41:58Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "62745d88648aad6a",
+    "f1f31fe7e48a312c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "2937 2026 Napoletani telefono guidano | 2937 2026 Napoletani telefono",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:51Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []

@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-30T06:37:44Z",
+ "aggiornato": "2026-12-30T17:03:33Z",
  "termometro": {
-  "ultimo_successo": "2026-12-30T06:37:44Z",
+  "ultimo_successo": "2026-12-30T17:03:33Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,643 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "fc5bf0c766dab43d": {
-   "id": "fc5bf0c766dab43d",
-   "sezione": "territori",
-   "notizia": {
-    "id": "fc5bf0c766dab43d",
-    "fonte": "lacnews24",
-    "titolo": "Arsenale da guerra nascosto nel cuore dell’Aspromonte: i carabinieri sequestrano 12 armi, oltre 1.100 munizioni e tre bombe",
-    "estratto": "Il deposito clandestino è stato individuato in una zona impervia di Sant’Agata del Bianco. Necessario l’intervento degli artificieri per la messa in sicurezza e la distruzione degli ordigni militari",
-    "link": "https://www.lacnews24.it/cronaca/arsenale-da-guerra-nascosto-nel-cuore-dellaspromonte-i-carabinieri-sequestrano-12-armi-oltre-1100-munizioni-e-tre-bombe-fmt274ns",
-    "pubblicato": "2026-12-23T06:10:19Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "61e6a49abfc6e365",
-     "fonte": "quotidianodelsud",
-     "titolo": "Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano",
-     "estratto": "Il Quotidiano del Sud Aspromonte, arsenale nascosto a Sant’Agata del Bianco, 12 armi e 3 bombe a mano I Carabinieri scoprono a Sant’Agata del Bianco un deposito clandestino con 12 armi, oltre 1.100…",
-     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/criminalita/2026/12/23/aspromonte-arsenale-nascosto-a-santagata-del-bianco-12-armi-e-3-bombe-a-mano",
-     "pubblicato": "2026-12-23T07:30:56Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "fc5bf0c766dab43d",
-    "61e6a49abfc6e365"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Aspromonte carabinieri sequestrano munizioni Arsenale | Aspromonte carabinieri sequestrano munizioni",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 21,
-    "grandi": [
-     {
-      "testata": "La Verità",
-      "dominio": "laverita.info",
-      "titolo": "Arsenale nascosto sull’Aspromonte, sequestrate bombe a mano e armi",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUNENXhfSGRIdkxTbzlRaWNZYVR5dU9rVXF1UjhVdk42MVJyazFhZVhxaVRWb3JmeEVDUGM1QkpTbkxVTlUyRFYtanhzbkhOa1oxXzV1amo3RVhXc2tSemozWDVtSGgzNDNXTDVCbEg0OE1KejlBUlpJVnpJTzNOag?oc=5",
-      "data": "2026-12-23T15:05:44Z"
-     }
-    ],
-    "controllato": "2026-12-29T07:19:14Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
-     "data": "2026-12-23T07:01:24Z",
-     "da": "feed"
-    },
-    {
-     "testata": "La Verità",
-     "titolo": "Arsenale nascosto sull’Aspromonte, sequestrate bombe a mano e armi",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUNENXhfSGRIdkxTbzlRaWNZYVR5dU9rVXF1UjhVdk42MVJyazFhZVhxaVRWb3JmeEVDUGM1QkpTbkxVTlUyRFYtanhzbkhOa1oxXzV1amo3RVhXc2tSemozWDVtSGgzNDNXTDVCbEg0OE1KejlBUlpJVnpJTzNOag?oc=5",
-     "data": "2026-12-23T15:05:44Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Arsenale scoperto in Aspromonte, sequestrate 12 armi e tre bombe a mano",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/23/arsenale-scoperto-in-aspromonte-sequestrate-12-armi-e-tre-bombe-a-mano_fbba8da4-df75-472f-ac93-aecff0881af0.html",
-     "data": "2026-12-23T07:01:24Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "c442f5b567cccd67": {
-   "id": "c442f5b567cccd67",
-   "sezione": "territori",
-   "notizia": {
-    "id": "c442f5b567cccd67",
-    "fonte": "ilmattino",
-    "titolo": "Comune di Napoli, Avs decide di non arretrare: in ballo liste e assessorati, domani i vertici del partito in città",
-    "estratto": "Non si sbroglierà domani, almeno non del tutto, la vicenda della ricomposizione del rapporto di Avs con la coalizione che sostiene la ricandidatura di Gaetano Manfredi. Da Angelo Bonelli e...",
-    "link": "https://www.ilmattino.it/napoli/politica/comune_di_napoli_avs_decide_di_non_arretrare_in_ballo_liste_e_assessorati-9963523.html",
-    "pubblicato": "2026-12-20T22:40:04Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ba531a3769f239b4",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli, Manfredi: “Stadio patrimonio identitario, aspetto progetto di De Laurentiis”",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_manfredi_stadio_patrimonio_identitario_aspetto_progetto_di_de_laurentiis-425818577/",
-     "pubblicato": "2026-12-22T15:53:49Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "c442f5b567cccd67",
-    "ba531a3769f239b4",
-    "35af5e9775668319"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Avs assessorati arretrare vertici | Napoli Avs assessorati arretrare",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:22Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
-     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
-     "data": "2026-12-22T19:55:04Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
-     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
-     "data": "2026-12-22T19:55:04Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "21d262687ba2637a": {
-   "id": "21d262687ba2637a",
-   "sezione": "territori",
-   "notizia": {
-    "id": "21d262687ba2637a",
-    "fonte": "lacnews24",
-    "titolo": "Un chilo di cocaina da consegnare nel Potentino, scatta il blitz della polizia: arrestate 3 persone tra cui una coppia calabrese",
-    "estratto": "L’operazione degli agenti a Tito dopo gli accertamenti su un’auto proveniente dalla Calabria. Disposta la custodia cautelare in carcere per i due uomini, domiciliari per la donna",
-    "link": "https://www.lacnews24.it/cronaca/un-chilo-di-cocaina-da-consegnare-nel-potentino-scatta-il-blitz-della-polizia-arrestate-3-persone-tra-cui-una-coppia-calabrese-hjg4amx0",
-    "pubblicato": "2026-12-22T17:03:13Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "7f80f89927e55821",
-     "fonte": "repubblicasud",
-     "titolo": "Aversa, oltre mezzo chilo di cocaina e crack nascosto in cucina: arrestato un 21enne",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/aversa_oltre_mezzo_chilo_di_cocaina_e_crack_nascosto_in_cucina_arrestato_un_21enne-425819940/",
-     "pubblicato": "2026-12-22T17:55:00Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "2ce5f53e39eff310",
-     "fonte": "ilmattino",
-     "titolo": "Droga a Fuorigrotta, spaccio tra universita? e oratorio: l?allarme del gip nel firmare due arresti",
-     "estratto": "Hanno continuato a spacciare fumo e cocaina, anche nei pressi del locale che era stato sequestrato alcuni mesi fa grazie a un blitz dei carabinieri. Via Orazio Coclite, siamo nella zona di...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/droga_a_fuorigrotta_spaccio_tra_universita_e_oratorio_l_allarme_del_gip_nel_firmare_due_arresti-9968844.html",
-     "pubblicato": "2026-12-23T13:13:36Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "21d262687ba2637a",
-    "7f80f89927e55821",
-    "7d2065ba9dc9f9aa",
-    "2ce5f53e39eff310"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Potentino consegnare arrestate calabrese cocaina | Potentino consegnare arrestate calabrese",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:30Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Oltre 700 km di gittata e una testata da 480 chili: Germania e Svezia preparano il nuovo super missile Taurus",
-     "link": "https://www.ilgiornale.it/news/difesa/oltre-700-km-di-gittata-e-una-testata-da-480-chili-germania-e-svezia-preparano-il-nuovo-super-missile-taurus/",
-     "data": "2026-12-24T14:10:51Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "e228fade896a0e1f": {
-   "id": "e228fade896a0e1f",
-   "sezione": "territori",
-   "notizia": {
-    "id": "e228fade896a0e1f",
-    "fonte": "lacnews24",
-    "titolo": "Consiglio regionale, le opposizioni contro la legge omnibus: «Manca il confronto nelle Commissioni»",
-    "estratto": "Dieci consiglieri di minoranza contestano l’esame della proposta di legge da 34 articoli, che modifica numerose norme regionali, senza il preventivo passaggio nelle Commissioni. Nel mirino i soli…",
-    "link": "https://www.lacnews24.it/politica/consiglio-regionale-le-opposizioni-contro-la-legge-omnibus-manca-il-confronto-nelle-commissioni-c012xrhz",
-    "pubblicato": "2026-12-21T09:50:18Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "7c4802a7a3ef8bf0",
-     "fonte": "quotidianodelsud",
-     "titolo": "Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro",
-     "estratto": "Il Quotidiano del Sud Manovra Regione Calabria, sì dopo otto ore, sanità e omnibus accendono lo scontro Il Consiglio regionale della Calabria approva la manovra 2027-2029 dopo otto ore di seduta…",
-     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/regionale/2026/12/23/manovra-regione-calabria-si-dopo-otto-ore-sanita-e-omnibus-accendono-lo-scontro",
-     "pubblicato": "2026-12-23T07:50:27Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "e228fade896a0e1f",
-    "7c4802a7a3ef8bf0"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Manca Commissioni opposizioni Consiglio regionale | Manca Commissioni opposizioni Consiglio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:38Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "650013a4089fa8fd": {
-   "id": "650013a4089fa8fd",
-   "sezione": "territori",
-   "notizia": {
-    "id": "650013a4089fa8fd",
-    "fonte": "lacnews24",
-    "titolo": "Processo Maestrale: i motivi dell’assoluzione di Cesare Pasqua dalle accuse di scambio elettorale e concorso esterno",
-    "estratto": "Il Tribunale di Vibo Valentia deposita le motivazioni del verdetto che ha preso in esame anche le risultanze investigative confluite nelle operazioni Olimpo e Imperium. Per l’ex dirigente dell’Asp…",
-    "link": "https://www.lacnews24.it/cronaca/processo-maestrale-i-motivi-dellassoluzione-di-cesare-pasqua-dalle-accuse-di-scambio-elettorale-e-concorso-esterno-ci12qski",
-    "pubblicato": "2026-12-22T11:38:29Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "7d30a4c2b4a2f7fb",
-     "fonte": "quotidianodelsud",
-     "titolo": "Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani",
-     "estratto": "Il Quotidiano del Sud Processo “Maestrale Imperium Olimpo”, i motivi dell’assoluzione dei fratelli Stillitani Il Tribunale di Vibo deposita le 2600 pagine delle motivazioni del verdetto del…",
-     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/giudiziaria/2026/12/22/processo-maestrale-imperium-olimpo-i-motivi-dellassoluzione-dei-fratelli-stillitani",
-     "pubblicato": "2026-12-22T14:49:03Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "650013a4089fa8fd",
-    "7d30a4c2b4a2f7fb"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Processo Maestrale Cesare Pasqua assoluzione | Processo Maestrale Cesare Pasqua",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 15,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:46Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "0a8c9ee39ed64f45": {
-   "id": "0a8c9ee39ed64f45",
-   "sezione": "territori",
-   "notizia": {
-    "id": "0a8c9ee39ed64f45",
-    "fonte": "lacnews24",
-    "titolo": "Più presenze, ma soggiorni più brevi nell’estate 2026: il paradosso del turismo in Calabria",
-    "estratto": "Il report di Osserva Calabria evidenzia il calo dei turisti italiani, compensato dalla crescita degli stranieri. Cosenza e Vibo trainano il settore, Crotone unica provincia in negativo. Le proposte…",
-    "link": "https://www.lacnews24.it/economia-e-lavoro/piu-presenza-ma-soggiorni-piu-brevi-nellestate-2026-il-paradosso-del-turismo-in-calabria-rteeatku",
-    "pubblicato": "2026-12-21T08:50:15Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "9d21523ddf0a2ff7",
-     "fonte": "quotidianodelsud",
-     "titolo": "Calabria, più turisti ma i soggiorni sono più brevi",
-     "estratto": "Il Quotidiano del Sud Calabria, più turisti ma i soggiorni sono più brevi Turisti in Calabria, calano gli italiani, aumentano gli stranieri. Le province di Cosenza e Vibo concentrano insieme oltre…",
-     "link": "https://www.quotidianodelsud.it/calabria/economia/statistiche/2026/12/22/calabria-piu-turisti-ma-i-soggiorni-sono-piu-brevi",
-     "pubblicato": "2026-12-22T08:45:28Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "0a8c9ee39ed64f45",
-    "9d21523ddf0a2ff7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Calabria 2026 soggiorni paradosso presenze | Calabria 2026 soggiorni paradosso",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:54Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "59144511a699bc3f": {
-   "id": "59144511a699bc3f",
-   "sezione": "territori",
-   "notizia": {
-    "id": "59144511a699bc3f",
-    "fonte": "repubblicasud",
-    "titolo": "Taormina, il sindaco De Luca pronto alle dimissioni: “Ma farò il mio dovere fino in fondo”",
-    "estratto": "",
-    "link": "https://palermo.repubblica.it/politica/2026/12/21/news/taormina_de_luca_pronto_alle_dimissioni_dopo_l_epifania_ma_faro_il_mio_dovere_fino_in_fondo-425816265/",
-    "pubblicato": "2026-12-21T19:07:38Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "b95d951a358775b8",
-     "fonte": "lacnews24",
-     "titolo": "Taormina, De Luca evoca le dimissioni ma resta sindaco: la partita delle Regionali siciliane",
-     "estratto": "Il leader di Sud chiama Nord annuncia un possibile addio anticipato al Comune, ma non indica una data. La scelta è legata al calendario elettorale del 2027: nessun atto di dimissioni risulta…",
-     "link": "https://www.lacnews24.it/politica/taormina-de-luca-evoca-le-dimissioni-ma-resta-sindaco-la-partita-delle-regionali-siciliane-l8sxb9dw",
-     "pubblicato": "2026-12-23T07:50:46Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "59144511a699bc3f",
-    "b95d951a358775b8"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Taormina Luca dimissioni sindaco pronto | Taormina Luca dimissioni sindaco",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 17,
-    "grandi": [],
-    "controllato": "2026-12-29T07:20:02Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "a79ad740b6a80eb5": {
-   "id": "a79ad740b6a80eb5",
-   "sezione": "territori",
-   "notizia": {
-    "id": "a79ad740b6a80eb5",
-    "fonte": "repubblicasud",
-    "titolo": "Natuzzi, la second life tra arredi per yacht e hotel: c’è il sì della Regione ma i sindacati frenano",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/23/news/natuzzi_second_life_yacht_hotel_si_regione_sindacati_frenano-425819330/",
-    "pubblicato": "2026-12-23T06:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "8a54d2d355f2fb01",
-     "fonte": "quotidianodelsud",
-     "titolo": "Natuzzi, il nuovo piano industriale punta a zero esuberi",
-     "estratto": "Il Quotidiano del Sud Natuzzi, il nuovo piano industriale punta a zero esuberi Vertenza Natuzzi, l’azienda presenta il piano: zero esuberi e nuova strategia. I sindacati valutano positivamente. Il…",
-     "link": "https://www.quotidianodelsud.it/puglia/economia/economia/industria/2026/12/23/natuzzi-il-nuovo-piano-industriale-punta-a-zero-esuberi",
-     "pubblicato": "2026-12-23T09:37:58Z",
-     "canale": "rss"
-    },
-    {
-     "id": "23d2b0056d72e2c7",
-     "fonte": "giornaledisicilia",
-     "titolo": "Trasporti, la protesta dei sindacati: «Il governo sta trascinando l'Ast verso il fallimento»",
-     "estratto": "",
-     "link": "https://gds.it/articoli/politica/2026/12/23/trasporti-la-protesta-dei-sindacati-il-governo-sta-trascinando-last-verso-il-fallimento-ec699848-d5b1-4b4e-b22c-c8e2a2c3027d/",
-     "pubblicato": "2026-12-23T19:04:27Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "a79ad740b6a80eb5",
-    "8a54d2d355f2fb01",
-    "0f0d526445f4396a",
-    "23d2b0056d72e2c7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Natuzzi Regione sindacati frenano second | Natuzzi Regione sindacati frenano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [],
-    "controllato": "2026-12-29T07:20:10Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Sole 24 Ore",
-     "titolo": "Natuzzi pesa sul’intero distretto del divano, chiesta l’area di crisi industriale",
-     "link": "https://www.ilsole24ore.com/art/natuzzi-pesa-sul-intero-distretto-divano-chiesta-l-area-crisi-industriale-AJ5gHDtC",
-     "data": "2026-12-21T18:13:36Z",
-     "da": "feed"
-    },
-    {
-     "testata": "il manifesto",
-     "titolo": "Leonardo, produzione civile a rischio: sindacati in allarme",
-     "link": "https://ilmanifesto.it/leonardo-produzione-civile-a-rischio-sindacati-in-allarme",
-     "data": "2026-12-22T23:01:29Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "8a91a6d46b41b352": {
-   "id": "8a91a6d46b41b352",
-   "sezione": "territori",
-   "notizia": {
-    "id": "8a91a6d46b41b352",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Copertino, 18enne attraversa i binari con le cuffie e viene urtato da un treno: ferito",
-    "estratto": "L'incidente intorno alle 13.45 sulla tratta Carmiano-Copertino. Il giovane, trasportato in ospedale in codice giallo, ha riportato un lieve trauma alla coscia",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2260582/copertino-18enne-attraversa-i-binari-con-le-cuffie-e-viene-urtato-da-un-treno-ferito.html",
-    "pubblicato": "2026-12-22T20:42:19Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "b8b6750e6f9ac65a",
-     "fonte": "repubblicasud",
-     "titolo": "Attraversa con le sbarre abbassate e le cuffie: 18enne urtato da un treno, è ferito a una gamba",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/22/news/attraversa_sbarre_abbassate_cuffie_18enne_urtato_da_treno_ferito-425819655/",
-     "pubblicato": "2026-12-22T21:07:45Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "8a91a6d46b41b352",
-    "b8b6750e6f9ac65a"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Copertino attraversa binari cuffie urtato | Copertino attraversa binari cuffie",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 18,
-    "grandi": [],
-    "controllato": "2026-12-29T07:20:18Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "ce74ee6d4c553182": {
-   "id": "ce74ee6d4c553182",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ce74ee6d4c553182",
-    "fonte": "lacnews24",
-    "titolo": "Santa Maria del Cedro, cade l'amministrazione Vetere: si dimettono in sette",
-    "estratto": "Il Comune finirà sotto gestione commissariale dopo l'accordo tra quattro esponenti dell'opposizione e tre della maggioranza. Cittadini alle urne nella prossima primavera",
-    "link": "https://www.lacnews24.it/politica/santa-maria-del-cedro-cade-lamministrazione-vetere-si-dimettono-in-sette-v90fr9b7",
-    "pubblicato": "2026-12-23T07:49:11Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "b9181786837522d7",
-     "fonte": "quotidianodelsud",
-     "titolo": "Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta",
-     "estratto": "Il Quotidiano del Sud Santa Maria del Cedro, sfiduciato il sindaco Ugo Vetere e la giunta Sette consiglieri sfiduciano il sindaco, Ugo Vetere, e la giunta a Santa Maria del Cedro. Con la sfiducia il…",
-     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/attualita/2026/12/23/santa-maria-del-cedro-sfiduciato-il-sindaco-ugo-vetere-e-la-giunta",
-     "pubblicato": "2026-12-23T08:01:50Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "ce74ee6d4c553182",
-    "b9181786837522d7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Santa Maria Cedro Vetere amministrazione | Santa Maria Cedro Vetere",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 35,
-    "grandi": [],
-    "controllato": "2026-12-29T07:20:26Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "8f17445bc3fd1ee9": {
-   "id": "8f17445bc3fd1ee9",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "8f17445bc3fd1ee9",
-    "fonte": "irpimedia",
-    "titolo": "La società di Beretta in Russia è stata sanzionata (troppo tardi) dall’Unione europea",
-    "estratto": "Due anni fa IrpiMedia ha svelato come Russian Eagle, di proprietà dell’azienda italiana, importasse fucili e munizioni in Russia nonostante l’embargo. Le sanzioni Ue arrivano quando Russian Eagle è…",
-    "link": "https://www.irpimedia.eu/unione-europea-societa-beretta-in-russia-sanzionata-troppo-tardi/",
-    "pubblicato": "2026-12-23T04:00:00Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "8f17445bc3fd1ee9"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Beretta Russia Unione sanzionata società | Beretta Russia Unione sanzionata",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-29T07:20:34Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "57acc397ead15460": {
-   "id": "57acc397ead15460",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "57acc397ead15460",
-    "fonte": "valigiablu",
-    "titolo": "Rete Pace e Disarmo e Ucraina: perché la proposta non regge",
-    "estratto": "La proposta di usare i 210 miliardi di asset russi congelati come garanzia per la pace chiede finalmente qualcosa a Mosca. Ma da sola non basta: la leva esiste già, l'Onu può solo raccomandare e gli…",
-    "link": "https://www.valigiablu.it/asset-russi-congelati-ucraina-armi-pacifismo/",
-    "pubblicato": "2026-12-23T09:32:04Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "57acc397ead15460"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-23T10:12:52Z",
-   "in_pagina_dal": "2026-12-23T10:12:52Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Rete Pace Disarmo Ucraina proposta | Rete Pace Disarmo Ucraina",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "il manifesto",
-      "dominio": "ilmanifesto.it",
-      "titolo": "L’unica intesa possibile, ma ora pensare a fermare il riarmo in Europa",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRGdBMEVBeUxOUm5XZ2dKY3BMTlBEVDlsNVpCMm0wVWRkYTljU0R1MEI3NmdhOXpaTjRqQnZzV3ktOFotZ3RUU3h4QnItOC1ucHp1Y3BINnZaamx0Z0ptZzBoQkNpSDdzY0VtSlRXNkdmaGdXaHZzY3hFWXFiNHNESnlNcjRCdWlfSy1Vd1FILWFFT3JfV0E?oc=5",
-      "data": "2026-12-22T23:05:34Z"
-     },
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "“Ucraina, l’intesa progressista è un passo positivo: così si può ribaltare la visione bellicista”",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd3NGeExBRTRUYlJEN0tRQzRKQ2N1aHh6aGxqNGxCZnhZYnVaWERqa0RSdVZDRjBCelBWcFpNNXNhWDV5cWZQcWVLVmVDamdQQ2FXWlIxOE1Wam5jdTdWQXllaUJtdFdreXhadWRpX0UtVUpBcTRoTzdrNVdjVE82NUFTbm14V2VkRWJhX0FQcUNIWEhZSHpOMnhEdFFYeTkzLUxxNFZJZzI5U2ZnajRnbG9CRGVKeUJxcExrQjVaaFMxbDJrYTBoMW9BZ01wczFIMjRUM2pla1RVbVZxMUlPMTRJaXp0Ym1HTVdRRW1GRXdkVnlzRmlBRw?oc=5",
-      "data": "2026-12-26T23:01:00Z"
-     }
-    ],
-    "controllato": "2026-12-29T07:20:42Z"
-   },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "il manifesto",
-     "titolo": "“L’Europa non chiuda la porta a chi in Ucraina rifiuta di combattere”",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZzZhZlozb1ZGZEdGdzdlbFRDRXVjU1pKMUtPMGt6V1paZjdJVFN2UFdXWG1lU3lSTFNITTdDaVpoSWlOV2pGSG9JOTRZdF8weF9IT2JEcW9WMjlRdTdjbHBqXy1xVVlKTk9JS1VUYWtQOEZITlVEeE9vdUhkalItR25ISFhnd1Z3VXRyczlvWVBkVDI5YkZuNFZONkwxQQ?oc=5",
-     "data": "2026-12-22T10:26:30Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Avvenire",
-     "titolo": "In Ucraina la strage prima della tregua di Natale. La telefonata tra il Papa e Zelensky",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeHBadGxSNUItU2g3R1pYWUJueHFPYS1CU1pIaDFjZFpTOENkeTc2enRNQkduOHpYQldtTlREWFZhMGc1OElLUnZZNmQ0NTY1SDR1N2VNZkZTeXBvOGFINVpDSGVIVkxXSjlrOG9OaURUOHhDeVZ2SDBWNUN6ejBvSVdjU0dpcUZ4VmlUUzBZbUNJbk1JSTlGTHphMlhOaXppUkZCbkJfdmpxUU11NUQya0lreWlLeHBlVDlRQS1hS1dvVEZCYkswdjdzeDhnaDZuaVFJTmlaOWVIZw?oc=5",
-     "data": "2026-12-23T19:30:56Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "“Ucraina, l’intesa progressista è un passo positivo: così si può ribaltare la visione bellicista”",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNd3NGeExBRTRUYlJEN0tRQzRKQ2N1aHh6aGxqNGxCZnhZYnVaWERqa0RSdVZDRjBCelBWcFpNNXNhWDV5cWZQcWVLVmVDamdQQ2FXWlIxOE1Wam5jdTdWQXllaUJtdFdreXhadWRpX0UtVUpBcTRoTzdrNVdjVE82NUFTbm14V2VkRWJhX0FQcUNIWEhZSHpOMnhEdFFYeTkzLUxxNFZJZzI5U2ZnajRnbG9CRGVKeUJxcExrQjVaaFMxbDJrYTBoMW9BZ01wczFIMjRUM2pla1RVbVZxMUlPMTRJaXp0Ym1HTVdRRW1GRXdkVnlzRmlBRw?oc=5",
-     "data": "2026-12-26T23:01:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "9806af024ca3074d": {
    "id": "9806af024ca3074d",
    "sezione": "territori",
@@ -1246,7 +609,7 @@
     "domanda": "Comunali Fico Manfredi mettete sindaco | Comunali Fico Manfredi mettete",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -1256,9 +619,9 @@
       "data": "2026-12-24T06:38:52Z"
      }
     ],
-    "controllato": "2026-12-29T07:16:09Z"
+    "controllato": "2026-12-30T17:06:43Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 1,
    "riprese": [
     {
@@ -1367,11 +730,11 @@
     "domanda": "Palermo ortofrutticolo sequestrati carrettelle guardia | Palermo ortofrutticolo sequestrati carrettelle",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-29T07:16:17Z"
+    "controllato": "2026-12-30T17:06:51Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 1,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1445,11 +808,11 @@
     "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 26,
     "grandi": [],
-    "controllato": "2026-12-29T07:16:25Z"
+    "controllato": "2026-12-30T17:06:59Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1491,9 +854,9 @@
     "errore": "",
     "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-29T07:16:33Z"
+    "controllato": "2026-12-30T17:07:07Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1533,11 +896,11 @@
     "domanda": "Stretto Messina Salvini Manca Corte | Stretto Messina Salvini Manca",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-29T07:16:41Z"
+    "controllato": "2026-12-30T17:07:24Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1593,7 +956,7 @@
     "domanda": "Gratteri Giustizia ministro avessi bianca | Gratteri Giustizia ministro avessi",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "La Stampa",
@@ -1603,9 +966,9 @@
       "data": "2026-12-24T13:01:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:16:49Z"
+    "controllato": "2026-12-30T17:07:32Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1663,9 +1026,9 @@
       "data": "2026-12-23T23:07:05Z"
      }
     ],
-    "controllato": "2026-12-29T07:20:50Z"
+    "controllato": "2026-12-30T17:07:40Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2231,7 +1594,7 @@
     "domanda": "Rapido Stazione Centrale 904 commemorazione | Rapido Stazione Centrale 904",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2241,9 +1604,9 @@
       "data": "2026-12-23T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:16:57Z"
+    "controllato": "2026-12-30T17:07:48Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2312,11 +1675,11 @@
     "domanda": "Napoli frontale scooter impatto opposta | Napoli frontale scooter impatto",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-29T07:17:05Z"
+    "controllato": "2026-12-30T17:07:56Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2556,9 +1919,9 @@
       "data": "2026-12-25T11:49:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:20:58Z"
+    "controllato": "2026-12-30T17:08:12Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2646,9 +2009,9 @@
       "data": "2026-12-22T20:26:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:21:14Z"
+    "controllato": "2026-12-30T17:08:20Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2702,7 +2065,7 @@
     "domanda": "Eurofighter Ucraina italiani Mandare facile | Eurofighter Ucraina italiani Mandare",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 12,
     "grandi": [
      {
       "testata": "Il Foglio",
@@ -2712,9 +2075,9 @@
       "data": "2026-12-22T17:02:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:21:22Z"
+    "controllato": "2026-12-30T17:08:28Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2752,11 +2115,11 @@
     "domanda": "elezioni cenone Guida",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T07:21:30Z"
+    "controllato": "2026-12-30T17:08:36Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2787,9 +2150,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T07:21:34Z"
+    "controllato": "2026-12-30T17:08:40Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3728,7 +3091,7 @@
     "domanda": "commerciante telefonini denunciato denudato filmato | commerciante telefonini denunciato denudato",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -3738,9 +3101,9 @@
       "data": "2026-12-24T09:06:55Z"
      }
     ],
-    "controllato": "2026-12-29T07:17:22Z"
+    "controllato": "2026-12-30T17:08:48Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3788,11 +3151,11 @@
     "domanda": "Ragusa Comune Ipad assessori polemica | Ragusa Comune Ipad assessori",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-29T07:17:30Z"
+    "controllato": "2026-12-30T17:08:56Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3832,15 +3195,8 @@
     "domanda": "Campania Forza Italia Denuncia Lega | Campania Forza Italia Denuncia",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 19,
     "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Consiglio regionale, approvati il bilancio e la legge di stabilità",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTJ0R1M4V3U5azluSl9wUnB2SzhLNm5KNjc5Q3JuTV94VGU3V0pFVUl5Z0s2Vm5oYV9zd2lXeHhjQUw4X29kZ291TTliY2NFVVh1UjRpVlprdVNuZGdZMzUyb1hqUURQLVBrY1B2UWdGc1Z6clJWalBKZEItOGYwOW0zREZCR3F0UG5uZlhOTDlEMlRGWF9WN05udkY2cWRxeVRkYTlZcWlzaDlTU0xzbUpMR2xCZXR3NUYwMGNCU29HSGlDS1IxYUR3UDZKUUpoSUx4QnZ5U2s3a2dVTmNQaHVIelM1ZUotSVpB0gHwAUFVX3lxTFBUX1pMejhTQi1BRERwV2dVTWV1TkFHdGVDbE9DTHh0UnpKYWNSdUFYZ0xqVHF6TjlsYmNfbUJ5cU52ZUNvVDFkTXhqd1Zhd21UUWp1OHY1ZzJhM1dkNUduYlFnSkJsZW5VcDl3MU5DSzMzUXpldXc3OHI2S1VJMFpkT2xzU2xHMDVFenlQSnJOQmVFTUtrNGdyamIwckcwd1VSdEtydnF0VWdQcWcyZ3ZsRE1SalMtczZLUENUY2txd1J1WDNlS2VqV1pGWHN1TXNqbjZCNkw5Q3pKanVhN3BjbFh6TkhaZFBSdXlFdzdERQ?oc=5",
-      "data": "2026-12-23T19:06:00Z"
-     },
      {
       "testata": "Open",
       "dominio": "open.online",
@@ -3849,9 +3205,9 @@
       "data": "2026-12-24T15:47:47Z"
      }
     ],
-    "controllato": "2026-12-29T07:17:38Z"
+    "controllato": "2026-12-30T17:09:04Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3915,13 +3271,29 @@
     "domanda": "Bari San Nicola Vaughn DeLa | Bari San Nicola Vaughn",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
-    "grandi": [],
-    "controllato": "2026-12-29T07:17:46Z"
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Riqualificazione dello stadio San Nicola, De Laurentiis ricorre al Tar contro il Comune",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU21Ob1RuUHUtTl9xQXpJVDBTaFIydElCaVR2S3pLOW1oZGJsX0hwVEsySms1NlF3UGFXeklwNkpKZHZDWFNldUlBMDl5TG42VVB2bnUzalFpcnhsOElaVFJzdV9UaEI0aUw5Z3RRZFlOYWlfODBkU3JRQ1pmT0R0VC05SWltbXdMQUt4VEw3WEN4aGFibkV2U3dGOU9xV1RBejlZWlNaeGNmWDE4bW5lMEdLMVFtTlRGXzIzeWFlUWRjU2hFdUNEdDk2RzZ4UUpFeDl4MnFJcV9VYnVPVm43cHZtX2tHX2dGTjA1d0dRbzNLN01xVkdMMTdzajBFMnlaVUdpTk15RnpnN3fSAZACQVVfeXFMTkVaTkVvQk9FS3RiMWZPWENxbWFxeDVMeTk2UGVENDdweFFJek51clZQTTJUTWE0UDZzWXBPMUFjd2xpNUZFR2hVVEFhTTREeW11YVdQdWFqQXlsZHlzbmhjeGl2RjgySkpXNjdUbmlsWElCcy10WWZwQzVtR3RLa3g4V1RzVzRCdnltRGc2NzlQTjFadmF4RUhpNFhucVBXYzFoY0xUR1lQQ3I4OE8wdVpLeDJCd0RIb2s4dEtobzNzWTRIYmk0S1Nab3JEMWJUaFNhWnRyWG5TeEkteENGUmdoZ1lkOVZxMVJCX1ZjcWRDa2NyYkhYWXFQZ3k2ODU1Mm55eUxZSGp3YWdmbUdvU3I?oc=5",
+      "data": "2026-12-24T15:43:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:09:12Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Riqualificazione dello stadio San Nicola, De Laurentiis ricorre al Tar contro il Comune",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU21Ob1RuUHUtTl9xQXpJVDBTaFIydElCaVR2S3pLOW1oZGJsX0hwVEsySms1NlF3UGFXeklwNkpKZHZDWFNldUlBMDl5TG42VVB2bnUzalFpcnhsOElaVFJzdV9UaEI0aUw5Z3RRZFlOYWlfODBkU3JRQ1pmT0R0VC05SWltbXdMQUt4VEw3WEN4aGFibkV2U3dGOU9xV1RBejlZWlNaeGNmWDE4bW5lMEdLMVFtTlRGXzIzeWFlUWRjU2hFdUNEdDk2RzZ4UUpFeDl4MnFJcV9VYnVPVm43cHZtX2tHX2dGTjA1d0dRbzNLN01xVkdMMTdzajBFMnlaVUdpTk15RnpnN3fSAZACQVVfeXFMTkVaTkVvQk9FS3RiMWZPWENxbWFxeDVMeTk2UGVENDdweFFJek51clZQTTJUTWE0UDZzWXBPMUFjd2xpNUZFR2hVVEFhTTREeW11YVdQdWFqQXlsZHlzbmhjeGl2RjgySkpXNjdUbmlsWElCcy10WWZwQzVtR3RLa3g4V1RzVzRCdnltRGc2NzlQTjFadmF4RUhpNFhucVBXYzFoY0xUR1lQQ3I4OE8wdVpLeDJCd0RIb2s4dEtobzNzWTRIYmk0S1Nab3JEMWJUaFNhWnRyWG5TeEkteENGUmdoZ1lkOVZxMVJCX1ZjcWRDa2NyYkhYWXFQZ3k2ODU1Mm55eUxZSGp3YWdmbUdvU3I?oc=5",
+     "data": "2026-12-24T15:43:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -3987,9 +3359,9 @@
       "data": "2026-12-27T10:07:45Z"
      }
     ],
-    "controllato": "2026-12-29T07:21:42Z"
+    "controllato": "2026-12-30T17:09:20Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4706,9 +4078,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-29T07:17:54Z"
+    "controllato": "2026-12-30T17:09:28Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4758,7 +4130,7 @@
     "domanda": "Sud Bari Partire chiamata giovani | Sud Bari Partire chiamata",
     "riuscito": true,
     "errore": "",
-    "risultati": 37,
+    "risultati": 38,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4768,9 +4140,9 @@
       "data": "2026-12-27T14:37:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:18:02Z"
+    "controllato": "2026-12-30T17:09:36Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4843,11 +4215,11 @@
     "domanda": "Brindisi San Pietro Vernotico incidenti | Brindisi San Pietro Vernotico",
     "riuscito": true,
     "errore": "",
-    "risultati": 51,
+    "risultati": 54,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:10Z"
+    "controllato": "2026-12-30T17:09:44Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -4895,11 +4267,11 @@
     "domanda": "Moussa Kanoute travolto dramma andava | Moussa Kanoute travolto dramma",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:18Z"
+    "controllato": "2026-12-30T17:09:52Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4955,7 +4327,7 @@
     "domanda": "Sindaco Pietrelcina Betlemme Pizzaballa Grazie | Sindaco Pietrelcina Betlemme Pizzaballa",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4963,18 +4335,11 @@
       "titolo": "Sindaco Pietrelcina a Betlemme, il benvenuto del cardinale Pizzaballa",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT0VLMkc3NG5PYmZEdGY3TzBacEp2UUpBMWNUeTc0TFZ5VlNLVXJJVDUtN1dFdjlPc2YzWWUzVXFGc0dCY0hZMllhS1ZaZnozeXBMWG91MVpWQTdmT0tlM3VNLTRoNWtLRnFoaVhOS3ZlYU1uUE11M3k1Vk1uN2R5VGVHQURmNWZGeF9kTmI4T24xRFhpT0VvWVI2bUNqXzNpY0lNWWJsWk1vYkRhSlQ1eG5rWnJiX0xWYXR3UU5rZ21GWDhyR1lJWVJUZFZXV19VdHJYVXJJSk90LWlOTVFfVXJhMEJTZmtCamE4WTRwY9IB9AFBVV95cUxQN3RMTXgyLTF4dFhhRXA3TTdSc2FMODdKX0NCTlR6S2lYQm5LWTJ2NVd0Sk1Sa0NDRzlxRktBU0JhbjlpVGZYZU9UeWVuY3E1elF0RWU0R1hCaTVuUGd3eER6dmh0OXlhYVN3RTVmemdJOTVGWnNYdUVhbGFvc29pNmRuOV9qRERJYVhMcjBXMm9OTm9lWVZtdS1SWHdMa1Z0amYxSFRMZHhPeUFQODBzSnVld0dJUGZQcVQ1M24zZGVVanpfbzRTRS01Y1otSmUzWHdOZFBoT1MyeVUtelFHZTRfWjJuamVxVkZFaFBaM0FsOEpS?oc=5",
       "data": "2026-12-25T11:54:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Gemellaggio tra Pietrelcina e Betlemme nel segno della Natività",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXZyLXNNdXp2Y3ozT05NejdLR3JKX1BkeWczVDNDVVZSNDZ1MnFERGU2VDlURHZsTDBpQ3VyNXhGMUVJUzFMdm9xVnQzRUVKZGN2c2FjdWdRY0lYdlRTYnhRZDhqOWV5TDQ4ZnNlZWJrLXpVSEpJQV9qY1hIVmhJV1JwalBPZ0tDTXhzTzFpV0N4UlJkSmxMb09QR2hTdnp2VkxyYk5jU2t2NW9HRHl0S2MyaE5OWlNfX2ZDMFFiWE4ta1NJUzJ4eHlUTlo4RnlobUxhcENvTjhyOUxyVGg4b3JaSjBhMm9JZVJ4TnczWdIB9AFBVV95cUxNaEQ2RTFNVFJqNEozcmIyMV9qXzZRMFl2Q0J6RTZ1ZEhKVjBmNUgtQ25rWWdJbFZJeDliaDU3NjlycGxwR3hDV0ZBLVdXNTQxQnk3Zl8wTGFYTTFJQXpEYXY3bWtMRXZmZ3hVZEg2dVYwUnVfYkR1blFDcUY3T09VWHpzZ3pxTEVVTWYwT0hPX0JjZUg4RjlRWEhtd3pheDhTOE1zSmkycjdUYVZacTNZbkdyeURlZWJmaUxiLTJObFMzNl9WN1RsenlfN1Y4eXdVbmgtM3BKSHpWV2ZCTE5pQUFPRkI0b2Z3cmphU2tSRUdKQkxT?oc=5",
-      "data": "2026-12-25T13:59:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:18:26Z"
+    "controllato": "2026-12-30T17:10:00Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5042,9 +4407,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:34Z"
+    "controllato": "2026-12-30T17:10:08Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5086,9 +4451,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:42Z"
+    "controllato": "2026-12-30T17:10:16Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5160,9 +4525,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:50Z"
+    "controllato": "2026-12-30T17:10:24Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5212,9 +4577,9 @@
     "errore": "",
     "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-29T07:18:58Z"
+    "controllato": "2026-12-30T17:10:32Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5277,11 +4642,19 @@
     "domanda": "Roseto Valfortore Addio bloccata franata | Roseto Valfortore Addio bloccata",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-29T07:19:06Z"
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Strada franata ad aprile ancora bloccata, sindaca del Foggiano 'a Natale -50% turisti'",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGtHd0VWeFFKZXlTSm4wZHJSTHZ4eVZ2cDRhNUxDZmhyMGx3VHd6U25sTU0yMnlIT1VoVzJScGVEakhEY1M0cmFyVkZ3U3EtQi1MTUlBdDdMaEkzM3RhUHpEX2F6ODIzdmpQUEwybWw3Rk5QbmdRRWNBNm8wWnlqbXkxcURCclZfWmdHREhiMkYtNkhBdWY5cWpMMHcya0trR2h2UzA3ZnpTTWI3Q2F3RUhEc2xjd0tzS1M3SkFqU2VjWXllSVlpSTIzZTR2VlpJNktHWVRFbk5UQzJnWWFYcVJ3WjBaakdtYVNnaUxrSWxqNnM1Y3kxWjVfYkUxUdIBgwJBVV95cUxNcW9JbTRLN1ZjM1BBNGlBRmx5UXA4dnk3NnVxeU1BTVB3YzVUeF9FX3hDbFlDT3gwdW5JY3pmMVViMElLMTd1QUM5RVMyR1Rjel92OXpzZGt5dkt6MUFmNm1kS3laZ0I4VmYwRUlvaGNTU3lMQlplTC1fMmJFMzdlS3o1b0IwS21YczFJV3VOYmU0Mm1qaURkZE1YSXdoX0FId212QkdMbDdyX3dhbTdYMnlib0xZQjQ5c0xhd1JSTWRvLTRQdjRnN3dzcUJkZjlLdzRHUEw1U1J5WnJrR1lnT09kd2VzVV9aSWlpb2lYdVNVM3FrUzRjNzBhYy1wSmdwWlRn?oc=5",
+      "data": "2026-12-27T13:53:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:10:40Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5320,7 +4693,8 @@
    "membri": [
     "f050bfe1afdc710d",
     "624f2785e1280521",
-    "6c5831c3fd33831d"
+    "6c5831c3fd33831d",
+    "7523ff6be26796db"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-28T01:13:50Z",
@@ -5330,11 +4704,11 @@
     "domanda": "Vibo Romeo Brosio Condello Provincia | Vibo Romeo Brosio Condello",
     "riuscito": true,
     "errore": "",
-    "risultati": 27,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-29T07:21:50Z"
+    "controllato": "2026-12-30T17:10:48Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5952,7 +5326,7 @@
     "domanda": "Lorenzo Spasiano Miano calcioscommesse bolletta | Lorenzo Spasiano Miano calcioscommesse",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5962,9 +5336,9 @@
       "data": "2026-12-28T11:56:00Z"
      }
     ],
-    "controllato": "2026-12-29T07:15:13Z"
+    "controllato": "2026-12-30T17:10:56Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6013,7 +5387,8 @@
     "925ba9ef6730b239",
     "5120e471e7887526",
     "52e2b89bd2abec14",
-    "35520a062ede14bf"
+    "35520a062ede14bf",
+    "f713cc958fa0ec94"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T07:14:55Z",
@@ -6025,9 +5400,9 @@
     "errore": "",
     "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-29T07:15:17Z"
+    "controllato": "2026-12-30T17:11:04Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6238,11 +5613,11 @@
     "domanda": "Avvocati Inopportuni sequestri indagati quadrato | Avvocati Inopportuni sequestri indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-29T07:15:33Z"
+    "controllato": "2026-12-30T17:11:12Z"
    },
-   "ultimo_controllo": "2026-12-29T07:14:55Z",
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7281,6 +6656,498 @@
     "controllato": "2026-12-30T06:38:19Z"
    },
    "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f2c551af4ca15b16": {
+   "id": "f2c551af4ca15b16",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f2c551af4ca15b16",
+    "fonte": "repubblicasud",
+    "titolo": "Ha un tumore, viene licenziata la vigilia di Natale: “Troppe assenze”. Ma erano per la chemio",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/tumore_licenziata_vigilia_natale_troppe_assenze_erano_per_chemio-425833770/",
+    "pubblicato": "2026-12-30T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "c1519f6ea4e93fc7",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Troppe assenze per malattia»: lavoratrice di Laterza malata di tumore licenziata alla vigilia di Natale",
+     "estratto": "La donna era in servizio come assistente sui mezzi per disabili. La Fp Cgil diffida l’azienda e contesta il mancato riconoscimento dei giorni di terapia salvavita",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2269566/troppe-assenze-per-malattia-lavoratrice-di-laterza-malata-di-tumore-licenziata-la-vigilia-di-natale.html",
+     "pubblicato": "2026-12-30T11:56:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "f2c551af4ca15b16",
+    "c1519f6ea4e93fc7"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Natale Troppe licenziata vigilia assenze",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 9,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Si assenta dal lavoro per la chemioterapia, l’azienda la licenzia la vigilia di Natale",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1hLQ2l1RExITThra3ExQlpQLXA0N1pEVTVmbmxoT09xSjZXQ3JteTFORkJUY25oVXVJRzJCWC0xQ2YwS3ZjX05aZ09aZ1NYMzRkNHBrS05hV3FoSW5TaFhxS292akc2aFpaRGFqWlpFWmlQQ2psbXRTNkh0LThfZ3R5eEdndENQSVBud2VZdFUwUXBORFpLV1RzcUZsYWlqbktvbnFlTjdFeG14S0phM0xGNzdOZlR1MHc?oc=5",
+      "data": "2026-12-30T16:07:24Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Licenziata il 24 dicembre mentre faceva chemioterapia",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2czZmZKWG93dnhQcU82YnBTVm1OWV9wb1hDNzJPRkRaN0lFNEZxY1hYM01HbF9PazNzSXZaTEtFZHdJcFVGbVgyMVVWV0lEYTlzRnhxdG43ZC15WVVhUy1taEh6U2FNcDllYXZLdTlHUFNxSkhYTkpNUjRMY2RNaVcyU204ZW1RQlB3a1lfak5pM1NkSFkwZjJJbUs3T2lyYWVSRDl3?oc=5",
+      "data": "2026-12-30T16:32:27Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:03:59Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Si assenta dal lavoro per la chemioterapia, l’azienda la licenzia la vigilia di Natale",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1hLQ2l1RExITThra3ExQlpQLXA0N1pEVTVmbmxoT09xSjZXQ3JteTFORkJUY25oVXVJRzJCWC0xQ2YwS3ZjX05aZ09aZ1NYMzRkNHBrS05hV3FoSW5TaFhxS292akc2aFpaRGFqWlpFWmlQQ2psbXRTNkh0LThfZ3R5eEdndENQSVBud2VZdFUwUXBORFpLV1RzcUZsYWlqbktvbnFlTjdFeG14S0phM0xGNzdOZlR1MHc?oc=5",
+     "data": "2026-12-30T16:07:24Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Licenziata il 24 dicembre mentre faceva chemioterapia",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2czZmZKWG93dnhQcU82YnBTVm1OWV9wb1hDNzJPRkRaN0lFNEZxY1hYM01HbF9PazNzSXZaTEtFZHdJcFVGbVgyMVVWV0lEYTlzRnhxdG43ZC15WVVhUy1taEh6U2FNcDllYXZLdTlHUFNxSkhYTkpNUjRMY2RNaVcyU204ZW1RQlB3a1lfak5pM1NkSFkwZjJJbUs3T2lyYWVSRDl3?oc=5",
+     "data": "2026-12-30T16:32:27Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Malata di cancro licenziata il 24 dicembre per le troppe assenze: non era a lavoro perché alle prese con le terapie salvavita",
+     "link": "https://www.ilfattoquotidiano.it/2026/12/30/licenziamento-cancro-chemioterapia-taranto-notizie/8616372/",
+     "data": "2026-12-30T16:32:27Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "52980a5c39c487bf": {
+   "id": "52980a5c39c487bf",
+   "sezione": "territori",
+   "notizia": {
+    "id": "52980a5c39c487bf",
+    "fonte": "quotidianodelsud",
+    "titolo": "Eventi meteo estremi nel 2026, Catanzaro e Cosenza tra le province più colpite d’Italia",
+    "estratto": "Il Quotidiano del Sud Eventi meteo estremi nel 2026, Catanzaro e Cosenza tra le province più colpite d’Italia Nel 2026 in Italia 350 eventi meteo estremi. Catanzaro terza tra i capoluoghi, 9 episodi…",
+    "link": "https://www.quotidianodelsud.it/calabria/catanzaro/cronache/territorio-e-ambiente/2026/12/30/eventi-meteo-estremi-nel-2026-catanzaro-e-cosenza-tra-le-province-piu-colpite-ditalia",
+    "pubblicato": "2026-12-30T11:18:59Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "1fe40c8416d7254c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Il bilancio di Legambiente: «In Puglia 26 eventi estremi nel 2026, Lecce la più colpita»",
+     "estratto": "",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2270108/il-bilancio-di-legambiente-in-puglia-26-eventi-estremi-nel-2026-lecce-la-piu-colpita.html",
+     "pubblicato": "2026-12-30T16:56:08Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "52980a5c39c487bf",
+    "1fe40c8416d7254c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Cosenza Italia 2026 province | Catanzaro Cosenza Italia 2026",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 77,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Il Natale a Catanzaro si tinge di stupore, spettacolo e magia",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbE94NzRVQ1VEQVptemRmZERPLTVQVE5YeF9BR21RcTM4SjNBTjZoQkpPamJ2OEl1ek43M2tvTEl4OWJ3c2xJUkhtRUs0VDZTZUhDOGNHMTlGQUswVUtMMnpXRVk1YzZSQ1ZIRHk1WFNhQWg5TVc1R0FGa0FqSVVHaGF3ZGpjLWh2cWZFZFVJd1p3THFad3NUclZlQWlWV091aERkNFVza0FHMTFvaUxNNUp2R3ozOHNwSU1CaUtMdUdaSWd5STNFU25CS3ZzNnROZW8xdXo3M2VQVEl3TkJHY1NZRjhUbTJWaG1z0gHwAUFVX3lxTE1pRG5vdzR1WGplQUNMVElrbTFQUV9lUXB2TEJFcTBzcTBLOVF4RG5jbHEwWS1JTGNHWEtDZVhwUUhQMVlBa2RpRnB3ZmZjdWlwNHpVcEFLNkk0Tm5VbWI2TUgwSGlUT1JEZmtoYmRBcFFqTXVWVThZaHZPQ1pDN3RhMWM3TzI2SWVha2N5b3dqQ2JJX1RyTzhuYzlKd1Y1eXFpLWxsZ3lyTGU1OWhUQmxZaEpXanRCWXJ5VDFjY2czTUJuV1p6M3lsM3VId0RValdDQ1NaVjhadjI5VjN4Tlh4TFhBREJ3bzVyVUh6b3F2Sw?oc=5",
+      "data": "2026-12-28T12:34:07Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:03:59Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Il Natale a Catanzaro si tinge di stupore, spettacolo e magia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbE94NzRVQ1VEQVptemRmZERPLTVQVE5YeF9BR21RcTM4SjNBTjZoQkpPamJ2OEl1ek43M2tvTEl4OWJ3c2xJUkhtRUs0VDZTZUhDOGNHMTlGQUswVUtMMnpXRVk1YzZSQ1ZIRHk1WFNhQWg5TVc1R0FGa0FqSVVHaGF3ZGpjLWh2cWZFZFVJd1p3THFad3NUclZlQWlWV091aERkNFVza0FHMTFvaUxNNUp2R3ozOHNwSU1CaUtMdUdaSWd5STNFU25CS3ZzNnROZW8xdXo3M2VQVEl3TkJHY1NZRjhUbTJWaG1z0gHwAUFVX3lxTE1pRG5vdzR1WGplQUNMVElrbTFQUV9lUXB2TEJFcTBzcTBLOVF4RG5jbHEwWS1JTGNHWEtDZVhwUUhQMVlBa2RpRnB3ZmZjdWlwNHpVcEFLNkk0Tm5VbWI2TUgwSGlUT1JEZmtoYmRBcFFqTXVWVThZaHZPQ1pDN3RhMWM3TzI2SWVha2N5b3dqQ2JJX1RyTzhuYzlKd1Y1eXFpLWxsZ3lyTGU1OWhUQmxZaEpXanRCWXJ5VDFjY2czTUJuV1p6M3lsM3VId0RValdDQ1NaVjhadjI5VjN4Tlh4TFhBREJ3bzVyVUh6b3F2Sw?oc=5",
+     "data": "2026-12-28T12:34:07Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Nel 2026 in Italia 350 eventi meteo estremi, quasi uno al giorno",
+     "link": "https://www.ilsole24ore.com/art/nel-2026-italia-350-eventi-meteo-estremi-quasi-al-giorno-AJET1A0C",
+     "data": "2026-12-30T08:32:01Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "b113348b97df1a80": {
+   "id": "b113348b97df1a80",
+   "sezione": "territori",
+   "notizia": {
+    "id": "b113348b97df1a80",
+    "fonte": "repubblicasud",
+    "titolo": "“Firma falsa per fondi destinati a quattro ragazzini”, indagato l’assessore allo sport di Monopoli",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/firma_falsa_per_fondi_destinati_a_quattro_ragazzini_indagato_l_assessore_allo_sport_di_monopoli-425835120/",
+    "pubblicato": "2026-12-30T09:26:44Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "5f44bb321ddd92c5",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Monopoli, indagato un assessore per presunte irregolarità sui fondi allo sport",
+     "estratto": "Avviso di conclusione delle indagini preliminari a un socio di un’associazione sportiva dilettantistica. Le accuse riguardano presunte irregolarità sui contributi pubblici e l’appropriazione di…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2269681/monopoli-indagato-un-assessore-per-presunte-irregolarita-sui-fondi-allo-sport.html",
+     "pubblicato": "2026-12-30T10:09:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "b113348b97df1a80",
+    "5f44bb321ddd92c5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Monopoli destinati ragazzini assessore indagato | Monopoli destinati ragazzini assessore",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 6,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:07Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Monopoli, firme false per ottenere i fondi regionali destinati allo sport. Assessore indagato",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_30/monopoli-firme-false-per-ottenere-i-fondi-regionali-per-lo-sport-destinati-ai-minori-assessore-indagato-per-truffa-e-5ccf3170-0900-40f3-b375-5a5da1256xlk.shtml",
+     "data": "2026-12-30T10:56:23Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6a6c8a3c5518e75b": {
+   "id": "6a6c8a3c5518e75b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6a6c8a3c5518e75b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Capodanno solidale a Bari, tornano la cena e il pranzo «degli abbracci»",
+    "estratto": "",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2269092/capodanno-solidale-a-bari-tornano-la-cena-e-il-pranzo-degli-abbracci.html",
+    "pubblicato": "2026-12-29T19:58:13Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "802cbf9b999aafc6",
+     "fonte": "repubblicasud",
+     "titolo": "Capodanno e Befana con gli ultimi, a Bari l’appuntamento con “La cena e il pranzo degli abbracci”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/capodanno_befana_bari_solidarieta_cena_pranzo_abbracci_incontra_area_51-425833563/",
+     "pubblicato": "2026-12-30T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "6a6c8a3c5518e75b",
+    "802cbf9b999aafc6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Capodanno solidale abbracci tornano | Bari Capodanno solidale abbracci",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:15Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6082bdf102b06afc": {
+   "id": "6082bdf102b06afc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6082bdf102b06afc",
+    "fonte": "repubblicasud",
+    "titolo": "Affitti brevi, in Puglia i sindaci si diano da fare: la Consulta non demolirà la legge",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/affitti_brevi_legge_regione_puglia_governo_consulta_non_demolira_legge-425831248/",
+    "pubblicato": "2026-12-29T06:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "f35caaf114a2509c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Il «no» di Palazzo Chigi alla legge pugliese sugli affitti brevi: «Troppi poteri ai Comuni, lo stop è irragionevole»",
+     "estratto": "Le motivazioni dell'impugnazione davanti alla Corte costituzionale: «Per limitare le locazioni turistiche serve uno studio puntuale che dimostri le alterazioni del mercato»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2268994/il-no-di-palazzo-chigi-alla-legge-pugliese-sugli-affitti-brevi-troppi-poteri-ai-comuni-lo-stop-e-irragionevole.html",
+     "pubblicato": "2026-12-30T05:23:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6082bdf102b06afc",
+    "f35caaf114a2509c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Puglia Consulta demolirà Affitti sindaci | Puglia Consulta demolirà Affitti",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:23Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bea49ddcc341a122": {
+   "id": "bea49ddcc341a122",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bea49ddcc341a122",
+    "fonte": "lacnews24",
+    "titolo": "Dialisi notturna a Reggio Calabria: altri tre mesi di proroga",
+    "estratto": "Fintred: «I pazienti sono allo stremo, non possono essere condannati ad altri mesi di sacrifici»",
+    "link": "https://www.lacnews24.it/sanita/dialisi-notturna-a-reggio-calabria-altri-tre-mesi-di-proroga-nm6698zf",
+    "pubblicato": "2026-12-29T16:38:48Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "c66306fb0e3521f3",
+     "fonte": "quotidianodelsud",
+     "titolo": "Reggio Calabria, dialisi in notturna verso la proroga",
+     "estratto": "Il Quotidiano del Sud Reggio Calabria, dialisi in notturna verso la proroga Reggio Calabria, dialisi in notturna verso la proroga la proroga di tre mesi: «La pazienza è agli sgoccioli». L’amarezza…",
+     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/salute-e-assistenza/2026/12/30/reggio-calabria-dialisi-in-notturna-verso-la-proroga",
+     "pubblicato": "2026-12-30T14:59:31Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "bea49ddcc341a122",
+    "c66306fb0e3521f3"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Reggio Calabria notturna Dialisi proroga | Reggio Calabria notturna Dialisi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 49,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:31Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "6f46cd8a14862a42": {
+   "id": "6f46cd8a14862a42",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "6f46cd8a14862a42",
+    "fonte": "pagellapolitica",
+    "titolo": "Che cosa deve decidere l’Unione europea nel 2027",
+    "estratto": "Dal bilancio alle regole sulle auto, i governi hanno rimandato diverse decisioni importanti. E all’inizio del 2028 toccherà all’Italia guidare il Consiglio dell’UE",
+    "link": "https://pagellapolitica.it/articoli/decisioni-unione-europea-2027",
+    "pubblicato": "2026-12-30T12:07:51Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "d3b20f8afa3ec962",
+     "fonte": "giornaledisicilia",
+     "titolo": "L'Unione Europea alle prese con il bilancio e una crisi d'identità",
+     "estratto": "",
+     "link": "https://gds.it/articoli/cronaca/2026/12/29/lunione-europea-alle-prese-con-il-bilancio-e-una-crisi-didentita-010f4a89-2c5f-4642-9f0f-1e96d4d86c5a/",
+     "pubblicato": "2026-12-29T20:41:08Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6f46cd8a14862a42",
+    "d3b20f8afa3ec962"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Unione 2027 decidere europea",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 23,
+    "grandi": [
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFBkN0dQLWVuOVJrbHNjTUR3dWhmdTMtRVp6LUEyQ3ZSRkpNOXVZQnJwdTVDOFNLSjJwcFl0Y1Z3Ylp6N05jSzQ5WFZRam9oX2VPQ1lCbUx4NGEwZ2d4d2ZIWXZJanNEaHVzUDNkcnlHalFjU1gwM1RodGMwRVZyZlp5bXNZNFRHdnNGSDdtVFVLVnU4M1lYTElac1psR29yUDhkdWJtdWs?oc=5",
+      "data": "2026-12-29T00:00:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T17:04:39Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "la Repubblica",
+     "titolo": "Russia, Putin vede Fico e sente il finlandese Stubb: “Il missile? Un incidente”",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFBkN0dQLWVuOVJrbHNjTUR3dWhmdTMtRVp6LUEyQ3ZSRkpNOXVZQnJwdTVDOFNLSjJwcFl0Y1Z3Ylp6N05jSzQ5WFZRam9oX2VPQ1lCbUx4NGEwZ2d4d2ZIWXZJanNEaHVzUDNkcnlHalFjU1gwM1RodGMwRVZyZlp5bXNZNFRHdnNGSDdtVFVLVnU4M1lYTElac1psR29yUDhkdWJtdWs?oc=5",
+     "data": "2026-12-29T00:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Il Post",
+     "titolo": "L’Unione Europea vuole più metalli rari, ma meno miniere",
+     "link": "https://www.ilpost.it/2026/12/28/metalli-rari-unione-europea-cina-opposizione-miniere/",
+     "data": "2026-12-28T16:07:58Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "6feb707338edbd93": {
+   "id": "6feb707338edbd93",
+   "sezione": "territori",
+   "notizia": {
+    "id": "6feb707338edbd93",
+    "fonte": "repubblicasud",
+    "titolo": "Catania: con l’auto contro un palo di un distributore. Muore un 19enne, feriti quattro giovani",
+    "estratto": "",
+    "link": "https://palermo.repubblica.it/cronaca/2026/12/28/news/catania_con_l_auto_contro_un_palo_di_un_distributore_muore_un_19enne_feriti_quattro_giovani-425830082/",
+    "pubblicato": "2026-12-28T09:40:33Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "e89a8fd3b646abb4",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Incidente sulla Sp Monteroni–Copertino: auto abbatte un muro e un palo della luce, 26enne in codice rosso",
+     "estratto": "La conducente della Fiat Punto soccorsa e trasportata al Trauma Center dell'ospedale Vito Fazzi di Lecce. Sul posto i Vigili del Fuoco per la messa in sicurezza dell'area e le verifiche sulle…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2269678/incidente-sulla-sp-monteronicopertino-auto-abbatte-un-muro-e-un-palo-della-luce-26enne-in-codice-rosso.html",
+     "pubblicato": "2026-12-30T09:39:42Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "6feb707338edbd93",
+    "e89a8fd3b646abb4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catania Muore distributore quattro giovani | Catania Muore distributore quattro",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:43Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "62745d88648aad6a": {
+   "id": "62745d88648aad6a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "62745d88648aad6a",
+    "fonte": "ilmattino",
+    "titolo": "Napoletani al telefono mentre guidano, sospese 2937 patenti nel 2026: il report di fine anno",
+    "estratto": "In provincia di Napoli, negli ultimi 12 mesi, la Prefettura ha sospeso 5640 patenti di guida. La contestazione ha riguardato per 2937 casi automobilisti sorpresi alla guida mentre parlavano al...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_patenti_sospese_telefono-9978643.html",
+    "pubblicato": "2026-12-30T15:32:37Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f1f31fe7e48a312c",
+     "fonte": "repubblicasud",
+     "titolo": "Napoletani al telefono mentre guidano, sospese 2937 patenti",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/30/news/napoletani_al_telefono_mentre_guidano_sospese_2937_patenti-425836141/",
+     "pubblicato": "2026-12-30T15:41:58Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "62745d88648aad6a",
+    "f1f31fe7e48a312c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T17:03:33Z",
+   "in_pagina_dal": "2026-12-30T17:03:33Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "2937 2026 Napoletani telefono guidano | 2937 2026 Napoletani telefono",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2026-12-30T17:04:51Z"
+   },
+   "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
