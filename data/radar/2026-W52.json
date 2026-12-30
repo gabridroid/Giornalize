@@ -3432,11 +3432,11 @@
     "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-29T17:20:47Z"
+    "controllato": "2026-12-30T23:41:22Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3488,9 +3488,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T17:20:55Z"
+    "controllato": "2026-12-30T23:41:30Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3577,7 +3577,7 @@
     "domanda": "Napoli Quartieri Spagnoli Montecalvario sparare | Napoli Quartieri Spagnoli Montecalvario",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -3594,9 +3594,9 @@
       "data": "2026-12-24T12:20:00Z"
      }
     ],
-    "controllato": "2026-12-29T17:21:03Z"
+    "controllato": "2026-12-30T23:41:38Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3666,7 +3666,7 @@
     "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
     "riuscito": true,
     "errore": "",
-    "risultati": 49,
+    "risultati": 46,
     "grandi": [
      {
       "testata": "Corriere della Sera",
@@ -3676,9 +3676,9 @@
       "data": "2026-12-27T08:44:00Z"
      }
     ],
-    "controllato": "2026-12-29T17:21:11Z"
+    "controllato": "2026-12-30T23:41:55Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3715,13 +3715,43 @@
     "domanda": "Trump Africa mani",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2026-12-29T17:21:19Z"
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Cuba, perché gli Usa hanno attaccato? Dal Cobalto ai chip fino alle rotte marittime, le ragioni economiche",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ROdkVXRjU1NElnX1N4cjdLSEJmNEUtcHFJVlQ3cTVzTWlJeU1VMDI5RHh1blBMRXlGYUN3STlxSndoR0ZvVWNHa0E2Q3JiQ1EyRk1USThSZ3RWOFNzajRFeHFrQ0JqUFRtYy11VUNYSHFwdXJDN3BrMmRlZ0cwNWI5QV9VcTc0RGZ5TDYxZEY0M3gtQ1ZLcVpFZ19Pc19fcVlpTmc3MNIBrAFBVV95cUxOelFmV0JkWUhLRnlvTFRZR0dzZkRNQk5yRURZNWhMdlhMeWtGY1VWOW5xeEplT1VNWmRHMzdQZHNvOG4wejFmaGhpUzRoa2p1dW9oWlJ3Y3kwaFFNTjVKVDhEU29wVHI2bTV5UUVmbG5acXhKUGJnQW0ySVlya0RNZEhocW5UVFcwbzd6RnowWlo0aWR3NXoyS0pPOUNacUtYN0t6akNrdnNGT1Ez?oc=5",
+      "data": "2026-12-28T20:10:03Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "“Tra Putin e Trump c’è una tacita intesa”: perché l’attacco USA a Cuba potrebbe convenire a Mosca",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlXblJhczBEVjZqYm5WRWdIVHViUWRnUnZIeGtVVENkSjdRR19DUDEtbWZ5MmZaRXR2bmVCdkpCX2tYSVYzQTFvc1E5T1RDM3gzWGZsbGRUemN2ekdXRmkzQXE2YUx6aVdvYzR1WEw1WUNvS3NBTUF3clc4X2loOXVjU0RpQzRGRXpKNnBaN3VoUzJYdGFmbTQ2Y3dmZXdjOXVPYzdxZzBUdTBVYUxuQklWbGRadUFfc2VucnBWRUk?oc=5",
+      "data": "2026-12-29T09:00:42Z"
+     }
+    ],
+    "controllato": "2026-12-30T23:42:03Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Cuba, perché gli Usa hanno attaccato? Dal Cobalto ai chip fino alle rotte marittime, le ragioni economiche",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ROdkVXRjU1NElnX1N4cjdLSEJmNEUtcHFJVlQ3cTVzTWlJeU1VMDI5RHh1blBMRXlGYUN3STlxSndoR0ZvVWNHa0E2Q3JiQ1EyRk1USThSZ3RWOFNzajRFeHFrQ0JqUFRtYy11VUNYSHFwdXJDN3BrMmRlZ0cwNWI5QV9VcTc0RGZ5TDYxZEY0M3gtQ1ZLcVpFZ19Pc19fcVlpTmc3MNIBrAFBVV95cUxOelFmV0JkWUhLRnlvTFRZR0dzZkRNQk5yRURZNWhMdlhMeWtGY1VWOW5xeEplT1VNWmRHMzdQZHNvOG4wejFmaGhpUzRoa2p1dW9oWlJ3Y3kwaFFNTjVKVDhEU29wVHI2bTV5UUVmbG5acXhKUGJnQW0ySVlya0RNZEhocW5UVFcwbzd6RnowWlo0aWR3NXoyS0pPOUNacUtYN0t6akNrdnNGT1Ez?oc=5",
+     "data": "2026-12-28T20:10:03Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "“Tra Putin e Trump c’è una tacita intesa”: perché l’attacco USA a Cuba potrebbe convenire a Mosca",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlXblJhczBEVjZqYm5WRWdIVHViUWRnUnZIeGtVVENkSjdRR19DUDEtbWZ5MmZaRXR2bmVCdkpCX2tYSVYzQTFvc1E5T1RDM3gzWGZsbGRUemN2ekdXRmkzQXE2YUx6aVdvYzR1WEw1WUNvS3NBTUF3clc4X2loOXVjU0RpQzRGRXpKNnBaN3VoUzJYdGFmbTQ2Y3dmZXdjOXVPYzdxZzBUdTBVYUxuQklWbGRadUFfc2VucnBWRUk?oc=5",
+     "data": "2026-12-29T09:00:42Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "0ee200551939f6da": {
@@ -3750,9 +3780,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T17:21:23Z"
+    "controllato": "2026-12-30T23:42:07Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3783,9 +3813,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T17:21:31Z"
+    "controllato": "2026-12-30T23:42:14Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4275,11 +4305,11 @@
     "domanda": "BBC Zelensky corruzione servizio ministro | BBC Zelensky corruzione servizio",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T17:21:39Z"
+    "controllato": "2026-12-30T23:42:22Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5143,9 +5173,9 @@
       "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2026-12-29T17:21:47Z"
+    "controllato": "2026-12-30T23:42:30Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {

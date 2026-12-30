@@ -84,9 +84,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T17:21:51Z"
+    "controllato": "2026-12-30T23:42:34Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -123,7 +123,7 @@
     "domanda": "Russia intelligence attaccherà analisti baltici | Russia intelligence attaccherà analisti",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 9,
     "grandi": [
      {
       "testata": "Il Giornale",
@@ -133,9 +133,9 @@
       "data": "2026-12-28T07:55:27Z"
      }
     ],
-    "controllato": "2026-12-29T17:21:59Z"
+    "controllato": "2026-12-30T23:42:43Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -174,9 +174,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-29T17:22:15Z"
+    "controllato": "2026-12-30T23:42:51Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -705,14 +705,30 @@
     "domanda": "Lecce commercialista commissario concussione perquisiti | Lecce commercialista commissario concussione",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-29T17:19:27Z"
+    "controllato": "2026-12-30T23:42:58Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lecce, «Paga per evitare il fallimento»: una farmacista denuncia il suo avvocato. Indagati un ex giudice e un commercialista",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_29/lecce-paga-per-evitare-il-fallimento-una-farmacista-denuncia-il-suo-avvocato-indagati-un-ex-giudice-e-un-commercialista-a62d0911-8290-4b8d-a9a1-47a746f6dxlk.shtml",
+     "data": "2026-12-29T14:13:53Z",
+     "da": "feed"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Lecce, «Paga per evitare il fallimento»: una farmacista denuncia il suo avvocato. Indagati un ex giudice e un commercialista",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_29/lecce-paga-per-evitare-il-fallimento-una-farmacista-denuncia-il-suo-avvocato-indagati-un-ex-giudice-e-un-commercialista-a62d0911-8290-4b8d-a9a1-47a746f6dxlk.shtml",
+     "data": "2026-12-29T14:13:53Z",
+     "da": "feed"
+    }
+   ]
   },
   "da4104af7658c18e": {
    "id": "da4104af7658c18e",
@@ -746,11 +762,18 @@
    "in_pagina_dal": "2026-12-29T17:19:08Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Napoli Santobono incidente neonato seguito | Napoli Santobono incidente neonato",
+    "domanda": "Napoli Santobono incidente neonato seguito",
     "riuscito": true,
     "errore": "",
-    "risultati": 28,
+    "risultati": 19,
     "grandi": [
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Napoli, 13enne perde una mano per un petardo: spunta pista baby gang",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEI0QVhPOEpwVkRQOWhhQ1RqVWF0QjkwenVVcW56TzhuYzhUdmdkcGRwV1A4Q05oWnpCR2NHTGJRYVF5b21DZjRvV0hIejJ0cldVWTVrWllGOGJFVFhNVHNoM05PXzRSMHBGQllBbUtZMmk4LV9mWDROd2ZCZDFxZklmNUlTVWNX?oc=5",
+      "data": "2026-12-28T09:40:40Z"
+     },
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
@@ -759,9 +782,9 @@
       "data": "2026-12-28T12:01:35Z"
      }
     ],
-    "controllato": "2026-12-29T17:19:31Z"
+    "controllato": "2026-12-30T23:43:07Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -770,6 +793,14 @@
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2JMcWlCLVNQb0hnSzBOcGN3T3kzdFZyalhaQWZwbk5HRU4zM2RVZDFHOFY4ckY2YXZQVmFRb3hYRmk3d1RmZDlIZ2NpZVNia3pHYzJadkVRVS13YkFYUG9HbVhTQk9nbWFRTGE1M0xGNmtMSm16OV9fOFZxNGNqQWVVM2NuQ3A0UzBfY1o2QTRaaWRZZFpDTXJ4S04xYjNRR0ZvNGRHTVNVMjg2YkU3MTRTZlc2aVplVFpveS15bFM?oc=5",
      "data": "2026-12-28T12:01:35Z",
      "da": "termometro"
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Napoli, 13enne perde una mano per un petardo: spunta pista baby gang",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEI0QVhPOEpwVkRQOWhhQ1RqVWF0QjkwenVVcW56TzhuYzhUdmdkcGRwV1A4Q05oWnpCR2NHTGJRYVF5b21DZjRvV0hIejJ0cldVWTVrWllGOGJFVFhNVHNoM05PXzRSMHBGQllBbUtZMmk4LV9mWDROd2ZCZDFxZklmNUlTVWNX?oc=5",
+     "data": "2026-12-28T09:40:40Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []
@@ -809,19 +840,11 @@
     "domanda": "Palermo disabilità Capodanno persone piazza | Palermo disabilità Capodanno persone",
     "riuscito": true,
     "errore": "",
-    "risultati": 96,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Capodanno a Palermo, Regione rinuncia a spazi per aumentare posti a disabili",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQb21LNkc2LWhZUFlMUHFnNktXbXFWeHdPYlBpR19fNmJkUHZZNjVoSGNZYWhZRk5NS3YxOTBHcElPaXA5MnRkaXpwWktBa2VJNlN2WE1abThGWXRyOURJYVNBV3RYNXRkbDhNQ1hmQmR0WDFIWGZOQWVncFFmbUJwMFBadGV5enV1T2M4SXJ0NExJc3R4eHhrV3Y3SkYyeDU0UWpZLWlmRldzaFlYUWVkQnNwdEFXZ1JJTnJtUm83UXZ1dUppY3d2VmpNRTFQSzN2N3UwYVZfdEpnSzBWMHVQTXJuMVRRdmI5Q3Nna1FIb29uUk5IMF9PejVIZkIwTlJZZzQ0czNXNXAyNXJVNF9fellEakwzUndwN1QycNIBogJBVV95cUxNYUV1TUYxN2FEdlctRFdUdUNWLUNPOXI5TnAwSjg3bXVEZ29UdTRVOHJHRjJPOGVnT3ZhRUYxMGg5SlZWSXZUTVdsbmhlWGN3ZUhia2U2RG9vODJHQ3pEcjRJOFZGbjRpdDZ1VElBTjR2OFdXbWhJXzI3RmdaRWRaNmJiWlgyTU5OMUNWVkpBVF9EN2ptZHE5VENfalgwYU52MTJtamtEM1ZqaFB2RDZmbGg5dGRmakZwaDlacmRqa3NYN3dQNm05TnZDakxHMVdGajFfV09XRHJDbHprelktSm5ySjZDSmt1UnFJSFZET1EwcU1kZHZpOUkyN1dmaGN1UEJJZXlvYmJvUWlrbFdUekh1dUpfbUNFOHhmd190anB3dw?oc=5",
-      "data": "2026-12-29T14:38:00Z"
-     }
-    ],
-    "controllato": "2026-12-29T17:19:39Z"
+    "risultati": 101,
+    "grandi": [],
+    "controllato": "2026-12-30T23:43:11Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -869,11 +892,11 @@
     "domanda": "Inchiesta Teorema Manica Riesame Cassazione | Inchiesta Teorema Manica Riesame",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2026-12-29T17:19:47Z"
+    "controllato": "2026-12-30T23:43:19Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -913,13 +936,29 @@
     "domanda": "Frecce Tricolori Bari San Nicola | Frecce Tricolori Bari San",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
-    "grandi": [],
-    "controllato": "2026-12-29T17:19:55Z"
+    "risultati": 25,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Frecce Tricolori, il calendario 2027 con le date delle esibizioni e il programma di airshow",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU5FY0d0STZaX0s4b0xTaUd6QllORGJ0NF96VEdBcnZxYU83RjY2LXp1d3lCVkZBWjZlQWxMRlBBS0pxaUpkMmpLaEhjUF9RQXRzamlkOUpkcHM2Yk9aYU11MVZOb0Ntb21mT3RMMjQ2T2hvVGJJbk8tNHNzWXBzaVgtSEhvX2RXS291eVptMWlBdHctZGtfaGlyX284bmVFWW5lMlFsMm44OVNqS3V5d0EtcEpPY0REOTVwUTRKQXR6dw?oc=5",
+      "data": "2026-12-30T14:58:33Z"
+     }
+    ],
+    "controllato": "2026-12-30T23:43:26Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Frecce Tricolori, il calendario 2027 con le date delle esibizioni e il programma di airshow",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU5FY0d0STZaX0s4b0xTaUd6QllORGJ0NF96VEdBcnZxYU83RjY2LXp1d3lCVkZBWjZlQWxMRlBBS0pxaUpkMmpLaEhjUF9RQXRzamlkOUpkcHM2Yk9aYU11MVZOb0Ntb21mT3RMMjQ2T2hvVGJJbk8tNHNzWXBzaVgtSEhvX2RXS291eVptMWlBdHctZGtfaGlyX284bmVFWW5lMlFsMm44OVNqS3V5d0EtcEpPY0REOTVwUTRKQXR6dw?oc=5",
+     "data": "2026-12-30T14:58:33Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "951702ff9909f703": {
@@ -957,7 +996,7 @@
     "domanda": "Finanza Università Salento Regione Eka | Finanza Università Salento Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Rai News",
@@ -967,9 +1006,9 @@
       "data": "2026-12-28T20:06:00Z"
      }
     ],
-    "controllato": "2026-12-29T17:20:03Z"
+    "controllato": "2026-12-30T23:43:35Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1017,19 +1056,19 @@
     "domanda": "Regione Campania assunzioni comandati lavoro | Regione Campania assunzioni comandati",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
-      "titolo": "Consiglio regionale della Campania, Manfredi annuncia i concorsi: 20 posti a selezione pubblica",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2ZTZUJ0NE41OV9KVmRMVm4ydGZmSWh0SEVfbkhJbDdVRFpzbTJwOWVzMzJwRkdIS1ktR3AyRzNfR0E3cndvdXF4UEh6TTJnd3ktbGZ2TGZPUk5xRU4zUms0Vmo4eEhKcXBaTzdEdWNzYzZIeHJSa0hvRG9reEhUVUIwVG8wb3ZmUXlFMWxsQVp2M1dfd0pOcFJ6a0w3cHZiaFhOWFZGLUxLMjFSMi15cVJvcmotbzVVVldKRFV5NEVNQQ?oc=5",
-      "data": "2026-12-29T05:56:28Z"
+      "titolo": "Sondaggio governatori, Fico chiude il 2026 al 60,9%: è quinto in Italia",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXl3SlN4SFR3RWVOcFJjYTJjLVM0VGRHZFNXbDc2WlpMbkFXRGRMRFRFVmZTVm1rWEV1OW94U3RSZU1Nd1JzajM3WVl3cU15WmY5SjZTRmlZbDZTclJzU3Izc2hBTVpDUGZrakF1aUIzRlpSbTdIYnZrSDRGX3hGLVZlSnNGWHZUQnhuM3RaNWNyYkMzcldWcUhPUTdGOFU?oc=5",
+      "data": "2026-12-27T09:33:06Z"
      }
     ],
-    "controllato": "2026-12-29T17:20:11Z"
+    "controllato": "2026-12-30T23:43:43Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1079,9 +1118,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-29T17:20:19Z"
+    "controllato": "2026-12-30T23:43:51Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1121,11 +1160,11 @@
     "domanda": "Francesco Diviesti carbonizzato immediato giudizio | Francesco Diviesti carbonizzato immediato",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-29T17:20:27Z"
+    "controllato": "2026-12-30T23:43:59Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1165,11 +1204,11 @@
     "domanda": "Palermo Torino Traffico indagati arresti | Palermo Torino Traffico indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-29T17:20:35Z"
+    "controllato": "2026-12-30T23:44:06Z"
    },
-   "ultimo_controllo": "2026-12-29T17:19:08Z",
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1569,6 +1608,14 @@
      "data": "2026-12-28T12:34:07Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Il Sole 24 Ore",
+     "titolo": "Nel 2026 in Italia 350 eventi meteo estremi, quasi uno al giorno",
+     "link": "https://www.ilsole24ore.com/art/nel-2026-italia-350-eventi-meteo-estremi-quasi-al-giorno-AJET1A0C",
+     "data": "2026-12-30T08:32:01Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -1622,7 +1669,15 @@
    },
    "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Monopoli, firme false per ottenere i fondi regionali destinati allo sport. Assessore indagato",
+     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_30/monopoli-firme-false-per-ottenere-i-fondi-regionali-per-lo-sport-destinati-ai-minori-assessore-indagato-per-truffa-e-5ccf3170-0900-40f3-b375-5a5da1256xlk.shtml",
+     "data": "2026-12-30T10:56:23Z",
+     "da": "feed"
+    }
+   ],
    "grandi_nei_feed": [
     {
      "testata": "Corriere della Sera",
@@ -1920,6 +1975,310 @@
    "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "609bad4aaf0d3f1f": {
+   "id": "609bad4aaf0d3f1f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "609bad4aaf0d3f1f",
+    "fonte": "ilmattino",
+    "titolo": "Terremoto: scossa di magnitudo 2.8 registrata nella notte nella zona del Vesuvio",
+    "estratto": "Un terremoto di magnitudo 2.8 è avvenuto nella notte del 30 dicembre alle ore 3.17 nella zona del Vesuvio. La scossa, registrata a una profondità di 0 km, è stata...",
+    "link": "https://www.ilmattino.it/napoli/area_metropolitana/terremoto_scossa_magnitudo_2_8_vesuvio-9978182.html",
+    "pubblicato": "2026-12-30T06:39:31Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "fc584e6624b0f310",
+     "fonte": "quotidianodelsud",
+     "titolo": "Terremoto ai Campi Flegrei, scossa nelle vicinanze del Lago d’Averno",
+     "estratto": "Il Quotidiano del Sud Terremoto ai Campi Flegrei, scossa nelle vicinanze del Lago d’Averno Campi Flegrei, scossa di terremoto magnitudo 2.2 al Lago d’Averno oggi pomeriggio: monitoraggio attivo…",
+     "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/territorio-e-ambiente/2026/12/30/terremoto-ai-campi-flegrei-scossa-nelle-vicinanze-del-lago-daverno",
+     "pubblicato": "2026-12-30T15:04:57Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "609bad4aaf0d3f1f",
+    "fc584e6624b0f310"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Terremoto Vesuvio registrata magnitudo scossa | Terremoto Vesuvio registrata magnitudo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 49,
+    "grandi": [
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Terremoto nel Napoletano, scossa magnitudo 2.8 nell'area del Vesuvio",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0VjloblltNE0zMVRoMWFwcTdMSjhGYkVYWWZFWndjOUFSbnhTTGxBcnR0ZlBhMmNrcUNaclJFdmI2WTIxUm14ck9ZSUhNWjNCcUdIOHJoTW5RVThwdi1RNGZXeXNyTG1VZWJmbmNkTkxKNk91VEg0?oc=5",
+      "data": "2026-12-30T05:40:21Z"
+     }
+    ],
+    "controllato": "2026-12-30T23:40:38Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto nel Napoletano, scossa magnitudo 2.8 nell'area del Vesuvio",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0VjloblltNE0zMVRoMWFwcTdMSjhGYkVYWWZFWndjOUFSbnhTTGxBcnR0ZlBhMmNrcUNaclJFdmI2WTIxUm14ck9ZSUhNWjNCcUdIOHJoTW5RVThwdi1RNGZXeXNyTG1VZWJmbmNkTkxKNk91VEg0?oc=5",
+     "data": "2026-12-30T05:40:21Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Terremoto nel Napoletano, scossa magnitudo 2.8 nell'area del Vesuvio",
+     "link": "https://tg24.sky.it/cronaca/2026/12/30/terremoto-napoli-vesuvio-oggi",
+     "data": "2026-12-30T06:36:45Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "8f7eaffa9ebe995f": {
+   "id": "8f7eaffa9ebe995f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "8f7eaffa9ebe995f",
+    "fonte": "lacnews24",
+    "titolo": "Diga dell’Esaro, lo Stato riconosce 35,8 milioni alla Calabria ma la grande incompiuta resta un miraggio",
+    "estratto": "Regione e Ministero delle Infrastrutture raggiungono un accordo dopo anni di contenzioso sull’opera nel Cosentino. La transazione prevede due rate, ma oltre 20 milioni restano subordinati agli…",
+    "link": "https://www.lacnews24.it/cronaca/diga-dellesaro-lo-stato-riconosce-35-8-milioni-alla-calabria-ma-la-grande-incompiuta-resta-un-miraggio-tpkqbz9g",
+    "pubblicato": "2026-12-29T08:10:43Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3f5c3a83ca13a72c",
+     "fonte": "quotidianodelsud",
+     "titolo": "Sistema Esaro, firmato l’accordo tra Regione Calabria e Mit",
+     "estratto": "Il Quotidiano del Sud Sistema Esaro, firmato l’accordo tra Regione Calabria e Mit Definita la controversia relativa al Sistema Esaro: firmato l’accordo tra Regione Calabria e Ministero delle…",
+     "link": "https://www.quotidianodelsud.it/calabria/cronache/giudiziaria/2026/12/30/sistema-esaro-firmato-laccordo-tra-regione-calabria-e-mit",
+     "pubblicato": "2026-12-30T16:22:16Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "8f7eaffa9ebe995f",
+    "3f5c3a83ca13a72c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Esaro Calabria incompiuta riconosce miraggio | Esaro Calabria incompiuta riconosce",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T23:40:42Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a95a9327c3a52d1f": {
+   "id": "a95a9327c3a52d1f",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a95a9327c3a52d1f",
+    "fonte": "lacnews24",
+    "titolo": "Terremoto nel Pd di Vibo dopo la sconfitta di Romeo alla Provincia, si dimette la presidente Pugliese: «Persa ogni credibilità»",
+    "estratto": "Con una durissima lettera indirizzata a Esposito e Irto, rispettivamente segretario provinciale e regionale del partito, la dirigente dem denuncia l’emorragia di iscritti e la dispersione del…",
+    "link": "https://www.lacnews24.it/politica/terremoto-nel-pd-di-vibo-dopo-la-sconfitta-di-romeo-alla-provincia-si-dimette-la-presidente-pugliese-persa-ogni-credibilita-gcjnmcuf",
+    "pubblicato": "2026-12-29T08:37:48Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "67793c693f3acbdb",
+     "fonte": "quotidianodelsud",
+     "titolo": "Pd vibonese, si dimette la presidente dell’Assemblea provinciale: «Il partito ha perso credibilità»",
+     "estratto": "Il Quotidiano del Sud Pd vibonese, si dimette la presidente dell’Assemblea provinciale: «Il partito ha perso credibilità» Pd a Vibo. Dopo il risultato delle elezioni provinciali, Wladimira Pugliese…",
+     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/politica/cronaca/2026/12/29/pd-vibonese-si-dimette-la-presidente-dellassemblea-provinciale-il-partito-ha-perso-credibilita",
+     "pubblicato": "2026-12-29T09:43:30Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a95a9327c3a52d1f",
+    "67793c693f3acbdb"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Vibo Romeo Provincia Pugliese Persa | Vibo Romeo Provincia Pugliese",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 16,
+    "grandi": [],
+    "controllato": "2026-12-30T23:40:50Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c7161860c599b51c": {
+   "id": "c7161860c599b51c",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c7161860c599b51c",
+    "fonte": "quotidianodelsud",
+    "titolo": "Muore a Melito di Porto Salvo, l’ambulanza non arriva, il sindaco accusa la Regione",
+    "estratto": "Il Quotidiano del Sud Muore a Melito di Porto Salvo, l’ambulanza non arriva, il sindaco accusa la Regione Una donna di 63 anni è morta a Melito di Porto Salvo, l’ambulanza non sarebbe arrivata in…",
+    "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/nera/2026/12/30/muore-a-melito-di-porto-salvo-lambulanza-non-arriva-il-sindaco-accusa-la-regione",
+    "pubblicato": "2026-12-30T11:02:11Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5be62971dcf6daa7",
+     "fonte": "lacnews24",
+     "titolo": "Melito Porto Salvo, donna colpita da infarto muore in attesa dell’ambulanza",
+     "estratto": "La donna è arrivata senza vita al Tiberio Evoli. L’assessore comunale alla Sanità Emilio Vazzana esprime cordoglio e denuncia le criticità della rete dell’emergenza-urgenza: «Chiederemo conto…",
+     "link": "https://www.lacnews24.it/cronaca/melito-porto-salvo-donna-colpita-da-infarto-muore-in-attesa-dellambulanza-wyw2bku1",
+     "pubblicato": "2026-12-30T18:29:12Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "c7161860c599b51c",
+    "5be62971dcf6daa7"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Melito Porto Salvo Regione ambulanza | Melito Porto Salvo Regione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 35,
+    "grandi": [],
+    "controllato": "2026-12-30T23:40:58Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "7b01e453b4769afa": {
+   "id": "7b01e453b4769afa",
+   "sezione": "territori",
+   "notizia": {
+    "id": "7b01e453b4769afa",
+    "fonte": "repubblicasud",
+    "titolo": "Annalisa e Kit sposi nell’hospice per avere accanto la mamma di lei: “L’amore vince su tutto”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/annalisa_kit_sposi_hospice_bitonto_matrimonio_mamma_sposa-425836263/",
+    "pubblicato": "2026-12-30T16:26:08Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "da93075fbf121c2c",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "La mamma è in hospice, ma vuole vedere la figlia con l'abito da sposa: a Bitonto il sì di Annalisa e Kit nella struttura",
+     "estratto": "Una cerimonia speciale a Bitonto, resa possibile dalla collaborazione tra personale sanitario e istituzioni. Nozze organizzate in meno di dieci giorni",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2270193/la-mamma-e-in-hospice-ma-vuole-vedere-la-figlia-con-l-abito-da-sposa-a-bitonto-il-si-di-annalisa-e-kit-nella-struttura.html",
+     "pubblicato": "2026-12-30T18:55:50Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "7b01e453b4769afa",
+    "da93075fbf121c2c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Kit Annalisa hospice accanto sposi | Kit Annalisa hospice accanto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-30T23:41:06Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "96b4f925d710b037": {
+   "id": "96b4f925d710b037",
+   "sezione": "territori",
+   "notizia": {
+    "id": "96b4f925d710b037",
+    "fonte": "repubblicasud",
+    "titolo": "Bitonto ricorda Anna Rosa Tarantino, uccisa per errore dai clan in guerra: “La memoria è impegno”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/bitonto_ricorda_anna_rosa_tarantino_vittima_innocente_mafia_anniversario-425836514/",
+    "pubblicato": "2026-12-30T17:53:58Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "10f380c264c8e200",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bitonto, il paese si riunisce per ricordare l'anziana uccisa per errore dalla mafia",
+     "estratto": "Il delitto avvenne nove anni fa. Il sindaco: «Portiamo avanti l'impegno comune contro la criminalità»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2270190/bitonto-il-paese-si-riunisce-per-ricordare-l-anziana-uccisa-per-errore-dalla-mafia.html",
+     "pubblicato": "2026-12-30T18:50:34Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "96b4f925d710b037",
+    "10f380c264c8e200"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-30T23:40:14Z",
+   "in_pagina_dal": "2026-12-30T23:40:14Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Anna Rosa Tarantino Bitonto ricorda | Anna Rosa Tarantino Bitonto",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 19,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "A Bitonto una marcia per ricordare Anna Rosa Tarantino",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnJNclJYOHNrNmRQUnpDcm4tcHp5dHJRMENialgwRFAwcFF2TFBFYTZVa1hyNDNuOUpZWFFJTGVqLUJBb2U1Q0xWazVqNXRoRHplMW94RG54VFFaRVlWM0hTTlVHSUpBTE1uc244ZlZaR2M0SkhaMk9iOTlwdkJrMnJVdEQyUDd5a2NDaWs5MzFCZllMb25pSElCWUpza0o0cDB6UnFGZHZSZ3NFeWp3YnJzbXFLYW1lYm05SUU2WGtQRjExa2dpX2NzYnFKaTczbjV4TEpJUUNzdVFuRXNuRtIB5gFBVV95cUxOZjNmYlZfMXJrekRpOXRhV3pJMWdkNTFFX2llOEFqd01SOXRtUU43TE9IQ0lQbVlCQVM2eUVremVyZEt2QnhWSURQVFplTGNETnF0bmxKZXZBSFZ0TVZfWk1ZcU1IY2UyOTJRY18zOEtNY2E5S3N3WWdad0oySlBXSTQ2Q3A1eW1PdFUzc3c2My1nNkVwUFE0THFlVGhBTmloRzVkTWhoT2xMdFBsSk5FVmxDRUhOVm15NkpXekdIUUJIM1BHTkJYSEhadkphdFZLWnd1Wkg2M1hMQ0pCdEc1bHBnR1NsUQ?oc=5",
+      "data": "2026-12-30T17:41:00Z"
+     }
+    ],
+    "controllato": "2026-12-30T23:41:14Z"
+   },
+   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "A Bitonto una marcia per ricordare Anna Rosa Tarantino",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnJNclJYOHNrNmRQUnpDcm4tcHp5dHJRMENialgwRFAwcFF2TFBFYTZVa1hyNDNuOUpZWFFJTGVqLUJBb2U1Q0xWazVqNXRoRHplMW94RG54VFFaRVlWM0hTTlVHSUpBTE1uc244ZlZaR2M0SkhaMk9iOTlwdkJrMnJVdEQyUDd5a2NDaWs5MzFCZllMb25pSElCWUpza0o0cDB6UnFGZHZSZ3NFeWp3YnJzbXFLYW1lYm05SUU2WGtQRjExa2dpX2NzYnFKaTczbjV4TEpJUUNzdVFuRXNuRtIB5gFBVV95cUxOZjNmYlZfMXJrekRpOXRhV3pJMWdkNTFFX2llOEFqd01SOXRtUU43TE9IQ0lQbVlCQVM2eUVremVyZEt2QnhWSURQVFplTGNETnF0bmxKZXZBSFZ0TVZfWk1ZcU1IY2UyOTJRY18zOEtNY2E5S3N3WWdad0oySlBXSTQ2Q3A1eW1PdFUzc3c2My1nNkVwUFE0THFlVGhBTmloRzVkTWhoT2xMdFBsSk5FVmxDRUhOVm15NkpXekdIUUJIM1BHTkJYSEhadkphdFZLWnd1Wkg2M1hMQ0pCdEc1bHBnR1NsUQ?oc=5",
+     "data": "2026-12-30T17:41:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
