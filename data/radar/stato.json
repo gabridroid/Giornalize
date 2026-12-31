@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T06:32:17Z",
+ "aggiornato": "2026-12-31T17:16:21Z",
  "termometro": {
-  "ultimo_successo": "2026-12-31T06:32:17Z",
+  "ultimo_successo": "2026-12-31T17:16:21Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,66 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "438cac8b2119471b": {
-   "id": "438cac8b2119471b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "438cac8b2119471b",
-    "fonte": "lacnews24",
-    "titolo": "Il centrosinistra calabrese tentato dalle primarie per scegliere i candidati sindaco (e non spaccare la coalizione)",
-    "estratto": "Oltre ai sindaci uscenti, a Cosenza e Catanzaro si sono fatte avanti altre candidature dell’area progressista. L’unico modo per evitare la frantumazione sono le consultazioni che potrebbero essere…",
-    "link": "https://www.lacnews24.it/politica/il-centrosinistra-calabrese-tentato-dalle-primarie-per-scegliere-i-candidati-sindaco-e-non-spaccare-la-coalizione-dnk1lwtf",
-    "pubblicato": "2026-12-23T05:15:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "a25a350d5161da23",
-     "fonte": "giornaledisicilia",
-     "titolo": "Le primarie del centrosinistra: una poltrona per due?",
-     "estratto": "",
-     "link": "https://gds.it/articoli/politica/2026/12/23/2222227-f94ff555-a202-47ae-a686-547e35da1e36/",
-     "pubblicato": "2026-12-23T20:15:22Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "438cac8b2119471b",
-    "a25a350d5161da23"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T10:30:03Z",
-   "in_pagina_dal": "2026-12-24T10:30:03Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "centrosinistra coalizione calabrese scegliere candidati | centrosinistra coalizione calabrese scegliere",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 31,
-    "grandi": [
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFphX1dDQXlTU3U4TEZESGhFdl90Mkd4ZmlrbWw4cmFNRlQ2bDVOZTVIUzVaZjd5VEtvVjVDRnpRdGwya2o1djdsLUUwV2tncDE3OXpDNnhNZVBESG1TWGx6WEIzMmRCN1lxVWt1ZGlGRTUxQ1Q3TjJQS0hNdjVZX29SRTRkZXdKNU4xUUtWbG8?oc=5",
-      "data": "2026-12-23T23:07:05Z"
-     }
-    ],
-    "controllato": "2026-12-30T17:07:40Z"
-   },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Adnkronos",
-     "titolo": "Da Loiero a Schlein breve storia delle primarie, un fascino che ha stregato anche Salvini e Meloni",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONFphX1dDQXlTU3U4TEZESGhFdl90Mkd4ZmlrbWw4cmFNRlQ2bDVOZTVIUzVaZjd5VEtvVjVDRnpRdGwya2o1djdsLUUwV2tncDE3OXpDNnhNZVBESG1TWGx6WEIzMmRCN1lxVWt1ZGlGRTUxQ1Q3TjJQS0hNdjVZX29SRTRkZXdKNU4xUUtWbG8?oc=5",
-     "data": "2026-12-23T23:07:05Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "81d5845571b1bf75": {
    "id": "81d5845571b1bf75",
    "sezione": "territori",
@@ -652,7 +592,7 @@
     "domanda": "Rapido Stazione Centrale 904 commemorazione | Rapido Stazione Centrale 904",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "ANSA",
@@ -662,9 +602,9 @@
       "data": "2026-12-23T12:26:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:07:48Z"
+    "controllato": "2026-12-31T17:19:41Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -735,9 +675,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-30T17:07:56Z"
+    "controllato": "2026-12-31T17:19:48Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -973,13 +913,13 @@
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Vento e mare agitato, allerta meteo in Campania a partire dalle 20",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv0gHwAUFVX3lxTE1RZEFQaHNvaXkwSmhoa004SXgyMGV6b0hvd0lOSDFpNlYwTFF2WGlhZEJQVHotWnNjVzRQclV0bGdsS3ZFdVk4OW1NUllnSWZTXzB1eFRsU3NlR2V1ZXp4aVJUclpDY3VoaXE5MXBmWS1RX1pkVk9JZThHU2EzTDFUMnJ0Skt0OGhTdkFyc2xIUzNITGlmckZkN2JNS01PdnlWQ3laMmQ5bG5YZlZETlJnVzdteGlXWE50UW0yT2phdjNaX0NsaXgyM2h5REt6bDR1Zl81V3lvOF9MRU1tVjhSdUtMYWxzU3dlbkRRMjFmWA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv?oc=5",
       "data": "2026-12-25T11:49:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:08:12Z"
+    "controllato": "2026-12-31T17:19:56Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1050,7 +990,7 @@
     "domanda": "Gaetano Manfredi Avs Linea Bagnoli | Gaetano Manfredi Avs Linea",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 13,
     "grandi": [
      {
       "testata": "ANSA",
@@ -1067,9 +1007,9 @@
       "data": "2026-12-22T20:26:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:08:20Z"
+    "controllato": "2026-12-31T17:20:04Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1123,7 +1063,7 @@
     "domanda": "Eurofighter Ucraina italiani Mandare facile | Eurofighter Ucraina italiani Mandare",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 10,
     "grandi": [
      {
       "testata": "Il Foglio",
@@ -1133,9 +1073,9 @@
       "data": "2026-12-22T17:02:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:08:28Z"
+    "controllato": "2026-12-31T17:20:12Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1175,9 +1115,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-30T17:08:36Z"
+    "controllato": "2026-12-31T17:20:20Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1208,9 +1148,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-30T17:08:40Z"
+    "controllato": "2026-12-31T17:20:24Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2149,7 +2089,7 @@
     "domanda": "commerciante telefonini denunciato denudato filmato | commerciante telefonini denunciato denudato",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -2159,9 +2099,9 @@
       "data": "2026-12-24T09:06:55Z"
      }
     ],
-    "controllato": "2026-12-30T17:08:48Z"
+    "controllato": "2026-12-31T17:20:32Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2209,11 +2149,11 @@
     "domanda": "Ragusa Comune Ipad assessori polemica | Ragusa Comune Ipad assessori",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-30T17:08:56Z"
+    "controllato": "2026-12-31T17:20:40Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2250,11 +2190,18 @@
    "in_pagina_dal": "2026-12-26T17:42:20Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Campania Forza Italia Denuncia Lega | Campania Forza Italia Denuncia",
+    "domanda": "Campania Forza Italia Denuncia Lega",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 10,
     "grandi": [
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Stipendi su conti cointestati, pasticcio della maggioranza: arriva la retromarcia",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGlTeUdmTzI1enZiRWI2MlRGNjMyOWtFVmh0d1MzZFdQemc3UFdXOHNiakNrc19uMDZoRnNxZURXR2tXdmg5aUs5U2UwY3JlSjR3TXd6ZE9Bb1Q4REsxeERVdHZpZW9QWl9ZYkdWek5sMExGNjVHTTRYOEF6TDFvbGZjZlZWNldiWUlrbGdaT01ydEtWbmVzMkRldzZWakcwN0UzaGY5TVk1YzlaS3lEUnd6RDNzb0xjMFpXZUJael95dWVXaWpUc3gxTExVSi1Yc3NOU1g2amx0Ymw5?oc=5",
+      "data": "2026-12-22T08:00:00Z"
+     },
      {
       "testata": "Open",
       "dominio": "open.online",
@@ -2263,9 +2210,9 @@
       "data": "2026-12-24T15:47:47Z"
      }
     ],
-    "controllato": "2026-12-30T17:09:04Z"
+    "controllato": "2026-12-31T17:20:49Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2280,6 +2227,14 @@
      "titolo": "Consiglio regionale, approvati il bilancio e la legge di stabilità",
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcTJ0R1M4V3U5azluSl9wUnB2SzhLNm5KNjc5Q3JuTV94VGU3V0pFVUl5Z0s2Vm5oYV9zd2lXeHhjQUw4X29kZ291TTliY2NFVVh1UjRpVlprdVNuZGdZMzUyb1hqUURQLVBrY1B2UWdGc1Z6clJWalBKZEItOGYwOW0zREZCR3F0UG5uZlhOTDlEMlRGWF9WN05udkY2cWRxeVRkYTlZcWlzaDlTU0xzbUpMR2xCZXR3NUYwMGNCU29HSGlDS1IxYUR3UDZKUUpoSUx4QnZ5U2s3a2dVTmNQaHVIelM1ZUotSVpB0gHwAUFVX3lxTFBUX1pMejhTQi1BRERwV2dVTWV1TkFHdGVDbE9DTHh0UnpKYWNSdUFYZ0xqVHF6TjlsYmNfbUJ5cU52ZUNvVDFkTXhqd1Zhd21UUWp1OHY1ZzJhM1dkNUduYlFnSkJsZW5VcDl3MU5DSzMzUXpldXc3OHI2S1VJMFpkT2xzU2xHMDVFenlQSnJOQmVFTUtrNGdyamIwckcwd1VSdEtydnF0VWdQcWcyZ3ZsRE1SalMtczZLUENUY2txd1J1WDNlS2VqV1pGWHN1TXNqbjZCNkw5Q3pKanVhN3BjbFh6TkhaZFBSdXlFdzdERQ?oc=5",
      "data": "2026-12-23T19:06:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Stipendi su conti cointestati, pasticcio della maggioranza: arriva la retromarcia",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGlTeUdmTzI1enZiRWI2MlRGNjMyOWtFVmh0d1MzZFdQemc3UFdXOHNiakNrc19uMDZoRnNxZURXR2tXdmg5aUs5U2UwY3JlSjR3TXd6ZE9Bb1Q4REsxeERVdHZpZW9QWl9ZYkdWek5sMExGNjVHTTRYOEF6TDFvbGZjZlZWNldiWUlrbGdaT01ydEtWbmVzMkRldzZWakcwN0UzaGY5TVk1YzlaS3lEUnd6RDNzb0xjMFpXZUJael95dWVXaWpUc3gxTExVSi1Yc3NOU1g2amx0Ymw5?oc=5",
+     "data": "2026-12-22T08:00:00Z",
      "da": "termometro",
      "prima": true
     }
@@ -2329,19 +2284,11 @@
     "domanda": "Bari San Nicola Vaughn DeLa | Bari San Nicola Vaughn",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Riqualificazione dello stadio San Nicola, De Laurentiis ricorre al Tar contro il Comune",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU21Ob1RuUHUtTl9xQXpJVDBTaFIydElCaVR2S3pLOW1oZGJsX0hwVEsySms1NlF3UGFXeklwNkpKZHZDWFNldUlBMDl5TG42VVB2bnUzalFpcnhsOElaVFJzdV9UaEI0aUw5Z3RRZFlOYWlfODBkU3JRQ1pmT0R0VC05SWltbXdMQUt4VEw3WEN4aGFibkV2U3dGOU9xV1RBejlZWlNaeGNmWDE4bW5lMEdLMVFtTlRGXzIzeWFlUWRjU2hFdUNEdDk2RzZ4UUpFeDl4MnFJcV9VYnVPVm43cHZtX2tHX2dGTjA1d0dRbzNLN01xVkdMMTdzajBFMnlaVUdpTk15RnpnN3fSAZACQVVfeXFMTkVaTkVvQk9FS3RiMWZPWENxbWFxeDVMeTk2UGVENDdweFFJek51clZQTTJUTWE0UDZzWXBPMUFjd2xpNUZFR2hVVEFhTTREeW11YVdQdWFqQXlsZHlzbmhjeGl2RjgySkpXNjdUbmlsWElCcy10WWZwQzVtR3RLa3g4V1RzVzRCdnltRGc2NzlQTjFadmF4RUhpNFhucVBXYzFoY0xUR1lQQ3I4OE8wdVpLeDJCd0RIb2s4dEtobzNzWTRIYmk0S1Nab3JEMWJUaFNhWnRyWG5TeEkteENGUmdoZ1lkOVZxMVJCX1ZjcWRDa2NyYkhYWXFQZ3k2ODU1Mm55eUxZSGp3YWdmbUdvU3I?oc=5",
-      "data": "2026-12-24T15:43:00Z"
-     }
-    ],
-    "controllato": "2026-12-30T17:09:12Z"
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-31T17:20:53Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2407,7 +2354,7 @@
     "domanda": "Treno Intercity Regionale 2027 confermata | Treno Intercity Regionale 2027",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Il Messaggero",
@@ -2417,9 +2364,9 @@
       "data": "2026-12-27T10:07:45Z"
      }
     ],
-    "controllato": "2026-12-30T17:09:20Z"
+    "controllato": "2026-12-31T17:21:01Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3150,9 +3097,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-30T17:09:28Z"
+    "controllato": "2026-12-31T17:21:08Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3202,7 +3149,7 @@
     "domanda": "Sud Bari Partire chiamata giovani | Sud Bari Partire chiamata",
     "riuscito": true,
     "errore": "",
-    "risultati": 38,
+    "risultati": 34,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3212,9 +3159,9 @@
       "data": "2026-12-27T14:37:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:09:36Z"
+    "controllato": "2026-12-31T17:21:16Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3287,11 +3234,11 @@
     "domanda": "Brindisi San Pietro Vernotico incidenti | Brindisi San Pietro Vernotico",
     "riuscito": true,
     "errore": "",
-    "risultati": 54,
+    "risultati": 63,
     "grandi": [],
-    "controllato": "2026-12-30T17:09:44Z"
+    "controllato": "2026-12-31T17:21:25Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -3339,11 +3286,11 @@
     "domanda": "Moussa Kanoute travolto dramma andava | Moussa Kanoute travolto dramma",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-30T17:09:52Z"
+    "controllato": "2026-12-31T17:21:33Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3409,9 +3356,9 @@
       "data": "2026-12-25T11:54:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:10:00Z"
+    "controllato": "2026-12-31T17:21:40Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3477,13 +3424,36 @@
     "domanda": "PNRR Puglia domicilio comunità milioni | PNRR Puglia domicilio comunità",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-30T17:10:08Z"
+    "risultati": 24,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Sanità, la mobilità costa alla Asl di Frosinone 215 milioni: il conto delle cure fuori provincia",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3czT0RKMDRjdW11RzJNbFdldDZnOVpQNWlod3o4Q25EemEzUDAxajRqNm5zRHhTOVJwb3NidjgtRHNwZF9RSVBxdG1hWVotYVNPWGtvRV9PZjZHemE5U3Rtd2U4bnJrb284c3hTZS1RNjg1VHhmeFNLaGFLellRMVFTNjJaSW1TWVAxX2VodUstR0RGY0RFbEttTDVYUFdjclRSZWJDZU5mVnFLS2fSAbMBQVVfeXFMT19UdUdHZVJsUkctTGxTU0oxdGJaM2pUWHdTSGtTU2pmZ25PQUVydnZNUFdZZ25YR191dXdobFc5QVF6NDhQR0I0VFI5X242Z0hnWUx3OWxGV2pTR1JfRUZaT2tKVVBuekMtYW41Nmx1cWxHN2VQbVVNR1hRelFFQ2ZTZTluN2R2ZkVVZG9FNmh1dFZmaWxjM1N2bDc1d1M5dDdlNVJpTGJRazFNeW5Jc3RMZjQ?oc=5",
+      "data": "2026-12-28T06:53:27Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:21:48Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Avvenire",
+     "titolo": "L’intelligenza artificiale e il rischio di disimparare a essere umani",
+     "link": "https://www.avvenire.it/agora/cultura/lintelligenza-artificiale-e-il-rischio-di-disimparare-a-essere-umani_117791",
+     "data": "2026-12-31T07:00:00Z",
+     "da": "feed"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Sanità, la mobilità costa alla Asl di Frosinone 215 milioni: il conto delle cure fuori provincia",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN3czT0RKMDRjdW11RzJNbFdldDZnOVpQNWlod3o4Q25EemEzUDAxajRqNm5zRHhTOVJwb3NidjgtRHNwZF9RSVBxdG1hWVotYVNPWGtvRV9PZjZHemE5U3Rtd2U4bnJrb284c3hTZS1RNjg1VHhmeFNLaGFLellRMVFTNjJaSW1TWVAxX2VodUstR0RGY0RFbEttTDVYUFdjclRSZWJDZU5mVnFLS2fSAbMBQVVfeXFMT19UdUdHZVJsUkctTGxTU0oxdGJaM2pUWHdTSGtTU2pmZ25PQUVydnZNUFdZZ25YR191dXdobFc5QVF6NDhQR0I0VFI5X242Z0hnWUx3OWxGV2pTR1JfRUZaT2tKVVBuekMtYW41Nmx1cWxHN2VQbVVNR1hRelFFQ2ZTZTluN2R2ZkVVZG9FNmh1dFZmaWxjM1N2bDc1d1M5dDdlNVJpTGJRazFNeW5Jc3RMZjQ?oc=5",
+     "data": "2026-12-28T06:53:27Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "47e3688b3413586d": {
@@ -3523,9 +3493,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-30T17:10:16Z"
+    "controllato": "2026-12-31T17:21:57Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3597,9 +3567,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-30T17:10:24Z"
+    "controllato": "2026-12-31T17:22:13Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -3649,9 +3619,9 @@
     "errore": "",
     "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-30T17:10:32Z"
+    "controllato": "2026-12-31T17:22:21Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3714,19 +3684,11 @@
     "domanda": "Roseto Valfortore Addio bloccata franata | Roseto Valfortore Addio bloccata",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Strada franata ad aprile ancora bloccata, sindaca del Foggiano 'a Natale -50% turisti'",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeGtHd0VWeFFKZXlTSm4wZHJSTHZ4eVZ2cDRhNUxDZmhyMGx3VHd6U25sTU0yMnlIT1VoVzJScGVEakhEY1M0cmFyVkZ3U3EtQi1MTUlBdDdMaEkzM3RhUHpEX2F6ODIzdmpQUEwybWw3Rk5QbmdRRWNBNm8wWnlqbXkxcURCclZfWmdHREhiMkYtNkhBdWY5cWpMMHcya0trR2h2UzA3ZnpTTWI3Q2F3RUhEc2xjd0tzS1M3SkFqU2VjWXllSVlpSTIzZTR2VlpJNktHWVRFbk5UQzJnWWFYcVJ3WjBaakdtYVNnaUxrSWxqNnM1Y3kxWjVfYkUxUdIBgwJBVV95cUxNcW9JbTRLN1ZjM1BBNGlBRmx5UXA4dnk3NnVxeU1BTVB3YzVUeF9FX3hDbFlDT3gwdW5JY3pmMVViMElLMTd1QUM5RVMyR1Rjel92OXpzZGt5dkt6MUFmNm1kS3laZ0I4VmYwRUlvaGNTU3lMQlplTC1fMmJFMzdlS3o1b0IwS21YczFJV3VOYmU0Mm1qaURkZE1YSXdoX0FId212QkdMbDdyX3dhbTdYMnlib0xZQjQ5c0xhd1JSTWRvLTRQdjRnN3dzcUJkZjlLdzRHUEw1U1J5WnJrR1lnT09kd2VzVV9aSWlpb2lYdVNVM3FrUzRjNzBhYy1wSmdwWlRn?oc=5",
-      "data": "2026-12-27T13:53:00Z"
-     }
-    ],
-    "controllato": "2026-12-30T17:10:40Z"
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-31T17:22:29Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3778,9 +3740,9 @@
     "errore": "",
     "risultati": 29,
     "grandi": [],
-    "controllato": "2026-12-30T17:10:48Z"
+    "controllato": "2026-12-31T17:22:37Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4388,7 +4350,8 @@
    ],
    "membri": [
     "46a161c4f3cd44b8",
-    "ffe22e3758f730fd"
+    "ffe22e3758f730fd",
+    "090d0384405c632a"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T07:14:55Z",
@@ -4408,9 +4371,9 @@
       "data": "2026-12-28T11:56:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:10:56Z"
+    "controllato": "2026-12-31T17:22:45Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4472,9 +4435,9 @@
     "errore": "",
     "risultati": 11,
     "grandi": [],
-    "controllato": "2026-12-30T17:11:04Z"
+    "controllato": "2026-12-31T17:22:53Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4687,9 +4650,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-30T17:11:12Z"
+    "controllato": "2026-12-31T17:23:01Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5654,9 +5617,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-30T06:38:07Z"
+    "controllato": "2026-12-31T17:19:08Z"
    },
-   "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5704,7 +5667,7 @@
     "domanda": "Napoli Foreste presidente avvocati bilancio | Napoli Foreste presidente avvocati",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 16,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5714,9 +5677,9 @@
       "data": "2026-12-29T15:49:00Z"
      }
     ],
-    "controllato": "2026-12-30T06:38:11Z"
+    "controllato": "2026-12-31T17:19:16Z"
    },
-   "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5754,13 +5717,29 @@
     "domanda": "Dazi Europa Trump rispondere algoritmi | Dazi Europa Trump rispondere",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2026-12-30T06:38:19Z"
+    "risultati": 11,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "2026: l'anno che ha cambiato il mondo in 20 notizie",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZnNjQWlhVkdVVEFqcHg2Z3dfTXdQTTRCWFhBZXpqa0ZKNzBYR09OaGpwWHdZQjlmXzNvcko2MmJXWVFsS096cHR0YV93R0Y2R2wtSnpZZlpTeG8wSnhIX2dyc0pOREdxUHd4YzAxZ2dvUk1mdmtwWVlHanRfWFVJRUNmY09scmN2RDdWQ0EyUllJa3lBblZ1cjJGWVdRSW5kdFRDLThUd253ZURUQjFPVkhYRnY4SExnckZ3N2hQVWhDcU9JSFUwZ3JZNzE3N2VrU2JjTGhWZjB3X1h5eGYxckJXM05ZcmRUVFhkaGVTaU9Jczd0ZjVxcEZoUllTdVE?oc=5",
+      "data": "2026-12-31T13:41:15Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:19:24Z"
    },
-   "ultimo_controllo": "2026-12-30T06:37:44Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "2026: l'anno che ha cambiato il mondo in 20 notizie",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZnNjQWlhVkdVVEFqcHg2Z3dfTXdQTTRCWFhBZXpqa0ZKNzBYR09OaGpwWHdZQjlmXzNvcko2MmJXWVFsS096cHR0YV93R0Y2R2wtSnpZZlpTeG8wSnhIX2dyc0pOREdxUHd4YzAxZ2dvUk1mdmtwWVlHanRfWFVJRUNmY09scmN2RDdWQ0EyUllJa3lBblZ1cjJGWVdRSW5kdFRDLThUd253ZURUQjFPVkhYRnY4SExnckZ3N2hQVWhDcU9JSFUwZ3JZNzE3N2VrU2JjTGhWZjB3X1h5eGYxckJXM05ZcmRUVFhkaGVTaU9Jczd0ZjVxcEZoUllTdVE?oc=5",
+     "data": "2026-12-31T13:41:15Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "f2c551af4ca15b16": {
@@ -5880,19 +5859,19 @@
     "domanda": "Catanzaro Cosenza Italia 2026 province | Catanzaro Cosenza Italia 2026",
     "riuscito": true,
     "errore": "",
-    "risultati": 77,
+    "risultati": 102,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
-      "titolo": "Il Natale a Catanzaro si tinge di stupore, spettacolo e magia",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbE94NzRVQ1VEQVptemRmZERPLTVQVE5YeF9BR21RcTM4SjNBTjZoQkpPamJ2OEl1ek43M2tvTEl4OWJ3c2xJUkhtRUs0VDZTZUhDOGNHMTlGQUswVUtMMnpXRVk1YzZSQ1ZIRHk1WFNhQWg5TVc1R0FGa0FqSVVHaGF3ZGpjLWh2cWZFZFVJd1p3THFad3NUclZlQWlWV091aERkNFVza0FHMTFvaUxNNUp2R3ozOHNwSU1CaUtMdUdaSWd5STNFU25CS3ZzNnROZW8xdXo3M2VQVEl3TkJHY1NZRjhUbTJWaG1z0gHwAUFVX3lxTE1pRG5vdzR1WGplQUNMVElrbTFQUV9lUXB2TEJFcTBzcTBLOVF4RG5jbHEwWS1JTGNHWEtDZVhwUUhQMVlBa2RpRnB3ZmZjdWlwNHpVcEFLNkk0Tm5VbWI2TUgwSGlUT1JEZmtoYmRBcFFqTXVWVThZaHZPQ1pDN3RhMWM3TzI2SWVha2N5b3dqQ2JJX1RyTzhuYzlKd1Y1eXFpLWxsZ3lyTGU1OWhUQmxZaEpXanRCWXJ5VDFjY2czTUJuV1p6M3lsM3VId0RValdDQ1NaVjhadjI5VjN4Tlh4TFhBREJ3bzVyVUh6b3F2Sw?oc=5",
-      "data": "2026-12-28T12:34:07Z"
+      "titolo": "Dal Mit 737mila euro per le strade di sei piccoli comuni in quattro province della Calabria",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdm9CVEludVNXOHgwak9fN0NfaWJvb2c4NDZUS0N3SnE2aFZfOHNTbHFiM0JVbmFwYV9RcTNzM1pmWW56bmdOdUw4VElUOTNiWnBHa0lJa0Z6djllVTRJc3RlUW5EYVlMQkhtU0tSVGUtcWtUSHVjOWIxeElETUg5VXlDa0FrbEJvN3FpN042TnQ0WTNpVmVwMlBWSGVMSkR4S2wzYWJVN3lXVHRDcUJiOWcxdUUyRjcwN0xpOG8tYmRQcW1hT3B3c2ptTUVjRkpMZU54QnRQS1QwcHJjRVRlMXl2SmZPUm5OUGJKSUVSVk9LVGdiYjlhekRDZTlwcUgyZ3Zla2pMTXZJdkE2ZU5oRVpsdVnSAZoCQVVfeXFMTWhvWHlqOVF4OW1HUzNxVE4wSGhKQ0dBM2ZFdnhNZlk3VlJmMS1oc1ZIbVpzNTJDeXlkWkZXR2I1R1dBWUUwd1JIczl0SHBjbUJLbzVwRHlyRUdwUDB2emZsaWlkSVp5czQ0S3hleFAtOWxnMHg4VFVZZ2cxQ056MGVfakxzR0FpRzEzalo0Zzg5TF95MXRfZHdpQW9Oekg0dWZhVURLYW94QjJGTlZZWHRMc3pVNnFRcmhzam5KbFpCOFBDbFRuZ2owUUc3ZXBnTnhWWDhaT2ZCSDh0SUpuQnAyZzByb0luYkloMlMycllvMG4zamFhR1BnbF9hejVRYjRnQndMWlBVNWVZaFdkTkdpZVlsMFVMMHFR?oc=5",
+      "data": "2026-12-30T12:24:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:03:59Z"
+    "controllato": "2026-12-31T17:23:09Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5957,11 +5936,11 @@
     "domanda": "Monopoli destinati ragazzini assessore indagato | Monopoli destinati ragazzini assessore",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:07Z"
+    "controllato": "2026-12-31T17:23:17Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6017,11 +5996,11 @@
     "domanda": "Bari Capodanno solidale abbracci tornano | Bari Capodanno solidale abbracci",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:15Z"
+    "controllato": "2026-12-31T17:23:25Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6063,9 +6042,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:23Z"
+    "controllato": "2026-12-31T17:23:33Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6113,11 +6092,11 @@
     "domanda": "Reggio Calabria notturna Dialisi proroga | Reggio Calabria notturna Dialisi",
     "riuscito": true,
     "errore": "",
-    "risultati": 49,
+    "risultati": 92,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:31Z"
+    "controllato": "2026-12-31T17:23:41Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6157,7 +6136,7 @@
     "domanda": "Unione 2027 decidere europea",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 34,
     "grandi": [
      {
       "testata": "la Repubblica",
@@ -6167,9 +6146,9 @@
       "data": "2026-12-29T00:00:00Z"
      }
     ],
-    "controllato": "2026-12-30T17:04:39Z"
+    "controllato": "2026-12-31T17:23:49Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6212,11 +6191,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2269678/incidente-sulla-sp-monteronicopertino-auto-abbatte-un-muro-e-un-palo-della-luce-26enne-in-codice-rosso.html",
      "pubblicato": "2026-12-30T09:39:42Z",
      "canale": "rss"
+    },
+    {
+     "id": "706c3479223cb9b1",
+     "fonte": "repubblicasud",
+     "titolo": "Perde il controllo dell’auto, abbatte un palo e finisce contro un muro: grave ragazza di 26 anni",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/perde_controllo_auto_abbatte_palo_finisce_contro_muro_ragazza_26_anni_copertino-425835648/",
+     "pubblicato": "2026-12-30T12:39:25Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "6feb707338edbd93",
-    "e89a8fd3b646abb4"
+    "e89a8fd3b646abb4",
+    "706c3479223cb9b1"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-30T17:03:33Z",
@@ -6226,11 +6215,11 @@
     "domanda": "Catania Muore distributore quattro giovani | Catania Muore distributore quattro",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:43Z"
+    "controllato": "2026-12-31T17:23:53Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6270,14 +6259,22 @@
     "domanda": "2937 2026 Napoletani telefono guidano | 2937 2026 Napoletani telefono",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-30T17:04:51Z"
+    "controllato": "2026-12-31T17:24:01Z"
    },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Sky TG24",
+     "titolo": "Francia, attacco hacker al sito delle patenti: portale sospeso",
+     "link": "https://tg24.sky.it/mondo/2026/12/31/francia-cyberattacco-patenti",
+     "data": "2026-12-31T09:56:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "609bad4aaf0d3f1f": {
    "id": "609bad4aaf0d3f1f",
@@ -6625,6 +6622,569 @@
    "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "c951f529512c99db": {
+   "id": "c951f529512c99db",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c951f529512c99db",
+    "fonte": "repubblicasud",
+    "titolo": "Al Bano contro Fedez: “Padre Pio truffatore? Un insulto. Morì povero, grazie a lui ritrovai la voce”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/padre_pio_al_bano_fedez_truffa_stimmate_consigliera_pd_campagna-425832844/",
+    "pubblicato": "2026-12-29T10:55:05Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "e6c81f998019baad",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Padre Pio truffatore», la consigliera Pd di Latina si scusa dopo la bufera mediatica: «Ho sbagliato»",
+     "estratto": "",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2268876/padre-pio-truffatore-la-consigliera-pd-di-latina-si-scusa-dopo-la-bufera-mediatica-ho-sbagliato.html",
+     "pubblicato": "2026-12-29T17:01:29Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c951f529512c99db",
+    "e6c81f998019baad"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bano Fedez Padre Pio Morì | Bano Fedez Padre Pio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "“Padre Pio era un truffatore”: la lite trash tra Al Bano e Fedez",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUJ0aGw5MDlTTDI0aXpoLXROTVVYUHBJMXBLa1EwVm0xXzVGblZPb1VJUkZkTmw0SXFvRDNkZ1BNTTZpeXRZNWQ5aEN1TWI0QWtKWFMwMTV5WTZxY0QyeUdGWmVUYVMwMmkzR042YTg5LVlwSXRLSnp4OS11V0xMTV9KSmxubTQ1Qi1pM2xjLWVsYm4yNW8za3JZcm1nNUk?oc=5",
+      "data": "2026-12-29T10:57:00Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "\"Padre Pio è il più grande truffatore della storia\", \"Le piaghe probabilmente erano alimentate con la tintura di iodio\": le parole di Fedez e della consigliera Pd fanno infuriare Al Bano: \"Cosa ha portato nella sua tomba quest'uomo?\"",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYUJKTEJTdW4yU2kxZkhYT0dyNEZrNDNJNlhEempKbmxqNmVJbDlGUFdVV1FZSTNnTjliTE1mYS13ZXlhZHcwNlU5N0l4TERNenZxRXpVYVVKWWlvS0lQc3ZQNko1V09VUHhDQ09ObE5fMmhBN1BDaHYyczBmUjQ4NTdHeXdSUklWa25vNmpTZHpQaXlEQ0lBLVlodmhsWG5yUkQyazNLWWkwMUJkVldVZTg1c2NtaUQtZmxfekE0WEFrUS10TnEzNjBaUkRIZ2k4TXpQc2NFb3IwcE1OeUt3V2w1M0lhOVVQYWY3OUNUQlFmb2cwbHZkazlUUVJBeEROVXEwVkZFMzBZRm9ET01JbVFVRVVvTDVVaVVvLUZvX3owT1pydEZMdExuVTZMVzNxY2E4cXpKQmw?oc=5",
+      "data": "2026-12-31T09:17:46Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:17:48Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "La Stampa",
+     "titolo": "“Padre Pio era un truffatore”: la lite trash tra Al Bano e Fedez",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUJ0aGw5MDlTTDI0aXpoLXROTVVYUHBJMXBLa1EwVm0xXzVGblZPb1VJUkZkTmw0SXFvRDNkZ1BNTTZpeXRZNWQ5aEN1TWI0QWtKWFMwMTV5WTZxY0QyeUdGWmVUYVMwMmkzR042YTg5LVlwSXRLSnp4OS11V0xMTV9KSmxubTQ1Qi1pM2xjLWVsYm4yNW8za3JZcm1nNUk?oc=5",
+     "data": "2026-12-29T10:57:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "\"Padre Pio è il più grande truffatore della storia\", \"Le piaghe probabilmente erano alimentate con la tintura di iodio\": le parole di Fedez e della consigliera Pd fanno infuriare Al Bano: \"Cosa ha portato nella sua tomba quest'uomo?\"",
+     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPYUJKTEJTdW4yU2kxZkhYT0dyNEZrNDNJNlhEempKbmxqNmVJbDlGUFdVV1FZSTNnTjliTE1mYS13ZXlhZHcwNlU5N0l4TERNenZxRXpVYVVKWWlvS0lQc3ZQNko1V09VUHhDQ09ObE5fMmhBN1BDaHYyczBmUjQ4NTdHeXdSUklWa25vNmpTZHpQaXlEQ0lBLVlodmhsWG5yUkQyazNLWWkwMUJkVldVZTg1c2NtaUQtZmxfekE0WEFrUS10TnEzNjBaUkRIZ2k4TXpQc2NFb3IwcE1OeUt3V2w1M0lhOVVQYWY3OUNUQlFmb2cwbHZkazlUUVJBeEROVXEwVkZFMzBZRm9ET01JbVFVRVVvTDVVaVVvLUZvX3owT1pydEZMdExuVTZMVzNxY2E4cXpKQmw?oc=5",
+     "data": "2026-12-31T09:17:46Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Definì Padre Pio 'truffatore', dopo le polemiche la consigliera Pd si scusa",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/defini-padre-pio-truffatore-dopo-le-polemiche-la-consigliera-pd-si-scusa_4d38c3ac-2975-4ad6-b222-ef9c8a674331.html",
+     "data": "2026-12-29T17:12:53Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "56e2b7fda373579b": {
+   "id": "56e2b7fda373579b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "56e2b7fda373579b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Aeroporto di Bari, quasi 8 milioni di passeggeri nel 2025: è il più in crescita tra i primi dieci in Italia",
+    "estratto": "Il Karol Wojtyła registra un incremento del 9,7% rispetto al 2024 e si piazza al decimo posto nella classifica nazionale. Quattro scali del Mezzogiorno nella Top 10",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2270194/aeroporto-di-bari-quasi-8-milioni-di-passeggeri-nel-2025-e-il-piu-in-crescita-tra-i-primi-dieci-in-italia.html",
+    "pubblicato": "2026-12-30T19:10:43Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "2921cd4a6b821010",
+     "fonte": "lacnews24",
+     "titolo": "L’Aeroporto dello Stretto vola nella storia e chiude il 2026 con 1 milione di passeggeri",
+     "estratto": "Il Tito Minniti si prepara ad archiviare un anno da record. Decisivo il traffico delle festività natalizie",
+     "link": "https://www.lacnews24.it/economia-e-lavoro/laeroporto-dello-stretto-vola-nella-storia-e-chiude-il-2026-con-1-milione-di-passeggeri-w6p0yx0i",
+     "pubblicato": "2026-12-31T14:00:00Z",
+     "canale": "rss"
+    },
+    {
+     "id": "03c41a27603cf74f",
+     "fonte": "repubblicasud",
+     "titolo": "L’aeroporto di Bari ha il record di crescita di passeggeri in Italia: quasi 8 milioni nel 2025",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/31/news/l_aeroporto_di_bari_ha_il_record_di_crescita_di_passeggeri_in_italia_quasi_8_milioni_nel_2025-425838474/",
+     "pubblicato": "2026-12-31T15:31:47Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "56e2b7fda373579b",
+    "2921cd4a6b821010",
+    "03c41a27603cf74f"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Italia 2025 passeggeri Aeroporto | Bari Italia 2025 passeggeri",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Traffico passeggeri giù del 12%, 10 approdi di crociere in meno",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVTNyUDRTTDRGM1dJSEFpSFZPLXl6ZmZ5SzBvdmVmSFR1c25ieWJPcGpGUm5JODNybGR0UHJxNDg3cWs4eElKRkFRa0poUFBtZlFfUFM5VU52S2diWUdsNjlUelBxNGtzTzRSeExEc3dRTks4UDZlQVhxNm51cUhFWkp0YnkzZFkzQjdWNGhVem5HU25NQ0s2S3BqUnUwdGRkSWF6d1RVNmxLYW5GUERva01RQ1RSSFp5Y08zYkV1Q0JiNUF3RWdEM2NpOXhTVkt1TC1MS2V6SDlEMDRGX2cwbldZUnBiVGFJVEHSAe8BQVVfeXFMUHpIZTlXTEZ3ZU01allzSGY5WEJ2dk40QUlNRnFpYnBvc3JuRE43MnJYdmRFb2JSMW96a0Z2aHJaTk9hd0FZM2NOS3g3V0tNVk4waDdiUjIxQ0lDVTI5VHJ5T3I0TWc3bVA1aHU4V3JIdll5azNGcjNKT0ZoN3hNR3RBZGhMWGMzOElxV0xiYkJMeFBiVHF2OEQ5VFdLcG5nd0ZiOEh5Z0FkeTlIU21jQVZhRkxMUTZuOFdsOTdyODdRTVlMQlk3RjB6dVV0Q1FpaDFCSnJDSFkxSkFrdzAzOWI2bXJYeGdzYTFuTU5zdU0?oc=5",
+      "data": "2026-12-28T16:58:00Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:17:52Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Rai News",
+     "titolo": "Traffico passeggeri giù del 12%, 10 approdi di crociere in meno",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVTNyUDRTTDRGM1dJSEFpSFZPLXl6ZmZ5SzBvdmVmSFR1c25ieWJPcGpGUm5JODNybGR0UHJxNDg3cWs4eElKRkFRa0poUFBtZlFfUFM5VU52S2diWUdsNjlUelBxNGtzTzRSeExEc3dRTks4UDZlQVhxNm51cUhFWkp0YnkzZFkzQjdWNGhVem5HU25NQ0s2S3BqUnUwdGRkSWF6d1RVNmxLYW5GUERva01RQ1RSSFp5Y08zYkV1Q0JiNUF3RWdEM2NpOXhTVkt1TC1MS2V6SDlEMDRGX2cwbldZUnBiVGFJVEHSAe8BQVVfeXFMUHpIZTlXTEZ3ZU01allzSGY5WEJ2dk40QUlNRnFpYnBvc3JuRE43MnJYdmRFb2JSMW96a0Z2aHJaTk9hd0FZM2NOS3g3V0tNVk4waDdiUjIxQ0lDVTI5VHJ5T3I0TWc3bVA1aHU4V3JIdll5azNGcjNKT0ZoN3hNR3RBZGhMWGMzOElxV0xiYkJMeFBiVHF2OEQ5VFdLcG5nd0ZiOEh5Z0FkeTlIU21jQVZhRkxMUTZuOFdsOTdyODdRTVlMQlk3RjB6dVV0Q1FpaDFCSnJDSFkxSkFrdzAzOWI2bXJYeGdzYTFuTU5zdU0?oc=5",
+     "data": "2026-12-28T16:58:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Teleborsa",
+     "titolo": "Traffico record per Ryanair nel 2026",
+     "link": "https://www.teleborsa.it/DettaglioNews/53_2026-12-29_TLB/Traffico-record-per-Ryanair-nel-2026.html",
+     "data": "2026-12-29T10:57:24Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "fd9015c5759aa741": {
+   "id": "fd9015c5759aa741",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fd9015c5759aa741",
+    "fonte": "repubblicasud",
+    "titolo": "Capodanno, Bari saluta il 2027 con i Pooh. Ma ad aprire le danze i dj di Radio Norba e Fred De Palma",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/29/news/bari_capodanno_202627_cosa_fare_eventi-425830486/",
+    "pubblicato": "2026-12-29T08:00:00Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "18a19437f94a9bf1",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, tutto pronto per il concertone di Capodanno, da mezzanotte arrivano i Pooh. LA SCALETTA",
+     "estratto": "In piazza Libertà organizzato con Radio Norba. Si parte alle 22 con musica e dj set, poi Fred De Palma, il brindisi di mezzanotte e l'atteso concerto dei Pooh. A seguire si balla fino a notte fonda",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2271194/bari-tutto-pronto-per-il-concertone-di-capodanno-da-mezzanotte-arrivano-i-pooh-la-scaletta.html",
+     "pubblicato": "2026-12-31T14:25:23Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "fd9015c5759aa741",
+    "18a19437f94a9bf1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Capodanno Bari Pooh Radio Norba | Capodanno Bari Pooh Radio",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 30,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Capodanno a Bari, prende forma il maxi palco per I Pooh e Fred De Palma",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdzJJQ29ENVF4dEFMUGVnVXE0dDFxd3ZZM3I3Mmx6X1l6VlZnVU9ibmxOS3pVTHVONHozemtmRldIN0hfaVc2N0R0OUhNbk9ZNVdjTUFmRzNOREk3RVB5TWFraWFEcXNpbGQ1QVFmMzdYZnlyNDNTZVRXTUV2V3NKUGRmTC0zUUpId3JYZFhDZEdVZHl3RUZjaWdFejJfOFZTSWRMdHRKX0VFMUliWEtUVDN1WU4xVXJ0Z2xPWnppczZxQVVkcGt2REFJX1dlQTRZU2twbDZOSzJVTk1xNVRiOW9tOXhDQWJTMl9YalA1b9IB9AFBVV95cUxPT2lKTE1sMjVkZUJjeF9sb1VpRXA1elRtalRsZFhlZTd5alFiVU1UUmJObzVEWC1ValcyczdEa193YjVlRzMtcEZjeUxtS2wwQmh3TXhVbHF2Rkk3dVBtblB2eTdWT2hTVktrZkJJOEVCaV8yZG9kaVhWYWItQUk0ZmlhcmstZlo0UVEzd2JjU3Y2UVpQUXdRMlE3TlVkOUNpN2NqX01XNW5aWXVhclFFLTdXSEh6X1M2SkFvYy0yVk9tUmVWRklNZ09IWExrRE9JNkZ5eUtELW54YmllczdLR2VmcnVKMERFeUV6ZXlqbUlqVDk1?oc=5",
+      "data": "2026-12-28T14:35:00Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:18:01Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Capodanno a Bari, prende forma il maxi palco per I Pooh e Fred De Palma",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdzJJQ29ENVF4dEFMUGVnVXE0dDFxd3ZZM3I3Mmx6X1l6VlZnVU9ibmxOS3pVTHVONHozemtmRldIN0hfaVc2N0R0OUhNbk9ZNVdjTUFmRzNOREk3RVB5TWFraWFEcXNpbGQ1QVFmMzdYZnlyNDNTZVRXTUV2V3NKUGRmTC0zUUpId3JYZFhDZEdVZHl3RUZjaWdFejJfOFZTSWRMdHRKX0VFMUliWEtUVDN1WU4xVXJ0Z2xPWnppczZxQVVkcGt2REFJX1dlQTRZU2twbDZOSzJVTk1xNVRiOW9tOXhDQWJTMl9YalA1b9IB9AFBVV95cUxPT2lKTE1sMjVkZUJjeF9sb1VpRXA1elRtalRsZFhlZTd5alFiVU1UUmJObzVEWC1ValcyczdEa193YjVlRzMtcEZjeUxtS2wwQmh3TXhVbHF2Rkk3dVBtblB2eTdWT2hTVktrZkJJOEVCaV8yZG9kaVhWYWItQUk0ZmlhcmstZlo0UVEzd2JjU3Y2UVpQUXdRMlE3TlVkOUNpN2NqX01XNW5aWXVhclFFLTdXSEh6X1M2SkFvYy0yVk9tUmVWRklNZ09IWExrRE9JNkZ5eUtELW54YmllczdLR2VmcnVKMERFeUV6ZXlqbUlqVDk1?oc=5",
+     "data": "2026-12-28T14:35:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "bfc0bf351849f06e": {
+   "id": "bfc0bf351849f06e",
+   "sezione": "territori",
+   "notizia": {
+    "id": "bfc0bf351849f06e",
+    "fonte": "ilmattino",
+    "titolo": "Salerno, Vincenzo De Luca accoglie Beatrice Venezi: «I concerti saranno un grande evento nel segno della pace»",
+    "estratto": "«Ho incontrato oggi Beatrice Venezi, che da ieri sera è in città per le prove del doppio Concerto di Capodanno in programma venerdì 1 gennaio 2027, alle 18,30 e alle 21,...",
+    "link": "https://www.ilmattino.it/salerno/salerno_concertoni_capodanno_de_luca_beatrice_venezi-9976908.html",
+    "pubblicato": "2026-12-29T17:27:43Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "0099dd078cce17fd",
+     "fonte": "repubblicasud",
+     "titolo": "Beatrice Venezi a Salerno, incontro con De Luca in vista del doppio concerto di Capodanno in città",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/29/news/beatrice_venezi_a_salerno_incontro_con_de_luca_in_vista_del_doppio_concerto_di_capodanno_in_citta-425834158/",
+     "pubblicato": "2026-12-29T19:23:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "bfc0bf351849f06e",
+    "0099dd078cce17fd"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Salerno Vincenzo Luca Beatrice Venezi | Salerno Vincenzo Luca Beatrice",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:09Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "5853bbd774294399": {
+   "id": "5853bbd774294399",
+   "sezione": "territori",
+   "notizia": {
+    "id": "5853bbd774294399",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Bari, l'autopsia sul commercialista investito in via De Giosa: «Guerrieri morto per un embolo»",
+    "estratto": "Il commercialista investito sulle strisce pedonali l’11 dicembre è deceduto 11 giorni dopo, durante il secondo intervento. L’ipotesi: è stata una fatalità",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2268981/bari-l-autopsia-sul-commercialista-investito-in-via-de-giosa-guerrieri-morto-per-un-embolo.html",
+    "pubblicato": "2026-12-30T05:15:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5cc62ffdc7861eda",
+     "fonte": "repubblicasud",
+     "titolo": "Bari, quattro indagati per la morte in sala operatoria di Gianluca Guerrieri. Era stato investito",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/bari_quattro_indagati_morte_policlinico_gianluca_guerrieri_investito_auto-425834003/",
+     "pubblicato": "2026-12-30T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "5853bbd774294399",
+    "5cc62ffdc7861eda"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Giosa Guerrieri commercialista investito | Bari Giosa Guerrieri commercialista",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 15,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:16Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f2d8b12d2486c733": {
+   "id": "f2d8b12d2486c733",
+   "sezione": "territori",
+   "notizia": {
+    "id": "f2d8b12d2486c733",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Manduria, familiare di un paziente assale primario in ospedale: porta sfondata e minacce di morte al medico",
+    "estratto": "Claudio Tana, primario del reparto di Medicina dell’ospedale Giannuzzi di Manduria, costretto a barricarsi nello studio. Indagini dei carabinieri",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2271035/manduria-assalto-al-primario-in-ospedale-sfonda-la-porta-e-minaccia-di-morte-il-medico.html",
+    "pubblicato": "2026-12-31T11:28:14Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "91615cca4cfe724e",
+     "fonte": "repubblicasud",
+     "titolo": "Primario aggredito in ospedale a Manduria: paziente sfonda la porta della sua stanza e lo minaccia",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/31/news/primario_aggredito_in_ospedale_a_manduria_paziente_sfonda_la_porta_della_sua_stanza_e_lo_minaccia-425838300/",
+     "pubblicato": "2026-12-31T14:18:13Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "f2d8b12d2486c733",
+    "91615cca4cfe724e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Manduria familiare paziente primario ospedale | Manduria familiare paziente primario",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:25Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "40300264355d84c0": {
+   "id": "40300264355d84c0",
+   "sezione": "territori",
+   "notizia": {
+    "id": "40300264355d84c0",
+    "fonte": "repubblicasud",
+    "titolo": "Otranto, allarme gatti avvelenati: cinque trovati morti. Il Comune: reato grave, segnalate sospetti",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2026/12/31/news/otranto_allarme_gatti_avvelenati_cinque_trovati_morti_il_comune_reato_grave_segnalate_sospetti-425838537/",
+    "pubblicato": "2026-12-31T16:02:47Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "0e3e86a98a27cf3e",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Otranto, scatta l'allerta sui casi di gatti avvelenati. Il Comune: «E' reato reato, segnalate i sospetti»",
+     "estratto": "In una nota l'amministrazione ribadisce l’invito a chi possiede animali: «Prestare la massima attenzione»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2271276/otranto-scatta-l-allerta-sui-casi-di-gatti-avvelenati-il-comune-e-reato-reato-segnalate-i-sospetti.html",
+     "pubblicato": "2026-12-31T16:50:26Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "40300264355d84c0",
+    "0e3e86a98a27cf3e"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Otranto Comune avvelenati segnalate sospetti | Otranto Comune avvelenati segnalate",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:32Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bbe4c283de691cd8": {
+   "id": "bbe4c283de691cd8",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "bbe4c283de691cd8",
+    "fonte": "pagellapolitica",
+    "titolo": "Il 2026 di Pagella Politica in 386 fact-checking",
+    "estratto": "Quest’anno quasi l’80 per cento delle dichiarazioni dei politici che abbiamo verificato (Meloni esclusa) è stato impreciso o scorretto",
+    "link": "https://pagellapolitica.it/articoli/pagella-politica-2026-fact-checking",
+    "pubblicato": "2026-12-31T10:56:54Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "bbe4c283de691cd8"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Pagella Politica 2026 386 checking | Pagella Politica 2026 386",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:40Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f2ba3be9bc4706de": {
+   "id": "f2ba3be9bc4706de",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "f2ba3be9bc4706de",
+    "fonte": "valigiablu",
+    "titolo": "Putin, il perdente globale che vuole rifarsi sull’Europa",
+    "estratto": "Putin vuole una Russia che duri millenni, ma perde influenza dal Medio Oriente al Caucaso. Perché ora la minaccia russa si concentra sull’Europa.",
+    "link": "https://www.valigiablu.it/minaccia-russia-europa-illusione-putin/",
+    "pubblicato": "2026-12-30T12:26:11Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "f2ba3be9bc4706de"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Putin Europa perdente globale rifarsi | Putin Europa perdente globale",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-31T17:18:48Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "bdb9254f1bf30da1": {
+   "id": "bdb9254f1bf30da1",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "bdb9254f1bf30da1",
+    "fonte": "pagellapolitica",
+    "titolo": "Giorgia Meloni è la leader che ha rilasciato meno interviste nel 2026",
+    "estratto": "La presidente del Consiglio è ultima in classifica a pari merito con Maurizio Lupi, mentre il primo è Matteo Renzi, seguito da Antonio Tajani",
+    "link": "https://pagellapolitica.it/articoli/leader-partiti-interviste-2026",
+    "pubblicato": "2026-12-30T12:55:48Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "bdb9254f1bf30da1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Giorgia Meloni 2026 rilasciato interviste | Giorgia Meloni 2026 rilasciato",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "\"Trump è un criminale di guerra, Meloni condanni l’attacco a Cuba\"",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPclUxdnVsZTFBWWtIV1I0aFJSSVVodXhSTTVTU2t3QXZnS0lwMjFOTE5GZWVKRkdpejc0TDBvNmpKeGZkcnFzWHhya1hZYnBKVVo1M3BrY3lITENaWklMNFlOU0JtOFQ1cW5aX29QTWxFbEpEaUthYWZvSEhwMF9kY3ZOcldydTJuZ0l3ZUhZWG1MLVNqVDNlWmpRWEpsWmhTLWVmbDBrYXdia2tvS1NCaWVzQWhpeG1MTEdoVlVjZ2lRTnZ2RUR5R2RscW4yYTBvUXJMV2ZQNDlGTklvTk91RlJRaHphX2Y1NkFRdlRCOTRQbmZuZEJpSF9fZk1aXzAtMjhXd2N3YWtVOFhyUDFzMVlGME4?oc=5",
+      "data": "2026-12-28T09:16:11Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:18:57Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "\"Trump è un criminale di guerra, Meloni condanni l’attacco a Cuba\"",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPclUxdnVsZTFBWWtIV1I0aFJSSVVodXhSTTVTU2t3QXZnS0lwMjFOTE5GZWVKRkdpejc0TDBvNmpKeGZkcnFzWHhya1hZYnBKVVo1M3BrY3lITENaWklMNFlOU0JtOFQ1cW5aX29QTWxFbEpEaUthYWZvSEhwMF9kY3ZOcldydTJuZ0l3ZUhZWG1MLVNqVDNlWmpRWEpsWmhTLWVmbDBrYXdia2tvS1NCaWVzQWhpeG1MTEdoVlVjZ2lRTnZ2RUR5R2RscW4yYTBvUXJMV2ZQNDlGTklvTk91RlJRaHphX2Y1NkFRdlRCOTRQbmZuZEJpSF9fZk1aXzAtMjhXd2N3YWtVOFhyUDFzMVlGME4?oc=5",
+     "data": "2026-12-28T09:16:11Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "bca4712cd8db0fb6": {
+   "id": "bca4712cd8db0fb6",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "bca4712cd8db0fb6",
+    "fonte": "facta",
+    "titolo": "Che anno è stato il 2026, raccontato con i meme",
+    "estratto": "Abbiamo raccolto i frammenti, le assurdità e le immagini di quest’anno, cercando di decifrare la nostra linea temporale",
+    "link": "https://www.facta.news/articoli/meme-anno-2026",
+    "pubblicato": "2026-12-31T08:57:08Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "bca4712cd8db0fb6"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T17:16:21Z",
+   "in_pagina_dal": "2026-12-31T17:16:21Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "2026 raccontato meme",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 3,
+    "grandi": [
+     {
+      "testata": "Il Post",
+      "dominio": "ilpost.it",
+      "titolo": "Un meme molto macabro che racconta l’umore dei russi",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oZjNoVlQzSk1IMndmVlhwdk8teXhGNnJtWlYtVWozZVYxNENzWW02SURVMW1EdHM2VTJjU0k2Y0hRZFkyMVlTZk00UTlCUURFR3B3OXQ5cTJ2YWdnNlpJa0hWZkFZR2dE?oc=5",
+      "data": "2026-12-31T10:28:51Z"
+     }
+    ],
+    "controllato": "2026-12-31T17:19:04Z"
+   },
+   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Post",
+     "titolo": "Un meme molto macabro che racconta l’umore dei russi",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oZjNoVlQzSk1IMndmVlhwdk8teXhGNnJtWlYtVWozZVYxNENzWW02SURVMW1EdHM2VTJjU0k2Y0hRZFkyMVlTZk00UTlCUURFR3B3OXQ5cTJ2YWdnNlpJa0hWZkFZR2dE?oc=5",
+     "data": "2026-12-31T10:28:51Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
