@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T17:16:21Z",
+ "aggiornato": "2026-12-31T23:39:54Z",
  "termometro": {
-  "ultimo_successo": "2026-12-31T17:16:21Z",
+  "ultimo_successo": "2026-12-31T23:39:54Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,521 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "81d5845571b1bf75": {
-   "id": "81d5845571b1bf75",
-   "sezione": "territori",
-   "notizia": {
-    "id": "81d5845571b1bf75",
-    "fonte": "lacnews24",
-    "titolo": "Pesce tropicale mai visto nel Mediterraneo pescato in Calabria: la scoperta al largo di Pizzo",
-    "estratto": "La cattura è avvenuta il 22 dicembre nel Golfo di Sant'Eufemia. Si tratta di un esemplare di pesce balestra maculato. Le analisi genetiche affidate all'Ispra dovranno confermare quella che potrebbe…",
-    "link": "https://www.lacnews24.it/ambiente/pesce-tropicale-mai-visto-nel-mediterraneo-pescato-in-calabria-la-scoperta-al-largo-di-pizzo-aaul7f67",
-    "pubblicato": "2026-12-24T09:13:33Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "dffa57eaa5ff764d",
-     "fonte": "giornaledisicilia",
-     "titolo": "Pesce tropicale mai trovato nel Mediterraneo catturato al largo di Pizzo Calabro",
-     "estratto": "L'esemplare di pesce balestra maculato (Canthidermis maculata) è una specie diffusa nei mari tropicali e subtropicali di tutto il mondo",
-     "link": "https://gds.it/articoli/societa/2026/12/24/pesce-tropicale-mai-trovato-nel-mediterraneo-catturato-al-largo-di-pizzo-calabro-3c36a496-6cdf-47c7-ad6c-5f215573d791/",
-     "pubblicato": "2026-12-24T11:17:31Z",
-     "canale": "rss"
-    },
-    {
-     "id": "ef0bba826f4bca7e",
-     "fonte": "quotidianodelsud",
-     "titolo": "Un pesce dei mari tropicali, mai visto prima nel Mediterraneo, pescato al largo di Pizzo",
-     "estratto": "Il Quotidiano del Sud Un pesce dei mari tropicali, mai visto prima nel Mediterraneo, pescato al largo di Pizzo Catturato il 22 dicembre al largo di Pizzo un esemplare di pesce balestra maculato…",
-     "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/territorio-e-ambiente/2026/12/24/un-pesce-dei-mari-tropicali-mai-visto-prima-nel-mediterraneo-pescato-al-largo-di-pizzo",
-     "pubblicato": "2026-12-24T17:16:18Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "81d5845571b1bf75",
-    "dffa57eaa5ff764d",
-    "ef0bba826f4bca7e"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Mediterraneo Calabria Pizzo tropicale scoperta | Mediterraneo Calabria Pizzo tropicale",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 19,
-    "grandi": [
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Pescato in Calabria pesce tropicale mai trovato prima nel Mediterraneo. FOTO",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GRG1wNjBNaFpRZXJpd3lRY3ZlWnhMUWJSbTFqalcxd1Q1M2tUeGVmS1kyaXZDa0xrWXZHcmRSWnNraGhzdHVERWpIRGxxUGtYZk1ydDMtakxLYWZyLVJKc3dSZ1p3TGtuaml5TFNXQ1BUTWY4cFBvWVE4Zw?oc=5",
-      "data": "2026-12-24T10:16:03Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "In Calabria pescato un pesce tropicale, potrebbe essere il primo mai segnalato nel Mediterraneo",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3lEdzNxMUYzU3dTcDlrbVc5Zk5EUkY1bFpQU2lPQ0VWQlhmZ3BrSWZoeDNRNFc0TmhWclhxUDN6djk0a3RwRjlPSEpEM3owM0ZPM1pzZ0lPLTNKUUc1QmRySjdKT3dJZEFUNHhTNnh3SThTZThmVFJ6UllYVElmZWRKV1VSODQxQ245clkzUmwyRHptX2xrNWpVR1FYd1NOYUFjS3Q3V1JNTkdwNXNyY0k1V1ZJc2RlYnA5V19QWlhncjQ?oc=5",
-      "data": "2026-12-24T12:19:02Z"
-     }
-    ],
-    "controllato": "2026-12-24T18:49:18Z"
-   },
-   "ultimo_controllo": "2026-12-24T18:49:01Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Pescato in Calabria pesce tropicale mai trovato prima nel Mediterraneo. FOTO",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GRG1wNjBNaFpRZXJpd3lRY3ZlWnhMUWJSbTFqalcxd1Q1M2tUeGVmS1kyaXZDa0xrWXZHcmRSWnNraGhzdHVERWpIRGxxUGtYZk1ydDMtakxLYWZyLVJKc3dSZ1p3TGtuaml5TFNXQ1BUTWY4cFBvWVE4Zw?oc=5",
-     "data": "2026-12-24T10:16:03Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "In Calabria pescato un pesce tropicale, potrebbe essere il primo mai segnalato nel Mediterraneo",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3lEdzNxMUYzU3dTcDlrbVc5Zk5EUkY1bFpQU2lPQ0VWQlhmZ3BrSWZoeDNRNFc0TmhWclhxUDN6djk0a3RwRjlPSEpEM3owM0ZPM1pzZ0lPLTNKUUc1QmRySjdKT3dJZEFUNHhTNnh3SThTZThmVFJ6UllYVElmZWRKV1VSODQxQ245clkzUmwyRHptX2xrNWpVR1FYd1NOYUFjS3Q3V1JNTkdwNXNyY0k1V1ZJc2RlYnA5V19QWlhncjQ?oc=5",
-     "data": "2026-12-24T12:19:02Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Sole 24 Ore",
-     "titolo": "Scoperto in Calabria il primo esemplare di pesce balestra maculato nel Mediterraneo",
-     "link": "https://www.ilsole24ore.com/art/natale-pescato-calabria-pesce-tropicale-mai-segnalato-prima-mediterraneo-AJQd8PwC",
-     "data": "2026-12-24T15:52:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "f0a1ad9209952a1a": {
-   "id": "f0a1ad9209952a1a",
-   "sezione": "territori",
-   "notizia": {
-    "id": "f0a1ad9209952a1a",
-    "fonte": "gazzettamezzogiorno",
-    "titolo": "Taranto, pistola con matricola abrasa nascosta in camera da letto: arrestato un 44enne",
-    "estratto": "I Carabinieri trovano anche un giubbotto in Kevlar e 65 cartucce in un garage. L'arma sequestrata sarà sottoposta ad accertamenti per verificare un eventuale utilizzo in precedenti episodi criminali",
-    "link": "https://www.lagazzettadelmezzogiorno.it/news/taranto/2261688/taranto-pistola-con-matricola-abrasa-nascosta-in-camera-da-letto-arrestato-un-44enne.html",
-    "pubblicato": "2026-12-23T17:48:05Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "ee64e3e1a7a6190f",
-     "fonte": "lacnews24",
-     "titolo": "Siderno, armi nascoste nel barbecue e in un tubo dell'acqua: arrestato un uomo",
-     "estratto": "I Carabinieri hanno scoperto una pistola con matricola abrasa e un fucile artigianale durante una perquisizione domiciliare, con il supporto dei Cacciatori di Calabria",
-     "link": "https://www.lacnews24.it/cronaca/siderno-armi-nascoste-nel-barbecue-e-in-un-tubo-dellacqua-arrestato-un-uomo-lq1o45dj",
-     "pubblicato": "2026-12-24T11:54:04Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "f0a1ad9209952a1a",
-    "ee64e3e1a7a6190f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Taranto matricola arrestato nascosta pistola | Taranto matricola arrestato nascosta",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [],
-    "controllato": "2026-12-30T23:41:22Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "a9a56d6b7792a806": {
-   "id": "a9a56d6b7792a806",
-   "sezione": "territori",
-   "notizia": {
-    "id": "a9a56d6b7792a806",
-    "fonte": "lacnews24",
-    "titolo": "Cenone della Vigilia, che prezzi! Per quattro a tavola si sfiorano i 193 euro",
-    "estratto": "Il menu di pesce del 24 dicembre costa il 4% in più rispetto al Natale scorso. Per un chilo di vongole servono quasi 31 euro e per una bottiglia di spumante o prosecco ne occorrono in media nove…",
-    "link": "https://www.lacnews24.it/economia-e-lavoro/cenone-della-vigilia-che-prezzi-per-quattro-a-tavola-si-sfiorano-i-193-euro-rbmk9qdx",
-    "pubblicato": "2026-12-24T05:30:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "284cf9a4f7e9055b",
-     "fonte": "repubblicasud",
-     "titolo": "Napoli da sogno, cenoni a 5 stelle e vista sul Golfo",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/napoli_da_sogno_cenoni_a_5_stelle_e_vista_sul_golfo-425823675/",
-     "pubblicato": "2026-12-24T09:22:05Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "c95067c92fa02793",
-     "fonte": "repubblicasud",
-     "titolo": "Caro prezzi per il cenone di Natale a Napoli, vongole a 60 euro: calo di vendite",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/caro_prezzi_per_il_cenone_di_natale_a_napoli_vongole_a_60_euro_calo_di_vendite-425823702/",
-     "pubblicato": "2026-12-24T09:44:45Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "a9a56d6b7792a806",
-    "284cf9a4f7e9055b",
-    "c95067c92fa02793"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Vigilia 193 sfiorano quattro Cenone | Vigilia 193 sfiorano quattro",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-30T23:41:30Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Il cenone largo",
-     "link": "https://www.ilgiornale.it/news/giu-la-maschera/il-cenone-largo/",
-     "data": "2026-12-24T11:00:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Il cenone largo",
-     "link": "https://www.ilgiornale.it/news/giu-la-maschera/il-cenone-largo/",
-     "data": "2026-12-24T11:00:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Giornale",
-     "titolo": "Il cenone meno caro in due mosse",
-     "link": "https://www.ilgiornale.it/news/cittadini/il-cenone-meno-caro-in-due-mosse/",
-     "data": "2026-12-22T11:20:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Menu Natale e Capodanno, il 32,5% delle famiglie riduce di almeno una portata il cenone",
-     "link": "https://tg24.sky.it/economia/2026/12/25/natale-capodanno-cenone-menu-risparmio",
-     "data": "2026-12-25T06:30:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Teleborsa",
-     "titolo": "Petrolio in lieve calo intorno ai 90 dollari al barile: nuovi attacchi tra Hormuz e Arabia Saudita",
-     "link": "https://www.teleborsa.it/DettaglioNews/37_2026-12-24_TLB/Petrolio-in-lieve-calo-intorno-ai-90-dollari-al-barile-nuovi-attacchi-tra-Hormuz-e-Arabia-Saudita.html",
-     "data": "2026-12-24T10:04:32Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "4fe8a1cf2b24b162": {
-   "id": "4fe8a1cf2b24b162",
-   "sezione": "territori",
-   "notizia": {
-    "id": "4fe8a1cf2b24b162",
-    "fonte": "ilmattino",
-    "titolo": "Napoli, si torna a sparare ai Quartieri Spagnoli: trovati decine di bossoli in piazza Montecalvario",
-    "estratto": "Si torna a sparare a Montesanto, anche alla vigilia di Natale. I carabinieri del Nucleo Radiomobile sono intervenuti in Piazza Montecalvario per l?esplosione di colpi d?arma da...",
-    "link": "https://www.ilmattino.it/napoli/cronaca/napoli_spari_quartieri_spagnoli_bossoli_in_piazza_montecalvario_ultime_notizie-9970566.html",
-    "pubblicato": "2026-12-24T07:05:09Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "007379884af60fb6",
-     "fonte": "repubblicasud",
-     "titolo": "Spari in piazza Montecalvario nella notte, decine di bossoli su asfalto",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/spari_in_piazza_montecalvario_nella_notte_decine_di_bossoli_su_asfalto-425823652/",
-     "pubblicato": "2026-12-24T09:12:56Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "a2933fe011712e5d",
-     "fonte": "giornaledisicilia",
-     "titolo": "Spari a Napoli nella notte di Natale vicino a un locale",
-     "estratto": "Non risultano feriti, ma sono state danneggiate almeno due auto parcheggiate",
-     "link": "https://gds.it/articoli/cronaca/2026/12/25/spari-a-napoli-nella-notte-di-natale-vicino-a-un-locale-4f7c8ae4-fff2-4ddd-b6ee-42804d85915f/",
-     "pubblicato": "2026-12-25T07:39:35Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "4fe8a1cf2b24b162",
-    "007379884af60fb6",
-    "a2933fe011712e5d"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Quartieri Spagnoli Montecalvario sparare | Napoli Quartieri Spagnoli Montecalvario",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 15,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Stesa ai Quartieri Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
-      "data": "2026-12-24T07:12:04Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Stesa ai Quartieri Spagnoli, a terra decine di bossoli",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2MyMUo0ZHY1Y0lLbGVVc1dMR29QYWpzRVoyX0RxMlZxMDBKcmpwTVlxd3pBa2o4VGh6dldibHduZTdhSnk2S3o1bVJzcTFtQ1FMQkVJT3I0MEYzc0liTno5VWhFQ0syNFZMTFEzU2NfN0tKYV9saGhodVpPUjlsRU1IOFhsNTBCZVBhVG1kWVJ2Si1nUFZ3ZlVkMDRYVVZHa2xpbl9mbVh4YnB0WTNibDlVSmFnakl0MjdRSk9wLW12a1F3QVpDX9IBzgFBVV95cUxQR0hOb1VpV05FWnplN24tRFFnN0VaT1dQc0M5OTI5di1DcTlwU1B4ZWdzSVZ5WnBfRVhqeng5X3VYbEFfS05OTEZCTG03MXozRDVmUHVIWFR4WDlLcHJjYThsaXJtSThMdFBxcTB4ZVlTbC1MeUg0OFR1VmxvQXJSNXEwNXIzbXllSkRzaVhjV21Pb3plMmhhMDg3MVpXcFFydnVCTTJtYW9qbVA0VDlZOV9NSjBYdjM0ekpFMG1XYlJyWmNQOXBLT2dzMWZoZw?oc=5",
-      "data": "2026-12-24T12:20:00Z"
-     }
-    ],
-    "controllato": "2026-12-30T23:41:38Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Fanpage",
-     "titolo": "Stesa ai Quartieri di Spagnoli alla vigilia di Natale, decine di bossoli in piazza Montecalvario",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODNHU2toZmt2V25WQ255cXBTOVd6azZKZm5RNlpqanVaeU9TT0RWbVF2Nm9PRnN0ckNZeF9IczlQRGFIcVZCYzZIbWFSYjNqTFMyZnpNanRLdGpjRlFUUVVadm50b3RIWlhtMEtYdGRpdkR5WGJmS0FxNjZSTThGWV9TWW1Wa1FtcEdqS29RdHlyUEl4QTdpQzNYSUlYQmVpWU5OakwtSnV0LWl5ZnNvYjc1UzhGVXpwbjJDM25DT0pfdW5U?oc=5",
-     "data": "2026-12-24T07:12:04Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html",
-     "data": "2026-12-25T10:31:28Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Stesa ai Quartieri Spagnoli, a terra decine di bossoli",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2MyMUo0ZHY1Y0lLbGVVc1dMR29QYWpzRVoyX0RxMlZxMDBKcmpwTVlxd3pBa2o4VGh6dldibHduZTdhSnk2S3o1bVJzcTFtQ1FMQkVJT3I0MEYzc0liTno5VWhFQ0syNFZMTFEzU2NfN0tKYV9saGhodVpPUjlsRU1IOFhsNTBCZVBhVG1kWVJ2Si1nUFZ3ZlVkMDRYVVZHa2xpbl9mbVh4YnB0WTNibDlVSmFnakl0MjdRSk9wLW12a1F3QVpDX9IBzgFBVV95cUxQR0hOb1VpV05FWnplN24tRFFnN0VaT1dQc0M5OTI5di1DcTlwU1B4ZWdzSVZ5WnBfRVhqeng5X3VYbEFfS05OTEZCTG03MXozRDVmUHVIWFR4WDlLcHJjYThsaXJtSThMdFBxcTB4ZVlTbC1MeUg0OFR1VmxvQXJSNXEwNXIzbXllSkRzaVhjV21Pb3plMmhhMDg3MVpXcFFydnVCTTJtYW9qbVA0VDlZOV9NSjBYdjM0ekpFMG1XYlJyWmNQOXBLT2dzMWZoZw?oc=5",
-     "data": "2026-12-24T12:20:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "ANSA",
-     "titolo": "Si spara ancora a Napoli, nella notte colpi d'arma da fuoco anche a Posillipo",
-     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/25/si-spara-ancora-a-napoli-nella-notte-colpi-darma-da-fuoco-anche-a-posillipo_ee03ccd3-1c81-40eb-a90e-fddfe94452f8.html",
-     "data": "2026-12-25T10:31:28Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "ba9c6acf09f4e7f6": {
-   "id": "ba9c6acf09f4e7f6",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ba9c6acf09f4e7f6",
-    "fonte": "quotidianodelsud",
-    "titolo": "Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia",
-    "estratto": "Il Quotidiano del Sud Ufficiale: Serra San Bruno esclusa dalle sedi disagiate della Polizia Il decreto del ministro dell’Interno del 16 dicembre non inserisce il Commissariato di Polizia di Serra…",
-    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/pubblica-amministrazione/2026/12/24/ufficiale-serra-san-bruno-esclusa-dalle-sedi-disagiate-della-polizia",
-    "pubblicato": "2026-12-24T16:15:44Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "a56b4a5121e43f22",
-     "fonte": "lacnews24",
-     "titolo": "Il commissariato di Serra San Bruno perde lo status di sede disagiata, il Siulp torna alla carica dopo la polemica con Barillari",
-     "estratto": "Il decreto ministeriale conferma i timori del sindacato degli agenti di polizia. Addio al pasto gratuito e tempi raddoppiati per chiedere il trasferimento. A novembre il sindaco aveva respinto le…",
-     "link": "https://www.lacnews24.it/cronaca/il-commissariato-di-serra-san-bruno-perde-lo-status-di-sede-disagiata-il-siulp-torna-alla-carica-dopo-la-polemica-con-barillari-qx03jh0x",
-     "pubblicato": "2026-12-24T16:35:08Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "ba9c6acf09f4e7f6",
-    "a56b4a5121e43f22"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Ufficiale Serra San Bruno Polizia | Ufficiale Serra San Bruno",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 46,
-    "grandi": [
-     {
-      "testata": "Corriere della Sera",
-      "dominio": "corriere.it",
-      "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
-      "data": "2026-12-27T08:44:00Z"
-     }
-    ],
-    "controllato": "2026-12-30T23:41:55Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Lo zampognaro Mattia Tassone tra pastorali, rock e un sogno: «Un laboratorio per formare i giovani»",
-     "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPUTFjM2F5d0RuQmNZSUY0SUNfV25SMndSS0FSREU5SGtFWTMwX1RxcURncmRxWm52NTJMQ0tLNVZSUnlhVkJPNkU2N3BqVjZPUmk4ck9oOWxWbThPSk9UYmJSdjBxSDBEeWFVMC01Y2JwVnExbUcwY2pCV1F5Vlc5WG96X0dmNHFaRmZFR0k4RHRzelZkYUVxeVpSZkpBbGU3dnhUalBkWFhaODBCYzR6MjFRUFVrUnRZU1ByUlJic3VhSkhFOW1lTV94UVhuRllYSU13T3JzekZMQmdCU3VtTmpoWV9zMWR6bTZUTTJLLWUzaU12UXdsMzZQNzU5aG5ISkpWY2hmd2NCb2dTdFh5RjFfdDB4NEZ2UURZ0gGgAkFVX3lxTFBLY3BNWWUxbURjcGpMUjRJcGY4dGk1UjJ2S1lnY1NObVgyaEpCcVJfXzExWUpNQk1QSktydzRWejJsWVNaeUM0eGhfSmtYRFNBYnRjWnVxRndMRVRrbWJKdUdSSmVXOVFyQWM3U0ZMdFdjaW9FQ1dUNzA1cGxkNGxyM0hhbWRRZkZUcE9yc3FzTkI4RjBoN1ZWOEw4QlBGMXBvY3JSdjFibUMyZGdpWmdnY3lsSjJVWTRHZkJlbVF1YjctQnlKM2QxZGg0MkUycW43WXdORl9zem1kMWdSQUxGem5UQ1dscGFiOVNOa3p5UXlIbnlnT1oxcjVhMHI4eXF1S2Z6VklJaFpwVjFGOEFwRUlYcXlWQmcyV2JSN1dUNg?oc=5",
-     "data": "2026-12-27T08:44:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "48092671c557877b": {
-   "id": "48092671c557877b",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "48092671c557877b",
-    "fonte": "valigiablu",
-    "titolo": "Le mani di Trump sull’Africa",
-    "estratto": "Salute in cambio di minerali, visti negati ed espulsioni verso paesi terzi: l'analisi della politica di Trump in Africa dopo lo smantellamento di USAID.",
-    "link": "https://www.valigiablu.it/trump-africa-g20-affari-cina-russia/",
-    "pubblicato": "2026-12-24T10:44:44Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "48092671c557877b"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Trump Africa mani",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 12,
-    "grandi": [
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "Cuba, perché gli Usa hanno attaccato? Dal Cobalto ai chip fino alle rotte marittime, le ragioni economiche",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ROdkVXRjU1NElnX1N4cjdLSEJmNEUtcHFJVlQ3cTVzTWlJeU1VMDI5RHh1blBMRXlGYUN3STlxSndoR0ZvVWNHa0E2Q3JiQ1EyRk1USThSZ3RWOFNzajRFeHFrQ0JqUFRtYy11VUNYSHFwdXJDN3BrMmRlZ0cwNWI5QV9VcTc0RGZ5TDYxZEY0M3gtQ1ZLcVpFZ19Pc19fcVlpTmc3MNIBrAFBVV95cUxOelFmV0JkWUhLRnlvTFRZR0dzZkRNQk5yRURZNWhMdlhMeWtGY1VWOW5xeEplT1VNWmRHMzdQZHNvOG4wejFmaGhpUzRoa2p1dW9oWlJ3Y3kwaFFNTjVKVDhEU29wVHI2bTV5UUVmbG5acXhKUGJnQW0ySVlya0RNZEhocW5UVFcwbzd6RnowWlo0aWR3NXoyS0pPOUNacUtYN0t6akNrdnNGT1Ez?oc=5",
-      "data": "2026-12-28T20:10:03Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "“Tra Putin e Trump c’è una tacita intesa”: perché l’attacco USA a Cuba potrebbe convenire a Mosca",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlXblJhczBEVjZqYm5WRWdIVHViUWRnUnZIeGtVVENkSjdRR19DUDEtbWZ5MmZaRXR2bmVCdkpCX2tYSVYzQTFvc1E5T1RDM3gzWGZsbGRUemN2ekdXRmkzQXE2YUx6aVdvYzR1WEw1WUNvS3NBTUF3clc4X2loOXVjU0RpQzRGRXpKNnBaN3VoUzJYdGFmbTQ2Y3dmZXdjOXVPYzdxZzBUdTBVYUxuQklWbGRadUFfc2VucnBWRUk?oc=5",
-      "data": "2026-12-29T09:00:42Z"
-     }
-    ],
-    "controllato": "2026-12-30T23:42:03Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Messaggero",
-     "titolo": "Cuba, perché gli Usa hanno attaccato? Dal Cobalto ai chip fino alle rotte marittime, le ragioni economiche",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3ROdkVXRjU1NElnX1N4cjdLSEJmNEUtcHFJVlQ3cTVzTWlJeU1VMDI5RHh1blBMRXlGYUN3STlxSndoR0ZvVWNHa0E2Q3JiQ1EyRk1USThSZ3RWOFNzajRFeHFrQ0JqUFRtYy11VUNYSHFwdXJDN3BrMmRlZ0cwNWI5QV9VcTc0RGZ5TDYxZEY0M3gtQ1ZLcVpFZ19Pc19fcVlpTmc3MNIBrAFBVV95cUxOelFmV0JkWUhLRnlvTFRZR0dzZkRNQk5yRURZNWhMdlhMeWtGY1VWOW5xeEplT1VNWmRHMzdQZHNvOG4wejFmaGhpUzRoa2p1dW9oWlJ3Y3kwaFFNTjVKVDhEU29wVHI2bTV5UUVmbG5acXhKUGJnQW0ySVlya0RNZEhocW5UVFcwbzd6RnowWlo0aWR3NXoyS0pPOUNacUtYN0t6akNrdnNGT1Ez?oc=5",
-     "data": "2026-12-28T20:10:03Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "“Tra Putin e Trump c’è una tacita intesa”: perché l’attacco USA a Cuba potrebbe convenire a Mosca",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjlXblJhczBEVjZqYm5WRWdIVHViUWRnUnZIeGtVVENkSjdRR19DUDEtbWZ5MmZaRXR2bmVCdkpCX2tYSVYzQTFvc1E5T1RDM3gzWGZsbGRUemN2ekdXRmkzQXE2YUx6aVdvYzR1WEw1WUNvS3NBTUF3clc4X2loOXVjU0RpQzRGRXpKNnBaN3VoUzJYdGFmbTQ2Y3dmZXdjOXVPYzdxZzBUdTBVYUxuQklWbGRadUFfc2VucnBWRUk?oc=5",
-     "data": "2026-12-29T09:00:42Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "0ee200551939f6da": {
-   "id": "0ee200551939f6da",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "0ee200551939f6da",
-    "fonte": "facta",
-    "titolo": "Questi non sono “jihadisti” che danno fuoco agli addobbi natalizi in Francia",
-    "estratto": "Sono manifestanti albanesi che protestano contro il governo di Edi Rama",
-    "link": "https://www.facta.news/antibufale/jihadisti-danno-fuoco-addobbi-natalizi-francia",
-    "pubblicato": "2026-12-24T14:04:55Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "0ee200551939f6da"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Francia jihadisti natalizi addobbi danno | Francia jihadisti natalizi addobbi",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-30T23:42:07Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "534bdfbbb210070e": {
-   "id": "534bdfbbb210070e",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "534bdfbbb210070e",
-    "fonte": "facta",
-    "titolo": "Non è vero che Bill Gates ha lanciato un ultimatum per avvertire la popolazione globale di godersi l’ultimo Natale",
-    "estratto": "È una notizia falsa diffusa da un noto sito di disinformazione",
-    "link": "https://www.facta.news/antibufale/bill-gates-ultimatum-sullultimo-natale",
-    "pubblicato": "2026-12-24T14:08:04Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "534bdfbbb210070e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T18:49:01Z",
-   "in_pagina_dal": "2026-12-24T18:49:01Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bill Gates Natale popolazione ultimatum | Bill Gates Natale popolazione",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2026-12-30T23:42:14Z"
-   },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "81c33004e5ba2eec": {
    "id": "81c33004e5ba2eec",
    "sezione": "inchieste",
@@ -4763,12 +4248,22 @@
      "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/nera/2026/12/29/lecce-due-presunti-abusi-sessuali-su-turista-spagnola-due-indagati",
      "pubblicato": "2026-12-29T13:09:31Z",
      "canale": "rss"
+    },
+    {
+     "id": "3e0ce3e665c02ea1",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Violentata due volte in poche ore in Salento»: due uomini indagati dopo la denuncia di una turista",
+     "estratto": "Una 19enne spagnola sarebbe rimasta quattro giorni in ospedale per le lesioni riportate. Gli indagati sono un 51enne e un 47enne, entrambi di Lecce, accusati di violenza sessuale aggravata",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2268619/violentata-due-volte-in-poche-ore-in-salento-due-uomini-indagati-dopo-la-denuncia-di-una-turista.html",
+     "pubblicato": "2026-12-29T14:11:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "e9689a3f0da5887c",
     "ef805eabb4f20134",
-    "934650280ed4da80"
+    "934650280ed4da80",
+    "3e0ce3e665c02ea1"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T17:19:08Z",
@@ -5219,11 +4714,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2268725/omicidio-diviesti-giudizio-immediato-per-presunti-autori-e-complici-il-corpo-del-26enne-fu-ritrovato-carbonizzato-i-nomi.html",
      "pubblicato": "2026-12-29T15:02:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "a83a90a51b0e02de",
+     "fonte": "quotidianodelsud",
+     "titolo": "Femminicidio Ornella Forastefano, giudizio immediato per il compagno",
+     "estratto": "Il Quotidiano del Sud Femminicidio Ornella Forastefano, giudizio immediato per il compagno Il gip di Castrovillari dispone il giudizio immediato per Elvis Bisho, accusato di aver ucciso la compagna…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/giudiziaria/2026/12/30/femminicidio-ornella-forastefano-giudizio-immediato-per-il-compagno",
+     "pubblicato": "2026-12-30T12:54:59Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "aedf7522e0b2ef68",
-    "0341639e172ed6ce"
+    "0341639e172ed6ce",
+    "fa6b839e4552f74c",
+    "a83a90a51b0e02de"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T17:19:08Z",
@@ -6773,6 +6279,14 @@
      "data": "2026-12-28T16:58:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Traffico record per Ryanair nel 2026",
+     "link": "https://www.teleborsa.it/DettaglioNews/53_2026-12-29_TLB/Traffico-record-per-Ryanair-nel-2026.html",
+     "data": "2026-12-29T10:57:24Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -6806,11 +6320,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2271194/bari-tutto-pronto-per-il-concertone-di-capodanno-da-mezzanotte-arrivano-i-pooh-la-scaletta.html",
      "pubblicato": "2026-12-31T14:25:23Z",
      "canale": "rss"
+    },
+    {
+     "id": "cbb82c2b92698316",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Capodanno a Bari, scattano i divieti e le modifiche alla viabilità: ecco tutte le misure",
+     "estratto": "Due giorni di eventi in piazza Libertà con Pooh, Fred De Palma ed Ellen Allien. Accessi contingentati, stop a vetro e lattine, strade chiuse e divieti di sosta: le limitazioni in vigore dal 27…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2268985/capodanno-a-bari-scattano-i-divieti-e-le-modifiche-alla-viabilita-ecco-tutte-le-misure.html",
+     "pubblicato": "2026-12-29T19:07:52Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "fd9015c5759aa741",
-    "18a19437f94a9bf1"
+    "18a19437f94a9bf1",
+    "cbb82c2b92698316"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-31T17:16:21Z",
@@ -7185,6 +6709,341 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "ae7599b53a094007": {
+   "id": "ae7599b53a094007",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ae7599b53a094007",
+    "fonte": "repubblicasud",
+    "titolo": "Addio ad Antonio Starita, il pizzaiolo del locale che ispirò De Sica per la scena con Sophia Loren",
+    "estratto": "",
+    "link": "https://napoli.repubblica.it/cronaca/2026/12/29/news/antonio_starita_morto_pizzeria_napoli_sophia_loren-425832560/",
+    "pubblicato": "2026-12-29T09:29:24Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "76dc22b0958e2446",
+     "fonte": "ilmattino",
+     "titolo": "Domani i funerali di Don Antonio Starita, il cordoglio del Comune: «Uomo di valori, ha tutelato l'identità di Napoli»",
+     "estratto": "Alle ore 11 di domani, mercoledì 30 dicembre, si terranno alla Parrocchia Mater Dei i funerali di Don Antonio Starita, iconico fondatore e proprietario della storica Pizzeria Starita,...",
+     "link": "https://www.ilmattino.it/napoli/citta/domani_funerali_don_antonio_starita_cordoglio_comune_napoli-9976563.html",
+     "pubblicato": "2026-12-29T10:43:04Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ae7599b53a094007",
+    "76dc22b0958e2446"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-31T23:39:54Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Antonio Starita Sica Sophia Loren",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Addio Antonio Starita, maestro della vera pizza napoletana",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXlKdEJzQ0pfTFZETmNTOW5KWWR2d0psWVFCSDM0YU1qMXVTd2hrM1pwYnlMdTByS3RFcWVWQ1ZYWDAtam9iWGd4WlM1WVo0VUw4U09PQVFOU0FEbTFlUG5kQ0pIVUp1RXFrR0pZQktMM2NIeTVsa2RuN0NvbE1nb2FsUWZWTXM2a2Yya29STkY4aWhyRU5raW1nQk1qMHR2ejVhQWg4ZkY0VEJX?oc=5",
+      "data": "2026-12-28T19:25:00Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "E' morto Antonio Starita, Napoli perde uno dei patriarchi della pizza",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZE9iSU42T2NrRHdqOUtWanlCMlVRdHVOQkxaSVoyZTVzU3RySHZIZHM2SWZBZFZIMk9YaThybE5oV2YtV2V1RnJ2Z3VWdmE5eFJ0NEVKaFgyMGVqNmJtTFBSVDNRTlVhRVVBMnpjSUh0ZFpubEF2TWMzUm5JZGxheXpxSEJsSmxVa0x4dXh0T1N2dFljQW9fN3dHRFVmSXY1dFREZmJvdHpfZFZLS0VYeWhucUc3TmtYUkRvb0lTcnlMZw?oc=5",
+      "data": "2026-12-28T20:55:00Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Addio a Don Antonio Starita, il decano dei pizzaioli napoletani",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYjY2blJJVTRCemVidmZOd2llM2E1bFgtdlBzNFJCcGg3dlBPbTJXTUU2ek1HenJBN1AxYzZMWU5hS1BuemxLWjI5VXZlWm9fYTZpV1d1ZXVnUU5LRmZ5SlRLal9yQ250Wmx4NnNsX2dINVBwbzJ3NEtfRDIwVVZTeVpaaWE4ZDRxckx0VExtMUdieE03Z09iaHFpWFhmaVpCYjNMdjV2ekxDcEE4THF6TzltUm9qWFp4YktRcGtzRGZYT2V6OW1IYU43TXE1MFZLb1N2MlplUjB1ZUdxZmJydW1Dd1pMbHdHcXfSAe8BQVVfeXFMTkJhVDlmSFB3Und2YUstZnNUMW1vcTVTelN4bTNON3JSSkZNbDN6QnZqVGpQazZ4c2g0VjJkV2ltUWhnREd6ZlBCOVdYbEtzT2l6YTRLSXJVZmZqVzZOOTVHUXBIVWkxWWJVUS1OYWtIYmExeXZITnlrUXVNRGV4SVJrc0lVMlljUjdRVVptaElpaGVHRUpaaXhjV1VlU0k3SUpMSkdUZktncG5RbWxFWGJsc3NaR2FjR2V1cmN4U0FMczNweVh3ZllhcWsxRE15X1E4UVQzcHBJX0JJejNZQ1hiQmkxWjFPYkR1VFVTbEU?oc=5",
+      "data": "2026-12-29T16:39:00Z"
+     }
+    ],
+    "controllato": "2026-12-31T23:41:19Z"
+   },
+   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "La Stampa",
+     "titolo": "Addio Antonio Starita, maestro della vera pizza napoletana",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWXlKdEJzQ0pfTFZETmNTOW5KWWR2d0psWVFCSDM0YU1qMXVTd2hrM1pwYnlMdTByS3RFcWVWQ1ZYWDAtam9iWGd4WlM1WVo0VUw4U09PQVFOU0FEbTFlUG5kQ0pIVUp1RXFrR0pZQktMM2NIeTVsa2RuN0NvbE1nb2FsUWZWTXM2a2Yya29STkY4aWhyRU5raW1nQk1qMHR2ejVhQWg4ZkY0VEJX?oc=5",
+     "data": "2026-12-28T19:25:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "E' morto Antonio Starita, Napoli perde uno dei patriarchi della pizza",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZE9iSU42T2NrRHdqOUtWanlCMlVRdHVOQkxaSVoyZTVzU3RySHZIZHM2SWZBZFZIMk9YaThybE5oV2YtV2V1RnJ2Z3VWdmE5eFJ0NEVKaFgyMGVqNmJtTFBSVDNRTlVhRVVBMnpjSUh0ZFpubEF2TWMzUm5JZGxheXpxSEJsSmxVa0x4dXh0T1N2dFljQW9fN3dHRFVmSXY1dFREZmJvdHpfZFZLS0VYeWhucUc3TmtYUkRvb0lTcnlMZw?oc=5",
+     "data": "2026-12-28T20:55:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Addio a Don Antonio Starita, il decano dei pizzaioli napoletani",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYjY2blJJVTRCemVidmZOd2llM2E1bFgtdlBzNFJCcGg3dlBPbTJXTUU2ek1HenJBN1AxYzZMWU5hS1BuemxLWjI5VXZlWm9fYTZpV1d1ZXVnUU5LRmZ5SlRLal9yQ250Wmx4NnNsX2dINVBwbzJ3NEtfRDIwVVZTeVpaaWE4ZDRxckx0VExtMUdieE03Z09iaHFpWFhmaVpCYjNMdjV2ekxDcEE4THF6TzltUm9qWFp4YktRcGtzRGZYT2V6OW1IYU43TXE1MFZLb1N2MlplUjB1ZUdxZmJydW1Dd1pMbHdHcXfSAe8BQVVfeXFMTkJhVDlmSFB3Und2YUstZnNUMW1vcTVTelN4bTNON3JSSkZNbDN6QnZqVGpQazZ4c2g0VjJkV2ltUWhnREd6ZlBCOVdYbEtzT2l6YTRLSXJVZmZqVzZOOTVHUXBIVWkxWWJVUS1OYWtIYmExeXZITnlrUXVNRGV4SVJrc0lVMlljUjdRVVptaElpaGVHRUpaaXhjV1VlU0k3SUpMSkdUZktncG5RbWxFWGJsc3NaR2FjR2V1cmN4U0FMczNweVh3ZllhcWsxRE15X1E4UVQzcHBJX0JJejNZQ1hiQmkxWjFPYkR1VFVTbEU?oc=5",
+     "data": "2026-12-29T16:39:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "Rai News",
+     "titolo": "Addio a Antonio Starita, Napoli perde uno dei patriarchi della pizza",
+     "link": "https://www.rainews.it/articoli/2026/12/addio-a-antonio-starita-napoli-perde-uno-dei-patriarchi-della-pizza-8bb18af4-ca05-4b57-aadd-d3a7e446f06c.html",
+     "data": "2026-12-29T00:01:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "8cc9db88bb2631cf": {
+   "id": "8cc9db88bb2631cf",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "8cc9db88bb2631cf",
+    "fonte": "facta",
+    "titolo": "Questi non sono militari statunitensi che attaccano Cuba",
+    "estratto": "Sono sostenitori di Hezbollah che protestano a Beirut contro il governo libanese",
+    "link": "https://www.facta.news/antibufale/video-militari-statunitensi-attaccano-cuba",
+    "pubblicato": "2026-12-29T10:35:57Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "8cc9db88bb2631cf"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-31T23:39:54Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cuba statunitensi attaccano militari",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 41,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Perché gli Stati Uniti vogliono attaccare Cuba: in Florida arrivano gli elicotteri dei Night Stalkers",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTVpcHd2bTNfek83Nk1nTVZ6cFJ3NTlVT3cwNE9vZEJpUGU0cHBmTXJ1elJjNldsa29uU2xCYVdBSGNIZlBJSThTaUhXMmxPeGI2bF9mLWhWN1BfdW9yRElGR2prZWtPS0xqaVVyTld6OElsdkM5WTFVMXN5RmRBNmEzS0ZKVEZaSjhUQlNES0Z1Ukk3OTl0STRMUVkwUmdER2pZSE9ESVg0eURMeXJsNmhsOTRWMF82YXltNXpvVTcyWm5hT3BHNmJGSQ?oc=5",
+      "data": "2026-12-27T10:59:23Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Gli Usa attaccano Cuba. Distrutta una struttura militare e un cantiere navale a L'Avana",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQ2I0ZGZjbm5KMUlIamg4QXp0NkZEbkNES1BHR1JJUVlwNHllQWxJcHBGVzRjUms4T3VzdzV3TE12OFBWNU9SN0FQZUY3VDdlNVJ5bVZUdVRuV2doaURXNEpJdk5IRkpRbHB0YXVNQS1LTEFTTm5OUnJzT1pNdjEzcW1VdFZ3VjduUU92b0toSEJReEpidTBLOU5EX1Z3REhlTms5WUFlZExtejRrTlBIcWh6eWVwVjk4aTNhcHFzeGNKeXVYWUV2dU1NM1pGWEl2TUtpMnFpTVQwYTIzWE9sRFRvQzlXZzZoUXBBOWpUTWQwSDEybVZXeGlwMnV6S2NLVnpaUWdEdmZFNk3SAZACQVVfeXFMT0gzM3g3alg0TGhXekd2TGFBWHdRU3R3dXZjQUxPNVpXZlZjS0lDSVRtQVB3YlBwNzJ5b2xUWHVGMmJKRkp2ekJHc0ZVaWNNbjhjU21mWDVJdnBqa0gtbThGVWRnb3pOaW1DTHBRVXFJbmNKU3lyMkV6dkVRRzJ2dVVfaHRGLUM3Zlg4U0VoSUZUZ0htNTVhWG1xamxGU1dOWl9BbmRUTXBIWHEzZnk4Rzl6TEF0LWIzN0JxTVpvQW81VE9BYjZDVFhKZnFKakJDYVk4ZnNwQlBhdE50dmoweXhnNUdQR3FsQ3hJNFRrMjNlUU5KNHFwUU8xa29BWEYtc0p3MWV3MmRSbXE0aVNXSjU?oc=5",
+      "data": "2026-12-28T15:10:56Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Cuba dopo l'attacco Usa, le macerie degli edifici colpiti a L'Avana. FOTO",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PNVFfa1VyT1lBWnZ6NEhRc2V3a050NnJEbXNTeHFLMThwNk9GLVZBM29aYjBZeG43QXlRZll5dUlJRzZUT0RyOGFfQzNORkhoeldvbENCWnNOazNiV3M2N1psb0g3NUJieC1hYi0xT3E0OUh3N1Y4d1BuLVo?oc=5",
+      "data": "2026-12-28T19:00:17Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHAzaXZzaDFLT3dHT19oSHl6SUswYjdBTEFZZnl0bG1qU19UTHJ4clJSdW1LUFR2MHU1bUNwenhFakNXMDlFdDd6WFZxX2pxQ1lFdGVLcjByNURfRkhOM2g2akl2TGpqZzI3Z19DYngwR19JZzIzcEdZdGpMcFVqMnE0dXU0aTN0cFFEWGd0VE9Wbm9Zc0REZWZWOEw5TWJSLUl0NTJGN0d5SF9p?oc=5",
+      "data": "2026-12-28T23:05:00Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Blog | Usa attaccano Cuba dopo Venezuela e Iran: gli ultimi colpi di coda del serpente",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck9XV040U2Fyd1RMNVhaQkhka2lxS3lUWl85MVJHVWdIVHpsYkpTY25sNl9vUlhTcnZyczBjNVlpYV9GMHR2R25IbHc2SjFWWUI5Zko0TVplQ0EwWEtGVzhPVE82RGJ3ZXpfYk5MYjdSa2pBTTFLQlZwMFJvU2Itb3hGZ1p5ZFlrUlZ1Qkw2aXY2anBxbXlJeC0zUQ?oc=5",
+      "data": "2026-12-29T10:54:14Z"
+     }
+    ],
+    "controllato": "2026-12-31T23:41:20Z"
+   },
+   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Perché gli Stati Uniti vogliono attaccare Cuba: in Florida arrivano gli elicotteri dei Night Stalkers",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOTVpcHd2bTNfek83Nk1nTVZ6cFJ3NTlVT3cwNE9vZEJpUGU0cHBmTXJ1elJjNldsa29uU2xCYVdBSGNIZlBJSThTaUhXMmxPeGI2bF9mLWhWN1BfdW9yRElGR2prZWtPS0xqaVVyTld6OElsdkM5WTFVMXN5RmRBNmEzS0ZKVEZaSjhUQlNES0Z1Ukk3OTl0STRMUVkwUmdER2pZSE9ESVg0eURMeXJsNmhsOTRWMF82YXltNXpvVTcyWm5hT3BHNmJGSQ?oc=5",
+     "data": "2026-12-27T10:59:23Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Gli Usa attaccano Cuba. Distrutta una struttura militare e un cantiere navale a L'Avana",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPQ2I0ZGZjbm5KMUlIamg4QXp0NkZEbkNES1BHR1JJUVlwNHllQWxJcHBGVzRjUms4T3VzdzV3TE12OFBWNU9SN0FQZUY3VDdlNVJ5bVZUdVRuV2doaURXNEpJdk5IRkpRbHB0YXVNQS1LTEFTTm5OUnJzT1pNdjEzcW1VdFZ3VjduUU92b0toSEJReEpidTBLOU5EX1Z3REhlTms5WUFlZExtejRrTlBIcWh6eWVwVjk4aTNhcHFzeGNKeXVYWUV2dU1NM1pGWEl2TUtpMnFpTVQwYTIzWE9sRFRvQzlXZzZoUXBBOWpUTWQwSDEybVZXeGlwMnV6S2NLVnpaUWdEdmZFNk3SAZACQVVfeXFMT0gzM3g3alg0TGhXekd2TGFBWHdRU3R3dXZjQUxPNVpXZlZjS0lDSVRtQVB3YlBwNzJ5b2xUWHVGMmJKRkp2ekJHc0ZVaWNNbjhjU21mWDVJdnBqa0gtbThGVWRnb3pOaW1DTHBRVXFJbmNKU3lyMkV6dkVRRzJ2dVVfaHRGLUM3Zlg4U0VoSUZUZ0htNTVhWG1xamxGU1dOWl9BbmRUTXBIWHEzZnk4Rzl6TEF0LWIzN0JxTVpvQW81VE9BYjZDVFhKZnFKakJDYVk4ZnNwQlBhdE50dmoweXhnNUdQR3FsQ3hJNFRrMjNlUU5KNHFwUU8xa29BWEYtc0p3MWV3MmRSbXE0aVNXSjU?oc=5",
+     "data": "2026-12-28T15:10:56Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Cuba dopo l'attacco Usa, le macerie degli edifici colpiti a L'Avana. FOTO",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PNVFfa1VyT1lBWnZ6NEhRc2V3a050NnJEbXNTeHFLMThwNk9GLVZBM29aYjBZeG43QXlRZll5dUlJRzZUT0RyOGFfQzNORkhoeldvbENCWnNOazNiV3M2N1psb0g3NUJieC1hYi0xT3E0OUh3N1Y4d1BuLVo?oc=5",
+     "data": "2026-12-28T19:00:17Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Usa attaccano Cuba, Trump: \"Eliminati droni e missili\". Diaz-Canel: \"Vogliono sterminarci\"",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHAzaXZzaDFLT3dHT19oSHl6SUswYjdBTEFZZnl0bG1qU19UTHJ4clJSdW1LUFR2MHU1bUNwenhFakNXMDlFdDd6WFZxX2pxQ1lFdGVLcjByNURfRkhOM2g2akl2TGpqZzI3Z19DYngwR19JZzIzcEdZdGpMcFVqMnE0dXU0aTN0cFFEWGd0VE9Wbm9Zc0REZWZWOEw5TWJSLUl0NTJGN0d5SF9p?oc=5",
+     "data": "2026-12-28T23:05:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Blog | Usa attaccano Cuba dopo Venezuela e Iran: gli ultimi colpi di coda del serpente",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNck9XV040U2Fyd1RMNVhaQkhka2lxS3lUWl85MVJHVWdIVHpsYkpTY25sNl9vUlhTcnZyczBjNVlpYV9GMHR2R25IbHc2SjFWWUI5Zko0TVplQ0EwWEtGVzhPVE82RGJ3ZXpfYk5MYjdSa2pBTTFLQlZwMFJvU2Itb3hGZ1p5ZFlrUlZ1Qkw2aXY2anBxbXlJeC0zUQ?oc=5",
+     "data": "2026-12-29T10:54:14Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "e7e563cda6b17181": {
+   "id": "e7e563cda6b17181",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "e7e563cda6b17181",
+    "fonte": "facta",
+    "titolo": "Questo video non mostra una manifestazione a Cuba contro gli Stati Uniti",
+    "estratto": "È la fine della campagna elettorale della Lista studentesca in Serbia a ottobre 2026",
+    "link": "https://www.facta.news/antibufale/manifestazione-cuba-contro-stati-uniti-serbia",
+    "pubblicato": "2026-12-31T07:24:52Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "e7e563cda6b17181"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2026-12-31T23:39:54Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cuba Uniti manifestazione mostra",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 25,
+    "grandi": [
+     {
+      "testata": "Il Post",
+      "dominio": "ilpost.it",
+      "titolo": "Gli Stati Uniti hanno tutti contro, su Cuba",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Lei1QNHV4S3Nsb0lweWc1M3dDYlY0QWZPMElnUEV5VUs0NUpoSmRqWHU4U2ZrMWxrN0xJcFM2ZmZTdDVoOGp1dEE0WkNNNVRNZ3ZBeVlEMGtINGNLYTJKVDdFOVRUV1ZTamgw?oc=5",
+      "data": "2026-12-29T09:14:29Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Cuba sfida gli Usa: migliaia in piazza all'Avana con Diaz-Canel",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEJMZzFVaTgtRkZmQnlqWThFS1FWUS1zNVpyMzJYcHFBcFE1QnhuT2ZWLTV5VnlhbXFZd2l1U295R0NKd1hsM1FLMXhrTXZWWUZza1VlVGZWRm8tYVZjc05fUlVXVVVhQ2swYUpxVEgzSFZFaUdnbE5sY0VYN2M3YlJoWWlnUDRkaHpVV2s3TDBLOE45QjVMR19iSFlvWFVCSmc?oc=5",
+      "data": "2026-12-29T11:31:00Z"
+     },
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Il video dei \"mille cubani\" che chiedono a Trump di liberare Cuba è IA",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hakVKcURTWTVUUk5OUEZkWWpvVUpaUndsZUc2cUhvMmpMNUR6TzFKTDVkLTJLQVppUHc1WjREQVRuN3QtV0pCeUdJc0pzMFk2TWtxN2V0RG1lYURkaGxNeF9GNXZOREVzOW1PanV0ZnZ2U09ERk1IdjlfME9DWkk?oc=5",
+      "data": "2026-12-29T17:10:59Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Attacco Usa a Cuba, Guterres al Consiglio Onu: 'La forza del diritto prevalga sul diritto alla forza' - IL LIVEBLOG",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2NCRnh2U2hZQ2otRFQwYnBtY3J5cXU4SjBoYTBlQXhZNDd3cWdZbFBINThqejZ1V2RQZEtEdXpSdWZOVzRFWllKUDZpbTVqSHhjNDlCTWJQcXhQZXhycXpNeHdCRTd3U3h6alJzRjZ3dzNfQzhpWEh5Qkd6U2xnSXJQMjVYcy13amRVUWFKWmo3S3NPM29xcWRySHlGbmR2Mk1wbldjbzVPU0g4NUd3cDZfaHdreUMweXpvZkJfOHVBTjNhOGJCbkp0QktHdVlqNkFHdkJzcjZNeDNMejRBRTVYUnhibl9FV19HbW9MajBWdjU1dkt1aTlOa0XSAYICQVVfeXFMUGVqeHAzY0sxcFhqdVREckpxTU43QTBvZlZlVWNFdlZNbGxrdGdkZ0NRZ1FVLWxGa1FaMDA0N3VwQkp3eDU2Q3JmRzZxX0Y1NEtwMnpJYkVmVkZXZFZtWjRZTW1JSDUzbTdSWmZhN2RZY2xfSEtWUnAxcnRvY3JmYUF0MHZLNEZqM1JvTk1zZkx3Q1RXSHVqWEtad3ctbFhjdzAzeU02Uno5OGVZVXBCMjFxYUNBQVZBUHNJVXBRSUlnaWV4d1dGTlYxd0VVSTRtemhaakpJdi1nWXZrQVB3dHF1LW5TX1haUHplMzNWbFY3SGtpdlJ4UnBXdXFEa0gtdE53?oc=5",
+      "data": "2026-12-29T22:53:00Z"
+     }
+    ],
+    "controllato": "2026-12-31T23:41:24Z"
+   },
+   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Post",
+     "titolo": "Gli Stati Uniti hanno tutti contro, su Cuba",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Lei1QNHV4S3Nsb0lweWc1M3dDYlY0QWZPMElnUEV5VUs0NUpoSmRqWHU4U2ZrMWxrN0xJcFM2ZmZTdDVoOGp1dEE0WkNNNVRNZ3ZBeVlEMGtINGNLYTJKVDdFOVRUV1ZTamgw?oc=5",
+     "data": "2026-12-29T09:14:29Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Cuba sfida gli Usa: migliaia in piazza all'Avana con Diaz-Canel",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEJMZzFVaTgtRkZmQnlqWThFS1FWUS1zNVpyMzJYcHFBcFE1QnhuT2ZWLTV5VnlhbXFZd2l1U295R0NKd1hsM1FLMXhrTXZWWUZza1VlVGZWRm8tYVZjc05fUlVXVVVhQ2swYUpxVEgzSFZFaUdnbE5sY0VYN2M3YlJoWWlnUDRkaHpVV2s3TDBLOE45QjVMR19iSFlvWFVCSmc?oc=5",
+     "data": "2026-12-29T11:31:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Open",
+     "titolo": "Il video dei \"mille cubani\" che chiedono a Trump di liberare Cuba è IA",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hakVKcURTWTVUUk5OUEZkWWpvVUpaUndsZUc2cUhvMmpMNUR6TzFKTDVkLTJLQVppUHc1WjREQVRuN3QtV0pCeUdJc0pzMFk2TWtxN2V0RG1lYURkaGxNeF9GNXZOREVzOW1PanV0ZnZ2U09ERk1IdjlfME9DWkk?oc=5",
+     "data": "2026-12-29T17:10:59Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Attacco Usa a Cuba, Guterres al Consiglio Onu: 'La forza del diritto prevalga sul diritto alla forza' - IL LIVEBLOG",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2NCRnh2U2hZQ2otRFQwYnBtY3J5cXU4SjBoYTBlQXhZNDd3cWdZbFBINThqejZ1V2RQZEtEdXpSdWZOVzRFWllKUDZpbTVqSHhjNDlCTWJQcXhQZXhycXpNeHdCRTd3U3h6alJzRjZ3dzNfQzhpWEh5Qkd6U2xnSXJQMjVYcy13amRVUWFKWmo3S3NPM29xcWRySHlGbmR2Mk1wbldjbzVPU0g4NUd3cDZfaHdreUMweXpvZkJfOHVBTjNhOGJCbkp0QktHdVlqNkFHdkJzcjZNeDNMejRBRTVYUnhibl9FV19HbW9MajBWdjU1dkt1aTlOa0XSAYICQVVfeXFMUGVqeHAzY0sxcFhqdVREckpxTU43QTBvZlZlVWNFdlZNbGxrdGdkZ0NRZ1FVLWxGa1FaMDA0N3VwQkp3eDU2Q3JmRzZxX0Y1NEtwMnpJYkVmVkZXZFZtWjRZTW1JSDUzbTdSWmZhN2RZY2xfSEtWUnAxcnRvY3JmYUF0MHZLNEZqM1JvTk1zZkx3Q1RXSHVqWEtad3ctbFhjdzAzeU02Uno5OGVZVXBCMjFxYUNBQVZBUHNJVXBRSUlnaWV4d1dGTlYxd0VVSTRtemhaakpJdi1nWXZrQVB3dHF1LW5TX1haUHplMzNWbFY3SGtpdlJ4UnBXdXFEa0gtdE53?oc=5",
+     "data": "2026-12-29T22:53:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "a1ad3d2d0e3147b5": {
+   "id": "a1ad3d2d0e3147b5",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a1ad3d2d0e3147b5",
+    "fonte": "valigiablu",
+    "titolo": "L’anno in cui la guerra della Russia è finita in un vicolo cieco sul campo di battaglia",
+    "estratto": "Nel quinto anno della guerra su vasta scala, tra il deterioramento dei rapporti con gli Stati Uniti e crescenti tensioni interne, il campo di battaglia ha offerto a Kyiv uno spiraglio relativamente…",
+    "link": "https://www.valigiablu.it/guerra-ucraina-2026-fronte-russia-vicolo-cieco/",
+    "pubblicato": "2026-12-31T17:50:20Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "a1ad3d2d0e3147b5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T23:39:54Z",
+   "in_pagina_dal": "2026-12-31T23:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Russia battaglia guerra finita vicolo | Russia battaglia guerra finita",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-31T23:41:28Z"
+   },
+   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }

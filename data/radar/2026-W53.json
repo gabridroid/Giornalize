@@ -691,12 +691,22 @@
      "link": "https://www.quotidianodelsud.it/puglia/lecce/cronache/nera/2026/12/29/lecce-due-presunti-abusi-sessuali-su-turista-spagnola-due-indagati",
      "pubblicato": "2026-12-29T13:09:31Z",
      "canale": "rss"
+    },
+    {
+     "id": "3e0ce3e665c02ea1",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "«Violentata due volte in poche ore in Salento»: due uomini indagati dopo la denuncia di una turista",
+     "estratto": "Una 19enne spagnola sarebbe rimasta quattro giorni in ospedale per le lesioni riportate. Gli indagati sono un 51enne e un 47enne, entrambi di Lecce, accusati di violenza sessuale aggravata",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2268619/violentata-due-volte-in-poche-ore-in-salento-due-uomini-indagati-dopo-la-denuncia-di-una-turista.html",
+     "pubblicato": "2026-12-29T14:11:00Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "e9689a3f0da5887c",
     "ef805eabb4f20134",
-    "934650280ed4da80"
+    "934650280ed4da80",
+    "3e0ce3e665c02ea1"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T17:19:08Z",
@@ -1147,11 +1157,22 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bat/2268725/omicidio-diviesti-giudizio-immediato-per-presunti-autori-e-complici-il-corpo-del-26enne-fu-ritrovato-carbonizzato-i-nomi.html",
      "pubblicato": "2026-12-29T15:02:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "a83a90a51b0e02de",
+     "fonte": "quotidianodelsud",
+     "titolo": "Femminicidio Ornella Forastefano, giudizio immediato per il compagno",
+     "estratto": "Il Quotidiano del Sud Femminicidio Ornella Forastefano, giudizio immediato per il compagno Il gip di Castrovillari dispone il giudizio immediato per Elvis Bisho, accusato di aver ucciso la compagna…",
+     "link": "https://www.quotidianodelsud.it/calabria/cosenza/cronache/giudiziaria/2026/12/30/femminicidio-ornella-forastefano-giudizio-immediato-per-il-compagno",
+     "pubblicato": "2026-12-30T12:54:59Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "aedf7522e0b2ef68",
-    "0341639e172ed6ce"
+    "0341639e172ed6ce",
+    "fa6b839e4552f74c",
+    "a83a90a51b0e02de"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-29T17:19:08Z",
@@ -2427,6 +2448,14 @@
      "data": "2026-12-28T16:58:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Teleborsa",
+     "titolo": "Traffico record per Ryanair nel 2026",
+     "link": "https://www.teleborsa.it/DettaglioNews/53_2026-12-29_TLB/Traffico-record-per-Ryanair-nel-2026.html",
+     "data": "2026-12-29T10:57:24Z",
+     "da": "feed",
+     "prima": true
     }
    ],
    "grandi_nei_feed": [
@@ -2460,11 +2489,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2271194/bari-tutto-pronto-per-il-concertone-di-capodanno-da-mezzanotte-arrivano-i-pooh-la-scaletta.html",
      "pubblicato": "2026-12-31T14:25:23Z",
      "canale": "rss"
+    },
+    {
+     "id": "cbb82c2b92698316",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Capodanno a Bari, scattano i divieti e le modifiche alla viabilità: ecco tutte le misure",
+     "estratto": "Due giorni di eventi in piazza Libertà con Pooh, Fred De Palma ed Ellen Allien. Accessi contingentati, stop a vetro e lattine, strade chiuse e divieti di sosta: le limitazioni in vigore dal 27…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2268985/capodanno-a-bari-scattano-i-divieti-e-le-modifiche-alla-viabilita-ecco-tutte-le-misure.html",
+     "pubblicato": "2026-12-29T19:07:52Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "fd9015c5759aa741",
-    "18a19437f94a9bf1"
+    "18a19437f94a9bf1",
+    "cbb82c2b92698316"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-31T17:16:21Z",
@@ -2839,6 +2878,39 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "a1ad3d2d0e3147b5": {
+   "id": "a1ad3d2d0e3147b5",
+   "sezione": "inchieste",
+   "notizia": {
+    "id": "a1ad3d2d0e3147b5",
+    "fonte": "valigiablu",
+    "titolo": "L’anno in cui la guerra della Russia è finita in un vicolo cieco sul campo di battaglia",
+    "estratto": "Nel quinto anno della guerra su vasta scala, tra il deterioramento dei rapporti con gli Stati Uniti e crescenti tensioni interne, il campo di battaglia ha offerto a Kyiv uno spiraglio relativamente…",
+    "link": "https://www.valigiablu.it/guerra-ucraina-2026-fronte-russia-vicolo-cieco/",
+    "pubblicato": "2026-12-31T17:50:20Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "a1ad3d2d0e3147b5"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T23:39:54Z",
+   "in_pagina_dal": "2026-12-31T23:39:54Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Russia battaglia guerra finita vicolo | Russia battaglia guerra finita",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 4,
+    "grandi": [],
+    "controllato": "2026-12-31T23:41:28Z"
+   },
+   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
