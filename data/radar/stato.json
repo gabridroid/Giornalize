@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-30T23:40:14Z",
+ "aggiornato": "2026-12-31T06:32:17Z",
  "termometro": {
-  "ultimo_successo": "2026-12-30T23:40:14Z",
+  "ultimo_successo": "2026-12-31T06:32:17Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,215 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "f9129362abd55b89": {
-   "id": "f9129362abd55b89",
-   "sezione": "territori",
-   "notizia": {
-    "id": "f9129362abd55b89",
-    "fonte": "repubblicasud",
-    "titolo": "Napoli, si viaggia nella storia di Castel dell’Ovo con un visore vr: tour immersivo con “Ovum”",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/22/news/napoli_si_viaggia_nella_storia_di_castel_dell_ovo_con_un_visore_vr_tour_immersivo_con_ovum-425817660/",
-    "pubblicato": "2026-12-22T10:43:05Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "f8e0324ae09fb7e8",
-     "fonte": "ilmattino",
-     "titolo": "Natale a Napoli, grande bellezza tra cultura, musei e tesori d?arte: «Riecco Castel dell?Ovo»",
-     "estratto": "Da Castel dell?Ovo, alle catacombe di San Gennaro e San Gaudioso al Rione Sanità, ai capolavori dei grandi pittori in mostra a Capodimonte, fino alle opere site specific create dal...",
-     "link": "https://www.ilmattino.it/napoli/citta/natale_cosa_fare_a_napoli_musei_arte_riapertura_castel_dell_ovo-9969263.html",
-     "pubblicato": "2026-12-23T22:45:03Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "f9129362abd55b89",
-    "f8e0324ae09fb7e8",
-    "4df9e130a6c3c985"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T01:30:24Z",
-   "in_pagina_dal": "2026-12-24T01:30:24Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Castel Ovo Ovum immersivo | Napoli Castel Ovo Ovum",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 26,
-    "grandi": [],
-    "controllato": "2026-12-30T17:06:59Z"
-   },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "7ccff5afeb4540e2": {
-   "id": "7ccff5afeb4540e2",
-   "sezione": "territori",
-   "notizia": {
-    "id": "7ccff5afeb4540e2",
-    "fonte": "quotidianodelsud",
-    "titolo": "‘Ndrangheta del Vibonese, Riunite le inchieste “Jerakarni” e “Confitto”: 85 indagati",
-    "estratto": "Il Quotidiano del Sud ‘Ndrangheta del Vibonese, Riunite le inchieste “Jerakarni” e “Confitto”: 85 indagati La Dda di Catanzaro ha proceduto alla riunione delle inchieste “Jerakarni” e “Conflitto”…",
-    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/cronache/giudiziaria/2026/12/23/ndrangheta-del-vibonese-riunite-le-inchieste-jerakarni-e-confitto-85-indagati",
-    "pubblicato": "2026-12-23T17:47:30Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "a6a10e2971359364",
-     "fonte": "lacnews24",
-     "titolo": "'Ndrangheta nel Vibonese, riunite le inchieste Jerakarni e Conflitto: 85 indagati, c’è anche Marco Ferdico – NOMI",
-     "estratto": "La Dda di Catanzaro chiude la prima fase di accertamenti sui due procedimenti e li riconduce a un unico filone processato. Tra le contestazioni gli omicidi di Filippo Ceravolo e Antonino Zupo…",
-     "link": "https://www.lacnews24.it/cronaca/ndrangheta-nel-vibonese-riunite-le-inchieste-jerakarni-e-conflitto-85-indagati-ce-anche-marco-ferdico-nomi-csp5o04o",
-     "pubblicato": "2026-12-23T21:08:57Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "7ccff5afeb4540e2",
-    "a6a10e2971359364"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T01:30:24Z",
-   "in_pagina_dal": "2026-12-24T01:30:24Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Vibonese Riunite Jerakarni Confitto Ndrangheta | Vibonese Riunite Jerakarni Confitto",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 6,
-    "grandi": [],
-    "controllato": "2026-12-30T17:07:07Z"
-   },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "704bf844b2addf50": {
-   "id": "704bf844b2addf50",
-   "sezione": "territori",
-   "notizia": {
-    "id": "704bf844b2addf50",
-    "fonte": "giornaledisicilia",
-    "titolo": "Ponte sullo Stretto di Messina, Salvini: «Manca solo l'ok della Corte dei Conti»",
-    "estratto": "",
-    "link": "https://gds.it/articoli/politica/2026/12/22/ponte-sullo-stretto-di-messina-salvini-manca-solo-lok-della-corte-dei-conti-5f5d6f41-cceb-44e4-b49c-207a390d236b/",
-    "pubblicato": "2026-12-22T18:07:08Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "fc344fb2d6f79f2c",
-     "fonte": "repubblicasud",
-     "titolo": "Messina, donna muore dopo le dimissioni dal Policlinico. La procura apre un’inchiesta",
-     "estratto": "",
-     "link": "https://palermo.repubblica.it/cronaca/2026/12/23/news/messina_donna_muore_dopo_le_dimissioni_dal_policlinico_la_procura_apre_un_inchiesta-425821419/",
-     "pubblicato": "2026-12-23T13:01:26Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "704bf844b2addf50",
-    "fc344fb2d6f79f2c"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T01:30:24Z",
-   "in_pagina_dal": "2026-12-24T01:30:24Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Stretto Messina Salvini Manca Corte | Stretto Messina Salvini Manca",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 9,
-    "grandi": [],
-    "controllato": "2026-12-30T17:07:24Z"
-   },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Ponte di Messina, De Gennaro voleva Arcuri",
-     "link": "https://www.ilgiornale.it/news/magistratura/ponte-di-messina-de-gennaro-voleva-arcuri/",
-     "data": "2026-12-23T11:10:00Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Il Giornale",
-     "titolo": "Ponte di Messina, De Gennaro voleva Arcuri",
-     "link": "https://www.ilgiornale.it/news/magistratura/ponte-di-messina-de-gennaro-voleva-arcuri/",
-     "data": "2026-12-23T11:10:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "5a9c88fa7d4fa4f0": {
-   "id": "5a9c88fa7d4fa4f0",
-   "sezione": "territori",
-   "notizia": {
-    "id": "5a9c88fa7d4fa4f0",
-    "fonte": "repubblicasud",
-    "titolo": "Gratteri: “Sì, farei il ministro della Giustizia, ma solo se avessi carta bianca”",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/gratteri_ministro_giustizia-425822812/",
-    "pubblicato": "2026-12-24T00:00:00Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "81a8c250f27852e3",
-     "fonte": "ilmattino",
-     "titolo": "Napoli, le parole del procuratore Nicola Gratteri: «Io Guardasigilli? Solo se avessi pieni poteri»",
-     "estratto": "Non ci pensa un secondo nel rispondere alla domanda di un radioascoltatore, che gli chiede se fosse disponibile a fare il ministro della Giustizia: «Certo che lo farei, certo che accetterei...",
-     "link": "https://www.ilmattino.it/napoli/cronaca/napoli_il_procuratore_nicola_gratteri_io_guardasigilli_solo_se_avessi_pieni_poteri-9969269.html",
-     "pubblicato": "2026-12-24T00:40:04Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "5a9c88fa7d4fa4f0",
-    "81a8c250f27852e3"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-24T01:30:24Z",
-   "in_pagina_dal": "2026-12-24T01:30:24Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gratteri Giustizia ministro avessi bianca | Gratteri Giustizia ministro avessi",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "La Stampa",
-      "dominio": "lastampa.it",
-      "titolo": "Gratteri: “Io Guardasigilli? Solo se avessi carta bianca”",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxZQmhtSVRtZFVlanpjLWZFdXNvNjgxS3lGRmQtcHQxU0paelpHREFoc0xuMUN1SkpmV0VrLUl5ejBiZ2ZKZzhVeWV1QXJVb002NFJja0MyX0k4bFVqdmJVeDByWWItYm9wamtLX1BCNVVtQS0wSzR0dDJNRDBSU1NtYmI3a1NWTk5nN24yVVE5R3Z4UWdYUXljY1YzU2pr?oc=5",
-      "data": "2026-12-24T13:01:00Z"
-     }
-    ],
-    "controllato": "2026-12-30T17:07:32Z"
-   },
-   "ultimo_controllo": "2026-12-30T17:03:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "La Stampa",
-     "titolo": "Gratteri: “Io Guardasigilli? Solo se avessi carta bianca”",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmxZQmhtSVRtZFVlanpjLWZFdXNvNjgxS3lGRmQtcHQxU0paelpHREFoc0xuMUN1SkpmV0VrLUl5ejBiZ2ZKZzhVeWV1QXJVb002NFJja0MyX0k4bFVqdmJVeDByWWItYm9wamtLX1BCNVVtQS0wSzR0dDJNRDBSU1NtYmI3a1NWTk5nN24yVVE5R3Z4UWdYUXljY1YzU2pr?oc=5",
-     "data": "2026-12-24T13:01:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
   "438cac8b2119471b": {
    "id": "438cac8b2119471b",
    "sezione": "territori",
@@ -817,11 +608,11 @@
     "domanda": "moltiplicato parlamentari mancette Meloni fondi | moltiplicato parlamentari mancette Meloni",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-29T23:46:43Z"
+    "controllato": "2026-12-31T06:32:44Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1793,7 +1584,7 @@
     "domanda": "Bari Capodanno divieti partire gennaio",
     "riuscito": true,
     "errore": "",
-    "risultati": 36,
+    "risultati": 43,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1810,9 +1601,9 @@
       "data": "2026-12-28T05:29:53Z"
      }
     ],
-    "controllato": "2026-12-29T23:46:51Z"
+    "controllato": "2026-12-31T06:32:52Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1918,11 +1709,11 @@
     "domanda": "Calabria catanzarese Terremoto magnitudo scossa | Calabria catanzarese Terremoto magnitudo",
     "riuscito": true,
     "errore": "",
-    "risultati": 43,
+    "risultati": 40,
     "grandi": [],
-    "controllato": "2026-12-29T23:46:55Z"
+    "controllato": "2026-12-31T06:32:56Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1988,11 +1779,11 @@
     "domanda": "Gerocarne Babbo Natale solidarietà pomeriggio | Gerocarne Babbo Natale solidarietà",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-29T23:47:03Z"
+    "controllato": "2026-12-31T06:33:04Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2058,9 +1849,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-29T23:47:11Z"
+    "controllato": "2026-12-31T06:33:12Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2100,19 +1891,19 @@
     "domanda": "Santa Maria Cedro Vetere Sindaco | Santa Maria Cedro Vetere",
     "riuscito": true,
     "errore": "",
-    "risultati": 40,
+    "risultati": 37,
     "grandi": [
      {
       "testata": "Rai News",
       "dominio": "rainews.it",
-      "titolo": "Santa Maria del Cedro: sette consiglieri sfiduciano sindaco e giunta",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY29XNWxQaGdNVW9KTzl4NENoclZsMGhYYkJGUzdsM09pY0h3bVNGMzIydFVCbW5iSU5tNzA1NXNYdFpXWDZVR09iaGVzS3V4azI5RjBLSjhITGxpZEUwaEhxNkhRU2d3SUJHWjY3X0JBMG14NHQ3Tml3S05yWGhsUTN2eDZacnJUdi1TelktXzVLUlVCTlloeHVDRHlsZlI0X1dRRUV2MXhOa1JaTTdvbHViNzNnSlpkWXItQ09oMkFONXlPN01vS0FfNkdueVdpX0pVbUNPVGtMLVdHWHFMdktnczl2RWsxc2l0SV9WLUNJcC1J0gH6AUFVX3lxTE5jQmVLa2VCenp3Zk5fSVFXYmQ2amFJcDd0aXpXSDYwY01PU0RoM3RfTHRQckRSLWNqci1paFc0ODZzSFVuWkpabEI3aEtxUTh2SXNwcXVPdHBfaE9uUl9TWFR2SkJ3ajhhX05wUE9UTmFCS2gxQXJCa0RYUEJabzlLbmhOWFMtbWFDcUlzQjBtbDZxakc4Q0hMRXFjakxtYjg3UzA0NGtqY3VYZE42OHB3UndTeXA2RDY2ak1QTDBqT2NNX25DWm9UbjJubHRETFpTaFdmRzR0VXkyU1lLOFpUdzZnSFlrQWFWcV9tT2dwYUJPNHZZaUVOMEE?oc=5",
-      "data": "2026-12-23T11:20:33Z"
+      "titolo": "Santa Maria del Cedro, botta e risposta tra ex sindaco ed ex consiglieri",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1dKZFpWRGlZaHdyNTEyUHF1NFNnZlltZk1uaTJMa3NLcDltN1FmZHV6NzE4R3JNS2ItVF9SNjZSZTdrcGxRZGlZQzdTMkpBLUdwNjV3VUJLZGZISndHZGVzMEZMekVBX1p6QXN6eUQ1bjRUQVl6MDZDUC1Td3lPMVYwSC1lOFNUSFhMOVZOSVZhOFcwVVcyRm1CMWJCd2R2WGZHcFVxb3AxdGd1ams3SEt1ZXFGYlhNU2plWkRXcjBYU2tRNk5zRktBTWJRZzJ1cmM2UEdBZ0NHYXRkbnc0dkhxdGFYLXBPUEhPTGtycm5aMXJQRWfSAfsBQVVfeXFMUDlSbDZvQW1weDlaTmJKdFl0dTBpN3ByWUVNc3FZVDlRQVByZzgtaVdsR0JDUEFrVEE5TmJfXzZULXlyZEFVaVc0ZXJraWlPZ2J1XzcyVVVIanRiRnBJY3RIOUF5bUd6NTJ4NGkwNUdrX1BieGRNYVFSckpKdGZOa3pjNXVTN09sVUtoZXBVN1BVakthaDFPVmN1REh2MVNhTG1SVGc4VWM4X3dXQkFOa1hoV3hYUU1hcHRmRDNPczB1RUNsLWN4bkQ3eGpmblozMmI2NlZrT212ZV9SX2lfYkQ1MVJGaERWOWxaUU5nc1RZdXY1X29YX1IyR1E?oc=5",
+      "data": "2026-12-24T15:24:00Z"
      }
     ],
-    "controllato": "2026-12-29T23:47:19Z"
+    "controllato": "2026-12-31T06:33:20Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2162,9 +1953,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-29T23:47:27Z"
+    "controllato": "2026-12-31T06:33:28Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2316,9 +2107,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-29T23:47:35Z"
+    "controllato": "2026-12-31T06:33:36Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2971,7 +2762,7 @@
     "domanda": "2026 645 famiglia Natale cenoni | 2026 645 famiglia Natale",
     "riuscito": true,
     "errore": "",
-    "risultati": 25,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "TGCom24",
@@ -2981,9 +2772,9 @@
       "data": "2026-12-24T14:34:30Z"
      }
     ],
-    "controllato": "2026-12-29T23:47:43Z"
+    "controllato": "2026-12-31T06:33:44Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3044,10 +2835,10 @@
    "in_pagina_dal": "2026-12-27T13:26:41Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Usura Cgia rischio piccole imprese | Usura Cgia rischio piccole",
+    "domanda": "Usura Cgia rischio piccole imprese",
     "riuscito": true,
     "errore": "",
-    "risultati": 63,
+    "risultati": 47,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3055,11 +2846,18 @@
       "titolo": "I dati della Cgia di Mestre sulle sulle imprese in sofferenza",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOWJ4LVNZamwzbS1QOFRDS1daZ2lJTXhfNTNWcDl0bkM4Y2oycHhud2RaWWFLdWFjQWtHb01SajNuZ1JLaXROcTllMGJ4Tjk0S1FwT3RkT1RpZVM5dTBCTllEX19YZk80V2VwYVhTMHVGVC1jTHAtQ3FVTjNtT3VfMzBBd1NUeDZoeXNOVE42cUtjYWQ1WktzVEpQbEtuRVVRT3F4R0hUeWk3UUZ5TnpBejk2eDdVdUhPdEQ0aTNwdVE0eWVNWjVmUFJjUmdKLUxTa2pMS3BSS2hQNXNkZVhuc0lTb1lTd9IB6wFBVV95cUxNUTRtS3lKZTNOelF4WE5iY0NZUFZlVHZXSHdqUDdjV2VlT01uLUlnTlRDd2ZkRzVpMGNpUm1MMDVSOExfQWZWcWpGS2FwN2xJRVp3ZUFCYjI4aGVQY3VUVDY2a2hRbEs2SkJfWmlicUFxdjZYa3drQUdkSXdWbFpEU3FLdTBJN2p4OWNYVEtIdU9tVVFVMTdHcWhuY2hFbTdvQXR0TVNqLXpuWTNPVmg4NmszYUN1bWRxaWhKbnRjZ2tNSE5VMnRSSnJSYUM3NkN2b1ZoYTAxQlRyMDRfZWRHeThzQlIzMDhfMlZR?oc=5",
       "data": "2026-12-28T11:22:00Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Crescono le imprese in difficoltà nel Reatino, il rischio usura torna a salire",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWRlMVNKYWp5MllTYVlTa2ZFR2cwX0lBRW92RE9RRUh3MVRXbHBKNkRwMlRycnVBdHFoX2Foa0otUncxUWtHeThBeUF2NmctSTYxWHZYWVhodThpcGVZblZxa2FtcUR6ckpYaEg5UFd6Z2dIZlFUOEsxQVdYdm5VS2dsZ3l3RTRsS0lwWmt30gGTAUFVX3lxTE4xdmVXQWlJLW92Njc4WW50M1BrMEZqVDRwUm1NRjY2eHQ3U3RfeTRFb3o5WWowOGtTRHFLNGpQZUtfT2lkakJiUVlIWG5DdmlyVGJmSnY3MnB2aVhlbHN0WWJiWFl2Q0N5Tm9mb1gtMDdhT1ExUDJ4bnNiWGUxTTk3MDVLMlRQSUk0anN2OGx4R0pxVQ?oc=5",
+      "data": "2026-12-30T23:10:03Z"
      }
     ],
-    "controllato": "2026-12-29T23:47:51Z"
+    "controllato": "2026-12-31T06:33:52Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3067,6 +2865,13 @@
      "titolo": "I dati della Cgia di Mestre sulle sulle imprese in sofferenza",
      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOWJ4LVNZamwzbS1QOFRDS1daZ2lJTXhfNTNWcDl0bkM4Y2oycHhud2RaWWFLdWFjQWtHb01SajNuZ1JLaXROcTllMGJ4Tjk0S1FwT3RkT1RpZVM5dTBCTllEX19YZk80V2VwYVhTMHVGVC1jTHAtQ3FVTjNtT3VfMzBBd1NUeDZoeXNOVE42cUtjYWQ1WktzVEpQbEtuRVVRT3F4R0hUeWk3UUZ5TnpBejk2eDdVdUhPdEQ0aTNwdVE0eWVNWjVmUFJjUmdKLUxTa2pMS3BSS2hQNXNkZVhuc0lTb1lTd9IB6wFBVV95cUxNUTRtS3lKZTNOelF4WE5iY0NZUFZlVHZXSHdqUDdjV2VlT01uLUlnTlRDd2ZkRzVpMGNpUm1MMDVSOExfQWZWcWpGS2FwN2xJRVp3ZUFCYjI4aGVQY3VUVDY2a2hRbEs2SkJfWmlicUFxdjZYa3drQUdkSXdWbFpEU3FLdTBJN2p4OWNYVEtIdU9tVVFVMTdHcWhuY2hFbTdvQXR0TVNqLXpuWTNPVmg4NmszYUN1bWRxaWhKbnRjZ2tNSE5VMnRSSnJSYUM3NkN2b1ZoYTAxQlRyMDRfZWRHeThzQlIzMDhfMlZR?oc=5",
      "data": "2026-12-28T11:22:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Crescono le imprese in difficoltà nel Reatino, il rischio usura torna a salire",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWRlMVNKYWp5MllTYVlTa2ZFR2cwX0lBRW92RE9RRUh3MVRXbHBKNkRwMlRycnVBdHFoX2Foa0otUncxUWtHeThBeUF2NmctSTYxWHZYWVhodThpcGVZblZxa2FtcUR6ckpYaEg5UFd6Z2dIZlFUOEsxQVdYdm5VS2dsZ3l3RTRsS0lwWmt30gGTAUFVX3lxTE4xdmVXQWlJLW92Njc4WW50M1BrMEZqVDRwUm1NRjY2eHQ3U3RfeTRFb3o5WWowOGtTRHFLNGpQZUtfT2lkakJiUVlIWG5DdmlyVGJmSnY3MnB2aVhlbHN0WWJiWFl2Q0N5Tm9mb1gtMDdhT1ExUDJ4bnNiWGUxTTk3MDVLMlRQSUk0anN2OGx4R0pxVQ?oc=5",
+     "data": "2026-12-30T23:10:03Z",
      "da": "termometro"
     }
    ],
@@ -3109,9 +2914,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-29T23:47:59Z"
+    "controllato": "2026-12-31T06:33:56Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3151,7 +2956,7 @@
     "domanda": "Taranto arrestato pistola litiga strada | Taranto arrestato pistola litiga",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3161,9 +2966,9 @@
       "data": "2026-12-26T12:50:00Z"
      }
     ],
-    "controllato": "2026-12-29T23:48:07Z"
+    "controllato": "2026-12-31T06:34:04Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3221,11 +3026,11 @@
     "domanda": "Napoli Canale targa città",
     "riuscito": true,
     "errore": "",
-    "risultati": 21,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:15Z"
+    "controllato": "2026-12-31T06:34:12Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3256,9 +3061,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:19Z"
+    "controllato": "2026-12-31T06:34:16Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3289,9 +3094,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:27Z"
+    "controllato": "2026-12-31T06:34:24Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4249,7 +4054,7 @@
     "domanda": "Bari Capodanno PIANO MOBILITA montaggio | Bari Capodanno PIANO MOBILITA",
     "riuscito": true,
     "errore": "",
-    "risultati": 34,
+    "risultati": 43,
     "grandi": [
      {
       "testata": "ANSA",
@@ -4259,9 +4064,9 @@
       "data": "2026-12-28T14:35:00Z"
      }
     ],
-    "controllato": "2026-12-29T23:48:35Z"
+    "controllato": "2026-12-31T06:34:32Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4324,11 +4129,11 @@
     "domanda": "Napoli Castel Ovo Ovum Arteld | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 17,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:43Z"
+    "controllato": "2026-12-31T06:34:40Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4370,9 +4175,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:51Z"
+    "controllato": "2026-12-31T06:34:48Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4486,11 +4291,11 @@
     "domanda": "San Giovanni Rotondo Emanuele Amico | San Giovanni Rotondo Emanuele",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 45,
     "grandi": [],
-    "controllato": "2026-12-29T23:48:59Z"
+    "controllato": "2026-12-31T06:35:04Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4519,7 +4324,7 @@
     "domanda": "Avana USA persone corrono attacco",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -4536,9 +4341,9 @@
       "data": "2026-12-28T19:37:00Z"
      }
     ],
-    "controllato": "2026-12-29T23:49:07Z"
+    "controllato": "2026-12-31T06:35:12Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5665,9 +5470,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-29T23:43:27Z"
+    "controllato": "2026-12-31T06:35:16Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5709,9 +5514,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-29T23:43:27Z"
+    "controllato": "2026-12-31T06:35:20Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5751,19 +5556,11 @@
     "domanda": "Steven Tyler Cotronei Incendiata villetta | Steven Tyler Cotronei Incendiata",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Cotronei, incendiata la casa del cugino di Steven Tyler",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWGJQNlVYc2FIZWxrZkJ6SHlxbVZSbUZFOTFsWFUycVE0Y0NVaTJnNmxwN2pRYzd4amxoSDZHRGdMaVB5MEN0dU9Bb2hkYl9ERUNmTnRyYUtZOFdpemFmQmxoYW1nUmdlVlR2WE4xV0g3R3A3SndMakJoTTVGRlVxZWxrVS1aTkRobEtfd3JEWlNxbWdMTEtVbHlISlJMU3c4cmZPbU5sN0hoUEtIcXRRQnBlQWFQQlVpMlJnU251N3pKQUFuU3RzVXo5Uk9WZzlSNWo1WkZnbHV2aDN4LU1XZm9SSdIB6AFBVV95cUxPS3FlN1p6ZVBjcm41dFBmUkZuOGs3VFdxQmN5bmNEYjNjeEpKMlQ2RUtwNW1sMXhQOVVDZURaRWhEZ1FOVEJ5dU9aZVJ0dXdQSk0yRGNLd0RTOXRVQmVhdzJ1VTBqcGZyc3VfQVlxelpOMEU0cUlMV3Y2Mm9pQkhWbkd2VHg5cjRfLXR1WjFzNXlQTVBKQUFMSnZySEhTRVZtbjlYdFF0Mks1ekcwNVJvRGhOMnM4N1B1VnJSODFQcTh3em03ZW5wdzZQTEJKTVFMYjkyYnRWUHNGVzFCWWIyZ1V2cV9FSVRF?oc=5",
-      "data": "2026-12-29T16:58:07Z"
-     }
-    ],
-    "controllato": "2026-12-29T23:43:35Z"
+    "risultati": 19,
+    "grandi": [],
+    "controllato": "2026-12-31T06:35:28Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5811,11 +5608,11 @@
     "domanda": "Regione prescrizioni percorsi dedicati inutili | Regione prescrizioni percorsi dedicati",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 13,
     "grandi": [],
-    "controllato": "2026-12-29T23:43:43Z"
+    "controllato": "2026-12-31T06:35:36Z"
    },
-   "ultimo_controllo": "2026-12-29T23:43:10Z",
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6271,7 +6068,15 @@
    "ultimo_controllo": "2026-12-30T17:03:33Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Avvenire",
+     "titolo": "I portali degli affitti brevi corrono ai ripari per Capodanno: in Italia misure anti-festini",
+     "link": "https://www.avvenire.it/attualita/i-portali-degli-affitti-brevi-corrono-ai-ripari-a-capodanno-arrivano-in-italia-le-misure-anti-festini_117742",
+     "data": "2026-12-30T04:58:00Z",
+     "da": "feed"
+    }
+   ]
   },
   "bea49ddcc341a122": {
    "id": "bea49ddcc341a122",
@@ -6776,6 +6581,50 @@
      "da": "termometro"
     }
    ],
+   "grandi_nei_feed": []
+  },
+  "9a86145da101f28b": {
+   "id": "9a86145da101f28b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "9a86145da101f28b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Capodanno in musica, non solo Bari: da Franco126 a Mario Biondi, tutte le piazze di Puglia dove festeggiare il 2027",
+    "estratto": "E anche diversi appuntamenti a teatro: ecco quali",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2267527/capodanno-in-musica-non-solo-bari-da-franco126-a-mario-biondi-tutte-le-piazze-di-puglia-dove-festeggiare-il-2027.html",
+    "pubblicato": "2026-12-28T17:21:08Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "5774b0231b2c37f3",
+     "fonte": "repubblicasud",
+     "titolo": "Piovani, Biondi, & C. musica e dj set per i Capodanni di Puglia e la prima alba del 2027",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/31/news/puglia_otranto_capondanno_piovani_biondi_musica_dj_set_prima_alba_2027-425835886/",
+     "pubblicato": "2026-12-31T06:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "9a86145da101f28b",
+    "5774b0231b2c37f3"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2026-12-31T06:32:17Z",
+   "in_pagina_dal": "2026-12-31T06:32:17Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Franco Mario Biondi Puglia | Bari Franco Mario Biondi",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 2,
+    "grandi": [],
+    "controllato": "2026-12-31T06:32:40Z"
+   },
+   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
    "grandi_nei_feed": []
   }
  }
