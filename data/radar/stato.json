@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-01T17:29:50Z",
+ "aggiornato": "2027-01-01T23:45:10Z",
  "termometro": {
-  "ultimo_successo": "2027-01-01T17:29:50Z",
+  "ultimo_successo": "2027-01-01T23:45:10Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,316 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "890feb9824c50077": {
-   "id": "890feb9824c50077",
-   "sezione": "territori",
-   "notizia": {
-    "id": "890feb9824c50077",
-    "fonte": "ilmattino",
-    "titolo": "Allerta meteo in Campania per venti forti con raffiche e mare agitato",
-    "estratto": "In una nota stampa la Protezione Civile della Regione, sulla base delle valutazioni del Centro Funzionale, ha emanato un?allerta meteo per venti forti nord-orientali con possibili raffiche e...",
-    "link": "https://www.ilmattino.it/napoli/area_metropolitana/campania_allerta_venti_forti_mareggiate_25_26_dicembre-9971158.html",
-    "pubblicato": "2026-12-25T10:34:46Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "2067c6bb6edeaa04",
-     "fonte": "repubblicasud",
-     "titolo": "Raffiche di vento da burrasca, scatta l’allerta gialla: “Assicurate i vasi sui balconi”",
-     "estratto": "",
-     "link": "https://bari.repubblica.it/cronaca/2026/12/25/news/raffiche_di_vento_da_burrasca_scatta_l_allerta_gialla_per_la_puglia-425825707/",
-     "pubblicato": "2026-12-25T15:32:42Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "4def8622d3340134",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Allerta gialla in Puglia: da stasera vento forte da Nord e burrasca sulle coste",
-     "estratto": "Il bollettino della protezione civile regionale: correnti intense dalle 20 di oggi alle 14 di domani",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2264011/allerta-gialla-in-puglia-da-stasera-vento-forte-da-nord-e-burrasca-sulle-coste.html",
-     "pubblicato": "2026-12-25T17:39:33Z",
-     "canale": "rss"
-    },
-    {
-     "id": "973b8ca48e7bf193",
-     "fonte": "repubblicasud",
-     "titolo": "Vento e mare agitato, allerta meteo in Campania fino alle 20 ma niente pioggia",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/vento_e_mare_agitato_allerta_meteo_in_campania_a_partire_dalle_20-425825506/",
-     "pubblicato": "2026-12-25T13:03:39Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "890feb9824c50077",
-    "2067c6bb6edeaa04",
-    "4def8622d3340134",
-    "973b8ca48e7bf193"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T18:45:22Z",
-   "in_pagina_dal": "2026-12-25T18:45:22Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Campania raffiche Allerta agitato meteo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 11,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Allerta meteo a Napoli e Campania, vento forte e mare agitato a Natale e Santo Stefano",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDJFYm9LZFI5X2xodWt1bnIwY1luNU1abXl0VWxnZm1BeHFlQ1p5WlIyQ1J4d01STkpLbE9NQ1F1UEVFbTBjeVQyQlVtYTQ2ZmJNcFYybHdYSk81WW1HNDFfakk1dWkzalo2cENNMzQ1bkhuT0tmWEJlenJpU09kM0ZLTHBNdkRaaTcyd3ktRk9XRFM5ZE52a1d5QXJfSTdYTnhMQXh5ZE4wYmNtX3Y5MWkxR1Q0VGc?oc=5",
-      "data": "2026-12-25T11:32:22Z"
-     },
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Vento e mare agitato, allerta meteo in Campania a partire dalle 20",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv0gHwAUFVX3lxTE1RZEFQaHNvaXkwSmhoa004SXgyMGV6b0hvd0lOSDFpNlYwTFF2WGlhZEJQVHotWnNjVzRQclV0bGdsS3ZFdVk4OW1NUllnSWZTXzB1eFRsU3NlR2V1ZXp4aVJUclpDY3VoaXE5MXBmWS1RX1pkVk9JZThHU2EzTDFUMnJ0Skt0OGhTdkFyc2xIUzNITGlmckZkN2JNS01PdnlWQ3laMmQ5bG5YZlZETlJnVzdteGlXWE50UW0yT2phdjNaX0NsaXgyM2h5REt6bDR1Zl81V3lvOF9MRU1tVjhSdUtMYWxzU3dlbkRRMjFmWA?oc=5",
-      "data": "2026-12-25T11:49:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T17:31:58Z"
-   },
-   "ultimo_controllo": "2027-01-01T17:29:50Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Venti di burrasca e allerta gialla in tutta la Puglia. La Protezione civile: prudenza nel mettersi alla guida",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_25/venti-di-burrasca-dalla-sera-di-natale-allerta-gialla-fino-alle-14-di-santo-stefano-la-protezione-civile-prudenza-nel-mettersi-5664405e-f8b4-4d97-a602-8f9933de9xlk.shtml",
-     "data": "2026-12-25T17:17:59Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Allerta meteo a Napoli e Campania, vento forte e mare agitato a Natale e Santo Stefano",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDJFYm9LZFI5X2xodWt1bnIwY1luNU1abXl0VWxnZm1BeHFlQ1p5WlIyQ1J4d01STkpLbE9NQ1F1UEVFbTBjeVQyQlVtYTQ2ZmJNcFYybHdYSk81WW1HNDFfakk1dWkzalo2cENNMzQ1bkhuT0tmWEJlenJpU09kM0ZLTHBNdkRaaTcyd3ktRk9XRFM5ZE52a1d5QXJfSTdYTnhMQXh5ZE4wYmNtX3Y5MWkxR1Q0VGc?oc=5",
-     "data": "2026-12-25T11:32:22Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Vento e mare agitato, allerta meteo in Campania a partire dalle 20",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv0gHwAUFVX3lxTE1RZEFQaHNvaXkwSmhoa004SXgyMGV6b0hvd0lOSDFpNlYwTFF2WGlhZEJQVHotWnNjVzRQclV0bGdsS3ZFdVk4OW1NUllnSWZTXzB1eFRsU3NlR2V1ZXp4aVJUclpDY3VoaXE5MXBmWS1RX1pkVk9JZThHU2EzTDFUMnJ0Skt0OGhTdkFyc2xIUzNITGlmckZkN2JNS01PdnlWQ3laMmQ5bG5YZlZETlJnVzdteGlXWE50UW0yT2phdjNaX0NsaXgyM2h5REt6bDR1Zl81V3lvOF9MRU1tVjhSdUtMYWxzU3dlbkRRMjFmWA?oc=5",
-     "data": "2026-12-25T11:49:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Venti di burrasca e allerta gialla in tutta la Puglia. La Protezione civile: prudenza nel mettersi alla guida",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_25/venti-di-burrasca-dalla-sera-di-natale-allerta-gialla-fino-alle-14-di-santo-stefano-la-protezione-civile-prudenza-nel-mettersi-5664405e-f8b4-4d97-a602-8f9933de9xlk.shtml",
-     "data": "2026-12-25T17:17:59Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "6a40282ace9969bf": {
-   "id": "6a40282ace9969bf",
-   "sezione": "territori",
-   "notizia": {
-    "id": "6a40282ace9969bf",
-    "fonte": "ilmattino",
-    "titolo": "Patto tra il sindaco Gaetano Manfredi e Avs: «Linea del dialogo sui lavori a Bagnoli»",
-    "estratto": "Angelo Bonelli aveva appena finito di dire che «Avs non è un soprammobile nella coalizione di Napoli». In maniera anche un po? stizzita alludendo al peso...",
-    "link": "https://www.ilmattino.it/napoli/politica/patto_tra_il_sindaco_gaetano_manfredi_e_avs_linea_del_dialogo_sui_lavori_a_bagnoli-9967250.html",
-    "pubblicato": "2026-12-22T22:40:02Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "1fb07f704f6e7fd5",
-     "fonte": "repubblicasud",
-     "titolo": "Bagnoli, Manfredi resta commissario straordinario del governo per la riqualificazione",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/23/news/bagnoli_manfredi_resta_commissario_straordinario_del_governo_per_la_riqualificazione-425821691/",
-     "pubblicato": "2026-12-23T14:19:15Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "6a40282ace9969bf",
-    "1fb07f704f6e7fd5",
-    "de1e8b14b5124f1f"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T18:45:22Z",
-   "in_pagina_dal": "2026-12-25T18:45:22Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gaetano Manfredi Avs Linea Bagnoli | Gaetano Manfredi Avs Linea",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Strette di mano tra Manfredi, Bonelli e Fratoianni al Maschio Angioino",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdVZFUFF3dXJaakhfaEVEcHlTVlBmeXRKNzA1Y2Q5YmJmYmQ3dU1DOTVqN2NFdFVtNDRmS3JWVHlBazJ3a2pDRFdfSVNxUUI0TEN4VUxTbE9ucnZpMU9xb3oyeU5na0g5UXZYbnVVN19vSE1fc2F0Yk4wVjZ1QXBaeEJFQ0lHNXF6WVVnaW1Vc0Q3dWFBazBsQVNBdWwzaEp1bHNNb0xhdFJvTm5PdlhoMDM2ZFdzZElLSlJMUzE0SUNrUmZVc0NJYzFCUDBOV1VyckdSY0RpaDFjak9IVWdHNFBxeGhXLV9SdFhfem9DbnfSAfYBQVVfeXFMT0xubmJIR2oyOFI4dXJGQk5fZnQ4d0hBSWxrV0ZNb0NwSzAtNGpwVzJxMmVtamVfQWt6alJta3BZYTh4dWVCWndNWnI5aEo0bkdoSGdMU1o1Si1oQkRQYW1heTUwMV9qUVJGRVFaU1lhdEdhS3V0aldsbDAtS3ZjbkQ5U1dNODNNWFJPM0RHMTVjSFFNVUFfa2pjZURuRk1lS1JGTGNxUkJNdDhZOHJtRmZMSGRpLUxBY2swc24wWWlHWnFURWRCRUR5NHFGRW5YaVdNbDhuS2c5YVZtZkVuWlhlcUtSRDhmWFBQQXJEOE1FdW1ibGRB?oc=5",
-      "data": "2026-12-22T12:15:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "I leader di Avs a Napoli per presentare il gruppo consiliare",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXy1rS2NYSUg3Q3FKdDlad2xIY1ZWZjU1dnliQlRmYVBidEtLbV9TRGRKeHBoWmRwUmszNVBlSThVd1BXOS1obTNSNTJzU0t2bGNWOEpJbDgwN1JGSmxQaGV5NmVBTW1xdUdXdzRNRWR3Y3FlcUMtMFpLUkhwWnRtM3cyb1BKc0daUkN5RFEwRVZzdHRwNkZ6dGNjR3lSbUhZZUNpa2c4ZjRja2J1RkZ5eDlSNlpNbE9aLU9ibnNtT2JUSnU2TThET3JEY2Z4LUdRcmpCMlNBd0Q4eVRFNmRCY3lMS25DV0HSAewBQVVfeXFMTmVBZ0M0RUhJX2pWajFfMTRPX0hjVWdRU0R0YkZjMGdXaFZrWldfWGUxWmhnb25rX2xVMlEwRkltOE44Z01PQkZDWUdpeHZVMXh2UG9Hb00xTC1meG5ENHM2QWxva1ZkMUQ5Mjl3dTBXUWJFZjYyS0lycW5zejNOQzNVWXZmR1hzTURxcU5md19sdzRXX0pqSEladXBIekNPRWtoSFcybVFGOVQwMEp3OERXWGdCNEZibUtBTUw4TmlHdnZzaHlBdUowNHhrblR4NmJkWW1HQTJWaWZtbjJOWnhkakRUZnJFSnJSRzI?oc=5",
-      "data": "2026-12-22T20:26:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T17:32:02Z"
-   },
-   "ultimo_controllo": "2027-01-01T17:29:50Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "I leader di Avs a Napoli per presentare il gruppo consiliare",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPXy1rS2NYSUg3Q3FKdDlad2xIY1ZWZjU1dnliQlRmYVBidEtLbV9TRGRKeHBoWmRwUmszNVBlSThVd1BXOS1obTNSNTJzU0t2bGNWOEpJbDgwN1JGSmxQaGV5NmVBTW1xdUdXdzRNRWR3Y3FlcUMtMFpLUkhwWnRtM3cyb1BKc0daUkN5RFEwRVZzdHRwNkZ6dGNjR3lSbUhZZUNpa2c4ZjRja2J1RkZ5eDlSNlpNbE9aLU9ibnNtT2JUSnU2TThET3JEY2Z4LUdRcmpCMlNBd0Q4eVRFNmRCY3lMS25DV0HSAewBQVVfeXFMTmVBZ0M0RUhJX2pWajFfMTRPX0hjVWdRU0R0YkZjMGdXaFZrWldfWGUxWmhnb25rX2xVMlEwRkltOE44Z01PQkZDWUdpeHZVMXh2UG9Hb00xTC1meG5ENHM2QWxva1ZkMUQ5Mjl3dTBXUWJFZjYyS0lycW5zejNOQzNVWXZmR1hzTURxcU5md19sdzRXX0pqSEladXBIekNPRWtoSFcybVFGOVQwMEp3OERXWGdCNEZibUtBTUw4TmlHdnZzaHlBdUowNHhrblR4NmJkWW1HQTJWaWZtbjJOWnhkakRUZnJFSnJSRzI?oc=5",
-     "data": "2026-12-22T20:26:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Bonelli, a Napoli Avs non è un soprammobile, clamoroso se non si raggiungesse intesa",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZVpkZGphNVRCdF9oRV8yaC0xVlhhb0FPY2hYbUxjWkE4WWNYbE9ocjNLNlA1TXVhVHF6Zm4zRG5DeXgyS3FSQ21pbXQ5MGZXa0FOdHRFUzdZTU5uQVVLNWZHblFVcDZwRXZhZ0VQTkJfUnpaWS1vbm9TV0pnODk0MFh3MEpRcElZUV9nRUxUU0V1V0tBbVNYdEwyQ1JWaFJRejA5ajdPQno2bUZuVElZeVhxRU1YZDlQejkyVW1SOGdHQlh6eFJ5ZFRmQUgxaFo0OTJsbThDTVhyX1RENE5aOXIwLUZTQUM2RGN2Z2ZHV1FzMVpPaDdRVUtCVXZTT1B4OUHSAYcCQVVfeXFMTjZqTHNGaUlqUXkyQnp6S1g4emNFcllMZ3EyX0ZCWWVTWktEdkZEbVBPcEZNSmNwd25JSkVHaXQ5YUJKVmhZaGw4aXVRRlh4MDZiaVhtYkNySzg5ZGFjTHpvUTBFS3c4cDRycWI2ZGxoREhxQlFCVnlzclVqUnBMWGZKR2xLbmhfN1RHYWRBUGdDTFpucFhuUmNaakNtY0RJUUhONnh5aC1kQkF4ZU5GbkhobnJpS0U2eXA3Tld4U2dMd0g5YzlUakQzYXNYcTNMWUlGY1ktVzgwUGtlRHd0aDZnVXZscTJoNFdldi1VZEJ3ODNyY2tIX1pGT2pNd3lLaU5MNi1HemM?oc=5",
-     "data": "2026-12-22T12:33:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Comunali a Napoli, Bonelli non esclude Borrelli candidato sindaco: «È una risorsa». E a Manfredi: «Su Bagnoli e Abc aprire il confronto»",
-     "link": "https://napoli.corriere.it/notizie/politica/26_dicembre_22/comunali-a-napoli-bonelli-non-esclude-borrelli-candidato-sindaco-e-una-risorsa-importante-amato-da-tanti-su-bagnoli-e-abc-aprire-423adce7-dc3c-47c9-a3e6-ff7f51aa4xlk.shtml",
-     "data": "2026-12-22T19:55:04Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "f2e90fa91a850e64": {
-   "id": "f2e90fa91a850e64",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "f2e90fa91a850e64",
-    "fonte": "pagellapolitica",
-    "titolo": "Mandare 12 Eurofighter italiani in Ucraina non è così facile",
-    "estratto": "Crosetto ha smentito la presenza dei caccia nell’ultimo pacchetto di aiuti e una fonte della difesa ha detto a Pagella Politica che per consegnare i primi esemplari potrebbe volerci oltre un anno",
-    "link": "https://pagellapolitica.it/articoli/eurofighter-italiani-in-ucraina",
-    "pubblicato": "2026-12-23T15:44:56Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "f2e90fa91a850e64"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T18:45:22Z",
-   "in_pagina_dal": "2026-12-25T18:45:22Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Eurofighter Ucraina italiani Mandare facile | Eurofighter Ucraina italiani Mandare",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 10,
-    "grandi": [
-     {
-      "testata": "Il Foglio",
-      "dominio": "ilfoglio.it",
-      "titolo": "L’Eurofighter spiegato a un pacifista",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUJHNDhRQ1JRTGlVdzRCUFJJWGFtTDRZaEQ4eWJScE5LVjMwNk1jOHkxeUh6VGRDd2pObHZZSnpVc01aTFNsYWNTZUhacGlGTE9GM05kYmZMWl9aUFJaLXk2aU1CTmJlTzZ4Wm9CR1dOVFR3aXE4eDJmLWRLYXhRS2I3VnhaeUNyRlByWVc1NWhVbmt3MXNrMlU2dlJPUQ?oc=5",
-      "data": "2026-12-22T08:00:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T17:32:10Z"
-   },
-   "ultimo_controllo": "2027-01-01T17:29:50Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Foglio",
-     "titolo": "L’Eurofighter spiegato a un pacifista",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUJHNDhRQ1JRTGlVdzRCUFJJWGFtTDRZaEQ4eWJScE5LVjMwNk1jOHkxeUh6VGRDd2pObHZZSnpVc01aTFNsYWNTZUhacGlGTE9GM05kYmZMWl9aUFJaLXk2aU1CTmJlTzZ4Wm9CR1dOVFR3aXE4eDJmLWRLYXhRS2I3VnhaeUNyRlByWVc1NWhVbmt3MXNrMlU2dlJPUQ?oc=5",
-     "data": "2026-12-22T17:02:00Z",
-     "da": "termometro",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "e1a77191dbc4eb24": {
-   "id": "e1a77191dbc4eb24",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "e1a77191dbc4eb24",
-    "fonte": "pagellapolitica",
-    "titolo": "Guida all’ultimo cenone prima delle elezioni",
-    "estratto": "Dal condono edilizio alla patrimoniale, passando per la remigrazione, la nuova legge elettorale e i litigi nel centrosinistra: le risposte da dare ai parenti che difenderanno il governo Meloni e a…",
-    "link": "https://pagellapolitica.it/articoli/guida-ultimo-cenone-prima-elezioni",
-    "pubblicato": "2026-12-24T07:39:47Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "e1a77191dbc4eb24"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T18:45:22Z",
-   "in_pagina_dal": "2026-12-25T18:45:22Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "elezioni cenone Guida",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 1,
-    "grandi": [],
-    "controllato": "2027-01-01T17:32:18Z"
-   },
-   "ultimo_controllo": "2027-01-01T17:29:50Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "bed38042ef565e6b": {
-   "id": "bed38042ef565e6b",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "bed38042ef565e6b",
-    "fonte": "valigiablu",
-    "titolo": "Iran, il gesto di Arefeh Azimi, in campo senza velo a 13 anni, e le testimonianze sulle torture in carcere: “Vogliono traumatizzare una generazione”",
-    "estratto": "L’invasione di campo di Arefeh Azimi senza velo sfida il regime In Iran. Intanto proseguono le torture in carcere e le esecuzioni.",
-    "link": "https://www.valigiablu.it/iran-arefeh-azimi-campo-repressione-torture-velo/",
-    "pubblicato": "2026-12-25T07:40:00Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "bed38042ef565e6b"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T18:45:22Z",
-   "in_pagina_dal": "2026-12-25T18:45:22Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Iran Arefeh Azimi Vogliono testimonianze | Iran Arefeh Azimi Vogliono",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2027-01-01T17:32:22Z"
-   },
-   "ultimo_controllo": "2027-01-01T17:29:50Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "b4519ff16f962b0c": {
    "id": "b4519ff16f962b0c",
    "sezione": "inchieste",
@@ -6124,6 +5814,13 @@
      "data": "2026-12-28T16:40:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "In 10mila in piazza per Fred De Palma e i Pooh. Sul palco Decaroe Leccese",
+     "link": "https://bari.corriere.it/notizie/cronaca/27_gennaio_01/capodanno-in-10mila-in-piazza-a-bari-per-fred-de-palma-e-i-pooh-per-il-conto-alla-rovescia-sul-palco-decaro-e-leccese-69813883-d74e-4609-81f6-d52e2064bxlk.shtml",
+     "data": "2027-01-01T09:27:34Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": []
@@ -6803,11 +6500,11 @@
     "domanda": "Russia battaglia guerra finita vicolo | Russia battaglia guerra finita",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-31T23:41:28Z"
+    "controllato": "2027-01-01T23:45:34Z"
    },
-   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "ultimo_controllo": "2027-01-01T23:45:10Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6898,7 +6595,15 @@
    "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Domani",
+     "titolo": "Mattarella non è “solo”. E parli del caso De Gennaro",
+     "link": "https://www.editorialedomani.it/idee/commenti/messaggio-fine-anno-presidente-mattarella-de-gennaro-gy8qd4l1",
+     "data": "2026-12-30T19:37:44Z",
+     "da": "feed"
+    }
+   ]
   },
   "3f2296a35da636bc": {
    "id": "3f2296a35da636bc",
@@ -7145,11 +6850,21 @@
      "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/nera/2027/01/01/sorrento-lite-e-coltellate-in-discoteca-allalba-feriti-due-18enni-arrestato-un-25enne",
      "pubblicato": "2027-01-01T10:19:04Z",
      "canale": "rss"
+    },
+    {
+     "id": "e6297067a2ef7dd2",
+     "fonte": "repubblicasud",
+     "titolo": "Sorrento, accoltella due ragazzi in discoteca: arrestato 25enne",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2027/01/01/news/sorrento_accoltella_due_ragazzi_in_discoteca_arrestato_25enne-425840097/",
+     "pubblicato": "2027-01-01T18:22:16Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "d7459c2d15ba64c4",
-    "bd421f38d9fcde2a"
+    "bd421f38d9fcde2a",
+    "e6297067a2ef7dd2"
    ],
    "stato": "in_pagina",
    "visto_dal": "2027-01-01T17:29:50Z",
@@ -7249,11 +6964,21 @@
      "link": "https://napoli.repubblica.it/cronaca/2027/01/01/news/campania_meteopioggia_allerta_domani-425839667/",
      "pubblicato": "2027-01-01T13:24:54Z",
      "canale": "sitemap"
+    },
+    {
+     "id": "13f2ef00f6422728",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Maltempo, venti di burrasca in Puglia: domani allerta arancione su Gargano e Subappennino",
+     "estratto": "La Protezione civile regionale segnala un ulteriore rinforzo delle correnti da sud-ovest, con raffiche fino a tempesta e possibili mareggiate lungo le coste esposte",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2272538/maltempo-venti-di-burrasca-in-puglia-domani-allerta-arancione-su-gargano-e-subappennino.html",
+     "pubblicato": "2027-01-01T18:19:59Z",
+     "canale": "rss"
     }
    ],
    "membri": [
     "2bcd58b36e6bb391",
-    "25f4f6f521abd14c"
+    "25f4f6f521abd14c",
+    "13f2ef00f6422728"
    ],
    "stato": "coperta",
    "visto_dal": "2027-01-01T17:29:50Z",

@@ -2606,6 +2606,13 @@
      "data": "2026-12-28T16:40:00Z",
      "da": "termometro",
      "prima": true
+    },
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "In 10mila in piazza per Fred De Palma e i Pooh. Sul palco Decaroe Leccese",
+     "link": "https://bari.corriere.it/notizie/cronaca/27_gennaio_01/capodanno-in-10mila-in-piazza-a-bari-per-fred-de-palma-e-i-pooh-per-il-conto-alla-rovescia-sul-palco-decaro-e-leccese-69813883-d74e-4609-81f6-d52e2064bxlk.shtml",
+     "data": "2027-01-01T09:27:34Z",
+     "da": "feed"
     }
    ],
    "grandi_nei_feed": []
@@ -2983,11 +2990,11 @@
     "domanda": "Russia battaglia guerra finita vicolo | Russia battaglia guerra finita",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-31T23:41:28Z"
+    "controllato": "2027-01-01T23:45:34Z"
    },
-   "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "ultimo_controllo": "2027-01-01T23:45:10Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3078,7 +3085,15 @@
    "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Domani",
+     "titolo": "Mattarella non è “solo”. E parli del caso De Gennaro",
+     "link": "https://www.editorialedomani.it/idee/commenti/messaggio-fine-anno-presidente-mattarella-de-gennaro-gy8qd4l1",
+     "data": "2026-12-30T19:37:44Z",
+     "da": "feed"
+    }
+   ]
   },
   "3f2296a35da636bc": {
    "id": "3f2296a35da636bc",
@@ -3250,11 +3265,21 @@
      "link": "https://www.quotidianodelsud.it/campania/napoli/cronache/nera/2027/01/01/sorrento-lite-e-coltellate-in-discoteca-allalba-feriti-due-18enni-arrestato-un-25enne",
      "pubblicato": "2027-01-01T10:19:04Z",
      "canale": "rss"
+    },
+    {
+     "id": "e6297067a2ef7dd2",
+     "fonte": "repubblicasud",
+     "titolo": "Sorrento, accoltella due ragazzi in discoteca: arrestato 25enne",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2027/01/01/news/sorrento_accoltella_due_ragazzi_in_discoteca_arrestato_25enne-425840097/",
+     "pubblicato": "2027-01-01T18:22:16Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "d7459c2d15ba64c4",
-    "bd421f38d9fcde2a"
+    "bd421f38d9fcde2a",
+    "e6297067a2ef7dd2"
    ],
    "stato": "in_pagina",
    "visto_dal": "2027-01-01T17:29:50Z",
