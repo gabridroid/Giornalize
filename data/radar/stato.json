@@ -1,7 +1,7 @@
 {
- "aggiornato": "2026-12-31T23:39:54Z",
+ "aggiornato": "2027-01-01T07:01:24Z",
  "termometro": {
-  "ultimo_successo": "2026-12-31T23:39:54Z",
+  "ultimo_successo": "2027-01-01T07:01:24Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,39 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "81c33004e5ba2eec": {
-   "id": "81c33004e5ba2eec",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "81c33004e5ba2eec",
-    "fonte": "pagellapolitica",
-    "titolo": "Meloni ha moltiplicato i fondi per le “mancette” dei parlamentari",
-    "estratto": "Il governo ha aumentato da dieci a 60 i milioni che deputati e senatori possono destinare ogni anno ai loro territori di elezione, tra parcheggi, auto della polizia e associazioni",
-    "link": "https://pagellapolitica.it/articoli/governo-meloni-mancette-legge-di-bilancio",
-    "pubblicato": "2026-12-23T13:43:56Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "81c33004e5ba2eec"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-25T01:22:44Z",
-   "in_pagina_dal": "2026-12-25T01:22:44Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "moltiplicato parlamentari mancette Meloni fondi | moltiplicato parlamentari mancette Meloni",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 8,
-    "grandi": [],
-    "controllato": "2026-12-31T06:32:44Z"
-   },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "1d5f27e6553759ce": {
    "id": "1d5f27e6553759ce",
    "sezione": "territori",
@@ -864,9 +831,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-30T23:42:22Z"
+    "controllato": "2027-01-01T07:01:49Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1006,10 +973,10 @@
    "in_pagina_dal": "2026-12-26T10:08:33Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Bari Capodanno divieti partire gennaio",
+    "domanda": "Bari Capodanno divieti partire gennaio | Bari Capodanno divieti partire",
     "riuscito": true,
     "errore": "",
-    "risultati": 43,
+    "risultati": 87,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1017,18 +984,11 @@
       "titolo": "Da Natale a Capodanno tra controlli e divieti",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lQZWRmNTd1SUN5TDhvSnRvaHc3LU5kU1hDUzdIMXhLa0Yya055ZWhVMmE1RDhvQmdiQnZ2dUhmdTlHTjNCRS1fVnN3cEhsWHVoOXB5Y0pEdmR0eENBY0FTSXBBR2U1dk90eTFUWVViWWhyQS0zQlhuVzJWTEMwcGhTN29Ic28tcXRRR3FweXFyZVJRb0pmVWtxRVZDRUE3b1Z0UkE0d0FfX0hUODVsZV9vSWllakVkbVdDbnZsUExpX3BMV1h5NHhPOVh6b3Bk0gHWAUFVX3lxTE9VdkhsQVdJaXFKNlZHUkN2U0lPTnZuZExIb0lqb0QtbjVHeUJ6YVhhQ0xVeUpuMjBWam5PZGEtQ0hIWkRqWENlVGxJODZjTkFSbG9XR0JYN0tCZUdEbXdscjJzbjdCbXhSWVBrbTZ4blpFbjUyanFmWWNhSTV1ZGFHVWZpU0w0bUJzdHlkaGhERExwSWQ2Z0VYUGNiamh5LXVmVEZpM3prd29seDM0TDZ5S1o1OVZiNHd2NjBCZHpGeGJsOHl1Mmt0N1Z2OEpVMDh6MWhYcXc?oc=5",
       "data": "2026-12-26T12:58:00Z"
-     },
-     {
-      "testata": "Sky TG24",
-      "dominio": "tg24.sky.it",
-      "titolo": "Meteo, le previsioni per Capodanno 2027. Arrivano piogge e neve: ecco dove",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ja3FPRVVrdUg5dUt5WHBTb00zajVxT2VQdDM0eTh3cWY2S3o3T3Y1VVFuN1M5QkV0V0JjQ2gtZDV2YmVGOVdYRjJpcUZhakdWTWoxR1VGU1lrUlBkU3J1cThDcFVZV0F3clNiekRsVTA0TXhKOGZVRlJ3?oc=5",
-      "data": "2026-12-28T05:29:53Z"
      }
     ],
-    "controllato": "2026-12-31T06:32:52Z"
+    "controllato": "2027-01-01T07:04:53Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1134,11 +1094,11 @@
     "domanda": "Calabria catanzarese Terremoto magnitudo scossa | Calabria catanzarese Terremoto magnitudo",
     "riuscito": true,
     "errore": "",
-    "risultati": 40,
+    "risultati": 38,
     "grandi": [],
-    "controllato": "2026-12-31T06:32:56Z"
+    "controllato": "2027-01-01T07:05:01Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1206,9 +1166,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-31T06:33:04Z"
+    "controllato": "2027-01-01T07:05:09Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1272,11 +1232,11 @@
     "domanda": "Occhiuto Giunta Resta rivendica Bilancio | Occhiuto Giunta Resta rivendica",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-31T06:33:12Z"
+    "controllato": "2027-01-01T07:05:17Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1316,7 +1276,7 @@
     "domanda": "Santa Maria Cedro Vetere Sindaco | Santa Maria Cedro Vetere",
     "riuscito": true,
     "errore": "",
-    "risultati": 37,
+    "risultati": 38,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1326,9 +1286,9 @@
       "data": "2026-12-24T15:24:00Z"
      }
     ],
-    "controllato": "2026-12-31T06:33:20Z"
+    "controllato": "2027-01-01T07:05:25Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1376,11 +1336,11 @@
     "domanda": "Riace Prefettura Tar Lucano commissariamento | Riace Prefettura Tar Lucano",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-31T06:33:28Z"
+    "controllato": "2027-01-01T07:05:33Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1532,9 +1492,9 @@
     "errore": "",
     "risultati": 7,
     "grandi": [],
-    "controllato": "2026-12-31T06:33:36Z"
+    "controllato": "2027-01-01T07:05:41Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2012,7 +1972,7 @@
     "domanda": "Bari vandalizzato responsabile individuato Crocifisso",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 6,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2029,9 +1989,9 @@
       "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2026-12-30T23:42:30Z"
+    "controllato": "2027-01-01T07:02:05Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2204,9 +2164,9 @@
       "data": "2026-12-24T14:34:30Z"
      }
     ],
-    "controllato": "2026-12-31T06:33:44Z"
+    "controllato": "2027-01-01T07:05:49Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2270,7 +2230,7 @@
     "domanda": "Usura Cgia rischio piccole imprese",
     "riuscito": true,
     "errore": "",
-    "risultati": 47,
+    "risultati": 48,
     "grandi": [
      {
       "testata": "Rai News",
@@ -2287,9 +2247,9 @@
       "data": "2026-12-30T23:10:03Z"
      }
     ],
-    "controllato": "2026-12-31T06:33:52Z"
+    "controllato": "2027-01-01T07:05:57Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2344,11 +2304,11 @@
     "domanda": "Vibo Suoni Sospesi Petracca Penalizzati | Vibo Suoni Sospesi Petracca",
     "riuscito": true,
     "errore": "",
-    "risultati": 5,
+    "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-31T06:33:56Z"
+    "controllato": "2027-01-01T07:06:01Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2388,7 +2348,7 @@
     "domanda": "Taranto arrestato pistola litiga strada | Taranto arrestato pistola litiga",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 7,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2398,9 +2358,9 @@
       "data": "2026-12-26T12:50:00Z"
      }
     ],
-    "controllato": "2026-12-31T06:34:04Z"
+    "controllato": "2027-01-01T07:06:09Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2458,11 +2418,11 @@
     "domanda": "Napoli Canale targa città",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 15,
     "grandi": [],
-    "controllato": "2026-12-31T06:34:12Z"
+    "controllato": "2027-01-01T07:06:17Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2493,9 +2453,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-31T06:34:16Z"
+    "controllato": "2027-01-01T07:06:21Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2526,9 +2486,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2026-12-31T06:34:24Z"
+    "controllato": "2027-01-01T07:06:29Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3269,9 +3229,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-30T23:42:34Z"
+    "controllato": "2027-01-01T07:02:17Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -3382,7 +3342,7 @@
     "domanda": "Russia intelligence attaccherà analisti baltici | Russia intelligence attaccherà analisti",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 10,
     "grandi": [
      {
       "testata": "Il Giornale",
@@ -3392,9 +3352,9 @@
       "data": "2026-12-28T07:55:27Z"
      }
     ],
-    "controllato": "2026-12-30T23:42:43Z"
+    "controllato": "2027-01-01T07:02:25Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3431,11 +3391,11 @@
     "domanda": "Flipper parlamentari eccentriche gentilezza proposte | Flipper parlamentari eccentriche gentilezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-30T23:42:51Z"
+    "controllato": "2027-01-01T07:02:33Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3501,7 +3461,7 @@
     "domanda": "Bari Capodanno PIANO MOBILITA montaggio | Bari Capodanno PIANO MOBILITA",
     "riuscito": true,
     "errore": "",
-    "risultati": 43,
+    "risultati": 45,
     "grandi": [
      {
       "testata": "ANSA",
@@ -3511,9 +3471,9 @@
       "data": "2026-12-28T14:35:00Z"
      }
     ],
-    "controllato": "2026-12-31T06:34:32Z"
+    "controllato": "2027-01-01T07:06:37Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3576,11 +3536,11 @@
     "domanda": "Napoli Castel Ovo Ovum Arteld | Napoli Castel Ovo Ovum",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-31T06:34:40Z"
+    "controllato": "2027-01-01T07:06:45Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3620,11 +3580,11 @@
     "domanda": "Cosenza sportello bancomat attivato storico | Cosenza sportello bancomat attivato",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2026-12-31T06:34:48Z"
+    "controllato": "2027-01-01T07:06:53Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3738,11 +3698,11 @@
     "domanda": "San Giovanni Rotondo Emanuele Amico | San Giovanni Rotondo Emanuele",
     "riuscito": true,
     "errore": "",
-    "risultati": 45,
+    "risultati": 49,
     "grandi": [],
-    "controllato": "2026-12-31T06:35:04Z"
+    "controllato": "2027-01-01T07:07:01Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3771,7 +3731,7 @@
     "domanda": "Avana USA persone corrono attacco",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "Adnkronos",
@@ -3788,9 +3748,9 @@
       "data": "2026-12-28T19:37:00Z"
      }
     ],
-    "controllato": "2026-12-31T06:35:12Z"
+    "controllato": "2027-01-01T07:07:09Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4273,11 +4233,11 @@
     "domanda": "Lecce commercialista commissario concussione perquisiti | Lecce commercialista commissario concussione",
     "riuscito": true,
     "errore": "",
-    "risultati": 9,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-30T23:42:58Z"
+    "controllato": "2027-01-01T07:02:41Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4333,7 +4293,7 @@
     "domanda": "Napoli Santobono incidente neonato seguito",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -4350,9 +4310,9 @@
       "data": "2026-12-28T12:01:35Z"
      }
     ],
-    "controllato": "2026-12-30T23:43:07Z"
+    "controllato": "2027-01-01T07:02:49Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4408,11 +4368,19 @@
     "domanda": "Palermo disabilità Capodanno persone piazza | Palermo disabilità Capodanno persone",
     "riuscito": true,
     "errore": "",
-    "risultati": 101,
-    "grandi": [],
-    "controllato": "2026-12-30T23:43:11Z"
+    "risultati": 103,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Capodanno a Palermo, Regione rinuncia a spazi per aumentare posti a disabili",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQb21LNkc2LWhZUFlMUHFnNktXbXFWeHdPYlBpR19fNmJkUHZZNjVoSGNZYWhZRk5NS3YxOTBHcElPaXA5MnRkaXpwWktBa2VJNlN2WE1abThGWXRyOURJYVNBV3RYNXRkbDhNQ1hmQmR0WDFIWGZOQWVncFFmbUJwMFBadGV5enV1T2M4SXJ0NExJc3R4eHhrV3Y3SkYyeDU0UWpZLWlmRldzaFlYUWVkQnNwdEFXZ1JJTnJtUm83UXZ1dUppY3d2VmpNRTFQSzN2N3UwYVZfdEpnSzBWMHVQTXJuMVRRdmI5Q3Nna1FIb29uUk5IMF9PejVIZkIwTlJZZzQ0czNXNXAyNXJVNF9fellEakwzUndwN1QycNIBogJBVV95cUxNYUV1TUYxN2FEdlctRFdUdUNWLUNPOXI5TnAwSjg3bXVEZ29UdTRVOHJHRjJPOGVnT3ZhRUYxMGg5SlZWSXZUTVdsbmhlWGN3ZUhia2U2RG9vODJHQ3pEcjRJOFZGbjRpdDZ1VElBTjR2OFdXbWhJXzI3RmdaRWRaNmJiWlgyTU5OMUNWVkpBVF9EN2ptZHE5VENfalgwYU52MTJtamtEM1ZqaFB2RDZmbGg5dGRmakZwaDlacmRqa3NYN3dQNm05TnZDakxHMVdGajFfV09XRHJDbHprelktSm5ySjZDSmt1UnFJSFZET1EwcU1kZHZpOUkyN1dmaGN1UEJJZXlvYmJvUWlrbFdUekh1dUpfbUNFOHhmd190anB3dw?oc=5",
+      "data": "2026-12-29T14:38:00Z"
+     }
+    ],
+    "controllato": "2027-01-01T07:02:53Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4460,11 +4428,11 @@
     "domanda": "Inchiesta Teorema Manica Riesame Cassazione | Inchiesta Teorema Manica Riesame",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2026-12-30T23:43:19Z"
+    "controllato": "2027-01-01T07:03:02Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4504,7 +4472,7 @@
     "domanda": "Frecce Tricolori Bari San Nicola | Frecce Tricolori Bari San",
     "riuscito": true,
     "errore": "",
-    "risultati": 25,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -4514,9 +4482,9 @@
       "data": "2026-12-30T14:58:33Z"
      }
     ],
-    "controllato": "2026-12-30T23:43:26Z"
+    "controllato": "2027-01-01T07:03:09Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4564,7 +4532,7 @@
     "domanda": "Finanza Università Salento Regione Eka | Finanza Università Salento Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 26,
     "grandi": [
      {
       "testata": "Rai News",
@@ -4574,9 +4542,9 @@
       "data": "2026-12-28T20:06:00Z"
      }
     ],
-    "controllato": "2026-12-30T23:43:35Z"
+    "controllato": "2027-01-01T07:03:17Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4624,19 +4592,19 @@
     "domanda": "Regione Campania assunzioni comandati lavoro | Regione Campania assunzioni comandati",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 15,
     "grandi": [
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
-      "titolo": "Sondaggio governatori, Fico chiude il 2026 al 60,9%: è quinto in Italia",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeXl3SlN4SFR3RWVOcFJjYTJjLVM0VGRHZFNXbDc2WlpMbkFXRGRMRFRFVmZTVm1rWEV1OW94U3RSZU1Nd1JzajM3WVl3cU15WmY5SjZTRmlZbDZTclJzU3Izc2hBTVpDUGZrakF1aUIzRlpSbTdIYnZrSDRGX3hGLVZlSnNGWHZUQnhuM3RaNWNyYkMzcldWcUhPUTdGOFU?oc=5",
-      "data": "2026-12-27T09:33:06Z"
+      "titolo": "Consiglio regionale della Campania, Manfredi annuncia i concorsi: 20 posti a selezione pubblica",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2ZTZUJ0NE41OV9KVmRMVm4ydGZmSWh0SEVfbkhJbDdVRFpzbTJwOWVzMzJwRkdIS1ktR3AyRzNfR0E3cndvdXF4UEh6TTJnd3ktbGZ2TGZPUk5xRU4zUms0Vmo4eEhKcXBaTzdEdWNzYzZIeHJSa0hvRG9reEhUVUIwVG8wb3ZmUXlFMWxsQVp2M1dfd0pOcFJ6a0w3cHZiaFhOWFZGLUxLMjFSMi15cVJvcmotbzVVVldKRFV5NEVNQQ?oc=5",
+      "data": "2026-12-29T05:56:28Z"
      }
     ],
-    "controllato": "2026-12-30T23:43:43Z"
+    "controllato": "2027-01-01T07:03:25Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4686,9 +4654,9 @@
     "errore": "",
     "risultati": 16,
     "grandi": [],
-    "controllato": "2026-12-30T23:43:51Z"
+    "controllato": "2027-01-01T07:03:33Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4739,11 +4707,11 @@
     "domanda": "Francesco Diviesti carbonizzato immediato giudizio | Francesco Diviesti carbonizzato immediato",
     "riuscito": true,
     "errore": "",
-    "risultati": 12,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-30T23:43:59Z"
+    "controllato": "2027-01-01T07:03:41Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4783,11 +4751,11 @@
     "domanda": "Palermo Torino Traffico indagati arresti | Palermo Torino Traffico indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 30,
     "grandi": [],
-    "controllato": "2026-12-30T23:44:06Z"
+    "controllato": "2027-01-01T07:03:49Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4939,9 +4907,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-31T06:35:16Z"
+    "controllato": "2027-01-01T07:07:13Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4983,9 +4951,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2026-12-31T06:35:20Z"
+    "controllato": "2027-01-01T07:07:17Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5025,11 +4993,11 @@
     "domanda": "Steven Tyler Cotronei Incendiata villetta | Steven Tyler Cotronei Incendiata",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 22,
     "grandi": [],
-    "controllato": "2026-12-31T06:35:28Z"
+    "controllato": "2027-01-01T07:07:25Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5077,13 +5045,29 @@
     "domanda": "Regione prescrizioni percorsi dedicati inutili | Regione prescrizioni percorsi dedicati",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
-    "grandi": [],
-    "controllato": "2026-12-31T06:35:36Z"
+    "risultati": 14,
+    "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Visite mediche in Campania: se non c’è posto da aprile sarà l’Asl a richiamarti",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVU1iSnFod3k4RnlBQm1xMFUxVklMRTdsUzV6ZTlSZENnSnZLdkh5OTdseG55QnFycHUxN0d1Q1RYQXFGYThWSEdWYXFIQXJrbTFzY2g5SUhLSDN6SDVTUG5ETzFlVFNyNlBkUmNEam52S0RZRHZkV2Zzd21sQ1ZvSEphNnEyc0hNYnI3NS1uc2hHUjZYSXZOaGdQV3JRcmFLU2tpM2lHM0thQ2tJTDB4alp3MWI3cUVPalo2NXRVNkZ4emJCNGZ1MU5aOE8zZVk?oc=5",
+      "data": "2026-12-31T09:02:47Z"
+     }
+    ],
+    "controllato": "2027-01-01T07:07:33Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Fanpage",
+     "titolo": "Visite mediche in Campania: se non c’è posto da aprile sarà l’Asl a richiamarti",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVU1iSnFod3k4RnlBQm1xMFUxVklMRTdsUzV6ZTlSZENnSnZLdkh5OTdseG55QnFycHUxN0d1Q1RYQXFGYThWSEdWYXFIQXJrbTFzY2g5SUhLSDN6SDVTUG5ETzFlVFNyNlBkUmNEam52S0RZRHZkV2Zzd21sQ1ZvSEphNnEyc0hNYnI3NS1uc2hHUjZYSXZOaGdQV3JRcmFLU2tpM2lHM0thQ2tJTDB4alp3MWI3cUVPalo2NXRVNkZ4emJCNGZ1MU5aOE8zZVk?oc=5",
+     "data": "2026-12-31T09:02:47Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "39986a81805db4f1": {
@@ -5532,11 +5516,21 @@
      "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2268994/il-no-di-palazzo-chigi-alla-legge-pugliese-sugli-affitti-brevi-troppi-poteri-ai-comuni-lo-stop-e-irragionevole.html",
      "pubblicato": "2026-12-30T05:23:00Z",
      "canale": "rss"
+    },
+    {
+     "id": "a0dc8248622ac09d",
+     "fonte": "repubblicasud",
+     "titolo": "Affitti brevi, così il Governo blocca la Puglia: “I Comuni non possono limitare chi vuole investire”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2026/12/30/news/affitti_brevi_governo_blocca_puglia_comuni_delega_in_bianco-425833921/",
+     "pubblicato": "2026-12-30T06:00:00Z",
+     "canale": "sitemap"
     }
    ],
    "membri": [
     "6082bdf102b06afc",
-    "f35caaf114a2509c"
+    "f35caaf114a2509c",
+    "a0dc8248622ac09d"
    ],
    "stato": "in_pagina",
    "visto_dal": "2026-12-30T17:03:33Z",
@@ -5827,9 +5821,9 @@
       "data": "2026-12-30T05:40:21Z"
      }
     ],
-    "controllato": "2026-12-30T23:40:38Z"
+    "controllato": "2027-01-01T07:03:57Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5885,11 +5879,11 @@
     "domanda": "Esaro Calabria incompiuta riconosce miraggio | Esaro Calabria incompiuta riconosce",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 5,
     "grandi": [],
-    "controllato": "2026-12-30T23:40:42Z"
+    "controllato": "2027-01-01T07:04:05Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5929,11 +5923,11 @@
     "domanda": "Vibo Romeo Provincia Pugliese Persa | Vibo Romeo Provincia Pugliese",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 19,
     "grandi": [],
-    "controllato": "2026-12-30T23:40:50Z"
+    "controllato": "2027-01-01T07:04:13Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5973,11 +5967,11 @@
     "domanda": "Melito Porto Salvo Regione ambulanza | Melito Porto Salvo Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 35,
+    "risultati": 47,
     "grandi": [],
-    "controllato": "2026-12-30T23:40:58Z"
+    "controllato": "2027-01-01T07:04:21Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6017,11 +6011,11 @@
     "domanda": "Kit Annalisa hospice accanto sposi | Kit Annalisa hospice accanto",
     "riuscito": true,
     "errore": "",
-    "risultati": 4,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2026-12-30T23:41:06Z"
+    "controllato": "2027-01-01T07:04:29Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6061,7 +6055,7 @@
     "domanda": "Anna Rosa Tarantino Bitonto ricorda | Anna Rosa Tarantino Bitonto",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 29,
     "grandi": [
      {
       "testata": "Rai News",
@@ -6071,9 +6065,9 @@
       "data": "2026-12-30T17:41:00Z"
      }
     ],
-    "controllato": "2026-12-30T23:41:14Z"
+    "controllato": "2027-01-01T07:04:37Z"
    },
-   "ultimo_controllo": "2026-12-30T23:40:14Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6121,11 +6115,11 @@
     "domanda": "Bari Franco Mario Biondi Puglia | Bari Franco Mario Biondi",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 6,
     "grandi": [],
-    "controllato": "2026-12-31T06:32:40Z"
+    "controllato": "2027-01-01T07:07:41Z"
    },
-   "ultimo_controllo": "2026-12-31T06:32:17Z",
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7042,6 +7036,50 @@
     "controllato": "2026-12-31T23:41:28Z"
    },
    "ultimo_controllo": "2026-12-31T23:39:54Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "268baaba2d3948f6": {
+   "id": "268baaba2d3948f6",
+   "sezione": "territori",
+   "notizia": {
+    "id": "268baaba2d3948f6",
+    "fonte": "lacnews24",
+    "titolo": "Guardie mediche, l’emergenza si ripete a Capodanno: la notte di San Silvestro 21 comuni senza copertura, a Pizzo per 2 giorni solo infermieri",
+    "estratto": "Dal 30 dicembre al 3 gennaio restano completamente scoperti 58 turni su 342. L’Asp cerca altre disponibilità fino all’ultimo ma ammette: «Fatto il possibile per assicurare la massima copertura»",
+    "link": "https://www.lacnews24.it/sanita/guardie-mediche-lemergenza-si-ripete-a-capodanno-la-notte-di-san-silvestro-21-comuni-senza-copertura-a-pizzo-per-2-giorni-solo-infermieri-y1glq2q1",
+    "pubblicato": "2026-12-30T16:31:52Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4c366582427002f1",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "A Vico del Gargano «31 dicembre senza 118 e guardia medica»: la denuncia del sindaco. Emergenza risolta",
+     "estratto": "«Andrò fino in fondo» nella denuncia in un post di Raffaele Sciscio. Un'ora fa il primo cittadino annuncia che il ripristino della copertura del servizio sarà possibile grazie alla disponibilità di…",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2271098/a-vico-del-gargano-31-dicembre-senza-118-e-guardia-medica-la-denuncia-del-sindaco-sui-social-emergenza-risolta.html",
+     "pubblicato": "2026-12-31T12:29:33Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "268baaba2d3948f6",
+    "4c366582427002f1"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-01T07:01:24Z",
+   "in_pagina_dal": "2027-01-01T07:01:24Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Capodanno San Silvestro Pizzo infermieri | Capodanno San Silvestro Pizzo",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 17,
+    "grandi": [],
+    "controllato": "2027-01-01T07:01:44Z"
+   },
+   "ultimo_controllo": "2027-01-01T07:01:24Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
