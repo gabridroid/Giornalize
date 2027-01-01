@@ -3902,19 +3902,11 @@
     "domanda": "Rapido Stazione Centrale 904 commemorazione | Rapido Stazione Centrale 904",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Strage Rapido 904: parenti vittime 'memoria non si cancella, verità non si prescrive'",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcXF0enZLQjdlVC1mMVlaVUU2QjY4LTl6aVFtZVJrRTFNQlVpTEhURWQya21qRkRNZTl1cnc3WFF5RW05UXpQWHJpOXVQa2hwX1NSMkRhNzFuN2haMjdOYk92MVVnbjU1OWNhaXMtX3lDdDVuc3JEWEVuR2tBTU0zSnN5VjhGNGpZWkd5a3oxNTRTOXRycUZSaVB6WnBJaEV5XzVCOHBoTlJQeExjS1phNmc4bHdGVE0yYUpKNGtZSHF1OUR3UTNoUmVqcWk2Z1N5bEo0THEtVE9ERjZoV0Z0cEgzbGM5M1hfTmFfUlJiY9IB9AFBVV95cUxPT1BTeHJiRDFlYS0tRVRBZmh6U1NYblhWZFczNHV5bHVvb3dJV280ZEd2eE5iZms5dk9OMDBPUXV5bGpxZDZXMXQxSFMtYkNCZExPMVBwdTZaQTVHOTZrNllEOXROZGpXdl9pMklyLVNaVzVXRkRhRWtVcFJhMlBZdENneTFlRVlTNjJ5WnlPRGt2RXRVZnNQTlRtdzBVa2hEaGVQODR6MUhvOWh4YUN6Q3hYeklVQUEtUHFRbHVpSEg0aGN6REd1NXNBUTM5UXQ2UkNHd3FocXBLYjdkcWdjemZpYzFFRGpVSWNEcjNmdk9BUlY3?oc=5",
-      "data": "2026-12-23T12:26:00Z"
-     }
-    ],
-    "controllato": "2026-12-31T17:19:41Z"
+    "risultati": 14,
+    "grandi": [],
+    "controllato": "2027-01-01T17:31:42Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3985,9 +3977,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-31T17:19:48Z"
+    "controllato": "2027-01-01T17:31:50Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4044,22 +4036,29 @@
    "in_pagina_dal": "2026-12-25T18:45:22Z",
    "controllo": {
     "servizio": "google_news",
-    "domanda": "Campania raffiche Allerta agitato meteo | Campania raffiche Allerta agitato",
+    "domanda": "Campania raffiche Allerta agitato meteo",
     "riuscito": true,
     "errore": "",
-    "risultati": 18,
+    "risultati": 11,
     "grandi": [
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Allerta meteo a Napoli e Campania, vento forte e mare agitato a Natale e Santo Stefano",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVDJFYm9LZFI5X2xodWt1bnIwY1luNU1abXl0VWxnZm1BeHFlQ1p5WlIyQ1J4d01STkpLbE9NQ1F1UEVFbTBjeVQyQlVtYTQ2ZmJNcFYybHdYSk81WW1HNDFfakk1dWkzalo2cENNMzQ1bkhuT0tmWEJlenJpU09kM0ZLTHBNdkRaaTcyd3ktRk9XRFM5ZE52a1d5QXJfSTdYTnhMQXh5ZE4wYmNtX3Y5MWkxR1Q0VGc?oc=5",
+      "data": "2026-12-25T11:32:22Z"
+     },
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
       "titolo": "Vento e mare agitato, allerta meteo in Campania a partire dalle 20",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzktSmJtVFVDTktzckpHWXhwUE93WGhlZFpMOV84SmNfSExFel94MWpuQTB2Q3dGd1ljQWdxVHJ1dDR0cUJnMEp3TkxsWlpPWjVFZG41QVgxREJUaGdxNDhEa013eWRrb0VKMU04RkpNTk5FelM3UHU3VFprUTZYbkNEYnZyejFjUDZGMkFRa19pR25ycXdmWnl1YVBIU2hhcnI2N1lRNjRuY3lIU19wcWM2V05kWndObVBJRVNkaloxZHZidXZXRW53VHVvNzlEQ3BBM3dzWFF5U3JVVk5POFJGVXZRU0hYcTZv0gHwAUFVX3lxTE1RZEFQaHNvaXkwSmhoa004SXgyMGV6b0hvd0lOSDFpNlYwTFF2WGlhZEJQVHotWnNjVzRQclV0bGdsS3ZFdVk4OW1NUllnSWZTXzB1eFRsU3NlR2V1ZXp4aVJUclpDY3VoaXE5MXBmWS1RX1pkVk9JZThHU2EzTDFUMnJ0Skt0OGhTdkFyc2xIUzNITGlmckZkN2JNS01PdnlWQ3laMmQ5bG5YZlZETlJnVzdteGlXWE50UW0yT2phdjNaX0NsaXgyM2h5REt6bDR1Zl81V3lvOF9MRU1tVjhSdUtMYWxzU3dlbkRRMjFmWA?oc=5",
       "data": "2026-12-25T11:49:00Z"
      }
     ],
-    "controllato": "2026-12-31T17:19:56Z"
+    "controllato": "2027-01-01T17:31:58Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4130,14 +4129,14 @@
     "domanda": "Gaetano Manfredi Avs Linea Bagnoli | Gaetano Manfredi Avs Linea",
     "riuscito": true,
     "errore": "",
-    "risultati": 13,
+    "risultati": 14,
     "grandi": [
      {
       "testata": "ANSA",
       "dominio": "ansa.it",
-      "titolo": "Bonelli, a Napoli Avs non è un soprammobile, clamoroso se non si raggiungesse intesa",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPZVpkZGphNVRCdF9oRV8yaC0xVlhhb0FPY2hYbUxjWkE4WWNYbE9ocjNLNlA1TXVhVHF6Zm4zRG5DeXgyS3FSQ21pbXQ5MGZXa0FOdHRFUzdZTU5uQVVLNWZHblFVcDZwRXZhZ0VQTkJfUnpaWS1vbm9TV0pnODk0MFh3MEpRcElZUV9nRUxUU0V1V0tBbVNYdEwyQ1JWaFJRejA5ajdPQno2bUZuVElZeVhxRU1YZDlQejkyVW1SOGdHQlh6eFJ5ZFRmQUgxaFo0OTJsbThDTVhyX1RENE5aOXIwLUZTQUM2RGN2Z2ZHV1FzMVpPaDdRVUtCVXZTT1B4OUHSAYcCQVVfeXFMTjZqTHNGaUlqUXkyQnp6S1g4emNFcllMZ3EyX0ZCWWVTWktEdkZEbVBPcEZNSmNwd25JSkVHaXQ5YUJKVmhZaGw4aXVRRlh4MDZiaVhtYkNySzg5ZGFjTHpvUTBFS3c4cDRycWI2ZGxoREhxQlFCVnlzclVqUnBMWGZKR2xLbmhfN1RHYWRBUGdDTFpucFhuUmNaakNtY0RJUUhONnh5aC1kQkF4ZU5GbkhobnJpS0U2eXA3Tld4U2dMd0g5YzlUakQzYXNYcTNMWUlGY1ktVzgwUGtlRHd0aDZnVXZscTJoNFdldi1VZEJ3ODNyY2tIX1pGT2pNd3lLaU5MNi1HemM?oc=5",
-      "data": "2026-12-22T12:33:00Z"
+      "titolo": "Strette di mano tra Manfredi, Bonelli e Fratoianni al Maschio Angioino",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdVZFUFF3dXJaakhfaEVEcHlTVlBmeXRKNzA1Y2Q5YmJmYmQ3dU1DOTVqN2NFdFVtNDRmS3JWVHlBazJ3a2pDRFdfSVNxUUI0TEN4VUxTbE9ucnZpMU9xb3oyeU5na0g5UXZYbnVVN19vSE1fc2F0Yk4wVjZ1QXBaeEJFQ0lHNXF6WVVnaW1Vc0Q3dWFBazBsQVNBdWwzaEp1bHNNb0xhdFJvTm5PdlhoMDM2ZFdzZElLSlJMUzE0SUNrUmZVc0NJYzFCUDBOV1VyckdSY0RpaDFjak9IVWdHNFBxeGhXLV9SdFhfem9DbnfSAfYBQVVfeXFMT0xubmJIR2oyOFI4dXJGQk5fZnQ4d0hBSWxrV0ZNb0NwSzAtNGpwVzJxMmVtamVfQWt6alJta3BZYTh4dWVCWndNWnI5aEo0bkdoSGdMU1o1Si1oQkRQYW1heTUwMV9qUVJGRVFaU1lhdEdhS3V0aldsbDAtS3ZjbkQ5U1dNODNNWFJPM0RHMTVjSFFNVUFfa2pjZURuRk1lS1JGTGNxUkJNdDhZOHJtRmZMSGRpLUxBY2swc24wWWlHWnFURWRCRUR5NHFGRW5YaVdNbDhuS2c5YVZtZkVuWlhlcUtSRDhmWFBQQXJEOE1FdW1ibGRB?oc=5",
+      "data": "2026-12-22T12:15:00Z"
      },
      {
       "testata": "Rai News",
@@ -4147,9 +4146,9 @@
       "data": "2026-12-22T20:26:00Z"
      }
     ],
-    "controllato": "2026-12-31T17:20:04Z"
+    "controllato": "2027-01-01T17:32:02Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4210,12 +4209,12 @@
       "dominio": "ilfoglio.it",
       "titolo": "L’Eurofighter spiegato a un pacifista",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUJHNDhRQ1JRTGlVdzRCUFJJWGFtTDRZaEQ4eWJScE5LVjMwNk1jOHkxeUh6VGRDd2pObHZZSnpVc01aTFNsYWNTZUhacGlGTE9GM05kYmZMWl9aUFJaLXk2aU1CTmJlTzZ4Wm9CR1dOVFR3aXE4eDJmLWRLYXhRS2I3VnhaeUNyRlByWVc1NWhVbmt3MXNrMlU2dlJPUQ?oc=5",
-      "data": "2026-12-22T17:02:00Z"
+      "data": "2026-12-22T08:00:00Z"
      }
     ],
-    "controllato": "2026-12-31T17:20:12Z"
+    "controllato": "2027-01-01T17:32:10Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4253,11 +4252,11 @@
     "domanda": "elezioni cenone Guida",
     "riuscito": true,
     "errore": "",
-    "risultati": 2,
+    "risultati": 1,
     "grandi": [],
-    "controllato": "2026-12-31T17:20:20Z"
+    "controllato": "2027-01-01T17:32:18Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4288,9 +4287,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-31T17:20:24Z"
+    "controllato": "2027-01-01T17:32:22Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4830,9 +4829,9 @@
       "data": "2026-12-24T09:06:55Z"
      }
     ],
-    "controllato": "2026-12-31T17:20:32Z"
+    "controllato": "2027-01-01T17:32:30Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4880,11 +4879,11 @@
     "domanda": "Ragusa Comune Ipad assessori polemica | Ragusa Comune Ipad assessori",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-31T17:20:40Z"
+    "controllato": "2027-01-01T17:32:38Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4924,7 +4923,7 @@
     "domanda": "Campania Forza Italia Denuncia Lega",
     "riuscito": true,
     "errore": "",
-    "risultati": 10,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "La Stampa",
@@ -4941,9 +4940,9 @@
       "data": "2026-12-24T15:47:47Z"
      }
     ],
-    "controllato": "2026-12-31T17:20:49Z"
+    "controllato": "2027-01-01T17:32:46Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5015,11 +5014,19 @@
     "domanda": "Bari San Nicola Vaughn DeLa | Bari San Nicola Vaughn",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
-    "grandi": [],
-    "controllato": "2026-12-31T17:20:53Z"
+    "risultati": 16,
+    "grandi": [
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Riqualificazione dello stadio San Nicola, De Laurentiis ricorre al Tar contro il Comune",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNU21Ob1RuUHUtTl9xQXpJVDBTaFIydElCaVR2S3pLOW1oZGJsX0hwVEsySms1NlF3UGFXeklwNkpKZHZDWFNldUlBMDl5TG42VVB2bnUzalFpcnhsOElaVFJzdV9UaEI0aUw5Z3RRZFlOYWlfODBkU3JRQ1pmT0R0VC05SWltbXdMQUt4VEw3WEN4aGFibkV2U3dGOU9xV1RBejlZWlNaeGNmWDE4bW5lMEdLMVFtTlRGXzIzeWFlUWRjU2hFdUNEdDk2RzZ4UUpFeDl4MnFJcV9VYnVPVm43cHZtX2tHX2dGTjA1d0dRbzNLN01xVkdMMTdzajBFMnlaVUdpTk15RnpnN3fSAZACQVVfeXFMTkVaTkVvQk9FS3RiMWZPWENxbWFxeDVMeTk2UGVENDdweFFJek51clZQTTJUTWE0UDZzWXBPMUFjd2xpNUZFR2hVVEFhTTREeW11YVdQdWFqQXlsZHlzbmhjeGl2RjgySkpXNjdUbmlsWElCcy10WWZwQzVtR3RLa3g4V1RzVzRCdnltRGc2NzlQTjFadmF4RUhpNFhucVBXYzFoY0xUR1lQQ3I4OE8wdVpLeDJCd0RIb2s4dEtobzNzWTRIYmk0S1Nab3JEMWJUaFNhWnRyWG5TeEkteENGUmdoZ1lkOVZxMVJCX1ZjcWRDa2NyYkhYWXFQZ3k2ODU1Mm55eUxZSGp3YWdmbUdvU3I?oc=5",
+      "data": "2026-12-24T15:43:00Z"
+     }
+    ],
+    "controllato": "2027-01-01T17:32:50Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5085,7 +5092,7 @@
     "domanda": "Treno Intercity Regionale 2027 confermata | Treno Intercity Regionale 2027",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "Il Messaggero",
@@ -5095,9 +5102,9 @@
       "data": "2026-12-27T10:07:45Z"
      }
     ],
-    "controllato": "2026-12-31T17:21:01Z"
+    "controllato": "2027-01-01T17:32:58Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5664,9 +5671,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2026-12-31T17:21:08Z"
+    "controllato": "2027-01-01T17:33:06Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5716,7 +5723,7 @@
     "domanda": "Sud Bari Partire chiamata giovani | Sud Bari Partire chiamata",
     "riuscito": true,
     "errore": "",
-    "risultati": 34,
+    "risultati": 35,
     "grandi": [
      {
       "testata": "ANSA",
@@ -5726,9 +5733,9 @@
       "data": "2026-12-27T14:37:00Z"
      }
     ],
-    "controllato": "2026-12-31T17:21:16Z"
+    "controllato": "2027-01-01T17:33:14Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5801,11 +5808,11 @@
     "domanda": "Brindisi San Pietro Vernotico incidenti | Brindisi San Pietro Vernotico",
     "riuscito": true,
     "errore": "",
-    "risultati": 63,
+    "risultati": 60,
     "grandi": [],
-    "controllato": "2026-12-31T17:21:25Z"
+    "controllato": "2027-01-01T17:33:22Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -5855,9 +5862,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-31T17:21:33Z"
+    "controllato": "2027-01-01T17:33:30Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5921,11 +5928,18 @@
       "titolo": "Sindaco Pietrelcina a Betlemme, il benvenuto del cardinale Pizzaballa",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT0VLMkc3NG5PYmZEdGY3TzBacEp2UUpBMWNUeTc0TFZ5VlNLVXJJVDUtN1dFdjlPc2YzWWUzVXFGc0dCY0hZMllhS1ZaZnozeXBMWG91MVpWQTdmT0tlM3VNLTRoNWtLRnFoaVhOS3ZlYU1uUE11M3k1Vk1uN2R5VGVHQURmNWZGeF9kTmI4T24xRFhpT0VvWVI2bUNqXzNpY0lNWWJsWk1vYkRhSlQ1eG5rWnJiX0xWYXR3UU5rZ21GWDhyR1lJWVJUZFZXV19VdHJYVXJJSk90LWlOTVFfVXJhMEJTZmtCamE4WTRwY9IB9AFBVV95cUxQN3RMTXgyLTF4dFhhRXA3TTdSc2FMODdKX0NCTlR6S2lYQm5LWTJ2NVd0Sk1Sa0NDRzlxRktBU0JhbjlpVGZYZU9UeWVuY3E1elF0RWU0R1hCaTVuUGd3eER6dmh0OXlhYVN3RTVmemdJOTVGWnNYdUVhbGFvc29pNmRuOV9qRERJYVhMcjBXMm9OTm9lWVZtdS1SWHdMa1Z0amYxSFRMZHhPeUFQODBzSnVld0dJUGZQcVQ1M24zZGVVanpfbzRTRS01Y1otSmUzWHdOZFBoT1MyeVUtelFHZTRfWjJuamVxVkZFaFBaM0FsOEpS?oc=5",
       "data": "2026-12-25T11:54:00Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Gemellaggio tra Pietrelcina e Betlemme nel segno della Natività",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZXZyLXNNdXp2Y3ozT05NejdLR3JKX1BkeWczVDNDVVZSNDZ1MnFERGU2VDlURHZsTDBpQ3VyNXhGMUVJUzFMdm9xVnQzRUVKZGN2c2FjdWdRY0lYdlRTYnhRZDhqOWV5TDQ4ZnNlZWJrLXpVSEpJQV9qY1hIVmhJV1JwalBPZ0tDTXhzTzFpV0N4UlJkSmxMb09QR2hTdnp2VkxyYk5jU2t2NW9HRHl0S2MyaE5OWlNfX2ZDMFFiWE4ta1NJUzJ4eHlUTlo4RnlobUxhcENvTjhyOUxyVGg4b3JaSjBhMm9JZVJ4TnczWdIB9AFBVV95cUxNaEQ2RTFNVFJqNEozcmIyMV9qXzZRMFl2Q0J6RTZ1ZEhKVjBmNUgtQ25rWWdJbFZJeDliaDU3NjlycGxwR3hDV0ZBLVdXNTQxQnk3Zl8wTGFYTTFJQXpEYXY3bWtMRXZmZ3hVZEg2dVYwUnVfYkR1blFDcUY3T09VWHpzZ3pxTEVVTWYwT0hPX0JjZUg4RjlRWEhtd3pheDhTOE1zSmkycjdUYVZacTNZbkdyeURlZWJmaUxiLTJObFMzNl9WN1RsenlfN1Y4eXdVbmgtM3BKSHpWV2ZCTE5pQUFPRkI0b2Z3cmphU2tSRUdKQkxT?oc=5",
+      "data": "2026-12-25T13:59:00Z"
      }
     ],
-    "controllato": "2026-12-31T17:21:40Z"
+    "controllato": "2027-01-01T17:33:38Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5991,7 +6005,7 @@
     "domanda": "PNRR Puglia domicilio comunità milioni | PNRR Puglia domicilio comunità",
     "riuscito": true,
     "errore": "",
-    "risultati": 24,
+    "risultati": 23,
     "grandi": [
      {
       "testata": "Il Messaggero",
@@ -6001,9 +6015,9 @@
       "data": "2026-12-28T06:53:27Z"
      }
     ],
-    "controllato": "2026-12-31T17:21:48Z"
+    "controllato": "2027-01-01T17:33:46Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6060,9 +6074,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-31T17:21:57Z"
+    "controllato": "2027-01-01T17:33:54Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6134,9 +6148,9 @@
     "errore": "",
     "risultati": 3,
     "grandi": [],
-    "controllato": "2026-12-31T17:22:13Z"
+    "controllato": "2027-01-01T17:34:02Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -6184,11 +6198,11 @@
     "domanda": "Meloni FdI Sosteniamo Tar registrato | Meloni FdI Sosteniamo Tar",
     "riuscito": true,
     "errore": "",
-    "risultati": 11,
+    "risultati": 8,
     "grandi": [],
-    "controllato": "2026-12-31T17:22:21Z"
+    "controllato": "2027-01-01T17:34:10Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -6253,9 +6267,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2026-12-31T17:22:29Z"
+    "controllato": "2027-01-01T17:34:18Z"
    },
-   "ultimo_controllo": "2026-12-31T17:16:21Z",
+   "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [
     {

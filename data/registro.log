@@ -1517,3 +1517,10 @@
 2027-01-01 07:01:28 WARNING giornalize.raccolta: irpimedia: errore con https://irpimedia.irpi.eu/feed/: feed fermo: l'ultima notizia è del 2026-12-23
 2027-01-01 07:01:28 WARNING giornalize.raccolta: libero: trovato in automatico il sitemap https://www.liberoquotidiano.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml (conviene scriverlo in sources.yaml)
 2027-01-01 07:01:41 WARNING giornalize: Fonti non raggiungibili in questo giro: irpimedia, breakingitaly, scomodo, ispi
+2027-01-01 17:29:51 WARNING giornalize.raccolta: libero: errore con https://www.liberoquotidiano.it/rss.xml: errore HTTP 404
+2027-01-01 17:29:52 WARNING giornalize.raccolta: fanpage: errore con https://www.fanpage.it/feed/: errore HTTP 403
+2027-01-01 17:29:53 WARNING giornalize.raccolta: scomodo: errore con https://scomodo.org/feed/: irraggiungibile
+2027-01-01 17:29:54 WARNING giornalize.raccolta: ispi: errore con https://www.ispionline.it/it/feed: feed fermo: l'ultima notizia è del 2024-11-29
+2027-01-01 17:29:54 WARNING giornalize.raccolta: irpimedia: errore con https://irpimedia.irpi.eu/feed/: feed fermo: l'ultima notizia è del 2026-12-23
+2027-01-01 17:29:57 WARNING giornalize.raccolta: libero: trovato in automatico il sitemap https://www.liberoquotidiano.it/arc/outboundfeeds/sitemap-news-index/?outputType=xml (conviene scriverlo in sources.yaml)
+2027-01-01 17:30:11 WARNING giornalize: Fonti non raggiungibili in questo giro: irpimedia, scomodo, ispi
