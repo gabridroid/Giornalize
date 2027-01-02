@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-01T23:45:10Z",
+ "aggiornato": "2027-01-02T06:31:31Z",
  "termometro": {
-  "ultimo_successo": "2027-01-01T23:45:10Z",
+  "ultimo_successo": "2027-01-02T06:31:31Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,237 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "b4519ff16f962b0c": {
-   "id": "b4519ff16f962b0c",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "b4519ff16f962b0c",
-    "fonte": "valigiablu",
-    "titolo": "Israele, il nuovo governo Eisenkot: fine dell’era Netanyahu o continuità?",
-    "estratto": "Nonostante il cambio di tono diplomatico, le linee guida su Gaza, insediamenti e partiti arabi sembrano confermare una continuità con il paradigma di Netanyahu.",
-    "link": "https://www.valigiablu.it/governo-eisenkot-israele-gaza-netanyahu/",
-    "pubblicato": "2026-12-23T08:23:04Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "b4519ff16f962b0c"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-26T01:14:54Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Israele Eisenkot Netanyahu continuità governo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 46,
-    "grandi": [
-     {
-      "testata": "Il Post",
-      "dominio": "ilpost.it",
-      "titolo": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MaUwycVdmWHoxbVQ0dFhPSjBKcDk1eTVfajVqUmJKZS1ETVY0Q1gxRU4xZGJfT3N3VEd6YjNSRXVmajU1MXd1Mlp2dmtUX3ZiMkliUjMyY3JzdWZrakgtWG8xRk4yNUZWWXRlUEpJNzZPOGt1?oc=5",
-      "data": "2026-12-21T09:06:52Z"
-     },
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc1Z3UkRabUthN0hwY1Y4XzJfeWIzcEFvdW0xVFRJZ3N3eHRXWV8waVg5cm9aOW5WeEhqUWItYnQySUhMMnZsLWJwX2trMFA5V3A5NjlFdWFIQzFCdlhKaUc5SFVZZ0wwLS1rX3JnUU1mYmxibDMwYnNubmRHWDdnSXFyZFp4a2RnazhGbk4wTXp1dEI1TjFteG4xa2cxRGxBYmc1ak42MG1hSEpoNVJkVW42OXFfaDU3REtsSW5WNDg2S0pUYWREaDJ3UUZubXNlSzl2VURxVHRaQXFYckZBOGwyMUVlMUp0YlB3ZmFtOU9WUC1HS1VSb1Z2Um93T0N6S2fSAYcCQVVfeXFMUF92LUszUjFqRHJLRlAzdUFEdWgyRVd2bFRILXlESDJ6REc4Y0RHR2NGMTVvTUdYcG9jUDBnX0tSWlBQRUtLVFVUTnZ1QXB3LUFISV9tbzF2Njl0V1MyVFZsS0ZQa0dueG9tZV9SaG1icGF5SDF3YXRXdFVCOE9tVEdoMm9rTHF3NWUzWEk0UE8xZ21yamVVc2FSTmdpSmoySFU3a2VialB6Nms2YjcyaU5BY3k0enBvc0EtLV9OYlBHVUtzQnd2RHBzb0pQRTlVcmtuTGpVVE9OekRXNlQwbTNpb2dINmw2Q0pkbzhyVzVuZUtlaVVxYkt1cXk0TXlUaDBTTzVUZnc?oc=5",
-      "data": "2026-12-21T09:17:00Z"
-     },
-     {
-      "testata": "Open",
-      "dominio": "open.online",
-      "titolo": "Minacce di morte a Yair Golan: ora Israele teme «l'Intifada di Netanyahu». E Eisenkot vola da Trump - I video",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTYtdkU1ZWNiNVRXM3VtdkxxUE5kaGxLSUVuQ19rN1ZyMDVyRFNqRHBqTG9ITkJXc3RqTm5lYnJEZi1OOTlJMWlWVFhjeW5sb2NFVVR6ZHpqRWhCQjhFeEViVGEtU3F0TW1vQkpYVWRsWDJDUEZzT2RheXFvTnhEbTFhNWpXSXdMUmhNbDlXTWZ2bjBjZzVoRzBtQ1lsTUdQ?oc=5",
-      "data": "2026-12-21T11:37:29Z"
-     },
-     {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQk5RZ0I4eldtNVlPZ3dFLTRCRmtPR2NhZV9WMGdxY0ViTEFDQ0QzVEVuT2xXSS1aWVBEZkhzNl85U0o2SmZXVkZWUTNLOUh6Y1g3c29TaWtqS2prQ1dFX2hQZmdRUW0zU0xOcHpDMHByU0V3WWdKZHJSb2piMlBJMkJxa1dmc0ViZWVtVllwU2kwUmt5b3BUaGRVYmdHd2dxWm9zTS1Db2lvQlA4R0M4SjRn?oc=5",
-      "data": "2026-12-21T23:10:00Z"
-     },
-     {
-      "testata": "Domani",
-      "dominio": "editorialedomani.it",
-      "titolo": "Eisenkot vola negli Usa: «Trump è il più grande amico di Israele»",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOUJ5OUVjSjM0U0pfR2ZVYjZ4d0FNUWVXX3hIOWJIT2N4dVZmdlpNYlpIUkpRbjRxRTdWUDk4N09XdHMwQXQ1LVF3b2tqNzVkZXVDZ2pJVmVjM091QkMwVndlWGc1MnZ2YlRER2ZZWjBGby1PWnBRbEtERjluTXdRVk8wQXdDRnRzYzNSM2Z4MjVzeEpzdl94aGtOYW9mU205S2FWRkxOamhQQVU5Q3pLVDlxb3ZGa2NvTU8xV3RyVkhjYVB0T1AyRmZVYlhkOFpSUVNuOGVTOXRCTmRNUFFQNUh6RmZYb3lj?oc=5",
-      "data": "2026-12-22T07:08:00Z"
-     },
-     {
-      "testata": "La Stampa",
-      "dominio": "lastampa.it",
-      "titolo": "Trump abbraccia Eisenkot e accusa Netanyahu: “Vuole sabotare il summit e il governo”",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbThTWXVuX3JYSDJtNE9iUTZ5QjQ3cHdvOTRWUWZrTUhSdWxNOThlanJLRXVGTThiMTZLcnNFQnpCNGVmU3lnOEMyS3ItcmNEUEVpLTAxa0oxMGd6WEZUM0dQZDVrVl94MkRYYncxejBFbTFFYkp3NjZlei1KOEMyajdqZ2M0dmJjTmktbXlhU3ZsbDh0Q3BOTk9YVFZrYnJRSjZORFctSWQ4dmJ6czIxM0RMN1g2Uk53M2o4SWhVUE5NQjZvS3NwMjdlekZWSDdUZnJteEpmdG1PV2c?oc=5",
-      "data": "2026-12-22T19:21:00Z"
-     },
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "Israele, Eisenkot vola da Trump. Che attacca l’ex amico Netanyahu: “Vuole sabotare il nuovo governo”",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGdxU3Zxb3pLc3k3dmtmbDVHUnhCNjVtcUlvVUQ4TEo4dzFPREgwSDlYNHdVbG1UMmlyNlc1QTdrakd6NE5GRFJEMjd3Y1hza1pfZmxFUUg0ak1Ga0JJdG1WWmdrNmpCRG1maXVZam83YVVYTGVYRG5aRjNxTE56bmJrRHhfQ2x3Zi1UU0pfZzExOWwyTmtoTzhn?oc=5",
-      "data": "2026-12-22T20:20:39Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Trump scarica Netanyahu: \"Cerca di sabotare il governo di Eisenkot\". Domani l'incontro con il nuovo primo ministro",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVYRkc3czBqTnBxNXVSajRBYzI1ZmkzbEg5T2lpYkdFdGxHaklxNXVtZGVFUmZ4cWVtQ0owdGhXSnUtQjdaYmtZbjJLdGNyRGU1RDB3WFlFaE94djV0eFBKbG9HTV9KR0NQR3NEUnlwcFJKSllrUmJuS3VTRjE0LWN3VXFkSHdGOXRMd3lCOEZCd0REM3ExQ0dHV0hLeXVmZVZGZjk4aUtCTXI4cDV2RUtZazhWbnBhTUVjSDJJbGZGMEx0ZXJfa1hnSGtYTGVqWnFxTERRQQ?oc=5",
-      "data": "2026-12-22T21:54:31Z"
-     },
-     {
-      "testata": "Il Messaggero",
-      "dominio": "ilmessaggero.it",
-      "titolo": "L'editoriale/ Gaza e il nuovo (fragile) corso di Israele",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkt1ekZTY3pmc1N0b2VRWkhUTlRvbzlVRFcxTUF3bjRXaE9KMkVybUF5TU9zWHBscWNCbkRvbFFKV3Ffb1Vsb3ZmVV91aFk4VnZ2UkxnX1BJUmRsaXBSaU01bFg3UkNVT3U5UXJuTVpWUERWUUdKbU9YOHY2bk82MS1Yamw5RnFlcndRQVNHcEh0VDFnOHBtc21IYUVxV2J4ZlhKNlV4bmhkbFpYU2dudG94WDDSAa4BQVVfeXFMUFpmRnNCU2V4cjA0eGJ1dy1IUjd1Y0NITWhFNzFfZ1pNdUtsYkVJUDVwellRd3RIQmZLRWMyaEtLUDlZeTZ6eFhpMldVLWVvOTM3a3BkUE44RElIUGhNRHJNSHUzcy0xNU5oSWpZTWJ4V2lkWER1SVNXVFRBdk1VeXZaLXRuWTJMbDl5c0pYektTWnlpa0l5eGI3OVpYSGkzTzFEbmRocDR5WklROWVB?oc=5",
-      "data": "2026-12-23T00:11:06Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Pasdaran: sei petroliere in fiamme nello Stretto di Hormuz. Beirut paralizzata dalle proteste",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNjdlcFdvRzQwVjlRRGVuZGRTZ2lZNVZFZEVfTWpyeGFXM3F3a2NieFIyZW1qV2tBOEZDd0FVM3owYWoyNFl5U1A3X0xXT2VZaDJKRldtbXhuRXVmM195Q2xGNm9rUkhDbU8tQVRWR3A1eE5hYTNYODA3WHVaTUNMTTJPNnlPcGRDcTgwcm00SU01UDc1NmVqNGU5cnBCbzktdkJkSTB0Wm4xSld6Snh2MGdfQWxwcnFKOU90LWJMM0c3QlM3YWtuMHNNSTUtLXQyWG8tWXRqRENFSk42SFVCYVJDNVV5NV9mTTNpU1FwYTTSAfYBQVVfeXFMUEQ0UzRFVHpWSm1QR1hNbUZ1d2tqNmRhMzJWQmV6bTRqNi11Tzg5Z0RCWjBLZFUxdjBCNlFsSmdHaDdJZlRpV0xhMlA0ZWQycUJYSndBVjJzMW51UXZ5Q3hnQ21YandWT2dNV21jU0t3WTdIeUF6Z2VMY1BqaGRSUlhtNlZ0Q2pxal9MUFpQcWRZNlREWEptQUduVE9zLVpFUlRLcGxiTk5VM2ZMZGpYc1dKZTlveWhsUEFWOUhObXlGX3FWZmZIYzlsb0lVeXl5TUhmODVpRFhGV2tSanVoTndnZ2cxWHJVQXR6QVVDVVZhQnZWbFV3?oc=5",
-      "data": "2026-12-23T22:25:00Z"
-     },
-     {
-      "testata": "La Verità",
-      "dominio": "laverita.info",
-      "titolo": "Israele, Eisenkot: «No a violenze e razzismo». Con Trump prepara la strategia di guerra",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fNU40UHJWaW4taW5zcmJUbU1VMFRnX3BkR1RpSGRtRlR3LW1COVJRVlR4ejQ2UElpeXBYdHZOYzVPS3JmYy1vSWlSYzNGekE0QUNyb1N5c1dsSG1Vc3gtWFQweV9YOTZXaW4ya29R?oc=5",
-      "data": "2026-12-25T15:56:25Z"
-     }
-    ],
-    "controllato": "2026-12-26T01:15:09Z"
-   },
-   "ultimo_controllo": "2026-12-26T01:14:54Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Post",
-     "titolo": "Netanyahu sta aizzando le violenze nelle proteste contro il governo israeliano?",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MaUwycVdmWHoxbVQ0dFhPSjBKcDk1eTVfajVqUmJKZS1ETVY0Q1gxRU4xZGJfT3N3VEd6YjNSRXVmajU1MXd1Mlp2dmtUX3ZiMkliUjMyY3JzdWZrakgtWG8xRk4yNUZWWXRlUEpJNzZPOGt1?oc=5",
-     "data": "2026-12-21T09:06:52Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "ANSA",
-     "titolo": "Scontro tra Netanyahu ed Eisenkot sull'Iran prima del vertice con Trump",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc1Z3UkRabUthN0hwY1Y4XzJfeWIzcEFvdW0xVFRJZ3N3eHRXWV8waVg5cm9aOW5WeEhqUWItYnQySUhMMnZsLWJwX2trMFA5V3A5NjlFdWFIQzFCdlhKaUc5SFVZZ0wwLS1rX3JnUU1mYmxibDMwYnNubmRHWDdnSXFyZFp4a2RnazhGbk4wTXp1dEI1TjFteG4xa2cxRGxBYmc1ak42MG1hSEpoNVJkVW42OXFfaDU3REtsSW5WNDg2S0pUYWREaDJ3UUZubXNlSzl2VURxVHRaQXFYckZBOGwyMUVlMUp0YlB3ZmFtOU9WUC1HS1VSb1Z2Um93T0N6S2fSAYcCQVVfeXFMUF92LUszUjFqRHJLRlAzdUFEdWgyRVd2bFRILXlESDJ6REc4Y0RHR2NGMTVvTUdYcG9jUDBnX0tSWlBQRUtLVFVUTnZ1QXB3LUFISV9tbzF2Njl0V1MyVFZsS0ZQa0dueG9tZV9SaG1icGF5SDF3YXRXdFVCOE9tVEdoMm9rTHF3NWUzWEk0UE8xZ21yamVVc2FSTmdpSmoySFU3a2VialB6Nms2YjcyaU5BY3k0enBvc0EtLV9OYlBHVUtzQnd2RHBzb0pQRTlVcmtuTGpVVE9OekRXNlQwbTNpb2dINmw2Q0pkbzhyVzVuZUtlaVVxYkt1cXk0TXlUaDBTTzVUZnc?oc=5",
-     "data": "2026-12-21T09:17:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Open",
-     "titolo": "Minacce di morte a Yair Golan: ora Israele teme «l'Intifada di Netanyahu». E Eisenkot vola da Trump - I video",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTYtdkU1ZWNiNVRXM3VtdkxxUE5kaGxLSUVuQ19rN1ZyMDVyRFNqRHBqTG9ITkJXc3RqTm5lYnJEZi1OOTlJMWlWVFhjeW5sb2NFVVR6ZHpqRWhCQjhFeEViVGEtU3F0TW1vQkpYVWRsWDJDUEZzT2RheXFvTnhEbTFhNWpXSXdMUmhNbDlXTWZ2bjBjZzVoRzBtQ1lsTUdQ?oc=5",
-     "data": "2026-12-21T11:37:29Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Adnkronos",
-     "titolo": "Trump-Eisenkot, oggi il primo incontro: al centro Iran, Gaza e futuro rapporti Usa-Israele",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQk5RZ0I4eldtNVlPZ3dFLTRCRmtPR2NhZV9WMGdxY0ViTEFDQ0QzVEVuT2xXSS1aWVBEZkhzNl85U0o2SmZXVkZWUTNLOUh6Y1g3c29TaWtqS2prQ1dFX2hQZmdRUW0zU0xOcHpDMHByU0V3WWdKZHJSb2piMlBJMkJxa1dmc0ViZWVtVllwU2kwUmt5b3BUaGRVYmdHd2dxWm9zTS1Db2lvQlA4R0M4SjRn?oc=5",
-     "data": "2026-12-21T23:10:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Domani",
-     "titolo": "Eisenkot vola negli Usa: «Trump è il più grande amico di Israele»",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOUJ5OUVjSjM0U0pfR2ZVYjZ4d0FNUWVXX3hIOWJIT2N4dVZmdlpNYlpIUkpRbjRxRTdWUDk4N09XdHMwQXQ1LVF3b2tqNzVkZXVDZ2pJVmVjM091QkMwVndlWGc1MnZ2YlRER2ZZWjBGby1PWnBRbEtERjluTXdRVk8wQXdDRnRzYzNSM2Z4MjVzeEpzdl94aGtOYW9mU205S2FWRkxOamhQQVU5Q3pLVDlxb3ZGa2NvTU8xV3RyVkhjYVB0T1AyRmZVYlhkOFpSUVNuOGVTOXRCTmRNUFFQNUh6RmZYb3lj?oc=5",
-     "data": "2026-12-22T07:08:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "La Stampa",
-     "titolo": "Trump abbraccia Eisenkot e accusa Netanyahu: “Vuole sabotare il summit e il governo”",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbThTWXVuX3JYSDJtNE9iUTZ5QjQ3cHdvOTRWUWZrTUhSdWxNOThlanJLRXVGTThiMTZLcnNFQnpCNGVmU3lnOEMyS3ItcmNEUEVpLTAxa0oxMGd6WEZUM0dQZDVrVl94MkRYYncxejBFbTFFYkp3NjZlei1KOEMyajdqZ2M0dmJjTmktbXlhU3ZsbDh0Q3BOTk9YVFZrYnJRSjZORFctSWQ4dmJ6czIxM0RMN1g2Uk53M2o4SWhVUE5NQjZvS3NwMjdlekZWSDdUZnJteEpmdG1PV2c?oc=5",
-     "data": "2026-12-22T19:21:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Israele, Eisenkot vola da Trump. Che attacca l’ex amico Netanyahu: “Vuole sabotare il nuovo governo”",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGdxU3Zxb3pLc3k3dmtmbDVHUnhCNjVtcUlvVUQ4TEo4dzFPREgwSDlYNHdVbG1UMmlyNlc1QTdrakd6NE5GRFJEMjd3Y1hza1pfZmxFUUg0ak1Ga0JJdG1WWmdrNmpCRG1maXVZam83YVVYTGVYRG5aRjNxTE56bmJrRHhfQ2x3Zi1UU0pfZzExOWwyTmtoTzhn?oc=5",
-     "data": "2026-12-22T20:20:39Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Trump scarica Netanyahu: \"Cerca di sabotare il governo di Eisenkot\". Domani l'incontro con il nuovo primo ministro",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQclVYRkc3czBqTnBxNXVSajRBYzI1ZmkzbEg5T2lpYkdFdGxHaklxNXVtZGVFUmZ4cWVtQ0owdGhXSnUtQjdaYmtZbjJLdGNyRGU1RDB3WFlFaE94djV0eFBKbG9HTV9KR0NQR3NEUnlwcFJKSllrUmJuS3VTRjE0LWN3VXFkSHdGOXRMd3lCOEZCd0REM3ExQ0dHV0hLeXVmZVZGZjk4aUtCTXI4cDV2RUtZazhWbnBhTUVjSDJJbGZGMEx0ZXJfa1hnSGtYTGVqWnFxTERRQQ?oc=5",
-     "data": "2026-12-22T21:54:31Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Il Messaggero",
-     "titolo": "L'editoriale/ Gaza e il nuovo (fragile) corso di Israele",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNkt1ekZTY3pmc1N0b2VRWkhUTlRvbzlVRFcxTUF3bjRXaE9KMkVybUF5TU9zWHBscWNCbkRvbFFKV3Ffb1Vsb3ZmVV91aFk4VnZ2UkxnX1BJUmRsaXBSaU01bFg3UkNVT3U5UXJuTVpWUERWUUdKbU9YOHY2bk82MS1Yamw5RnFlcndRQVNHcEh0VDFnOHBtc21IYUVxV2J4ZlhKNlV4bmhkbFpYU2dudG94WDDSAa4BQVVfeXFMUFpmRnNCU2V4cjA0eGJ1dy1IUjd1Y0NITWhFNzFfZ1pNdUtsYkVJUDVwellRd3RIQmZLRWMyaEtLUDlZeTZ6eFhpMldVLWVvOTM3a3BkUE44RElIUGhNRHJNSHUzcy0xNU5oSWpZTWJ4V2lkWER1SVNXVFRBdk1VeXZaLXRuWTJMbDl5c0pYektTWnlpa0l5eGI3OVpYSGkzTzFEbmRocDR5WklROWVB?oc=5",
-     "data": "2026-12-23T00:11:06Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Pasdaran: sei petroliere in fiamme nello Stretto di Hormuz. Beirut paralizzata dalle proteste",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNjdlcFdvRzQwVjlRRGVuZGRTZ2lZNVZFZEVfTWpyeGFXM3F3a2NieFIyZW1qV2tBOEZDd0FVM3owYWoyNFl5U1A3X0xXT2VZaDJKRldtbXhuRXVmM195Q2xGNm9rUkhDbU8tQVRWR3A1eE5hYTNYODA3WHVaTUNMTTJPNnlPcGRDcTgwcm00SU01UDc1NmVqNGU5cnBCbzktdkJkSTB0Wm4xSld6Snh2MGdfQWxwcnFKOU90LWJMM0c3QlM3YWtuMHNNSTUtLXQyWG8tWXRqRENFSk42SFVCYVJDNVV5NV9mTTNpU1FwYTTSAfYBQVVfeXFMUEQ0UzRFVHpWSm1QR1hNbUZ1d2tqNmRhMzJWQmV6bTRqNi11Tzg5Z0RCWjBLZFUxdjBCNlFsSmdHaDdJZlRpV0xhMlA0ZWQycUJYSndBVjJzMW51UXZ5Q3hnQ21YandWT2dNV21jU0t3WTdIeUF6Z2VMY1BqaGRSUlhtNlZ0Q2pxal9MUFpQcWRZNlREWEptQUduVE9zLVpFUlRLcGxiTk5VM2ZMZGpYc1dKZTlveWhsUEFWOUhObXlGX3FWZmZIYzlsb0lVeXl5TUhmODVpRFhGV2tSanVoTndnZ2cxWHJVQXR6QVVDVVZhQnZWbFV3?oc=5",
-     "data": "2026-12-23T22:25:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "La Verità",
-     "titolo": "Israele, Eisenkot: «No a violenze e razzismo». Con Trump prepara la strategia di guerra",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fNU40UHJWaW4taW5zcmJUbU1VMFRnX3BkR1RpSGRtRlR3LW1COVJRVlR4ejQ2UElpeXBYdHZOYzVPS3JmYy1vSWlSYzNGekE0QUNyb1N5c1dsSG1Vc3gtWFQweV9YOTZXaW4ya29R?oc=5",
-     "data": "2026-12-25T15:56:25Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "7e4215405d5405d7": {
-   "id": "7e4215405d5405d7",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "7e4215405d5405d7",
-    "fonte": "facta",
-    "titolo": "Questo servizio della BBC in cui l’ex ministro della difesa ucraino accusa Zelensky di corruzione è falso",
-    "estratto": "È un video generato con l’intelligenza artificiale e rilanciato dalla propaganda russa",
-    "link": "https://www.facta.news/antibufale/bbc-fedorov-accusa-zelensky-di-corruzione",
-    "pubblicato": "2026-12-23T12:27:25Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "7e4215405d5405d7"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T01:14:54Z",
-   "in_pagina_dal": "2026-12-26T01:14:54Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "BBC Zelensky corruzione servizio ministro | BBC Zelensky corruzione servizio",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 2,
-    "grandi": [],
-    "controllato": "2027-01-01T07:01:49Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "dd957243c4c4eda7": {
    "id": "dd957243c4c4eda7",
    "sezione": "territori",
@@ -7025,7 +6794,15 @@
      "da": "termometro"
     }
    ],
-   "grandi_nei_feed": []
+   "grandi_nei_feed": [
+    {
+     "testata": "Corriere della Sera",
+     "titolo": "Maltempo, allerta arancione nellaToscana nord-ovest per pioggia e vento",
+     "link": "https://corrierefiorentino.corriere.it/notizie/cronaca/27_gennaio_01/maltempo-allerta-arancione-nella-toscana-nord-ovest-per-pioggia-e-vento-f35b58ee-35e8-4ef7-ac2d-c4d8a1cb2xlk.shtml",
+     "data": "2027-01-01T15:21:33Z",
+     "da": "feed"
+    }
+   ]
   },
   "c2dc08af892f7cfa": {
    "id": "c2dc08af892f7cfa",
@@ -7102,6 +6879,144 @@
    "ultimo_controllo": "2027-01-01T17:29:50Z",
    "tentativi_falliti": 0,
    "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "058956acdd87db53": {
+   "id": "058956acdd87db53",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "058956acdd87db53",
+    "fonte": "facta",
+    "titolo": "Questa non è una manifestazione a Cuba per festeggiare l’attacco statunitense",
+    "estratto": "È una protesta dello scorso marzo in una città cubana contro il carovita e i blackout",
+    "link": "https://www.facta.news/antibufale/manifestazione-cuba-per-festeggiare-attacco-statunitense",
+    "pubblicato": "2026-12-30T10:48:47Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "058956acdd87db53"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2027-01-02T06:31:31Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Cuba manifestazione statunitense festeggiare attacco",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 46,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "I dem contro l'attacco a Cuba, 'è incostituzionale'",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjFMODZqdXdzR29iMjZfSTVLN3ZNMjZ0ZEZNVGlrdkJlYXFDS3FxdXJBb3IwS2xDN1VyeVFfamQyb2VuT1kzU2NveVpMdzZseG4xLVBGc3Y0REdZQTcySl9KcE9VVmpEelhqcDV1b2JSUDJKSUtnSzRTTkR6VWZUVkVWNjBFM3AzeUNpekthTkpIWnhBX2JqMVBieWEtM2MyVDVwUU9yTDVNVnpFS0tLMm9vQ29xRmdxYjhadW5fTTBUajJiZWNtb3dPeXRkTmxkenBQdDhMNDNPVGhSSkJUTjZMZk9CQdIB6wFBVV95cUxQZjhxb0JFQ2piejBmbkxNU0I0SzVWalhBYlhDMmZGZVh6UVg3cl9DcnJtUzlCb0p6VW9sb2lOd3hEa3NuaXpwRlhLcnBxZ0VxMlYxd2lTOGgtRV9ydFdoNVQ0LW03WEJnd21mVDAxcVV2dzdBNTFiSTNGUU5HTHQxYkk2STVnaHdBaGJaTXR5aEJ2S2g3R2NnXzBXMTdSWlpqbVFWdVFWT0tEUWhPcEw2OXhkR3duVEtYT1h6TURtUEtVVXdCR2JLaHEzS0RCM2FvQzJxZUxKa1FLZlllY1FHTnFIS01kMGNwaUVF?oc=5",
+      "data": "2026-12-28T09:28:00Z"
+     },
+     {
+      "testata": "Rai News",
+      "dominio": "rainews.it",
+      "titolo": "Le manifestazioni per Cuba in Italia: da Milano a Palermo in piazza contro la guerra di Trump",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdE9BV3Uzai1qUmxTNXZYLW5Pcm90OW00NkxRMDRTMTFsZndFUjYxWXdCRXdCQ1lWZmFrU2hBalBzc0tPUGxlbjdVRmF0NnVhaTNUT1hiVDJhQjNlYlVTY1ZLM3NQZlRfdEZfcFJjeW9wdTVDWE8wbElFcWJyWnFEWmNwalRkeHlOZWxzSk83QXZVNVF2R2Z0R3FNZUtvMXJ1eHJLcGcyaGtPOTBEZEE3UG90bXRkanZHRTdQdXJkeFU5MG5mVlZybHh4YUZTbzg3N1VmVEFCRWJ5c2R3ZUZfU3diYW9vZjRqOGxQQjI3MUpKbm0tTDRfUkkxRWxuazFDcnR2MNIBigJBVV95cUxPRmV3VlAyOWZLNS1Ya29fb2dLeDBTZVBSc2NtU1ZIdzJYdUltV0E2RDNSX1A2RXIxb3hLVFFNU3F3azNJcjdGeUk4aXpBUjhYS3lSby14Y1hxUjRkY1hTQ2l2R2lqSC1rb1RJMGxiMERPZm1CWDJEaTZsam5UMk9vN2lVbkVaSXRPM2t6dVdQOExLLXQzUV91cjFKcVR4QmZDTnM3NjBEc1Q2bE9MUTJqUTFzZVIzTzBfTC1FNHpGVldDaE0wbGRHcGsxaHF3c0t0c3BoOXhtUXp0RjYteDZhSF9CcEpHTjRRb1VnbTh6c3BYeXZGVTJsX0NidzJJd3ZSQXc0TGY0X3J3QQ?oc=5",
+      "data": "2026-12-28T14:29:00Z"
+     },
+     {
+      "testata": "Adnkronos",
+      "dominio": "adnkronos.com",
+      "titolo": "Attacco a Cuba, proteste sotto l'ambasciata Usa a Roma - Video",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkpvT3ZEYUV2SlFubjZKczlaalJueWdjbVR2RE92M0tvLVY2TXlHaUNoZS1RWkF2WXdldER5VUNUWEVkVXhWbW5Wa0VtWXZEZ0o5T3RMT09QWkQ1WjZENlVJbVgyYmtxRGhMMUp2NkxtQWllVWYxeGRtdkhoNmtubVZOQUt4bkMwNGxVTGdWeEE0TkRWVm9RMUlpVHBiaXdMVk9TMm1uTW9JeHBjWDFCWlBXMGZPUQ?oc=5",
+      "data": "2026-12-28T16:31:00Z"
+     },
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "«A Cuba si vive bene, governo Usa terrorista». Proteste a Palermo dopo l'attacco statunitense",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWpFMlB0WmtZWWFVXzB2cGgtX0lCUFo3UjFMTllYQ2NwYmJWaVd4N29lWnEyQ1pZYkk1Y3NXellGNERwS295bldjUTFyc1ZMMTdTMjZaUFgtSHY0UlB2TXl4UzFGdERsSkpMT2ZwT3FZMHdJcU54X283dDRRTXNidjhIbXlzZHPSAYIBQVVfeXFMT2tVMHpPTnlncno0aWk3TU9JSV9Zc0owc3g3LVFJc3ZITFNjTkJHb1FJLU9zbWxELTg3aHZvckpZZ3B0djZmSWhNNGxzcllsZWFNSTVrdWhPTzIyenYyeGZjVE5ORXdpQjJodUtNODNpdU0tdnlBaUI1eGhFWkMzTHR0Zw?oc=5",
+      "data": "2026-12-28T18:15:50Z"
+     },
+     {
+      "testata": "Il Giornale",
+      "dominio": "ilgiornale.it",
+      "titolo": "Cortocircuito rosso: il Pd manifesta per Cuba e viene fischiato dalla stessa piazza di sinistra",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnA3NFF1TVZQU2tmQzFyLU9OQndDaFE1ZS1sbmZmSEwxc1UzZEZEZndBVTdrQlpGVC1sYVZWZE8tM1JicGpFTnlIYmhNcnVxc21jdURCNWZERkhHMTRkMHBxdG9BbERFVzBTbkg4TVR6X3Q2a0c1TmZLVU8wX3JqWllLbVFBRzMtalJSRHVmY2JibjV1YUxsQXM2UU51QTdYZGlzbTBleW0tV2hYT0VLc1RzUmgxbi0zYjB5QVh2TEltYkljTmd1WEo1U1laeGx1?oc=5",
+      "data": "2026-12-28T20:33:37Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2syeC1IczJ3NzJrOXIxQnY3M0twZTJ3WVBmZXgweWFPdk55eTFjZ0FXUFhXWWdGX2JjcV9uUkMtMFdxN3Z6bkVlQXg4Q2xYVlRid0pESEZTSXNibzl3TFBVaHdIMHpjT1JwcFRpbTVOampUYVJNYi14TzFKVE41bEluZ19FLWpham9XeS1HdkR5dWc?oc=5",
+      "data": "2026-12-30T09:57:44Z"
+     },
+     {
+      "testata": "La Stampa",
+      "dominio": "lastampa.it",
+      "titolo": "Presidio pro Cuba in piazza Cavour: “La nostra solidarietà dopo l’attacco statunitense”",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUtpbjh3eDhqVDNrWG1PaE9tMEpZM0NFbF9JYXBLdkxISko5WHdKVlNWY19RUHNMLUNINlhGQmc0TU9UQmZnS0U4VjU5aW5KOFVZVFFkWUUtUzBKdkVVeE95OEZmWmVhRUNEX2M2ZDV0b0JNbU5iZGVFMllrUjFTQVFfdFlLSG9GeGM1bDVmUy01emZkWDFDMg?oc=5",
+      "data": "2026-12-30T17:52:00Z"
+     }
+    ],
+    "controllato": "2027-01-02T06:31:56Z"
+   },
+   "ultimo_controllo": "2027-01-02T06:31:31Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "I dem contro l'attacco a Cuba, 'è incostituzionale'",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjFMODZqdXdzR29iMjZfSTVLN3ZNMjZ0ZEZNVGlrdkJlYXFDS3FxdXJBb3IwS2xDN1VyeVFfamQyb2VuT1kzU2NveVpMdzZseG4xLVBGc3Y0REdZQTcySl9KcE9VVmpEelhqcDV1b2JSUDJKSUtnSzRTTkR6VWZUVkVWNjBFM3AzeUNpekthTkpIWnhBX2JqMVBieWEtM2MyVDVwUU9yTDVNVnpFS0tLMm9vQ29xRmdxYjhadW5fTTBUajJiZWNtb3dPeXRkTmxkenBQdDhMNDNPVGhSSkJUTjZMZk9CQdIB6wFBVV95cUxQZjhxb0JFQ2piejBmbkxNU0I0SzVWalhBYlhDMmZGZVh6UVg3cl9DcnJtUzlCb0p6VW9sb2lOd3hEa3NuaXpwRlhLcnBxZ0VxMlYxd2lTOGgtRV9ydFdoNVQ0LW03WEJnd21mVDAxcVV2dzdBNTFiSTNGUU5HTHQxYkk2STVnaHdBaGJaTXR5aEJ2S2g3R2NnXzBXMTdSWlpqbVFWdVFWT0tEUWhPcEw2OXhkR3duVEtYT1h6TURtUEtVVXdCR2JLaHEzS0RCM2FvQzJxZUxKa1FLZlllY1FHTnFIS01kMGNwaUVF?oc=5",
+     "data": "2026-12-28T09:28:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Rai News",
+     "titolo": "Le manifestazioni per Cuba in Italia: da Milano a Palermo in piazza contro la guerra di Trump",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdE9BV3Uzai1qUmxTNXZYLW5Pcm90OW00NkxRMDRTMTFsZndFUjYxWXdCRXdCQ1lWZmFrU2hBalBzc0tPUGxlbjdVRmF0NnVhaTNUT1hiVDJhQjNlYlVTY1ZLM3NQZlRfdEZfcFJjeW9wdTVDWE8wbElFcWJyWnFEWmNwalRkeHlOZWxzSk83QXZVNVF2R2Z0R3FNZUtvMXJ1eHJLcGcyaGtPOTBEZEE3UG90bXRkanZHRTdQdXJkeFU5MG5mVlZybHh4YUZTbzg3N1VmVEFCRWJ5c2R3ZUZfU3diYW9vZjRqOGxQQjI3MUpKbm0tTDRfUkkxRWxuazFDcnR2MNIBigJBVV95cUxPRmV3VlAyOWZLNS1Ya29fb2dLeDBTZVBSc2NtU1ZIdzJYdUltV0E2RDNSX1A2RXIxb3hLVFFNU3F3azNJcjdGeUk4aXpBUjhYS3lSby14Y1hxUjRkY1hTQ2l2R2lqSC1rb1RJMGxiMERPZm1CWDJEaTZsam5UMk9vN2lVbkVaSXRPM2t6dVdQOExLLXQzUV91cjFKcVR4QmZDTnM3NjBEc1Q2bE9MUTJqUTFzZVIzTzBfTC1FNHpGVldDaE0wbGRHcGsxaHF3c0t0c3BoOXhtUXp0RjYteDZhSF9CcEpHTjRRb1VnbTh6c3BYeXZGVTJsX0NidzJJd3ZSQXc0TGY0X3J3QQ?oc=5",
+     "data": "2026-12-28T14:29:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Adnkronos",
+     "titolo": "Attacco a Cuba, proteste sotto l'ambasciata Usa a Roma - Video",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRkpvT3ZEYUV2SlFubjZKczlaalJueWdjbVR2RE92M0tvLVY2TXlHaUNoZS1RWkF2WXdldER5VUNUWEVkVXhWbW5Wa0VtWXZEZ0o5T3RMT09QWkQ1WjZENlVJbVgyYmtxRGhMMUp2NkxtQWllVWYxeGRtdkhoNmtubVZOQUt4bkMwNGxVTGdWeEE0TkRWVm9RMUlpVHBiaXdMVk9TMm1uTW9JeHBjWDFCWlBXMGZPUQ?oc=5",
+     "data": "2026-12-28T16:31:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "«A Cuba si vive bene, governo Usa terrorista». Proteste a Palermo dopo l'attacco statunitense",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWpFMlB0WmtZWWFVXzB2cGgtX0lCUFo3UjFMTllYQ2NwYmJWaVd4N29lWnEyQ1pZYkk1Y3NXellGNERwS295bldjUTFyc1ZMMTdTMjZaUFgtSHY0UlB2TXl4UzFGdERsSkpMT2ZwT3FZMHdJcU54X283dDRRTXNidjhIbXlzZHPSAYIBQVVfeXFMT2tVMHpPTnlncno0aWk3TU9JSV9Zc0owc3g3LVFJc3ZITFNjTkJHb1FJLU9zbWxELTg3aHZvckpZZ3B0djZmSWhNNGxzcllsZWFNSTVrdWhPTzIyenYyeGZjVE5ORXdpQjJodUtNODNpdU0tdnlBaUI1eGhFWkMzTHR0Zw?oc=5",
+     "data": "2026-12-28T18:15:50Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Giornale",
+     "titolo": "Cortocircuito rosso: il Pd manifesta per Cuba e viene fischiato dalla stessa piazza di sinistra",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUnA3NFF1TVZQU2tmQzFyLU9OQndDaFE1ZS1sbmZmSEwxc1UzZEZEZndBVTdrQlpGVC1sYVZWZE8tM1JicGpFTnlIYmhNcnVxc21jdURCNWZERkhHMTRkMHBxdG9BbERFVzBTbkg4TVR6X3Q2a0c1TmZLVU8wX3JqWllLbVFBRzMtalJSRHVmY2JibjV1YUxsQXM2UU51QTdYZGlzbTBleW0tV2hYT0VLc1RzUmgxbi0zYjB5QVh2TEltYkljTmd1WEo1U1laeGx1?oc=5",
+     "data": "2026-12-28T20:33:37Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2syeC1IczJ3NzJrOXIxQnY3M0twZTJ3WVBmZXgweWFPdk55eTFjZ0FXUFhXWWdGX2JjcV9uUkMtMFdxN3Z6bkVlQXg4Q2xYVlRid0pESEZTSXNibzl3TFBVaHdIMHpjT1JwcFRpbTVOampUYVJNYi14TzFKVE41bEluZ19FLWpham9XeS1HdkR5dWc?oc=5",
+     "data": "2026-12-30T09:57:44Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "La Stampa",
+     "titolo": "Presidio pro Cuba in piazza Cavour: “La nostra solidarietà dopo l’attacco statunitense”",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUtpbjh3eDhqVDNrWG1PaE9tMEpZM0NFbF9JYXBLdkxISko5WHdKVlNWY19RUHNMLUNINlhGQmc0TU9UQmZnS0U4VjU5aW5KOFVZVFFkWUUtUzBKdkVVeE95OEZmWmVhRUNEX2M2ZDV0b0JNbU5iZGVFMllrUjFTQVFfdFlLSG9GeGM1bDVmUy01emZkWDFDMg?oc=5",
+     "data": "2026-12-30T17:52:00Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   }
  }
