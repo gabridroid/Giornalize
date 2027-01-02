@@ -1,7 +1,7 @@
 {
- "aggiornato": "2027-01-02T06:31:31Z",
+ "aggiornato": "2027-01-02T16:20:29Z",
  "termometro": {
-  "ultimo_successo": "2027-01-02T06:31:31Z",
+  "ultimo_successo": "2027-01-02T16:20:29Z",
   "servizio": "google_news",
   "errori_consecutivi": 0,
   "primo_errore": "2026-12-27T13:26:41Z",
@@ -9,667 +9,6 @@
   "errore": "google_news ha risposto 429"
  },
  "voci": {
-  "dd957243c4c4eda7": {
-   "id": "dd957243c4c4eda7",
-   "sezione": "territori",
-   "notizia": {
-    "id": "dd957243c4c4eda7",
-    "fonte": "repubblicasud",
-    "titolo": "Napoli, muore la piccola Concetta, nata il 13 dicembre. La famiglia: “Colpe dell'equipe medica”",
-    "estratto": "",
-    "link": "https://napoli.repubblica.it/cronaca/2026/12/25/news/napoli_muore_la_piccola_concetta_famiglia_colpe_equipe_medica-425825469/",
-    "pubblicato": "2026-12-25T12:29:11Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "67167a0330b74b4a",
-     "fonte": "giornaledisicilia",
-     "titolo": "Napoli, neonata muore dopo un parto travagliato",
-     "estratto": "Concetta era nata il 13 dicembre. Era ricoverata in terapia intensiva in condizioni apparse da subito molto gravi",
-     "link": "https://gds.it/articoli/cronaca/2026/12/25/napoli-neonata-muore-dopo-un-parto-travagliato-c2177695-b57e-4219-8270-33ac9bbe6777/",
-     "pubblicato": "2026-12-25T17:35:54Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "dd957243c4c4eda7",
-    "67167a0330b74b4a"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Napoli Concetta Colpe dicembre famiglia",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 3,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Non ce l'ha fatta la piccola Concetta 'abbiamo fatto di tutto per salvarla'",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVVhocTFtUU1mQ01GWFJYM2NiQ21YQTNPN05adkplS3plLXphdnoxOEtKMTZkdWpOOVF6Z29zMUktbVVUZFlGMjQteHh4Vy0teUdCSm45Ny1Jc3Y2cHRxZk5RUXJTUHZrS2NhUG10S2FJd21UTndEVGRfcElkUWgwNkUwWnVQRzZfNkVYdFN4WmNyTDNIMHE1UGRGcGJ6UTY1VzJwMTFzTEc3aDZlNmN6OFBjRzZkdGFfWUxFRThTemNIeS1fZTVpYTBXNXhxVG0xbXBoM0ZqWDUtTFBidDVWSkdIQnBKMU5CNlNTdmE5TnNKY3VE0gH6AUFVX3lxTE9leFF5Z1lHcWFVZWtvaEUtci1ONXF6eDZuMUpYTy1nM2RhQ3NVcHB5WC02WWhMY0JrN3g0OUVuU1h3cnhIdlEzQmF6cG5RMjJBeEl3M0hOTU9MdmlUQVlsRGttb0N2OVdHTks4NFhqZDB6eG1LXzVwWHh6T0tMQkJ3Um1FRTBpMjY4Q3BRZ3JtSzI3ZHRXd1NTOEk5dlNYdlEtODVCVEg4QldfR1hRMC10b2V3MlRNYm1NVWV0czJMbHdIMmc4cUd4NlFmUWUyeDlPTlZTSW00amN4a25vMXN4b1kxSUFLVnNFeGNLS1IxYWpPRkxBQTRrdnc?oc=5",
-      "data": "2026-12-25T11:29:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Morte di Concetta, la nota di Villa Betania",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkhPMmc4b0NaNXJINVRNeElUeWtBQWY4S0FLcDVKbXhqblFreTZoMzFncks1Ri1mblJiWThhWFFuRW1aZ1hKZzlmNlN5ZDBBYkZiV25NaHhRc0RFUklGMGFQaDE4dnZPNG1icmxaa040WkxEYXdXVHZJZmpmQlFRcTZaakV3MFUxdF80T20teHA0MmhIaG1xWEhXTlFlVVUtdklTbU4yeExTRjRkRS1ZVHVkVDNtZHNvVDZ2cVR6bVJiM2VQN2RiMmJsRTBkT25qTFE40gHYAUFVX3lxTFBGV1lIV3Y5X2dDUk9NcTV4dk1nSWFNaG1vT0drV09qRERoeExPamFxYWpNUDBuVV9IbEp6M1RkVHBwT3UwazBmZDdWQi16OC1QbFhGdXdId1VhcUxRM1ltQzNxTUdoTU1LZVlSaFpNazdyaTk3T3NvcTJwdC1nMzhLeVctOUxqT0p2X19rSDVhM3FKRG41ZWhBLUNlSjgtZTZpXzhvQkZLUEIxR3k2NmRvck9EZ1NRSTl1RGoxc0hTR0F0NXp5NjM3blFKdVhPWFpaN3IycFdOSw?oc=5",
-      "data": "2026-12-25T11:41:00Z"
-     }
-    ],
-    "controllato": "2026-12-26T10:09:57Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "ANSA",
-     "titolo": "Non ce l'ha fatta la piccola Concetta 'abbiamo fatto di tutto per salvarla'",
-     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVVhocTFtUU1mQ01GWFJYM2NiQ21YQTNPN05adkplS3plLXphdnoxOEtKMTZkdWpOOVF6Z29zMUktbVVUZFlGMjQteHh4Vy0teUdCSm45Ny1Jc3Y2cHRxZk5RUXJTUHZrS2NhUG10S2FJd21UTndEVGRfcElkUWgwNkUwWnVQRzZfNkVYdFN4WmNyTDNIMHE1UGRGcGJ6UTY1VzJwMTFzTEc3aDZlNmN6OFBjRzZkdGFfWUxFRThTemNIeS1fZTVpYTBXNXhxVG0xbXBoM0ZqWDUtTFBidDVWSkdIQnBKMU5CNlNTdmE5TnNKY3VE0gH6AUFVX3lxTE9leFF5Z1lHcWFVZWtvaEUtci1ONXF6eDZuMUpYTy1nM2RhQ3NVcHB5WC02WWhMY0JrN3g0OUVuU1h3cnhIdlEzQmF6cG5RMjJBeEl3M0hOTU9MdmlUQVlsRGttb0N2OVdHTks4NFhqZDB6eG1LXzVwWHh6T0tMQkJ3Um1FRTBpMjY4Q3BRZ3JtSzI3ZHRXd1NTOEk5dlNYdlEtODVCVEg4QldfR1hRMC10b2V3MlRNYm1NVWV0czJMbHdIMmc4cUd4NlFmUWUyeDlPTlZTSW00amN4a25vMXN4b1kxSUFLVnNFeGNLS1IxYWpPRkxBQTRrdnc?oc=5",
-     "data": "2026-12-25T11:29:00Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Morte di Concetta, la nota di Villa Betania",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVkhPMmc4b0NaNXJINVRNeElUeWtBQWY4S0FLcDVKbXhqblFreTZoMzFncks1Ri1mblJiWThhWFFuRW1aZ1hKZzlmNlN5ZDBBYkZiV25NaHhRc0RFUklGMGFQaDE4dnZPNG1icmxaa040WkxEYXdXVHZJZmpmQlFRcTZaakV3MFUxdF80T20teHA0MmhIaG1xWEhXTlFlVVUtdklTbU4yeExTRjRkRS1ZVHVkVDNtZHNvVDZ2cVR6bVJiM2VQN2RiMmJsRTBkT25qTFE40gHYAUFVX3lxTFBGV1lIV3Y5X2dDUk9NcTV4dk1nSWFNaG1vT0drV09qRERoeExPamFxYWpNUDBuVV9IbEp6M1RkVHBwT3UwazBmZDdWQi16OC1QbFhGdXdId1VhcUxRM1ltQzNxTUdoTU1LZVlSaFpNazdyaTk3T3NvcTJwdC1nMzhLeVctOUxqT0p2X19rSDVhM3FKRG41ZWhBLUNlSjgtZTZpXzhvQkZLUEIxR3k2NmRvck9EZ1NRSTl1RGoxc0hTR0F0NXp5NjM3blFKdVhPWFpaN3IycFdOSw?oc=5",
-     "data": "2026-12-25T11:41:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Napoli, morta la piccola Concetta. Ospedale: \"Fatto di tutto per salvarla\"",
-     "link": "https://tg24.sky.it/cronaca/2026/12/25/napoli-morta-neonata",
-     "data": "2026-12-25T12:39:34Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "cbc798274913514b": {
-   "id": "cbc798274913514b",
-   "sezione": "territori",
-   "notizia": {
-    "id": "cbc798274913514b",
-    "fonte": "repubblicasud",
-    "titolo": "Capodanno in piazza a Bari, tutti i divieti per le auto a partire da domani fino al 4 gennaio",
-    "estratto": "",
-    "link": "https://bari.repubblica.it/cronaca/2026/12/25/news/capodanno_in_piazza_a_bari_tutti_i_divieti_per_le_auto_a_partire_da_domani_fino_al_4_gennaio-425825130/",
-    "pubblicato": "2026-12-25T09:17:31Z",
-    "canale": "sitemap"
-   },
-   "altre": [
-    {
-     "id": "a03413456928cce1",
-     "fonte": "gazzettamezzogiorno",
-     "titolo": "Natale a Bari, gli auguri del sindaco Leccese e la città si prepara per il concerto di Capodanno",
-     "estratto": "Il primo cittadino affida ai social un messaggio di affetto e condivisione. E il 31 dicembre in piazza Libertà con Pooh, Fred De Palma ed Ellen Allien: dal 27 dicembre al 4 gennaio modifiche alla…",
-     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2263933/natale-a-bari-gli-auguri-del-sindaco-leccese-e-la-citta-si-prepara-gia-per-il-concerto-di-capodanno.html",
-     "pubblicato": "2026-12-25T14:29:00Z",
-     "canale": "rss"
-    },
-    {
-     "id": "799b8fc8d51e25a8",
-     "fonte": "lacnews24",
-     "titolo": "Capodanno a Cosenza, ordinanza anti-alcol per il concerto in piazza: scoppia la polemica sui divieti",
-     "estratto": "Il provvedimento firmato dal sindaco Franz Caruso introduce restrizioni differenziate in due aree del centro, dalle 8 del 31 dicembre alle 8 del primo gennaio. I Democratici Progressisti…",
-     "link": "https://www.lacnews24.it/politica/capodanno-a-cosenza-ordinanza-anti-alcol-per-il-concerto-in-piazza-scoppia-la-polemica-sui-divieti-ikkv03h6",
-     "pubblicato": "2026-12-28T10:02:41Z",
-     "canale": "rss"
-    },
-    {
-     "id": "b31d1b7c6105c376",
-     "fonte": "quotidianodelsud",
-     "titolo": "Capodanno a Cosenza, stretta sulla somministrazione di alcolici",
-     "estratto": "Il Quotidiano del Sud Capodanno a Cosenza, stretta sulla somministrazione di alcolici L’ordinanza comunale pone specifici divieti riguardo alla somministrazione di alcolici a Capodanno a Cosenza…",
-     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/locale/2026/12/28/capodanno-a-cosenza-stretta-sulla-somministrazione-di-alcolici",
-     "pubblicato": "2026-12-28T16:34:26Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "cbc798274913514b",
-    "a03413456928cce1",
-    "799b8fc8d51e25a8",
-    "b31d1b7c6105c376"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Bari Capodanno divieti partire gennaio | Bari Capodanno divieti partire",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 87,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Da Natale a Capodanno tra controlli e divieti",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lQZWRmNTd1SUN5TDhvSnRvaHc3LU5kU1hDUzdIMXhLa0Yya055ZWhVMmE1RDhvQmdiQnZ2dUhmdTlHTjNCRS1fVnN3cEhsWHVoOXB5Y0pEdmR0eENBY0FTSXBBR2U1dk90eTFUWVViWWhyQS0zQlhuVzJWTEMwcGhTN29Ic28tcXRRR3FweXFyZVJRb0pmVWtxRVZDRUE3b1Z0UkE0d0FfX0hUODVsZV9vSWllakVkbVdDbnZsUExpX3BMV1h5NHhPOVh6b3Bk0gHWAUFVX3lxTE9VdkhsQVdJaXFKNlZHUkN2U0lPTnZuZExIb0lqb0QtbjVHeUJ6YVhhQ0xVeUpuMjBWam5PZGEtQ0hIWkRqWENlVGxJODZjTkFSbG9XR0JYN0tCZUdEbXdscjJzbjdCbXhSWVBrbTZ4blpFbjUyanFmWWNhSTV1ZGFHVWZpU0w0bUJzdHlkaGhERExwSWQ2Z0VYUGNiamh5LXVmVEZpM3prd29seDM0TDZ5S1o1OVZiNHd2NjBCZHpGeGJsOHl1Mmt0N1Z2OEpVMDh6MWhYcXc?oc=5",
-      "data": "2026-12-26T12:58:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T07:04:53Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Capodanno 2027, cosa fare a Bari: gli eventi in programma",
-     "link": "https://tg24.sky.it/cronaca/2026/12/24/capodanno-2027-bari-cosa-fare",
-     "data": "2026-12-24T05:00:00Z",
-     "da": "feed",
-     "prima": true
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Capodanno, al via il piano della mobilità per il doppio concerto in piazza Libertà. Ecco divieti e informazioni",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/capodanno-a-bari-al-via-i-preparativi-per-il-doppio-concerto-del-31-dicembre-e-dell-1-gennaio-tutti-i-divieti-e-le-informazioni-eb917cf9-41df-4210-a54d-6a6542421xlk.shtml",
-     "data": "2026-12-26T09:08:05Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Da Natale a Capodanno tra controlli e divieti",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2lQZWRmNTd1SUN5TDhvSnRvaHc3LU5kU1hDUzdIMXhLa0Yya055ZWhVMmE1RDhvQmdiQnZ2dUhmdTlHTjNCRS1fVnN3cEhsWHVoOXB5Y0pEdmR0eENBY0FTSXBBR2U1dk90eTFUWVViWWhyQS0zQlhuVzJWTEMwcGhTN29Ic28tcXRRR3FweXFyZVJRb0pmVWtxRVZDRUE3b1Z0UkE0d0FfX0hUODVsZV9vSWllakVkbVdDbnZsUExpX3BMV1h5NHhPOVh6b3Bk0gHWAUFVX3lxTE9VdkhsQVdJaXFKNlZHUkN2U0lPTnZuZExIb0lqb0QtbjVHeUJ6YVhhQ0xVeUpuMjBWam5PZGEtQ0hIWkRqWENlVGxJODZjTkFSbG9XR0JYN0tCZUdEbXdscjJzbjdCbXhSWVBrbTZ4blpFbjUyanFmWWNhSTV1ZGFHVWZpU0w0bUJzdHlkaGhERExwSWQ2Z0VYUGNiamh5LXVmVEZpM3prd29seDM0TDZ5S1o1OVZiNHd2NjBCZHpGeGJsOHl1Mmt0N1Z2OEpVMDh6MWhYcXc?oc=5",
-     "data": "2026-12-26T12:58:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Capodanno 2027, cosa fare a Bari: gli eventi in programma",
-     "link": "https://tg24.sky.it/cronaca/2026/12/24/capodanno-2027-bari-cosa-fare",
-     "data": "2026-12-24T05:00:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Capodanno, al via il piano della mobilità per il doppio concerto in piazza Libertà. Ecco divieti e informazioni",
-     "link": "https://bari.corriere.it/notizie/cronaca/26_dicembre_26/capodanno-a-bari-al-via-i-preparativi-per-il-doppio-concerto-del-31-dicembre-e-dell-1-gennaio-tutti-i-divieti-e-le-informazioni-eb917cf9-41df-4210-a54d-6a6542421xlk.shtml",
-     "data": "2026-12-26T09:08:05Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Sky TG24",
-     "titolo": "Capodanno 2027, divieti e ordinanze nelle grandi città italiane: da Milano a Roma",
-     "link": "https://tg24.sky.it/cronaca/2026/12/28/capodanno-2027-divieti-ordinanze-grandi-citta",
-     "data": "2026-12-28T12:07:27Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "0db7841eba30960d": {
-   "id": "0db7841eba30960d",
-   "sezione": "territori",
-   "notizia": {
-    "id": "0db7841eba30960d",
-    "fonte": "lacnews24",
-    "titolo": "Terremoto in Calabria, scossa di magnitudo 3.0 al largo della costa catanzarese",
-    "estratto": "Il sisma, localizzato a 35 chilometri di profondità, non sarebbe stato avvertito dalla popolazione. In precedenza, era stata registrata un'altra scossa di magnitudo 2.1, con epicentro a Torre di…",
-    "link": "https://www.lacnews24.it/cronaca/terremoto-in-calabria-scossa-di-magnitudo-30-al-largo-della-costa-catanzarese-rxna1rrg",
-    "pubblicato": "2026-12-23T16:23:12Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "0c94f3e703d85099",
-     "fonte": "repubblicasud",
-     "titolo": "Campi Flegrei, incubo terremoto Residenti esasperati “Non si può vivere così”",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/24/news/napoli_campi_flegrei_incubo_terremoto_residenti_esasperati_non_si_puo_vivere_cosi-425822720/",
-     "pubblicato": "2026-12-24T00:00:00Z",
-     "canale": "sitemap"
-    },
-    {
-     "id": "dd61c003710a8743",
-     "fonte": "ilmattino",
-     "titolo": "Campi Flegrei, scossa di terremoto il 25 dicembre di magnitudo 1.9",
-     "estratto": "Nuova scossa di terremoto nei Campi Flegrei. Come spiega anche il Comune di Pozzuoli in una nota, l?Osservatorio Vesuviano «ha comunicato a questa amministrazione l?accadimento...",
-     "link": "https://www.ilmattino.it/napoli/area_metropolitana/campi_flegrei_terremoto_oggi_napoli-9971208.html",
-     "pubblicato": "2026-12-25T12:23:58Z",
-     "canale": "rss"
-    },
-    {
-     "id": "1d49ed052c98078d",
-     "fonte": "repubblicasud",
-     "titolo": "Campi Flegrei, restituire la speranza",
-     "estratto": "",
-     "link": "https://napoli.repubblica.it/cronaca/2026/12/27/news/campi_flegrei_restituire_la_speranza-425828311/",
-     "pubblicato": "2026-12-27T11:12:23Z",
-     "canale": "sitemap"
-    }
-   ],
-   "membri": [
-    "0db7841eba30960d",
-    "0c94f3e703d85099",
-    "dd61c003710a8743",
-    "70e905ee059c8f6a",
-    "1d49ed052c98078d"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Calabria catanzarese Terremoto magnitudo scossa | Calabria catanzarese Terremoto magnitudo",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 38,
-    "grandi": [],
-    "controllato": "2027-01-01T07:05:01Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Terremoto a Creta, nuova scossa di magnitudo 5.1 nelle acque al largo dell'isola",
-     "link": "https://tg24.sky.it/mondo/2026/12/27/terremoto-creta-oggi",
-     "data": "2026-12-27T23:39:34Z",
-     "da": "feed"
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Sky TG24",
-     "titolo": "Indonesia, terremoto di magnitudo 5,5 sull'isola di Celebes: nessuna vittima",
-     "link": "https://tg24.sky.it/mondo/2026/12/26/indonesia-terremoto-isola-celebes",
-     "data": "2026-12-26T07:22:27Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "b493232452677487": {
-   "id": "b493232452677487",
-   "sezione": "territori",
-   "notizia": {
-    "id": "b493232452677487",
-    "fonte": "quotidianodelsud",
-    "titolo": "Gerocarne, Babbo Natale porta doni e sorrisi agli alunni: pomeriggio di festa e solidarietà",
-    "estratto": "Il Quotidiano del Sud Gerocarne, Babbo Natale porta doni e sorrisi agli alunni: pomeriggio di festa e solidarietà L’iniziativa della Progerocarnese 2001 Aps ha coinvolto i bambini della scuola…",
-    "link": "https://www.quotidianodelsud.it/calabria/vibo-valentia/societa-e-cultura/liniziativa/2026/12/24/gerocarne-babbo-natale-porta-doni-e-sorrisi-agli-alunni-pomeriggio-di-festa-e-solidarieta",
-    "pubblicato": "2026-12-24T16:46:19Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "0abcb74e639047ce",
-     "fonte": "giornaledisicilia",
-     "titolo": "Natale, il regalo è un boomerang: 28 milioni di italiani pronti a riciclare i doni",
-     "estratto": "Secondo Confcooperative, quasi un italiano su due è pronto a rimettere in circolo i regali poco graditi, tra risparmio e necessità. Spumanti, panettoni e salumi guidano la classifica dei doni…",
-     "link": "https://gds.it/articoli/societa/2026/12/26/natale-il-regalo-e-un-boomerang-28-milioni-di-italiani-pronti-a-riciclare-i-doni-f0371b03-d8c1-46b8-b7b2-cb2b8a911e2c/",
-     "pubblicato": "2026-12-26T08:48:28Z",
-     "canale": "rss"
-    },
-    {
-     "id": "6f38d8c94e82632e",
-     "fonte": "lacnews24",
-     "titolo": "Natale, l’arte di riciclare i regali: dai doni indesiderati alla cultura delle piattaforme della seconda mano",
-     "estratto": "Oltre 48 milioni di doni poco graditi in Italia, mentre cresce il mercato della seconda mano. Dai cofanetti di bellezza alle carte Pokémon, il riciclo dei regali natalizi diventa un fenomeno di…",
-     "link": "https://www.lacnews24.it/economia-e-lavoro/natale-larte-di-riciclare-i-regali-dai-doni-indesiderati-alla-cultura-delle-piattaforme-della-seconda-mano-h39y48aq",
-     "pubblicato": "2026-12-26T13:00:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "b493232452677487",
-    "0abcb74e639047ce",
-    "6f38d8c94e82632e"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Gerocarne Babbo Natale solidarietà pomeriggio | Gerocarne Babbo Natale solidarietà",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 4,
-    "grandi": [],
-    "controllato": "2027-01-01T07:05:09Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Avvenire",
-     "titolo": "Dei doni e del Natale",
-     "link": "https://www.avvenire.it/rubriche/i-soldi-e-la-vita/dei-doni-e-del-natale_116933",
-     "data": "2026-12-24T06:00:00Z",
-     "da": "feed",
-     "prima": true
-    }
-   ],
-   "grandi_nei_feed": [
-    {
-     "testata": "Avvenire",
-     "titolo": "Dei doni e del Natale",
-     "link": "https://www.avvenire.it/rubriche/i-soldi-e-la-vita/dei-doni-e-del-natale_116933",
-     "data": "2026-12-24T06:00:00Z",
-     "da": "feed"
-    },
-    {
-     "testata": "Il Giornale",
-     "titolo": "Regali di Natale non graditi: quando si possono cambiare, restituire o rivendere",
-     "link": "https://www.ilgiornale.it/news/attualita/regali-di-natale-non-graditi-quando-si-possono-cambiare-restituire-o-rivendere/",
-     "data": "2026-12-26T05:00:00Z",
-     "da": "feed"
-    }
-   ]
-  },
-  "874a0783fc391faf": {
-   "id": "874a0783fc391faf",
-   "sezione": "territori",
-   "notizia": {
-    "id": "874a0783fc391faf",
-    "fonte": "lacnews24",
-    "titolo": "Bilancio di fine anno per Occhiuto che rivendica reddito di merito e nuovi ospedali. E sulla Giunta: «Resta così com’è»",
-    "estratto": "Il presidente della Regione ha incontrato i giornalisti in conferenza stampa. Tra le questioni affrontate sanità e mobilità: «Presto accordi con la Sicilia»",
-    "link": "https://www.lacnews24.it/politica/bilancio-di-fine-anno-per-occhiuto-che-rivendica-reddito-di-merito-e-nuovi-ospedali-e-sulla-giunta-resta-cosi-come-k2s63oum",
-    "pubblicato": "2026-12-23T11:50:45Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "6219262d41a01a95",
-     "fonte": "quotidianodelsud",
-     "titolo": "Calabria, Occhiuto: «La rotta si può invertire»",
-     "estratto": "Il Quotidiano del Sud Calabria, Occhiuto: «La rotta si può invertire» La Calabria raccontata dal presidente della Regione, Roberto Occhiuto. Dal reddito di merito agli ospedali, i risultati e le…",
-     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/regionale/2026/12/26/calabria-occhiuto-la-rotta-si-puo-invertire",
-     "pubblicato": "2026-12-26T08:11:11Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "874a0783fc391faf",
-    "6219262d41a01a95"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Occhiuto Giunta Resta rivendica Bilancio | Occhiuto Giunta Resta rivendica",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 5,
-    "grandi": [],
-    "controllato": "2027-01-01T07:05:17Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "ffa5c79af2e63ec7": {
-   "id": "ffa5c79af2e63ec7",
-   "sezione": "territori",
-   "notizia": {
-    "id": "ffa5c79af2e63ec7",
-    "fonte": "lacnews24",
-    "titolo": "Santa Maria del Cedro, Vetere ai consiglieri dimissionari: «Non è stato il Sindaco a voltare le spalle alla città»",
-    "estratto": "L’ex primo cittadino chiede a chi aveva condiviso il suo mandato di spiegare la scelta di interromperlo. «Avrei preferito essere giudicato dai cittadini, alla fine del mandato»",
-    "link": "https://www.lacnews24.it/politica/santa-maria-del-cedro-ugo-vetere-lettera-consiglieri-dimissionari-d702lysr",
-    "pubblicato": "2026-12-23T13:49:00Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "0a4c520cbefea793",
-     "fonte": "quotidianodelsud",
-     "titolo": "Santa Maria del Cedro, arriva il commissario prefettizio: incarico a Marco Madeo",
-     "estratto": "Il Quotidiano del Sud Santa Maria del Cedro, arriva il commissario prefettizio: incarico a Marco Madeo Nominato il commissario per il comune di Santa Maria del Cedro, la decisione del prefetto di…",
-     "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/locale/2026/12/23/santa-maria-del-cedro-arriva-il-commissario-prefettizio-incarico-a-marco-madeo",
-     "pubblicato": "2026-12-23T14:34:00Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "ffa5c79af2e63ec7",
-    "0a4c520cbefea793"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Santa Maria Cedro Vetere Sindaco | Santa Maria Cedro Vetere",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 38,
-    "grandi": [
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Santa Maria del Cedro, botta e risposta tra ex sindaco ed ex consiglieri",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1dKZFpWRGlZaHdyNTEyUHF1NFNnZlltZk1uaTJMa3NLcDltN1FmZHV6NzE4R3JNS2ItVF9SNjZSZTdrcGxRZGlZQzdTMkpBLUdwNjV3VUJLZGZISndHZGVzMEZMekVBX1p6QXN6eUQ1bjRUQVl6MDZDUC1Td3lPMVYwSC1lOFNUSFhMOVZOSVZhOFcwVVcyRm1CMWJCd2R2WGZHcFVxb3AxdGd1ams3SEt1ZXFGYlhNU2plWkRXcjBYU2tRNk5zRktBTWJRZzJ1cmM2UEdBZ0NHYXRkbnc0dkhxdGFYLXBPUEhPTGtycm5aMXJQRWfSAfsBQVVfeXFMUDlSbDZvQW1weDlaTmJKdFl0dTBpN3ByWUVNc3FZVDlRQVByZzgtaVdsR0JDUEFrVEE5TmJfXzZULXlyZEFVaVc0ZXJraWlPZ2J1XzcyVVVIanRiRnBJY3RIOUF5bUd6NTJ4NGkwNUdrX1BieGRNYVFSckpKdGZOa3pjNXVTN09sVUtoZXBVN1BVakthaDFPVmN1REh2MVNhTG1SVGc4VWM4X3dXQkFOa1hoV3hYUU1hcHRmRDNPczB1RUNsLWN4bkQ3eGpmblozMmI2NlZrT212ZV9SX2lfYkQ1MVJGaERWOWxaUU5nc1RZdXY1X29YX1IyR1E?oc=5",
-      "data": "2026-12-24T15:24:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T07:05:25Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Rai News",
-     "titolo": "Santa Maria del Cedro, botta e risposta tra ex sindaco ed ex consiglieri",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1dKZFpWRGlZaHdyNTEyUHF1NFNnZlltZk1uaTJMa3NLcDltN1FmZHV6NzE4R3JNS2ItVF9SNjZSZTdrcGxRZGlZQzdTMkpBLUdwNjV3VUJLZGZISndHZGVzMEZMekVBX1p6QXN6eUQ1bjRUQVl6MDZDUC1Td3lPMVYwSC1lOFNUSFhMOVZOSVZhOFcwVVcyRm1CMWJCd2R2WGZHcFVxb3AxdGd1ams3SEt1ZXFGYlhNU2plWkRXcjBYU2tRNk5zRktBTWJRZzJ1cmM2UEdBZ0NHYXRkbnc0dkhxdGFYLXBPUEhPTGtycm5aMXJQRWfSAfsBQVVfeXFMUDlSbDZvQW1weDlaTmJKdFl0dTBpN3ByWUVNc3FZVDlRQVByZzgtaVdsR0JDUEFrVEE5TmJfXzZULXlyZEFVaVc0ZXJraWlPZ2J1XzcyVVVIanRiRnBJY3RIOUF5bUd6NTJ4NGkwNUdrX1BieGRNYVFSckpKdGZOa3pjNXVTN09sVUtoZXBVN1BVakthaDFPVmN1REh2MVNhTG1SVGc4VWM4X3dXQkFOa1hoV3hYUU1hcHRmRDNPczB1RUNsLWN4bkQ3eGpmblozMmI2NlZrT212ZV9SX2lfYkQ1MVJGaERWOWxaUU5nc1RZdXY1X29YX1IyR1E?oc=5",
-     "data": "2026-12-24T15:24:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "85cb5035ba3c4e2f": {
-   "id": "85cb5035ba3c4e2f",
-   "sezione": "territori",
-   "notizia": {
-    "id": "85cb5035ba3c4e2f",
-    "fonte": "lacnews24",
-    "titolo": "Riace, la Prefettura sfida il Tar sul caso Lucano: chiesta la revoca dello stop al commissariamento",
-    "estratto": "L’avvocatura dello Stato contesta l’ordinanza del 17 dicembre che ha sospeso in via cautelare il commissariamento del Comune guidato dall’europarlamentare. Nel mirino presunti errori di fatto sulle…",
-    "link": "https://www.lacnews24.it/cronaca/riace-la-prefettura-sfida-il-tar-sul-caso-lucano-chiesta-la-revoca-dello-stop-al-commissariamento-hrc2jmrl",
-    "pubblicato": "2026-12-23T16:39:15Z",
-    "canale": "rss"
-   },
-   "altre": [
-    {
-     "id": "8eaaf95bc7488288",
-     "fonte": "quotidianodelsud",
-     "titolo": "Riace, la Prefettura chiede al Tar la revoca della sospensiva",
-     "estratto": "Il Quotidiano del Sud Riace, la Prefettura chiede al Tar la revoca della sospensiva Riace, la Prefettura chiede al Tar di revocare la sospensiva sul commissariamento del Comune. In gioco c’è il…",
-     "link": "https://www.quotidianodelsud.it/calabria/reggio-calabria/cronache/giudiziaria/2026/12/26/riace-la-prefettura-chiede-al-tar-la-revoca-della-sospensiva",
-     "pubblicato": "2026-12-26T09:01:19Z",
-     "canale": "rss"
-    }
-   ],
-   "membri": [
-    "85cb5035ba3c4e2f",
-    "8eaaf95bc7488288"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Riace Prefettura Tar Lucano commissariamento | Riace Prefettura Tar Lucano",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 14,
-    "grandi": [],
-    "controllato": "2027-01-01T07:05:33Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
-  "e5e22527f5357082": {
-   "id": "e5e22527f5357082",
-   "sezione": "falsi",
-   "notizia": {
-    "id": "e5e22527f5357082",
-    "fonte": "facta",
-    "titolo": "No, Putin non ha chiesto alla NATO di scusarsi per avere incolpato la Russia dell’attacco a navi mercantili nel Mar Nero",
-    "estratto": "Sia il video che la dichiarazione di Putin sono falsi",
-    "link": "https://www.facta.news/antibufale/putin-chiede-scuse-rutte-attacco-navi-mar-nero",
-    "pubblicato": "2026-12-24T14:09:05Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "e5e22527f5357082"
-   ],
-   "stato": "coperta",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Putin NATO Russia Mar Nero | Putin NATO Russia Mar",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 23,
-    "grandi": [
-     {
-      "testata": "Il Fatto Quotidiano",
-      "dominio": "ilfattoquotidiano.it",
-      "titolo": "Kushner: \"Gli Usa proteggono l'Ucraina solo se l'Europa tratta con Putin\"",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnAyb2toR0NjUkU3TnFJemhRQW9wdVU2dVZXWFJVNWVTMTJSVzYwazFOTFZQRUgzZDd3WWRlV000TXM5RV9kcGNEMHVnR2tVLXV6RTlIdnhlTmdxWEdwWlRJUWN6aGx0U2E5YVRpYWc5TkdHV0dxd003a3JETzNMbEVGc2RJclA2N29LcVBaaGs2cmw0SjRQcEVRMm16Tmx2eHR3b3BR?oc=5",
-      "data": "2026-12-22T09:34:12Z"
-     },
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Niente illusioni sulla tregua: l’Europa è sotto ricatto di Trump e Putin e la guerra durerà a lungo",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUNUOHlOb1ZyRkpxWDEtV09ZZEpTWF93bDVwMFM3bmpqMkdoVjhoTzFMQUNHa1A4NFJONU9ZYXFkN0NRSUdRaG9CYVBtZjVVTjE4aldxRmM3RV91ZkJBLU5icV9HRlYzQzNKRlRZNWZyb1dEZHBLNkhoUklEaElPdFVPTGJacDdZS0FHZ2FvcEhBZDllRDZHcHpRZ25xWEVZeVpIUzlXTEpCVE5MYjVGQWlvWklHRGw2UDkzNWFNX1Q0UDJHckx3?oc=5",
-      "data": "2026-12-24T05:15:09Z"
-     },
-     {
-      "testata": "AGI",
-      "dominio": "agi.it",
-      "titolo": "Accuse di violazioni tra Putin e Zelensky, ma la tregua regge",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlN5V2ZVN1pqeFVEQXoya1BpbmRPQXNadEprTk5PUldEdm1YSXl5bU85RmZMTzBVZVVSZkhjZ0xuV3F4N0VGMmYwV09qSlN2SkdVN09CemxWWlFZSjN1OHVWOFpJNGJhVVNvb3Z6N09wakJrZmltWUFFamlhdlZYNEZmSFhJQQ?oc=5",
-      "data": "2026-12-25T06:44:57Z"
-     },
-     {
-      "testata": "Corriere della Sera",
-      "dominio": "corriere.it",
-      "titolo": "Patriot a Kiev, se il «regalo» di Trump lo paga la Nato: perché gli intercettori scarseggiano (e Putin ne approfitta)",
-      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMkpuOXo4LTJzZXIyOU1fQTBodEt5U0hTZHVmOXE2TGp6QlZfM0NRS3gyZ3VVeEJMbnZldVllVWdyY3hmczlCRXV0c0xaVjRjbjdpWGQ5ZmJDRnpMVHh1M2l2SHdZemZsSlpyVnZjakt3eTgzSE9icUFmUVVldm9lVXphWlI4SDhaN002S2dKWTdTR0dRRkdidEZNRmprclk1a0xnM2RLUFVXQUxfcFUxRmpKQmlZblkydjRCZFpwYkFWSDBXWU5iNEJSZ19mVFpxYUpBY1hPeGhVQkhCRnc0bUdabHkySzc2R2hCUUVYY2xVNTlTcmZhUW1tRG5sWG16UGRyN0R2ck10R3owbEozTmE3R2JEZDNCdlBfRVQzT096Q2V2LTZF0gGsAkFVX3lxTE5mTHNRWnZ2aGRPWGFrT3B5ZVhfSXZlUndDOG9na3dEZ3BGaGduSDV4aVJ0dHVURWY3YjFHdXd6N2Z0Q0R3UTM0XzNXbzFxcmFWVUhuXzdESjFMLVp3T29WZGl4dzhfaG4zdnhKeEM5N20xWHdveVkzaFlNLXY3SVU0SnB3eDNfREkxcHI5YmlSdXVMdnpBSkJRSkViTDkwRWxlRVlzQkQ5blA5eUZWZ2hSNXZiS05wcmVnQnVMSU4tcmk5YThOVXZWbVVnVk5vVWVzNHIyWVRFcDVKaHpCSzJWYVBhQzJiVV8taml2cmZuY2hYbnZkNUNoNWtlNEVRTTNDaUYzalppaVVXQTV6S2xVLTBlXzdMQlFqVXJNSEViYnFFaExDZU5TTlVmVQ?oc=5",
-      "data": "2026-12-25T08:04:52Z"
-     },
-     {
-      "testata": "Domani",
-      "dominio": "editorialedomani.it",
-      "titolo": "Due morti in Ucraina per attacchi di Mosca, ma la tregua di Natale regge. Stubb: «Abbattuto missile russo»",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHZfMXg2bHZZYV9lMkI0LV9GQnNydHlzXzZOdFc2VUtKanJTWi1uWG52MW5SV0ltdVdNYXVnUEZFN0FXVk5FUHd0Xzl1NHI2aDBhRmxwQUNXc0ExeDlaT1hoV2Z3Q3l3WXlveTlFTUdmcXZvd0YzREF3b2VPS3FXOUtPdHhhdG1OQXktU3N6NnVjMkZnUmt6UmlQQjNpWmtjM3ZOYnBEUWJzNU01bTBXaVVNZDE1dHQzOEJjZWtSVE5MQ0pUUlBjQUlOOFNRTGphdVFySEJ1Zmt5V2U3WTl2N0R2ME1WUQ?oc=5",
-      "data": "2026-12-25T09:28:00Z"
-     },
-     {
-      "testata": "Rai News",
-      "dominio": "rainews.it",
-      "titolo": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWFBYl9PM0xoQm9QaEtpeVVNdUc3SnBfazN6MzNRYWpPVzJqbW5DdV9YMlE0c08zeVJPSHBkZU9BU1pZZGhLOFllOTZZVEFXRFNiOHE0SXU2RVpRcmQ5aU1vSlZWSW1zallpRFVRR0lVeFJzMmxiem9Ha3hsZFVSUXdmLWVQemhITGNoRDdhRE03NWRsVU5UQVlJYTJNeThvQVVweDg4MlVhaDI3UHlJWlB0bkF5dk5MRmxNYdIBwgFBVV95cUxPc1p4SU9YUVg4NHBRem1vSGRDbUdMUUlPYVdjTTZlSWVjcHF2OHNsNlRoNzE1NllpWkdCSzUzaWdfeU5yb1lCaFptWU02XzlXQjExcU5oMVljYW5nMTAwNlFMQWdDNDdkaW5ZUzJ3VTktdmJWQVFXdlVYY2JtLU1XVG5jdmQ0cVRhRUVwd0dkeVBDcVNkMnNVX3B2Q0lrdFZqZEdMMDU3SlZZUjgtUG5QUlk2eV9pMWVsbDljemhBRGFwZw?oc=5",
-      "data": "2026-12-25T22:20:00Z"
-     }
-    ],
-    "controllato": "2026-12-26T10:10:45Z"
-   },
-   "ultimo_controllo": "2026-12-26T10:08:33Z",
-   "tentativi_falliti": 0,
-   "riprese": [
-    {
-     "testata": "Il Fatto Quotidiano",
-     "titolo": "Kushner: \"Gli Usa proteggono l'Ucraina solo se l'Europa tratta con Putin\"",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTnAyb2toR0NjUkU3TnFJemhRQW9wdVU2dVZXWFJVNWVTMTJSVzYwazFOTFZQRUgzZDd3WWRlV000TXM5RV9kcGNEMHVnR2tVLXV6RTlIdnhlTmdxWEdwWlRJUWN6aGx0U2E5YVRpYWc5TkdHV0dxd003a3JETzNMbEVGc2RJclA2N29LcVBaaGs2cmw0SjRQcEVRMm16Tmx2eHR3b3BR?oc=5",
-     "data": "2026-12-22T09:34:12Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "Fanpage",
-     "titolo": "Niente illusioni sulla tregua: l’Europa è sotto ricatto di Trump e Putin e la guerra durerà a lungo",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYUNUOHlOb1ZyRkpxWDEtV09ZZEpTWF93bDVwMFM3bmpqMkdoVjhoTzFMQUNHa1A4NFJONU9ZYXFkN0NRSUdRaG9CYVBtZjVVTjE4aldxRmM3RV91ZkJBLU5icV9HRlYzQzNKRlRZNWZyb1dEZHBLNkhoUklEaElPdFVPTGJacDdZS0FHZ2FvcEhBZDllRDZHcHpRZ25xWEVZeVpIUzlXTEpCVE5MYjVGQWlvWklHRGw2UDkzNWFNX1Q0UDJHckx3?oc=5",
-     "data": "2026-12-24T05:15:09Z",
-     "da": "termometro",
-     "prima": true
-    },
-    {
-     "testata": "AGI",
-     "titolo": "Accuse di violazioni tra Putin e Zelensky, ma la tregua regge",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlN5V2ZVN1pqeFVEQXoya1BpbmRPQXNadEprTk5PUldEdm1YSXl5bU85RmZMTzBVZVVSZkhjZ0xuV3F4N0VGMmYwV09qSlN2SkdVN09CemxWWlFZSjN1OHVWOFpJNGJhVVNvb3Z6N09wakJrZmltWUFFamlhdlZYNEZmSFhJQQ?oc=5",
-     "data": "2026-12-25T06:44:57Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Corriere della Sera",
-     "titolo": "Patriot a Kiev, se il «regalo» di Trump lo paga la Nato: perché gli intercettori scarseggiano (e Putin ne approfitta)",
-     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOMkpuOXo4LTJzZXIyOU1fQTBodEt5U0hTZHVmOXE2TGp6QlZfM0NRS3gyZ3VVeEJMbnZldVllVWdyY3hmczlCRXV0c0xaVjRjbjdpWGQ5ZmJDRnpMVHh1M2l2SHdZemZsSlpyVnZjakt3eTgzSE9icUFmUVVldm9lVXphWlI4SDhaN002S2dKWTdTR0dRRkdidEZNRmprclk1a0xnM2RLUFVXQUxfcFUxRmpKQmlZblkydjRCZFpwYkFWSDBXWU5iNEJSZ19mVFpxYUpBY1hPeGhVQkhCRnc0bUdabHkySzc2R2hCUUVYY2xVNTlTcmZhUW1tRG5sWG16UGRyN0R2ck10R3owbEozTmE3R2JEZDNCdlBfRVQzT096Q2V2LTZF0gGsAkFVX3lxTE5mTHNRWnZ2aGRPWGFrT3B5ZVhfSXZlUndDOG9na3dEZ3BGaGduSDV4aVJ0dHVURWY3YjFHdXd6N2Z0Q0R3UTM0XzNXbzFxcmFWVUhuXzdESjFMLVp3T29WZGl4dzhfaG4zdnhKeEM5N20xWHdveVkzaFlNLXY3SVU0SnB3eDNfREkxcHI5YmlSdXVMdnpBSkJRSkViTDkwRWxlRVlzQkQ5blA5eUZWZ2hSNXZiS05wcmVnQnVMSU4tcmk5YThOVXZWbVVnVk5vVWVzNHIyWVRFcDVKaHpCSzJWYVBhQzJiVV8taml2cmZuY2hYbnZkNUNoNWtlNEVRTTNDaUYzalppaVVXQTV6S2xVLTBlXzdMQlFqVXJNSEViYnFFaExDZU5TTlVmVQ?oc=5",
-     "data": "2026-12-25T08:04:52Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Domani",
-     "titolo": "Due morti in Ucraina per attacchi di Mosca, ma la tregua di Natale regge. Stubb: «Abbattuto missile russo»",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHZfMXg2bHZZYV9lMkI0LV9GQnNydHlzXzZOdFc2VUtKanJTWi1uWG52MW5SV0ltdVdNYXVnUEZFN0FXVk5FUHd0Xzl1NHI2aDBhRmxwQUNXc0ExeDlaT1hoV2Z3Q3l3WXlveTlFTUdmcXZvd0YzREF3b2VPS3FXOUtPdHhhdG1OQXktU3N6NnVjMkZnUmt6UmlQQjNpWmtjM3ZOYnBEUWJzNU01bTBXaVVNZDE1dHQzOEJjZWtSVE5MQ0pUUlBjQUlOOFNRTGphdVFySEJ1Zmt5V2U3WTl2N0R2ME1WUQ?oc=5",
-     "data": "2026-12-25T09:28:00Z",
-     "da": "termometro"
-    },
-    {
-     "testata": "Rai News",
-     "titolo": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbWFBYl9PM0xoQm9QaEtpeVVNdUc3SnBfazN6MzNRYWpPVzJqbW5DdV9YMlE0c08zeVJPSHBkZU9BU1pZZGhLOFllOTZZVEFXRFNiOHE0SXU2RVpRcmQ5aU1vSlZWSW1zallpRFVRR0lVeFJzMmxiem9Ha3hsZFVSUXdmLWVQemhITGNoRDdhRE03NWRsVU5UQVlJYTJNeThvQVVweDg4MlVhaDI3UHlJWlB0bkF5dk5MRmxNYdIBwgFBVV95cUxPc1p4SU9YUVg4NHBRem1vSGRDbUdMUUlPYVdjTTZlSWVjcHF2OHNsNlRoNzE1NllpWkdCSzUzaWdfeU5yb1lCaFptWU02XzlXQjExcU5oMVljYW5nMTAwNlFMQWdDNDdkaW5ZUzJ3VTktdmJWQVFXdlVYY2JtLU1XVG5jdmQ0cVRhRUVwd0dkeVBDcVNkMnNVX3B2Q0lrdFZqZEdMMDU3SlZZUjgtUG5QUlk2eV9pMWVsbDljemhBRGFwZw?oc=5",
-     "data": "2026-12-25T22:20:00Z",
-     "da": "termometro"
-    }
-   ],
-   "grandi_nei_feed": []
-  },
-  "4303e346787cb990": {
-   "id": "4303e346787cb990",
-   "sezione": "inchieste",
-   "notizia": {
-    "id": "4303e346787cb990",
-    "fonte": "valigiablu",
-    "titolo": "Meme, manga e Gramsci: la battaglia della destra per conquistare l’immaginario dei giovani",
-    "estratto": "Da Vox a Trump fino a Meloni: come la destra usa Star Wars, meme, cultura pop e Gramsci per parlare ai giovani e contendersi l’egemonia culturale.",
-    "link": "https://www.valigiablu.it/meme-manga-gramsci-destra-cultura-pop/",
-    "pubblicato": "2026-12-26T08:49:42Z",
-    "canale": "rss"
-   },
-   "altre": [],
-   "membri": [
-    "4303e346787cb990"
-   ],
-   "stato": "in_pagina",
-   "visto_dal": "2026-12-26T10:08:33Z",
-   "in_pagina_dal": "2026-12-26T10:08:33Z",
-   "controllo": {
-    "servizio": "google_news",
-    "domanda": "Meme Gramsci conquistare immaginario battaglia | Meme Gramsci conquistare immaginario",
-    "riuscito": true,
-    "errore": "",
-    "risultati": 7,
-    "grandi": [],
-    "controllato": "2027-01-01T07:05:41Z"
-   },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
-   "tentativi_falliti": 0,
-   "riprese": [],
-   "grandi_nei_feed": []
-  },
   "58b00ff32393972e": {
    "id": "58b00ff32393972e",
    "sezione": "territori",
@@ -1151,7 +490,7 @@
     "domanda": "Bari vandalizzato responsabile individuato Crocifisso",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 5,
     "grandi": [
      {
       "testata": "ANSA",
@@ -1168,9 +507,9 @@
       "data": "2026-12-27T15:00:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:02:05Z"
+    "controllato": "2027-01-02T16:22:59Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1333,19 +672,19 @@
     "domanda": "2026 645 famiglia Natale cenoni | 2026 645 famiglia Natale",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 20,
     "grandi": [
      {
       "testata": "TGCom24",
       "dominio": "tgcom24.mediaset.it",
       "titolo": "Maldive, Natale vietato in tutto l'arcipelago: \"Contrario ai valori islamici\"",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDBpY2xOQmxfd2lvYTN4OHNWdU9PdnZ5TTVQRGw1aDh1aWNvNFhpTldNdEk4S2M1RFE4MlpjU1VSX2JOaWJ0ZlBHOHRQM19HRjhxOE9pcjA4Qm1aV3ZFSXhRTzR6aFVOSmlPMDlISmk5QUIzekhCN1hNRFFIRWF3THdka3doY093bVc5Z9IBaEFVX3lxTFBJaUVVSURfUElrOElLUVV2c2NqQWQySWMzaWQ0d0pCODFLWkdtS0lvWVBBQ09DMFNIZ3BNcUpVV0J2eEdfRUpTTGthZ2xsYVFxYTdmanpiVzY1UjVmUmRoWmdjYmFOdGlP?oc=5",
-      "data": "2026-12-24T14:34:30Z"
+      "data": "2026-12-24T08:00:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:05:49Z"
+    "controllato": "2027-01-02T16:23:03Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1409,7 +748,7 @@
     "domanda": "Usura Cgia rischio piccole imprese",
     "riuscito": true,
     "errore": "",
-    "risultati": 48,
+    "risultati": 44,
     "grandi": [
      {
       "testata": "Rai News",
@@ -1426,9 +765,9 @@
       "data": "2026-12-30T23:10:03Z"
      }
     ],
-    "controllato": "2027-01-01T07:05:57Z"
+    "controllato": "2027-01-02T16:23:11Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1485,9 +824,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:01Z"
+    "controllato": "2027-01-02T16:23:15Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1527,7 +866,7 @@
     "domanda": "Taranto arrestato pistola litiga strada | Taranto arrestato pistola litiga",
     "riuscito": true,
     "errore": "",
-    "risultati": 7,
+    "risultati": 8,
     "grandi": [
      {
       "testata": "ANSA",
@@ -1537,9 +876,9 @@
       "data": "2026-12-26T12:50:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:06:09Z"
+    "controllato": "2027-01-02T16:23:31Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -1597,11 +936,11 @@
     "domanda": "Napoli Canale targa città",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 11,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:17Z"
+    "controllato": "2027-01-02T16:23:39Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1632,9 +971,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:21Z"
+    "controllato": "2027-01-02T16:23:43Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -1665,9 +1004,9 @@
     "errore": "",
     "risultati": 4,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:29Z"
+    "controllato": "2027-01-02T16:23:51Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2415,9 +1754,9 @@
     "errore": "",
     "risultati": 2,
     "grandi": [],
-    "controllato": "2027-01-01T07:02:17Z"
+    "controllato": "2027-01-02T16:23:59Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": [
@@ -2538,9 +1877,9 @@
       "data": "2026-12-28T07:55:27Z"
      }
     ],
-    "controllato": "2027-01-01T07:02:25Z"
+    "controllato": "2027-01-02T16:24:07Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2577,11 +1916,11 @@
     "domanda": "Flipper parlamentari eccentriche gentilezza proposte | Flipper parlamentari eccentriche gentilezza",
     "riuscito": true,
     "errore": "",
-    "risultati": 3,
+    "risultati": 2,
     "grandi": [],
-    "controllato": "2027-01-01T07:02:33Z"
+    "controllato": "2027-01-02T16:24:15Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2647,7 +1986,7 @@
     "domanda": "Bari Capodanno PIANO MOBILITA montaggio | Bari Capodanno PIANO MOBILITA",
     "riuscito": true,
     "errore": "",
-    "risultati": 45,
+    "risultati": 52,
     "grandi": [
      {
       "testata": "ANSA",
@@ -2657,9 +1996,9 @@
       "data": "2026-12-28T14:35:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:06:37Z"
+    "controllato": "2027-01-02T16:24:23Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2724,9 +2063,9 @@
     "errore": "",
     "risultati": 14,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:45Z"
+    "controllato": "2027-01-02T16:24:31Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2768,9 +2107,9 @@
     "errore": "",
     "risultati": 9,
     "grandi": [],
-    "controllato": "2027-01-01T07:06:53Z"
+    "controllato": "2027-01-02T16:24:39Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -2884,13 +2223,29 @@
     "domanda": "San Giovanni Rotondo Emanuele Amico | San Giovanni Rotondo Emanuele",
     "riuscito": true,
     "errore": "",
-    "risultati": 49,
-    "grandi": [],
-    "controllato": "2027-01-01T07:07:01Z"
+    "risultati": 72,
+    "grandi": [
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Emanuele, multato per elemosina davanti al Santuario di Padre Pio: morto a 46 anni",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVlOZDVPVVIxb2lqbkhlRVFQd1MxNVJLZEJwUU5qLWFfVDJuYll1TmdNZUxydG9YUFN1WDhMNjJCejNPYy11NmVoQml0M2IzRHEzZnFoZEw2SmgwanpScXlFUGV0NzJVTHE1ZGFibThDSFAzYzZPMXlBUnMyRE85aGNsQkxqN0d1M1p0OW5jSWdiTmxzVl9YMHZvOEpBZndaQjhzYQ?oc=5",
+      "data": "2027-01-01T08:02:03Z"
+     }
+    ],
+    "controllato": "2027-01-02T16:24:47Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
-   "riprese": [],
+   "riprese": [
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Emanuele, multato per elemosina davanti al Santuario di Padre Pio: morto a 46 anni",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVlOZDVPVVIxb2lqbkhlRVFQd1MxNVJLZEJwUU5qLWFfVDJuYll1TmdNZUxydG9YUFN1WDhMNjJCejNPYy11NmVoQml0M2IzRHEzZnFoZEw2SmgwanpScXlFUGV0NzJVTHE1ZGFibThDSFAzYzZPMXlBUnMyRE85aGNsQkxqN0d1M1p0OW5jSWdiTmxzVl9YMHZvOEpBZndaQjhzYQ?oc=5",
+     "data": "2027-01-01T08:02:03Z",
+     "da": "termometro"
+    }
+   ],
    "grandi_nei_feed": []
   },
   "851c095ef97fb7f7": {
@@ -2917,14 +2272,14 @@
     "domanda": "Avana USA persone corrono attacco",
     "riuscito": true,
     "errore": "",
-    "risultati": 8,
+    "risultati": 9,
     "grandi": [
      {
-      "testata": "Adnkronos",
-      "dominio": "adnkronos.com",
-      "titolo": "Cuba, l'esperta dell'Ispi Mori: \"Raid Usa non sarà isolato, obiettivo resta caduta del regime'",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWEo3eDhybW5VLWVaTUxMVElkMVhDWDJQREVMUXpaZUhYM19ncGJYekZBQkZZOU5GWVpKSzl6MTh5ZjRJYUxZWExxbXBCV1o4bmM5TEpQVV84N2NVVHlQZUVvVTNBT0NlZE5kU214b2ZvdTBiMC10WHAzMTRpRzFRekIwa2t4dHJ5MElNX1YyRDZSOFV6YUtOMzNRUXI4WWY1em50TVRrU1NuZlVpRmZ3UTVzUHhsNWZRNi1Ua0xhX2NMVHpBMDV5ei1WUmVYellDVTlKeVVhQl9hZFY0WjFxWlZUVzJheDV5ekpmUEtJQQ?oc=5",
-      "data": "2026-12-28T14:34:04Z"
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Cuba, cosa succede ora? L'esperta Ispi Mori: «Ecco perché Trump non può invadere direttamente l'isola»",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1hqdTBBcVNXT2Y3cDE5bWxtSExLZFJXa1p1LW9hV0JKLWltNE9pZ0FhWk9rYzgzZDY4eUlIQ0lVZVNYYVVuZUdMR21jSkdPUVplQldWNUhXZmh2OHdsTDdFVkJGQmhEcUNEREhFYzFUR3N2Y05xeGFJbUlna281N3BtQmZyS0o3cTFpNTh2cTE0OERWSm9oRGptLTFPTE12Q2fSAacBQVVfeXFMT25pckdhWXVya2oySVJzM0RadE9ycEsxNHB0SHUtWnh5SFZpWFhWU3ZNbnhmZlZYeG1QMG1UNnRnVHY5UndQMG5zLVoydHVmVmNrQ1BZSUJXTFBGbjI5dnlETEFET0p3VVlJSnkzSU9VWXRRZm1EYVFqQ1Yya1QzN0xxN0Q1U09nX2lqTFpzU1FLUEFlckV1VUdjNU9zcElFSlhDWFQ4eUE?oc=5",
+      "data": "2026-12-28T15:56:59Z"
      },
      {
       "testata": "Il Giornale",
@@ -2934,9 +2289,9 @@
       "data": "2026-12-28T19:37:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:07:09Z"
+    "controllato": "2027-01-02T16:24:55Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -2951,6 +2306,13 @@
      "titolo": "Attacco americano a Cuba: Trump intima nuovi raid, L’Avana rompe con Washington",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObDl1b1RKcDYtcUFKQ0hqYWpsd19id0tSUXRTUmlWN1hvNVNrcWZEa1p3QkZhcTBvcjRDZU9iWUhycWNpbURBREpjVFhvWTI4ZEFBanBlTG9qdnNZUWc5T2R6WS1lQ25MM2xmbk1jNnNFdGo4MWxqS1hDSW5aMDhzd0taRm00bGJma3FzSWxKaldlQWFHdjNVTUc4YWhLY21xWnVZZ24xYUtXXzFIYlREaUZZcmhHSDZQYW55YUZIbDV2WXdocnlxVDFGWUoxUGdfdzlReHliQTU1RjhYbmc?oc=5",
      "data": "2026-12-28T19:37:00Z",
+     "da": "termometro"
+    },
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Cuba, cosa succede ora? L'esperta Ispi Mori: «Ecco perché Trump non può invadere direttamente l'isola»",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb1hqdTBBcVNXT2Y3cDE5bWxtSExLZFJXa1p1LW9hV0JKLWltNE9pZ0FhWk9rYzgzZDY4eUlIQ0lVZVNYYVVuZUdMR21jSkdPUVplQldWNUhXZmh2OHdsTDdFVkJGQmhEcUNEREhFYzFUR3N2Y05xeGFJbUlna281N3BtQmZyS0o3cTFpNTh2cTE0OERWSm9oRGptLTFPTE12Q2fSAacBQVVfeXFMT25pckdhWXVya2oySVJzM0RadE9ycEsxNHB0SHUtWnh5SFZpWFhWU3ZNbnhmZlZYeG1QMG1UNnRnVHY5UndQMG5zLVoydHVmVmNrQ1BZSUJXTFBGbjI5dnlETEFET0p3VVlJSnkzSU9VWXRRZm1EYVFqQ1Yya1QzN0xxN0Q1U09nX2lqTFpzU1FLUEFlckV1VUdjNU9zcElFSlhDWFQ4eUE?oc=5",
+     "data": "2026-12-28T15:56:59Z",
      "da": "termometro"
     }
    ],
@@ -3421,9 +2783,9 @@
     "errore": "",
     "risultati": 8,
     "grandi": [],
-    "controllato": "2027-01-01T07:02:41Z"
+    "controllato": "2027-01-02T16:24:59Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3479,7 +2841,7 @@
     "domanda": "Napoli Santobono incidente neonato seguito",
     "riuscito": true,
     "errore": "",
-    "risultati": 15,
+    "risultati": 17,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -3489,6 +2851,13 @@
       "data": "2026-12-28T09:40:40Z"
      },
      {
+      "testata": "Today",
+      "dominio": "today.it",
+      "titolo": "Tragedia di Natale: neonato di un mese muore in un incidente, era in auto con la famiglia",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjZxMEw5bWRpc3BmUGtUVUs4TlZOSElFaS1pLVc0WHhRSmtyQlBRWWdxR2dQNm84bmFpREdhbUVxUmZTYUtQcm1WSVpIMU9yUm5OOC00MDNaMDJtMTlfc1BsUl92ZktUN2x4NXc3Q2M3dUIxRGZoNmljR0twclhvWGc5d0Nnd9IBhgFBVV95cUxOd3EtNHNNbmNWRmNYSDRpZnVQeDFVbHNnZ1ZqTEg1YzVEdGxhYVA2dWZ4LUpPZEZRV05GQUplZ2o5OEJlaFU5UHlrSWk3eVBGWVFCb1dSRm5pMDJwOEZVWDZnWno0dFUyUnhTRUlkTkVTbFA0QXc1R3dnWGVmWHcwZW90ZFhLZw?oc=5",
+      "data": "2026-12-28T10:42:47Z"
+     },
+     {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
       "titolo": "Neonato di un mese morto al Santobono dopo un incidente a Cervino (Caserta) la notte di Natale",
@@ -3496,9 +2865,9 @@
       "data": "2026-12-28T12:01:35Z"
      }
     ],
-    "controllato": "2027-01-01T07:02:49Z"
+    "controllato": "2027-01-02T16:25:07Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3513,6 +2882,14 @@
      "titolo": "Napoli, 13enne perde una mano per un petardo: spunta pista baby gang",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEI0QVhPOEpwVkRQOWhhQ1RqVWF0QjkwenVVcW56TzhuYzhUdmdkcGRwV1A4Q05oWnpCR2NHTGJRYVF5b21DZjRvV0hIejJ0cldVWTVrWllGOGJFVFhNVHNoM05PXzRSMHBGQllBbUtZMmk4LV9mWDROd2ZCZDFxZklmNUlTVWNX?oc=5",
      "data": "2026-12-28T09:40:40Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Today",
+     "titolo": "Tragedia di Natale: neonato di un mese muore in un incidente, era in auto con la famiglia",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYjZxMEw5bWRpc3BmUGtUVUs4TlZOSElFaS1pLVc0WHhRSmtyQlBRWWdxR2dQNm84bmFpREdhbUVxUmZTYUtQcm1WSVpIMU9yUm5OOC00MDNaMDJtMTlfc1BsUl92ZktUN2x4NXc3Q2M3dUIxRGZoNmljR0twclhvWGc5d0Nnd9IBhgFBVV95cUxOd3EtNHNNbmNWRmNYSDRpZnVQeDFVbHNnZ1ZqTEg1YzVEdGxhYVA2dWZ4LUpPZEZRV05GQUplZ2o5OEJlaFU5UHlrSWk3eVBGWVFCb1dSRm5pMDJwOEZVWDZnWno0dFUyUnhTRUlkTkVTbFA0QXc1R3dnWGVmWHcwZW90ZFhLZw?oc=5",
+     "data": "2026-12-28T10:42:47Z",
      "da": "termometro",
      "prima": true
     }
@@ -3554,19 +2931,11 @@
     "domanda": "Palermo disabilità Capodanno persone piazza | Palermo disabilità Capodanno persone",
     "riuscito": true,
     "errore": "",
-    "risultati": 103,
-    "grandi": [
-     {
-      "testata": "ANSA",
-      "dominio": "ansa.it",
-      "titolo": "Capodanno a Palermo, Regione rinuncia a spazi per aumentare posti a disabili",
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQb21LNkc2LWhZUFlMUHFnNktXbXFWeHdPYlBpR19fNmJkUHZZNjVoSGNZYWhZRk5NS3YxOTBHcElPaXA5MnRkaXpwWktBa2VJNlN2WE1abThGWXRyOURJYVNBV3RYNXRkbDhNQ1hmQmR0WDFIWGZOQWVncFFmbUJwMFBadGV5enV1T2M4SXJ0NExJc3R4eHhrV3Y3SkYyeDU0UWpZLWlmRldzaFlYUWVkQnNwdEFXZ1JJTnJtUm83UXZ1dUppY3d2VmpNRTFQSzN2N3UwYVZfdEpnSzBWMHVQTXJuMVRRdmI5Q3Nna1FIb29uUk5IMF9PejVIZkIwTlJZZzQ0czNXNXAyNXJVNF9fellEakwzUndwN1QycNIBogJBVV95cUxNYUV1TUYxN2FEdlctRFdUdUNWLUNPOXI5TnAwSjg3bXVEZ29UdTRVOHJHRjJPOGVnT3ZhRUYxMGg5SlZWSXZUTVdsbmhlWGN3ZUhia2U2RG9vODJHQ3pEcjRJOFZGbjRpdDZ1VElBTjR2OFdXbWhJXzI3RmdaRWRaNmJiWlgyTU5OMUNWVkpBVF9EN2ptZHE5VENfalgwYU52MTJtamtEM1ZqaFB2RDZmbGg5dGRmakZwaDlacmRqa3NYN3dQNm05TnZDakxHMVdGajFfV09XRHJDbHprelktSm5ySjZDSmt1UnFJSFZET1EwcU1kZHZpOUkyN1dmaGN1UEJJZXlvYmJvUWlrbFdUekh1dUpfbUNFOHhmd190anB3dw?oc=5",
-      "data": "2026-12-29T14:38:00Z"
-     }
-    ],
-    "controllato": "2027-01-01T07:02:53Z"
+    "risultati": 105,
+    "grandi": [],
+    "controllato": "2027-01-02T16:25:11Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3614,11 +2983,11 @@
     "domanda": "Inchiesta Teorema Manica Riesame Cassazione | Inchiesta Teorema Manica Riesame",
     "riuscito": true,
     "errore": "",
-    "risultati": 20,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2027-01-01T07:03:02Z"
+    "controllato": "2027-01-02T16:25:19Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3658,7 +3027,7 @@
     "domanda": "Frecce Tricolori Bari San Nicola | Frecce Tricolori Bari San",
     "riuscito": true,
     "errore": "",
-    "risultati": 23,
+    "risultati": 24,
     "grandi": [
      {
       "testata": "Fanpage",
@@ -3668,9 +3037,9 @@
       "data": "2026-12-30T14:58:33Z"
      }
     ],
-    "controllato": "2027-01-01T07:03:09Z"
+    "controllato": "2027-01-02T16:25:27Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3718,7 +3087,7 @@
     "domanda": "Finanza Università Salento Regione Eka | Finanza Università Salento Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 26,
+    "risultati": 30,
     "grandi": [
      {
       "testata": "Rai News",
@@ -3728,9 +3097,9 @@
       "data": "2026-12-28T20:06:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:03:17Z"
+    "controllato": "2027-01-02T16:25:35Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3783,14 +3152,14 @@
      {
       "testata": "Fanpage",
       "dominio": "fanpage.it",
-      "titolo": "Consiglio regionale della Campania, Manfredi annuncia i concorsi: 20 posti a selezione pubblica",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV2ZTZUJ0NE41OV9KVmRMVm4ydGZmSWh0SEVfbkhJbDdVRFpzbTJwOWVzMzJwRkdIS1ktR3AyRzNfR0E3cndvdXF4UEh6TTJnd3ktbGZ2TGZPUk5xRU4zUms0Vmo4eEhKcXBaTzdEdWNzYzZIeHJSa0hvRG9reEhUVUIwVG8wb3ZmUXlFMWxsQVp2M1dfd0pOcFJ6a0w3cHZiaFhOWFZGLUxLMjFSMi15cVJvcmotbzVVVldKRFV5NEVNQQ?oc=5",
-      "data": "2026-12-29T05:56:28Z"
+      "titolo": "Annusatori di puzze in Campania, si presentano in 88 per il lavoro all’Arpac",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXI0bk9xOUJGcGl5RV80SE9JaGFZdVlKTkNDa2h1ZUZrN2NHOHJ4Q2poZVRJMDRBWnpPLVBLSzRZc0RadjVrZkQyVjBuNGNXRG0xWFFkUmEtak93YVhNVlVIVFI4THRES25Lc216RFMzbEJoV3dHVTc0RUpIN19EbWdhdk9EMkJKbG82QUs0NkxET1g5WU03bjh0SEVMZnI5VlBfbENIWEI?oc=5",
+      "data": "2026-12-28T06:30:48Z"
      }
     ],
-    "controllato": "2027-01-01T07:03:25Z"
+    "controllato": "2027-01-02T16:25:43Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -3838,11 +3207,11 @@
     "domanda": "Napoli Riviera Chiaia notturne torna | Napoli Riviera Chiaia notturne",
     "riuscito": true,
     "errore": "",
-    "risultati": 16,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2027-01-01T07:03:33Z"
+    "controllato": "2027-01-02T16:25:51Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3895,9 +3264,9 @@
     "errore": "",
     "risultati": 10,
     "grandi": [],
-    "controllato": "2027-01-01T07:03:41Z"
+    "controllato": "2027-01-02T16:25:59Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -3937,11 +3306,11 @@
     "domanda": "Palermo Torino Traffico indagati arresti | Palermo Torino Traffico indagati",
     "riuscito": true,
     "errore": "",
-    "risultati": 30,
+    "risultati": 27,
     "grandi": [],
-    "controllato": "2027-01-01T07:03:49Z"
+    "controllato": "2027-01-02T16:26:07Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4093,9 +3462,9 @@
     "errore": "",
     "risultati": 1,
     "grandi": [],
-    "controllato": "2027-01-01T07:07:13Z"
+    "controllato": "2027-01-02T16:26:15Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4135,11 +3504,11 @@
     "domanda": "Pozzuoli arrestato scannare coltello insegue | Pozzuoli arrestato scannare coltello",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
+    "risultati": 12,
     "grandi": [],
-    "controllato": "2027-01-01T07:07:17Z"
+    "controllato": "2027-01-02T16:26:19Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -4179,11 +3548,11 @@
     "domanda": "Steven Tyler Cotronei Incendiata villetta | Steven Tyler Cotronei Incendiata",
     "riuscito": true,
     "errore": "",
-    "risultati": 22,
+    "risultati": 20,
     "grandi": [],
-    "controllato": "2027-01-01T07:07:25Z"
+    "controllato": "2027-01-02T16:26:27Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -4231,19 +3600,11 @@
     "domanda": "Regione prescrizioni percorsi dedicati inutili | Regione prescrizioni percorsi dedicati",
     "riuscito": true,
     "errore": "",
-    "risultati": 14,
-    "grandi": [
-     {
-      "testata": "Fanpage",
-      "dominio": "fanpage.it",
-      "titolo": "Visite mediche in Campania: se non c’è posto da aprile sarà l’Asl a richiamarti",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVU1iSnFod3k4RnlBQm1xMFUxVklMRTdsUzV6ZTlSZENnSnZLdkh5OTdseG55QnFycHUxN0d1Q1RYQXFGYThWSEdWYXFIQXJrbTFzY2g5SUhLSDN6SDVTUG5ETzFlVFNyNlBkUmNEam52S0RZRHZkV2Zzd21sQ1ZvSEphNnEyc0hNYnI3NS1uc2hHUjZYSXZOaGdQV3JRcmFLU2tpM2lHM0thQ2tJTDB4alp3MWI3cUVPalo2NXRVNkZ4emJCNGZ1MU5aOE8zZVk?oc=5",
-      "data": "2026-12-31T09:02:47Z"
-     }
-    ],
-    "controllato": "2027-01-01T07:07:33Z"
+    "risultati": 13,
+    "grandi": [],
+    "controllato": "2027-01-02T16:26:35Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5004,7 +4365,7 @@
     "domanda": "Terremoto Vesuvio registrata magnitudo scossa | Terremoto Vesuvio registrata magnitudo",
     "riuscito": true,
     "errore": "",
-    "risultati": 49,
+    "risultati": 46,
     "grandi": [
      {
       "testata": "Sky TG24",
@@ -5014,9 +4375,9 @@
       "data": "2026-12-30T05:40:21Z"
      }
     ],
-    "controllato": "2027-01-01T07:03:57Z"
+    "controllato": "2027-01-02T16:26:43Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5074,9 +4435,9 @@
     "errore": "",
     "risultati": 5,
     "grandi": [],
-    "controllato": "2027-01-01T07:04:05Z"
+    "controllato": "2027-01-02T16:26:51Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5116,11 +4477,11 @@
     "domanda": "Vibo Romeo Provincia Pugliese Persa | Vibo Romeo Provincia Pugliese",
     "riuscito": true,
     "errore": "",
-    "risultati": 19,
+    "risultati": 21,
     "grandi": [],
-    "controllato": "2027-01-01T07:04:13Z"
+    "controllato": "2027-01-02T16:26:59Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5160,11 +4521,11 @@
     "domanda": "Melito Porto Salvo Regione ambulanza | Melito Porto Salvo Regione",
     "riuscito": true,
     "errore": "",
-    "risultati": 47,
+    "risultati": 50,
     "grandi": [],
-    "controllato": "2027-01-01T07:04:21Z"
+    "controllato": "2027-01-02T16:27:08Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5206,9 +4567,9 @@
     "errore": "",
     "risultati": 12,
     "grandi": [],
-    "controllato": "2027-01-01T07:04:29Z"
+    "controllato": "2027-01-02T16:27:15Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -5248,7 +4609,7 @@
     "domanda": "Anna Rosa Tarantino Bitonto ricorda | Anna Rosa Tarantino Bitonto",
     "riuscito": true,
     "errore": "",
-    "risultati": 29,
+    "risultati": 19,
     "grandi": [
      {
       "testata": "Rai News",
@@ -5258,9 +4619,9 @@
       "data": "2026-12-30T17:41:00Z"
      }
     ],
-    "controllato": "2027-01-01T07:04:37Z"
+    "controllato": "2027-01-02T16:27:23Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [
     {
@@ -5308,11 +4669,11 @@
     "domanda": "Bari Franco Mario Biondi Puglia | Bari Franco Mario Biondi",
     "riuscito": true,
     "errore": "",
-    "risultati": 6,
+    "risultati": 9,
     "grandi": [],
-    "controllato": "2027-01-01T07:07:41Z"
+    "controllato": "2027-01-02T16:27:31Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -6313,11 +5674,11 @@
     "domanda": "Capodanno San Silvestro Pizzo infermieri | Capodanno San Silvestro Pizzo",
     "riuscito": true,
     "errore": "",
-    "risultati": 17,
+    "risultati": 18,
     "grandi": [],
-    "controllato": "2027-01-01T07:01:44Z"
+    "controllato": "2027-01-02T16:27:39Z"
    },
-   "ultimo_controllo": "2027-01-01T07:01:24Z",
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
    "tentativi_falliti": 0,
    "riprese": [],
    "grandi_nei_feed": []
@@ -7015,6 +6376,594 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUtpbjh3eDhqVDNrWG1PaE9tMEpZM0NFbF9JYXBLdkxISko5WHdKVlNWY19RUHNMLUNINlhGQmc0TU9UQmZnS0U4VjU5aW5KOFVZVFFkWUUtUzBKdkVVeE95OEZmWmVhRUNEX2M2ZDV0b0JNbU5iZGVFMllrUjFTQVFfdFlLSG9GeGM1bDVmUy01emZkWDFDMg?oc=5",
      "data": "2026-12-30T17:52:00Z",
      "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "2a9c3e1c9219884a": {
+   "id": "2a9c3e1c9219884a",
+   "sezione": "territori",
+   "notizia": {
+    "id": "2a9c3e1c9219884a",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Sequestrata dai Carabinieri una discarica abusiva alle Isole Tremiti: due persone denunciate",
+    "estratto": "L'area di circa 200 metri quadrati sull'isola di San Domino: contaminati i terreni",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/foggia/2273334/sequestrata-dai-carabinieri-una-discarica-abusiva-alle-isole-tremiti-due-persone-denunciate.html",
+    "pubblicato": "2027-01-02T12:10:18Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "f2b9183c6f87705a",
+     "fonte": "repubblicasud",
+     "titolo": "Una discarica abusiva nel cuore delle Tremiti: un’area di 200 metri quadri sequestrata a San Domino",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2027/01/02/news/una_discarica_abusiva_nel_cuore_delle_tremiti_un_area_di_200_metri_quadri_sequestrata_a_san_domino-425841511/",
+     "pubblicato": "2027-01-02T12:20:56Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "2a9c3e1c9219884a",
+    "f2b9183c6f87705a"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Carabinieri Isole Tremiti Sequestrata denunciate | Carabinieri Isole Tremiti Sequestrata",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Sequestrata una discarica abusiva alle Isole Tremiti, due persone denunciate",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3E3TWxTdDFHR2VQSmFGN3ZFTDB2UEdPdHZjN2pUWFlYdzJGQVBhUlNVWkN4dWhxWGRDeUFnY0ZUdm02Nm1zeTZxT0Y2Ml9UQ05MbkxTTm1YM2NRamNmVFJuMnVZalNoYV96SlY4cU90cHJ6Y3diNkN5ZkxUU2lPWDQtX21VX0c1ZDFRRllTdEtNdlFVQzRuNkJjTGdNbWNXeFI0d3Jmc0xEa2ItZGRVYTJMRkN6eEs5WDdhWHd4U2ctMUxzTlZkS0k1RGlBaURiSC1JVmxmWTV6QTFfZ2o4SmJnMXdCTnFoeWg4cF9LUzVlZ1g5d2fSAfsBQVVfeXFMTm42ckYyMVplZHV2cnRIM1l2X2FaSEJNTmZKUm1iNlhoSURzY3hJQS1uMU1wUmtjc3l2MkhydHVSbU1ZZDVlZ3BqaktXV0lQdEdHSlJub2xlNnJnNHFlRk0xVGhrYXlLdjJKbHh3MjJxR01Fc3NwU21RTTBUV0ZWVDUwSTJ3VC1NeGJaSXRHN1VmOGVNV0hFaVlDbW5zMGJ6Q2Rncy1mVFFVYi1VTzAtNnNLaVI1YVB0UzhuVnZoTEVkTHktUnc4NkVDRWJXMl9IejllNGhSMUgzWmVkd1J2TkFzUEQ5ZXBSNU9xOFN1YjEzbDFMNXhxS0FVZzg?oc=5",
+      "data": "2027-01-02T10:00:00Z"
+     }
+    ],
+    "controllato": "2027-01-02T16:20:50Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Sequestrata una discarica abusiva alle Isole Tremiti, due persone denunciate",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQQ3E3TWxTdDFHR2VQSmFGN3ZFTDB2UEdPdHZjN2pUWFlYdzJGQVBhUlNVWkN4dWhxWGRDeUFnY0ZUdm02Nm1zeTZxT0Y2Ml9UQ05MbkxTTm1YM2NRamNmVFJuMnVZalNoYV96SlY4cU90cHJ6Y3diNkN5ZkxUU2lPWDQtX21VX0c1ZDFRRllTdEtNdlFVQzRuNkJjTGdNbWNXeFI0d3Jmc0xEa2ItZGRVYTJMRkN6eEs5WDdhWHd4U2ctMUxzTlZkS0k1RGlBaURiSC1JVmxmWTV6QTFfZ2o4SmJnMXdCTnFoeWg4cF9LUzVlZ1g5d2fSAfsBQVVfeXFMTm42ckYyMVplZHV2cnRIM1l2X2FaSEJNTmZKUm1iNlhoSURzY3hJQS1uMU1wUmtjc3l2MkhydHVSbU1ZZDVlZ3BqaktXV0lQdEdHSlJub2xlNnJnNHFlRk0xVGhrYXlLdjJKbHh3MjJxR01Fc3NwU21RTTBUV0ZWVDUwSTJ3VC1NeGJaSXRHN1VmOGVNV0hFaVlDbW5zMGJ6Q2Rncy1mVFFVYi1VTzAtNnNLaVI1YVB0UzhuVnZoTEVkTHktUnc4NkVDRWJXMl9IejllNGhSMUgzWmVkd1J2TkFzUEQ5ZXBSNU9xOFN1YjEzbDFMNXhxS0FVZzg?oc=5",
+     "data": "2027-01-02T10:00:00Z",
+     "da": "termometro",
+     "prima": true
+    }
+   ],
+   "grandi_nei_feed": [
+    {
+     "testata": "ANSA",
+     "titolo": "Sequestrata una discarica abusiva alle Isole Tremiti, due persone denunciate",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/02/sequestrata-una-discarica-abusiva-alle-isole-tremiti-due-persone-denunciate_a46a38dc-9280-4284-9ffc-032a5181dc2f.html",
+     "data": "2027-01-02T10:02:00Z",
+     "da": "feed"
+    }
+   ]
+  },
+  "c13172d168f6add8": {
+   "id": "c13172d168f6add8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "c13172d168f6add8",
+    "fonte": "ilmattino",
+    "titolo": "Capodanno a Napoli. Murales, pastori e dj set: «La forza di Partenope», tutti in fila per un selfie",
+    "estratto": "«Napoli ci ha conquistati». Il Capodanno fa il tutto esaurito. Da piazza del Plebiscito, con gli show di Angelina Mango, okgiorgio, Sayf e Marco Mengoni, al dj set sul Lungomare di...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/capodanno_a_napoli_murales_pastori_e_dj_set-9978793.html",
+    "pubblicato": "2026-12-30T22:45:03Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "6edae95d26951c52",
+     "fonte": "repubblicasud",
+     "titolo": "Napoli, festa al Plebiscito: Mango e Mengoni in attesa del 2027",
+     "estratto": "",
+     "link": "https://napoli.repubblica.it/cronaca/2026/12/31/news/napoli_festa_al_plebiscito_mango_e_mengoni_in_attesa_del_2027-425837262/",
+     "pubblicato": "2026-12-31T05:00:00Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "c13172d168f6add8",
+    "6edae95d26951c52"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Murales Partenope Capodanno pastori | Napoli Murales Partenope Capodanno",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 10,
+    "grandi": [],
+    "controllato": "2027-01-02T16:20:54Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ad671f3c3b0ee26d": {
+   "id": "ad671f3c3b0ee26d",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ad671f3c3b0ee26d",
+    "fonte": "lacnews24",
+    "titolo": "Catanzaro, Fiorita accelera sulla ricandidatura: «Prima ci sbrighiamo e più possibilità abbiamo di vincere»",
+    "estratto": "Il sindaco rilancia la sua corsa e sollecita il campo largo a fare presto: no alle primarie, ma un confronto sui risultati dell'amministrazione. «Più tardi si arriva e più si lavora per perdere»",
+    "link": "https://www.lacnews24.it/politica/catanzaro-fiorita-accelera-sulla-ricandidatura-prima-ci-sbrighiamo-e-piu-possibilita-abbiamo-di-vincere-xwnwbzvz",
+    "pubblicato": "2026-12-31T16:47:40Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "2e93bee279d5d64c",
+     "fonte": "quotidianodelsud",
+     "titolo": "Catanzaro, il sindaco Nicola Fiorita accelera sulla ricandidatura",
+     "estratto": "Il Quotidiano del Sud Catanzaro, il sindaco Nicola Fiorita accelera sulla ricandidatura Comune di Catanzaro, il sindaco, Nicola Fiorita, respinge l’ipotesi di primarie interne alla coalizione «Per…",
+     "link": "https://www.quotidianodelsud.it/calabria/catanzaro/politica/elezioni/2027/01/02/catanzaro-il-sindaco-nicola-fiorita-accelera-sulla-ricandidatura",
+     "pubblicato": "2027-01-02T07:32:35Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "ad671f3c3b0ee26d",
+    "2e93bee279d5d64c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Catanzaro Fiorita ricandidatura possibilità sbrighiamo | Catanzaro Fiorita ricandidatura possibilità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Catanzaro, Fiorita a campo largo 'se ci sbrighiamo più possibilità di vittoria'",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0haWmpNRlpZNl9mbDRCNFlycHhwX3FGbnoza3kzR053bk5jV1ZpaXMxTV9sS21VNE9HSmpfcjhGUVJ1TG1VTWYtYnhrYk95V2RtWlFkbnltQnRmRjVraEhybmpQemV6MENQZzVLaWs2a3RSV0o0bW51TnRhaGdFN21YQVJkVWJKVndVSTM0SzU0dGhMbUctM25JTTBjVzg4XzVYTjZFVFVudGFOQnJEWVpMSWpEb2I5WHFXa0VySXZXYWVlaWdYRGVJQkgwd3I3WnBxM0VGYXExcy11WlBTa1pIV0IzdjdIYkFIVEhMUlN1Z2lPNmtiMWd30gH_AUFVX3lxTFA2eHRaOFdzZ1pUM2tRZkUtaVNZQWswT04zMXhxQ05UbDNaaHRQN09yUUxteHJmU1pjZlR4TTBWWkZ3amRDQ1JNLXNqdTFKU2ZkUWVHV3dGS1JXME44Q3JmajlBaVdNMHRlNklLa0pCN283SUt2QU50dXpwc2g0MFkyRDlldFY3bTNqWEdHM1pMSHIyS3lfRmFmbG1FSGViQ051U3Z5YkpLaXI3V2dfaWhGaVVmU3RXLTdPeDJ3cW9MSllvdE53SlpxSnBXTkptSXNRSlB1WDV3NTZNREV1TVpFUkRyY0NLSWNpd3g1dHpwdzF3THlUcFNZSkZsQkhBdw?oc=5",
+      "data": "2026-12-31T15:54:00Z"
+     }
+    ],
+    "controllato": "2027-01-02T16:21:03Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "ANSA",
+     "titolo": "Catanzaro, Fiorita a campo largo 'se ci sbrighiamo più possibilità di vittoria'",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOa0haWmpNRlpZNl9mbDRCNFlycHhwX3FGbnoza3kzR053bk5jV1ZpaXMxTV9sS21VNE9HSmpfcjhGUVJ1TG1VTWYtYnhrYk95V2RtWlFkbnltQnRmRjVraEhybmpQemV6MENQZzVLaWs2a3RSV0o0bW51TnRhaGdFN21YQVJkVWJKVndVSTM0SzU0dGhMbUctM25JTTBjVzg4XzVYTjZFVFVudGFOQnJEWVpMSWpEb2I5WHFXa0VySXZXYWVlaWdYRGVJQkgwd3I3WnBxM0VGYXExcy11WlBTa1pIV0IzdjdIYkFIVEhMUlN1Z2lPNmtiMWd30gH_AUFVX3lxTFA2eHRaOFdzZ1pUM2tRZkUtaVNZQWswT04zMXhxQ05UbDNaaHRQN09yUUxteHJmU1pjZlR4TTBWWkZ3amRDQ1JNLXNqdTFKU2ZkUWVHV3dGS1JXME44Q3JmajlBaVdNMHRlNklLa0pCN283SUt2QU50dXpwc2g0MFkyRDlldFY3bTNqWEdHM1pMSHIyS3lfRmFmbG1FSGViQ051U3Z5YkpLaXI3V2dfaWhGaVVmU3RXLTdPeDJ3cW9MSllvdE53SlpxSnBXTkptSXNRSlB1WDV3NTZNREV1TVpFUkRyY0NLSWNpd3g1dHpwdzF3THlUcFNZSkZsQkhBdw?oc=5",
+     "data": "2026-12-31T15:54:00Z",
+     "da": "termometro"
+    }
+   ],
+   "grandi_nei_feed": []
+  },
+  "fb7724922c04aead": {
+   "id": "fb7724922c04aead",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fb7724922c04aead",
+    "fonte": "repubblicasud",
+    "titolo": "Decaro: “Liste d’attesa ancora lunghe, scusatemi. Ma vi chiedo di non perdere la fiducia”",
+    "estratto": "",
+    "link": "https://bari.repubblica.it/cronaca/2027/01/01/news/decaro_liste_d_attesa_ancora_lunghe_scusatemi_ma_vi_chiedo_di_non_perdere_la_fiducia-425839439/",
+    "pubblicato": "2027-01-01T10:54:35Z",
+    "canale": "sitemap"
+   },
+   "altre": [
+    {
+     "id": "547efa5dca39bd13",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Puglia, il Governatore Decaro inizia il nuovo anno con speranza e scuse",
+     "estratto": "Il presidente della Regione rivendica i successi del primo anno. «Liste d’attesa ancora troppo lunghe»",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/puglia/2273525/puglia-il-governatore-decaro-inizia-il-nuovo-anno-con-speranza-e-scuse.html",
+     "pubblicato": "2027-01-02T14:49:36Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "fb7724922c04aead",
+    "547efa5dca39bd13"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Decaro Liste scusatemi perdere fiducia | Decaro Liste scusatemi perdere",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 8,
+    "grandi": [],
+    "controllato": "2027-01-02T16:21:11Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "ce9beaea32e5f85b": {
+   "id": "ce9beaea32e5f85b",
+   "sezione": "territori",
+   "notizia": {
+    "id": "ce9beaea32e5f85b",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "È morto a Lecce Roberto Riccardi, storico operatore di Telenorba",
+    "estratto": "Il professionista è deceduto oggi a Lecce a causa di una malattia incurabile",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/lecce/2272446/e-morto-a-lecce-roberto-riccardi-storico-operatore-di-telenorba.html",
+    "pubblicato": "2027-01-01T16:50:00Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "32d5cebd47668d0c",
+     "fonte": "repubblicasud",
+     "titolo": "Addio a Roberto Riccardi, lo storico cameraman di Telenorba è morto a 69 anni: Salento in lutto",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2027/01/02/news/addio_a_roberto_riccardi_lo_storico_cameraman_di_telenorba_e_morto_a_69_anni_salento_in_lutto-425841294/",
+     "pubblicato": "2027-01-02T10:51:42Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "ce9beaea32e5f85b",
+    "32d5cebd47668d0c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Lecce Roberto Riccardi Telenorba operatore | Lecce Roberto Riccardi Telenorba",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 20,
+    "grandi": [],
+    "controllato": "2027-01-02T16:21:27Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "1627723470fd1bf8": {
+   "id": "1627723470fd1bf8",
+   "sezione": "territori",
+   "notizia": {
+    "id": "1627723470fd1bf8",
+    "fonte": "quotidianodelsud",
+    "titolo": "Altomonte, incandidabilità per l’ex sindaco Giampietro Coppola",
+    "estratto": "Il Quotidiano del Sud Altomonte, incandidabilità per l’ex sindaco Giampietro Coppola Il Tribunale di Castrovillari dichiara incandidabile per due tornate l’ex sindaco di Altomonte Coppola. Respinte…",
+    "link": "https://www.quotidianodelsud.it/calabria/cosenza/politica/giudiziaria/2027/01/02/altomonte-incandidabilita-per-lex-sindaco-giampietro-coppola",
+    "pubblicato": "2027-01-02T09:14:29Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "ec2cb2e60c69a0be",
+     "fonte": "lacnews24",
+     "titolo": "Altomonte, l’ex sindaco Coppola incandidabile per le prossime due elezioni",
+     "estratto": "Rigettato, invece, le richieste avanzate nei confronti dell' ex assessore Vincenzo Fittipaldi e dell' ex consigliere comunale Giuseppe Capparelli",
+     "link": "https://www.lacnews24.it/cronaca/altomonte-lex-sindaco-coppola-incandidabile-per-le-prossime-due-elezioni-gxgp8n73",
+     "pubblicato": "2027-01-02T09:43:59Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "1627723470fd1bf8",
+    "ec2cb2e60c69a0be"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Altomonte Giampietro Coppola incandidabilità sindaco | Altomonte Giampietro Coppola incandidabilità",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 26,
+    "grandi": [],
+    "controllato": "2027-01-02T16:21:35Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "a0a7221131ef6d31": {
+   "id": "a0a7221131ef6d31",
+   "sezione": "territori",
+   "notizia": {
+    "id": "a0a7221131ef6d31",
+    "fonte": "ilmattino",
+    "titolo": "Napoli, chiosco completamente distrutto in Piazza Cavour: ?Fatto saltare con i fuochi d'artificio?",
+    "estratto": "Paura il primo dell'anno in Piazza Cavour, a Napoli. Un chiosco, come si evince dalle immagini, è andato completamente distrutto. Era chiuso dal 2022. «Fatto saltare in...",
+    "link": "https://www.ilmattino.it/napoli/cronaca/piazza_cavour_napoli_distrutto_fuochi_d_artificio-9980915.html",
+    "pubblicato": "2027-01-01T12:22:12Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "3fb15ef7c6a2cc15",
+     "fonte": "repubblicasud",
+     "titolo": "Bari, violento scontro fra due auto in corso Cavour: distrutte anche cinque vetture parcheggiate",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2027/01/02/news/bari_violento_scontro_fra_due_auto_in_corso_cavour_distrutte_anche_cinque_vetture_parcheggiate-425841162/",
+     "pubblicato": "2027-01-02T09:47:20Z",
+     "canale": "sitemap"
+    },
+    {
+     "id": "c82b48342c350cd4",
+     "fonte": "gazzettamezzogiorno",
+     "titolo": "Bari, violento incidente nella notte in corso Cavour: due auto distrutte, danni anche ad un semaforo",
+     "estratto": "Il forte impatto attorno alle 2,30: coinvolte anche alcune vetture parcheggiate. Non si registrano feriti",
+     "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2273319/bari-violento-incidente-nella-notte-in-corso-cavour-due-auto-distrutte-danni-anche-ad-un-semaforo.html",
+     "pubblicato": "2027-01-02T11:01:00Z",
+     "canale": "rss"
+    }
+   ],
+   "membri": [
+    "a0a7221131ef6d31",
+    "3fb15ef7c6a2cc15",
+    "c82b48342c350cd4"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Napoli Piazza Cavour completamente distrutto | Napoli Piazza Cavour completamente",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 60,
+    "grandi": [],
+    "controllato": "2027-01-02T16:21:43Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "fcfbb65939d802cc": {
+   "id": "fcfbb65939d802cc",
+   "sezione": "territori",
+   "notizia": {
+    "id": "fcfbb65939d802cc",
+    "fonte": "gazzettamezzogiorno",
+    "titolo": "Bari, nuovo volto per lo Stadio del Nuoto: sì al progetto per la ricostruzione della vasca olimpionica",
+    "estratto": "La giunta comunale ha approvato il programma per la demolizione e ricostruzione della vasca esterna per un importo di cinque milioni",
+    "link": "https://www.lagazzettadelmezzogiorno.it/news/bari/2273442/bari-nuovo-volto-per-lo-stadio-del-nuoto-si-al-progetto-per-la-ricostruzione-della-vasca-olimpionica.html",
+    "pubblicato": "2027-01-02T13:58:17Z",
+    "canale": "rss"
+   },
+   "altre": [
+    {
+     "id": "4c23d309839bf45c",
+     "fonte": "repubblicasud",
+     "titolo": "Stadio del Nuoto di Bari, la vasca olimpionica esterna torna a vivere: “Opera attesa da troppi anni”",
+     "estratto": "",
+     "link": "https://bari.repubblica.it/cronaca/2027/01/02/news/stadio_nuoto_bari_vasca_olimpionica_esterna_opera_attesa_da_anni-425841805/",
+     "pubblicato": "2027-01-02T15:27:55Z",
+     "canale": "sitemap"
+    }
+   ],
+   "membri": [
+    "fcfbb65939d802cc",
+    "4c23d309839bf45c"
+   ],
+   "stato": "in_pagina",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "2027-01-02T16:20:29Z",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Bari Stadio Nuoto ricostruzione olimpionica | Bari Stadio Nuoto ricostruzione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 12,
+    "grandi": [],
+    "controllato": "2027-01-02T16:21:51Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [],
+   "grandi_nei_feed": []
+  },
+  "f795d45fcc36eea5": {
+   "id": "f795d45fcc36eea5",
+   "sezione": "falsi",
+   "notizia": {
+    "id": "f795d45fcc36eea5",
+    "fonte": "facta",
+    "titolo": "Questa non è una manifestazione all’Avana contro Trump",
+    "estratto": "È una protesta del 2021 a Cuba contro la carenza di cibo ed energia elettrica nel Paese",
+    "link": "https://www.facta.news/antibufale/manifestazione-avana-trump-2021",
+    "pubblicato": "2026-12-31T10:42:50Z",
+    "canale": "rss"
+   },
+   "altre": [],
+   "membri": [
+    "f795d45fcc36eea5"
+   ],
+   "stato": "coperta",
+   "visto_dal": "2027-01-02T16:20:29Z",
+   "in_pagina_dal": "",
+   "controllo": {
+    "servizio": "google_news",
+    "domanda": "Avana Trump manifestazione",
+    "riuscito": true,
+    "errore": "",
+    "risultati": 43,
+    "grandi": [
+     {
+      "testata": "Il Messaggero",
+      "dominio": "ilmessaggero.it",
+      "titolo": "Cuba, manifestazione a Roma: «Via l'embargo e rispettateci»",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXZjUGFqYmd1cnZhZmJ3OVItb3ZUeEltM0w5SXZuX1hsZlBHeFRXWWRUNWhDSGg0WFE3OFgzbGR3eHBtSkloekNrUFpJYk9qNVp1NUczOVl2YUl2NVRRbzlPMk5rdWVhQ3Z3VDFybGZOS0c1VnQ3TGw4OHh4Y0lFR09ta3EyQdIBf0FVX3lxTE5zY1JqYVBzRmthOWpKd3NXM1NWOVVaWVNudnNBcFJkNWlubmJ6WjQwbFlEamtqWFNZUmFCU3JPT0tpTjN1ODVHR1plWkR3cURLWHZvVEZSeTlON0pyYUt2a0tKMHJWWk1RVzc0Y0c1THJUdGNod2s0LTVKcmt3TE0?oc=5",
+      "data": "2026-12-29T08:35:30Z"
+     },
+     {
+      "testata": "la Repubblica",
+      "dominio": "repubblica.it",
+      "titolo": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU09iZ0xYai1HY1lNVDRhLXFaUGw1dXlRTEp3Rm5JN0w4WDYxZ2R0dl9nQTBSUjlkaXZuN3Y3cXhYTW5tMHRrcE1iODFRemt2ZHFobW5xT0E4SEJIZ3QwX1VIb0FZQ3kyaEJkbzhxbTNvME1SQU9Lc0dOUU9IUmtYYnA3aVZqSHlWV29jLURiZTFleVQ5QmpzX01oQThJZTIxMkZGNnlHM3hvX0FrNzdBc2xjb1YzU3pXTDZoOXRMbEVkOVE4?oc=5",
+      "data": "2026-12-29T09:11:32Z"
+     },
+     {
+      "testata": "Il Fatto Quotidiano",
+      "dominio": "ilfattoquotidiano.it",
+      "titolo": "Cuba sfida gli Usa: migliaia in piazza all'Avana con Diaz-Canel",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEJMZzFVaTgtRkZmQnlqWThFS1FWUS1zNVpyMzJYcHFBcFE1QnhuT2ZWLTV5VnlhbXFZd2l1U295R0NKd1hsM1FLMXhrTXZWWUZza1VlVGZWRm8tYVZjc05fUlVXVVVhQ2swYUpxVEgzSFZFaUdnbE5sY0VYN2M3YlJoWWlnUDRkaHpVV2s3TDBLOE45QjVMR19iSFlvWFVCSmc?oc=5",
+      "data": "2026-12-29T11:31:00Z"
+     },
+     {
+      "testata": "Domani",
+      "dominio": "editorialedomani.it",
+      "titolo": "Ada Galano: «Mio padre combatteva agli ordini del Che. Ora tocca a noi difendere Cuba»",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVFVCdVh1SDVyUjBSVkk1Ni1qeFV6ak9XMmp0d0tyT3g0NElrS0dpX3F1Nlp2cEFfazJHVGxBU0tvNTBmM3BQNXp3VE50OUxYdFl1THEtNDlVLU1pMEI4c1J4R0dMNEVCVDJnekpkbFFpWkdHQkhXTjdtTE51d1MtVlJOUjdFLW83bGtvNno1Q25iMjlNdEJocWhlbUdTSGxxU1lvaHVReVpJdHZlSlNaWGVZb2ZfZHJTS1ROZHpBdmh1YUcxelhibjhZM182UTU2Y0JFQVRtMGR2QlZwV2tUWGJSNkY?oc=5",
+      "data": "2026-12-29T16:09:00Z"
+     },
+     {
+      "testata": "Open",
+      "dominio": "open.online",
+      "titolo": "Il video dei \"mille cubani\" che chiedono a Trump di liberare Cuba è IA",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hakVKcURTWTVUUk5OUEZkWWpvVUpaUndsZUc2cUhvMmpMNUR6TzFKTDVkLTJLQVppUHc1WjREQVRuN3QtV0pCeUdJc0pzMFk2TWtxN2V0RG1lYURkaGxNeF9GNXZOREVzOW1PanV0ZnZ2U09ERk1IdjlfME9DWkk?oc=5",
+      "data": "2026-12-29T17:10:59Z"
+     },
+     {
+      "testata": "ANSA",
+      "dominio": "ansa.it",
+      "titolo": "Attacco Usa a Cuba, Guterres al Consiglio Onu: 'La forza del diritto prevalga sul diritto alla forza' - IL LIVEBLOG",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2NCRnh2U2hZQ2otRFQwYnBtY3J5cXU4SjBoYTBlQXhZNDd3cWdZbFBINThqejZ1V2RQZEtEdXpSdWZOVzRFWllKUDZpbTVqSHhjNDlCTWJQcXhQZXhycXpNeHdCRTd3U3h6alJzRjZ3dzNfQzhpWEh5Qkd6U2xnSXJQMjVYcy13amRVUWFKWmo3S3NPM29xcWRySHlGbmR2Mk1wbldjbzVPU0g4NUd3cDZfaHdreUMweXpvZkJfOHVBTjNhOGJCbkp0QktHdVlqNkFHdkJzcjZNeDNMejRBRTVYUnhibl9FV19HbW9MajBWdjU1dkt1aTlOa0XSAYICQVVfeXFMUGVqeHAzY0sxcFhqdVREckpxTU43QTBvZlZlVWNFdlZNbGxrdGdkZ0NRZ1FVLWxGa1FaMDA0N3VwQkp3eDU2Q3JmRzZxX0Y1NEtwMnpJYkVmVkZXZFZtWjRZTW1JSDUzbTdSWmZhN2RZY2xfSEtWUnAxcnRvY3JmYUF0MHZLNEZqM1JvTk1zZkx3Q1RXSHVqWEtad3ctbFhjdzAzeU02Uno5OGVZVXBCMjFxYUNBQVZBUHNJVXBRSUlnaWV4d1dGTlYxd0VVSTRtemhaakpJdi1nWXZrQVB3dHF1LW5TX1haUHplMzNWbFY3SGtpdlJ4UnBXdXFEa0gtdE53?oc=5",
+      "data": "2026-12-29T22:53:00Z"
+     },
+     {
+      "testata": "il manifesto",
+      "dominio": "ilmanifesto.it",
+      "titolo": "A Miami gli anticastristi celebrano Trump in attesa della loro fetta",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0VCNXdUeHpsNVhhM1EyYjBWT015UExBOXlBYUt0UTZuOEpzWlNtQ2tnem9BeU9SeTVUbkFITVlFZk9fRUVtUUFPX2lEMWRGUWlNbUF3MDd2T0JCbEVMQVZXdENtWGg3UWFsREpZT1RzUUVva2xaZHl0ajlHNkdpalhkZXhXUWM1cF9xajF1U2V5NDdJTFE?oc=5",
+      "data": "2026-12-29T23:08:47Z"
+     },
+     {
+      "testata": "Sky TG24",
+      "dominio": "tg24.sky.it",
+      "titolo": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2syeC1IczJ3NzJrOXIxQnY3M0twZTJ3WVBmZXgweWFPdk55eTFjZ0FXUFhXWWdGX2JjcV9uUkMtMFdxN3Z6bkVlQXg4Q2xYVlRid0pESEZTSXNibzl3TFBVaHdIMHpjT1JwcFRpbTVOampUYVJNYi14TzFKVE41bEluZ19FLWpham9XeS1HdkR5dWc?oc=5",
+      "data": "2026-12-30T09:57:44Z"
+     },
+     {
+      "testata": "La Verità",
+      "dominio": "laverita.info",
+      "titolo": "FrontPage | Bombe sull'Avana",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRa2UzYVMyRFpJMWh5RjRURmZoV2JaVkpCY2pRM1ZEaTlaRGFyQ1o5a0ZiX0NMajhKOHExaGVrLUZWajc5a1UwUUdpbTg0M1hNOXg3RkhkaDhqQm9FSG1XZnp2QTl6UFZNdUdCSExMbElad3J4VmZPQmZn?oc=5",
+      "data": "2026-12-30T15:30:00Z"
+     },
+     {
+      "testata": "Fanpage",
+      "dominio": "fanpage.it",
+      "titolo": "Il rapper Militant A a Cuba durante l’attacco Usa: \"Non hanno paura, abituati a lottare per sopravvivere\"",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUFSY09JTkxNMUxsNlpYQ3poaUQ0elcxR3gyV1ZxakNtZFJrVHdXRGIwWUNBOUVNLWpLTWZibHlQWHRNSkNubjVJM1FfZmI0LU9maEQwbVBkRWRoOXRZMmpJa1d5aXVSSFRJa3dxNzlub2FmVDdreUFNRTJIUXhDZHpEYzlrbC1SMUlpRFdqdmlic3hwTThOZGN1SzFiLTlDZG1TSzBMbTZ6QUZ2UjBBclZBTS1fS2YxNDIxaHhnWWV0XzB2RFRXdy1Ddw?oc=5",
+      "data": "2026-12-30T16:55:26Z"
+     }
+    ],
+    "controllato": "2027-01-02T16:21:59Z"
+   },
+   "ultimo_controllo": "2027-01-02T16:20:29Z",
+   "tentativi_falliti": 0,
+   "riprese": [
+    {
+     "testata": "Il Messaggero",
+     "titolo": "Cuba, manifestazione a Roma: «Via l'embargo e rispettateci»",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXZjUGFqYmd1cnZhZmJ3OVItb3ZUeEltM0w5SXZuX1hsZlBHeFRXWWRUNWhDSGg0WFE3OFgzbGR3eHBtSkloekNrUFpJYk9qNVp1NUczOVl2YUl2NVRRbzlPMk5rdWVhQ3Z3VDFybGZOS0c1VnQ3TGw4OHh4Y0lFR09ta3EyQdIBf0FVX3lxTE5zY1JqYVBzRmthOWpKd3NXM1NWOVVaWVNudnNBcFJkNWlubmJ6WjQwbFlEamtqWFNZUmFCU3JPT0tpTjN1ODVHR1plWkR3cURLWHZvVEZSeTlON0pyYUt2a0tKMHJWWk1RVzc0Y0c1THJUdGNod2s0LTVKcmt3TE0?oc=5",
+     "data": "2026-12-29T08:35:30Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "la Repubblica",
+     "titolo": "Cuba, migliaia in piazza contro gli Usa: “Qui non succederà quello che è successo in Venezuela”",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU09iZ0xYai1HY1lNVDRhLXFaUGw1dXlRTEp3Rm5JN0w4WDYxZ2R0dl9nQTBSUjlkaXZuN3Y3cXhYTW5tMHRrcE1iODFRemt2ZHFobW5xT0E4SEJIZ3QwX1VIb0FZQ3kyaEJkbzhxbTNvME1SQU9Lc0dOUU9IUmtYYnA3aVZqSHlWV29jLURiZTFleVQ5QmpzX01oQThJZTIxMkZGNnlHM3hvX0FrNzdBc2xjb1YzU3pXTDZoOXRMbEVkOVE4?oc=5",
+     "data": "2026-12-29T09:11:32Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Il Fatto Quotidiano",
+     "titolo": "Cuba sfida gli Usa: migliaia in piazza all'Avana con Diaz-Canel",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOEJMZzFVaTgtRkZmQnlqWThFS1FWUS1zNVpyMzJYcHFBcFE1QnhuT2ZWLTV5VnlhbXFZd2l1U295R0NKd1hsM1FLMXhrTXZWWUZza1VlVGZWRm8tYVZjc05fUlVXVVVhQ2swYUpxVEgzSFZFaUdnbE5sY0VYN2M3YlJoWWlnUDRkaHpVV2s3TDBLOE45QjVMR19iSFlvWFVCSmc?oc=5",
+     "data": "2026-12-29T11:31:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Domani",
+     "titolo": "Ada Galano: «Mio padre combatteva agli ordini del Che. Ora tocca a noi difendere Cuba»",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVFVCdVh1SDVyUjBSVkk1Ni1qeFV6ak9XMmp0d0tyT3g0NElrS0dpX3F1Nlp2cEFfazJHVGxBU0tvNTBmM3BQNXp3VE50OUxYdFl1THEtNDlVLU1pMEI4c1J4R0dMNEVCVDJnekpkbFFpWkdHQkhXTjdtTE51d1MtVlJOUjdFLW83bGtvNno1Q25iMjlNdEJocWhlbUdTSGxxU1lvaHVReVpJdHZlSlNaWGVZb2ZfZHJTS1ROZHpBdmh1YUcxelhibjhZM182UTU2Y0JFQVRtMGR2QlZwV2tUWGJSNkY?oc=5",
+     "data": "2026-12-29T16:09:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Open",
+     "titolo": "Il video dei \"mille cubani\" che chiedono a Trump di liberare Cuba è IA",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hakVKcURTWTVUUk5OUEZkWWpvVUpaUndsZUc2cUhvMmpMNUR6TzFKTDVkLTJLQVppUHc1WjREQVRuN3QtV0pCeUdJc0pzMFk2TWtxN2V0RG1lYURkaGxNeF9GNXZOREVzOW1PanV0ZnZ2U09ERk1IdjlfME9DWkk?oc=5",
+     "data": "2026-12-29T17:10:59Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "ANSA",
+     "titolo": "Attacco Usa a Cuba, Guterres al Consiglio Onu: 'La forza del diritto prevalga sul diritto alla forza' - IL LIVEBLOG",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2NCRnh2U2hZQ2otRFQwYnBtY3J5cXU4SjBoYTBlQXhZNDd3cWdZbFBINThqejZ1V2RQZEtEdXpSdWZOVzRFWllKUDZpbTVqSHhjNDlCTWJQcXhQZXhycXpNeHdCRTd3U3h6alJzRjZ3dzNfQzhpWEh5Qkd6U2xnSXJQMjVYcy13amRVUWFKWmo3S3NPM29xcWRySHlGbmR2Mk1wbldjbzVPU0g4NUd3cDZfaHdreUMweXpvZkJfOHVBTjNhOGJCbkp0QktHdVlqNkFHdkJzcjZNeDNMejRBRTVYUnhibl9FV19HbW9MajBWdjU1dkt1aTlOa0XSAYICQVVfeXFMUGVqeHAzY0sxcFhqdVREckpxTU43QTBvZlZlVWNFdlZNbGxrdGdkZ0NRZ1FVLWxGa1FaMDA0N3VwQkp3eDU2Q3JmRzZxX0Y1NEtwMnpJYkVmVkZXZFZtWjRZTW1JSDUzbTdSWmZhN2RZY2xfSEtWUnAxcnRvY3JmYUF0MHZLNEZqM1JvTk1zZkx3Q1RXSHVqWEtad3ctbFhjdzAzeU02Uno5OGVZVXBCMjFxYUNBQVZBUHNJVXBRSUlnaWV4d1dGTlYxd0VVSTRtemhaakpJdi1nWXZrQVB3dHF1LW5TX1haUHplMzNWbFY3SGtpdlJ4UnBXdXFEa0gtdE53?oc=5",
+     "data": "2026-12-29T22:53:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "il manifesto",
+     "titolo": "A Miami gli anticastristi celebrano Trump in attesa della loro fetta",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd0VCNXdUeHpsNVhhM1EyYjBWT015UExBOXlBYUt0UTZuOEpzWlNtQ2tnem9BeU9SeTVUbkFITVlFZk9fRUVtUUFPX2lEMWRGUWlNbUF3MDd2T0JCbEVMQVZXdENtWGg3UWFsREpZT1RzUUVva2xaZHl0ajlHNkdpalhkZXhXUWM1cF9xajF1U2V5NDdJTFE?oc=5",
+     "data": "2026-12-29T23:08:47Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Sky TG24",
+     "titolo": "Buenos Aires, protesta contro gli attacchi Usa a Cuba",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2syeC1IczJ3NzJrOXIxQnY3M0twZTJ3WVBmZXgweWFPdk55eTFjZ0FXUFhXWWdGX2JjcV9uUkMtMFdxN3Z6bkVlQXg4Q2xYVlRid0pESEZTSXNibzl3TFBVaHdIMHpjT1JwcFRpbTVOampUYVJNYi14TzFKVE41bEluZ19FLWpham9XeS1HdkR5dWc?oc=5",
+     "data": "2026-12-30T09:57:44Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "La Verità",
+     "titolo": "FrontPage | Bombe sull'Avana",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRa2UzYVMyRFpJMWh5RjRURmZoV2JaVkpCY2pRM1ZEaTlaRGFyQ1o5a0ZiX0NMajhKOHExaGVrLUZWajc5a1UwUUdpbTg0M1hNOXg3RkhkaDhqQm9FSG1XZnp2QTl6UFZNdUdCSExMbElad3J4VmZPQmZn?oc=5",
+     "data": "2026-12-30T15:30:00Z",
+     "da": "termometro",
+     "prima": true
+    },
+    {
+     "testata": "Fanpage",
+     "titolo": "Il rapper Militant A a Cuba durante l’attacco Usa: \"Non hanno paura, abituati a lottare per sopravvivere\"",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSUFSY09JTkxNMUxsNlpYQ3poaUQ0elcxR3gyV1ZxakNtZFJrVHdXRGIwWUNBOUVNLWpLTWZibHlQWHRNSkNubjVJM1FfZmI0LU9maEQwbVBkRWRoOXRZMmpJa1d5aXVSSFRJa3dxNzlub2FmVDdreUFNRTJIUXhDZHpEYzlrbC1SMUlpRFdqdmlic3hwTThOZGN1SzFiLTlDZG1TSzBMbTZ6QUZ2UjBBclZBTS1fS2YxNDIxaHhnWWV0XzB2RFRXdy1Ddw?oc=5",
+     "data": "2026-12-30T16:55:26Z",
+     "da": "termometro",
+     "prima": true
     }
    ],
    "grandi_nei_feed": []
